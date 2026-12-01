@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banco de Questões</title>
+<meta name="theme-color" content="#1d4e89">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Questões">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calmo, clínico, direto — um caderno de prova que corrige na hora.
+   IDEA: folha de prova do internato: cabeçalho de prova, enunciado, alternativas como linhas de gabarito.
+   PICTURE: a própria questão ocupa a tela; feedback em verde/vermelho com a correção do professor.
+   COLOUR and TYPE: tinta azul-hospital sobre branco, verde certo, coral errado; Source Serif 4 títulos + Atkinson Hyperlegible.
+   LAYOUT: uma coluna de leitura (até 760px), barra de progresso fixa no topo, ações grandes no rodapé. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f7f9,#0f1419);--card:light-dark(#ffffff,#171e26);--ink:light-dark(#15202b,#e7ecf1);--mute:light-dark(#5b6772,#9aa7b3);
+--line:light-dark(#dde2e8,#2a3540);--brand:light-dark(#1d4e89,#7fb2ef);--brandbg:light-dark(#e8f0fa,#16283d);
+--ok:light-dark(#1f7a4d,#5fd19a);--okbg:light-dark(#e6f5ec,#123323);--bad:light-dark(#b3361f,#ff8f7a);--badbg:light-dark(#fcebe7,#3a1a14);
+--note:light-dark(#fff8e1,#2c2615)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,44px)}h2{font-size:22px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.topin{display:flex;align-items:center;gap:12px;padding:10px 0;font-size:14px;color:var(--mute)}
+.topin b{color:var(--ink)}
+.bar{height:4px;background:var(--line)}.bar i{display:block;height:100%;background:var(--brand);transition:width .25s}
+.home{padding:28px 0 40px}
+.lead{color:var(--mute);margin:10px 0 22px;max-width:60ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.grid{display:grid;gap:14px}
+.lbl{font-size:14px;color:var(--mute);margin-bottom:8px;display:block}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.seg button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+:root[data-theme=dark] .seg button[aria-pressed=true]{color:#0f1419}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .seg button[aria-pressed=true]{color:#0f1419}}
+.chk{display:flex;gap:10px;align-items:center;min-height:44px}
+.chk input{width:22px;height:22px;accent-color:var(--brand)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--brandbg);border-radius:12px;padding:12px}
+.stat b{display:block;font-size:26px;font-family:"Source Serif 4",serif}
+.stat span{font-size:13px;color:var(--mute)}
+.btn{min-height:48px;padding:10px 20px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:700}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+:root[data-theme=dark] .btn.pri{color:#0f1419}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.pri{color:#0f1419}}
+.btn:disabled{opacity:.45;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.q{padding:20px 0 120px}
+.tag{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--brand);background:var(--brandbg);padding:4px 10px;border-radius:999px;margin:0 6px 6px 0}
+.stem{white-space:pre-wrap;margin:10px 0 16px}
+.fig{margin:0 0 16px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.fig img{display:block;width:100%;height:auto}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;text-align:left;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);min-height:52px;transition:border-color .15s,background .15s}
+.optw{display:grid;grid-template-columns:minmax(0,1fr) 48px;gap:8px;align-items:stretch}
+.opt:hover:not(:disabled){border-color:var(--brand)}
+.opt.sel{border-color:var(--brand);background:var(--brandbg)}.opt.sel .L{background:var(--brand);border-color:var(--brand);color:#fff}
+.opt.out{opacity:.4}.opt.out>span:nth-child(2){text-decoration:line-through}
+.x{align-self:start;height:52px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--mute);display:grid;place-items:center;padding:0}
+.x[aria-pressed=true]{background:var(--mute);border-color:var(--mute);color:var(--card)}
+.x svg{width:20px;height:20px}
+.hint{font-size:14px;color:var(--mute);margin:0 0 10px}
+.opt .L{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--line);font-weight:700;font-size:15px;text-transform:uppercase}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.ok .L{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}.opt.bad .L{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt.dim{opacity:.6}
+.oc{grid-column:2;font-size:15px;color:var(--mute);border-left:3px solid currentColor;padding-left:10px;margin-top:6px}
+.opt.ok .oc{color:var(--ok)}.opt.bad .oc{color:var(--bad)}
+.fb{margin-top:18px;border-radius:14px;padding:16px;border:1px solid var(--line);background:var(--card)}
+.fb h2{margin-bottom:6px}.fb.ok h2{color:var(--ok)}.fb.bad h2{color:var(--bad)}.fb.na h2{color:var(--mute)}
+.fb p{margin:8px 0}.fb .ex{white-space:pre-wrap;background:var(--note);border-radius:10px;padding:12px;font-size:15.5px}
+.foot{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 0 calc(10px + env(safe-area-inset-bottom))}
+.foot .row{justify-content:space-between}
+.list{display:grid;gap:8px;margin-top:14px}
+.li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;text-align:left;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.li small{color:var(--mute)}
+.dot{width:12px;height:12px;border-radius:50%;margin-top:6px;background:var(--line)}.dot.ok{background:var(--ok)}.dot.bad{background:var(--bad)}
+.hide{display:none!important}
+.pg{display:grid;gap:8px;margin:6px 0 12px}
+.pgr{display:grid;grid-template-columns:5.5em minmax(0,1fr) auto;gap:10px;align-items:center;font-size:15px}
+.pgb{height:10px;border-radius:99px;background:var(--line);overflow:hidden;display:flex}
+.pgb i{display:block;height:100%}.pgb .k{background:var(--ok)}.pgb .w{background:var(--bad)}
+textarea{width:100%;min-height:96px;font:14px/1.4 ui-monospace,monospace;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
+.msg{font-size:14px;min-height:1.4em;margin:6px 0 0}
+.tag.done{color:var(--mute);background:transparent;border:1px solid var(--line)}
+.mut{color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap topin" id="topin"><b>Banco de Questões</b><span id="toptxt">Provas 1, 2 e 3</span></div><div class="bar"><i id="barfill" style="width:0"></i></div></header>
+
+<main class="wrap">
+  <section id="home" class="home">
+    <h1>Treino de questões</h1>
+    <p class="lead" id="loadmsg">Carregando questões…</p>
+    <div class="grid" id="cfg">
+      <div class="card">
+        <span class="lbl">Prova</span>
+        <div class="seg" id="segP">
+          <button data-v="all" aria-pressed="true">Todas</button>
+          <button data-v="1" aria-pressed="false">Prova 1</button>
+          <button data-v="2" aria-pressed="false">Prova 2</button>
+          <button data-v="3" aria-pressed="false">Prova 3</button>
+        </div>
+      </div>
+      <div class="card">
+        <span class="lbl">Quais questões</span>
+        <div class="seg" id="segM">
+          <button data-v="all" aria-pressed="true">Todas</button>
+          <button data-v="new" aria-pressed="false">Não respondidas</button>
+          <button data-v="wrong" aria-pressed="false">Que errei</button>
+        </div>
+        <label class="chk"><input type="checkbox" id="dedup" checked> Esconder questões repetidas</label>
+        <label class="chk"><input type="checkbox" id="shuf"> Ordem aleatória</label>
+        <label class="chk"><input type="checkbox" id="shufo"> Embaralhar alternativas</label>
+      </div>
+      <div class="stats">
+        <div class="stat"><b id="sN">–</b><span>no filtro</span></div>
+        <div class="stat"><b id="sA">–</b><span>respondidas</span></div>
+        <div class="stat"><b id="sP">–</b><span>de acerto</span></div>
+      </div>
+      <div class="row">
+        <button class="btn pri" id="start" disabled>Começar</button>
+        <button class="btn" id="reset">Zerar histórico</button>
+      </div>
+      <p class="mut" id="resetmsg"></p>
+      <div class="card">
+        <h2>Seu progresso</h2>
+        <div class="pg" id="pg"></div>
+        <p class="mut">Para levar o progresso a outro aparelho: copie o código aqui e cole no outro em "Importar". As questões feitas nos dois são somadas, e vale a resposta mais recente.</p>
+        <div class="row"><button class="btn" id="exp">Copiar código do progresso</button></div>
+        <textarea id="expbox" class="hide" readonly aria-label="Código do progresso"></textarea>
+        <p class="msg" id="expmsg"></p>
+        <label class="lbl" for="impbox" style="margin-top:12px">Importar progresso</label>
+        <textarea id="impbox" placeholder="Cole aqui o código copiado do outro aparelho"></textarea>
+        <div class="row" style="margin-top:8px"><button class="btn" id="imp">Importar</button></div>
+        <p class="msg" id="impmsg"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="quiz" class="q hide" aria-live="polite"></section>
+
+  <section id="end" class="home hide"></section>
+</main>
+
+<nav class="foot hide" id="foot"><div class="wrap row">
+  <button class="btn" id="prev">Anterior</button>
+  <button class="btn" id="exit">Sair</button>
+  <button class="btn pri" id="next">Próxima</button>
+</div></nav>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
+let st={},prev0={},Q=[],byId={},hist={},set=[],idx=0,session={},opts={p:'all',m:'all'};
+try{hist=JSON.parse(localStorage.getItem('bq-hist')||'{}')}catch(e){hist={}}
+const save=()=>{try{localStorage.setItem('bq-hist',JSON.stringify(hist))}catch(e){}};
+
+function seg(id,key){$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  for(const x of $(id).children)x.setAttribute('aria-pressed',x===b);opts[key]=b.dataset.v;stats()})}
+seg('segP','p');seg('segM','m');
+['dedup','shuf','shufo'].forEach(i=>$(i).addEventListener('change',stats));
+
+function filtered(){
+  let r=Q.filter(q=>opts.p==='all'||q.p==+opts.p);
+  if($('dedup').checked){const seen=new Set();r=r.filter(q=>{if(q.d==null)return true;if(seen.has(q.d))return false;seen.add(q.d);return true})}
+  if(opts.m==='new')r=r.filter(q=>!hist[q.id]);
+  if(opts.m==='wrong')r=r.filter(q=>hist[q.id]&&!hist[q.id].ok);
+  return r}
+function stats(){
+  const r=filtered(),base=Q.filter(q=>opts.p==='all'||q.p==+opts.p);
+  const ans=base.filter(q=>hist[q.id]&&q.g),ok=ans.filter(q=>hist[q.id].ok);
+  $('sN').textContent=r.length;$('sA').textContent=base.filter(q=>hist[q.id]).length+'/'+base.length;
+  $('sP').textContent=ans.length?Math.round(100*ok.length/ans.length)+'%':'–';
+  progress();
+  $('start').disabled=!r.length;$('start').textContent=r.length?`Começar (${r.length})`:'Nada neste filtro'}
+
+function progress(){
+  $('pg').innerHTML=[1,2,3].map(p=>{const b=Q.filter(q=>q.p===p),f=b.filter(q=>hist[q.id]),k=f.filter(q=>hist[q.id].ok).length,w=f.length-k,n=b.length||1;
+    return `<div class="pgr"><span>Prova ${p}</span><span class="pgb"><i class="k" style="width:${100*k/n}%"></i><i class="w" style="width:${100*w/n}%"></i></span><span>${f.length}/${b.length}</span></div>`}).join('')}
+function encode(){const o={};for(const[id,h]of Object.entries(hist))o[id]=[h.ok?1:0,h.pick,Math.round((h.t||0)/1000)];
+  return 'BQ1:'+btoa(unescape(encodeURIComponent(JSON.stringify(o))))}
+function decode(s){s=s.trim().replace(/\s+/g,'');if(!s.startsWith('BQ1:'))throw 0;const o=JSON.parse(decodeURIComponent(escape(atob(s.slice(4)))));
+  const r={};for(const[id,a]of Object.entries(o)){if(!byId[id]||!Array.isArray(a))continue;r[id]={ok:!!a[0],pick:String(a[1]||'').slice(0,1),t:(+a[2]||0)*1000,na:!byId[id].g}}return r}
+$('exp').addEventListener('click',async()=>{const c=encode(),n=Object.keys(hist).length,box=$('expbox');box.value=c;box.classList.remove('hide');
+  try{await navigator.clipboard.writeText(c);$('expmsg').textContent=`Copiado: ${n} questões feitas. Cole no outro aparelho.`}
+  catch(e){box.focus();box.select();$('expmsg').textContent=`Selecionei o código (${n} questões). Copie manualmente.`}});
+$('imp').addEventListener('click',()=>{let r;try{r=decode($('impbox').value)}catch(e){$('impmsg').textContent='Código inválido. Confira se copiou inteiro (começa com BQ1:).';return}
+  let add=0;for(const[id,h]of Object.entries(r)){if(!hist[id]||(h.t||0)>(hist[id].t||0)){hist[id]=h;add++}}
+  save();stats();$('impbox').value='';$('impmsg').textContent=`Importado: ${add} questões atualizadas. Total feito: ${Object.keys(hist).length}.`});
+
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+function start(list){
+  set=list.map(q=>({q,order:$('shufo').checked?shuffle(q.o):q.o}));
+  if($('shuf').checked)set=shuffle(set);
+  idx=0;session={};st={};prev0=JSON.parse(JSON.stringify(hist));show('quiz');render()}
+$('start').addEventListener('click',()=>start(filtered()));
+$('reset').addEventListener('click',()=>{
+  if($('reset').dataset.c){hist={};save();stats();$('resetmsg').textContent='Histórico zerado.';delete $('reset').dataset.c;$('reset').textContent='Zerar histórico'}
+  else{$('reset').dataset.c=1;$('reset').textContent='Confirmar: zerar?';$('resetmsg').textContent='Toque de novo para apagar o histórico deste aparelho.'}});
+
+function show(v){for(const s of['home','quiz','end'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');window.scrollTo(0,0);
+  if(v==='home'){$('toptxt').textContent='Provas 1, 2 e 3';$('barfill').style.width='0';stats()}}
+
+function dupTags(q){if(q.d==null)return'';return Q.filter(x=>x.d===q.d&&x.id!==q.id).map(x=>`<span class="tag">Também na Prova ${x.p}, Q${x.n}</span>`).join('')}
+
+function render(){
+  const {q,order}=set[idx],a=session[q.id];
+  const done=Object.keys(session).length,right=Object.values(session).filter(s=>s.ok).length;
+  $('toptxt').textContent=`${idx+1} de ${set.length} · ${right}/${done} certas`;
+  $('barfill').style.width=(100*(idx+1)/set.length)+'%';
+  let h=(!a?'':'')+`<span class="tag">Prova ${q.p} · Questão ${q.n}</span>${prev0[q.id]?`<span class="tag done">Já feita: ${prev0[q.id].na?'sem gabarito':prev0[q.id].ok?'acertou':'errou'}</span>`:''}${dupTags(q)}<div class="stem">${md(q.s)}</div>`;
+  if(!a)h+='';
+  if(q.img)h+=`<figure class="fig"><img src="${esc(q.img)}" alt="Imagem da questão (gráfico do enunciado)"></figure>`;
+  h+='<div class="opts">'+order.map(o=>{
+    let cls='';if(a){if(q.g&&o.l===q.g)cls='ok';else if(o.l===a.pick)cls=q.g?'bad':'';else cls='dim'}
+    const showC=a&&o.c&&(o.l===a.pick||o.l===q.g);
+    const s=st[q.id]||{},out=!a&&s.x&&s.x.includes(o.l);if(!a&&s.sel===o.l)cls='sel';if(out)cls+=' out';
+    const ob=`<button class="opt ${cls}" data-l="${esc(o.l)}" ${a?'disabled':''} aria-pressed="${!a&&s.sel===o.l}"><span class="L">${esc(o.l)}</span><span>${md(o.t)}</span>${showC?`<span class="oc">${md(o.c)}</span>`:''}</button>`;
+    return a?ob:`<div class="optw">${ob}<button class="x" data-x="${esc(o.l)}" aria-pressed="${!!out}" aria-label="${out?'Desfazer riscar':'Riscar'} alternativa ${esc(o.l.toUpperCase())}" title="Riscar alternativa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>`}).join('')+'</div>';
+  if(a){
+    const go=q.o.find(o=>o.l===q.g);
+    if(!q.g){const x=q.o.find(o=>o.mk==='x');
+      h+=`<div class="fb na"><h2>Sem gabarito oficial</h2><p>O print original não mostra a resposta certa${x?`; só indica que a alternativa <b>${esc(x.l.toUpperCase())}</b> está errada`:''}.</p></div>`}
+    else{h+=`<div class="fb ${a.ok?'ok':'bad'}"><h2>${a.ok?'Acertou':'Errou'}</h2><p>Resposta certa: <b>${esc(q.g.toUpperCase())}</b>${a.ok?'':` · você marcou <b>${esc(a.pick.toUpperCase())}</b>`}</p>`;
+      if(q.gt&&/^\(/.test(q.gt))h+=`<p class="mut">${md(q.gt)}</p>`;
+      if(q.c)h+=`<p class="ex"><b>Correção:</b> ${md(q.c)}</p>`;
+      if(q.x)h+=`<p class="ex">${md(q.x)}</p>`;
+      if(!q.c&&!q.x&&!go?.c)h+=`<p class="mut">A prova não trazia explicação para esta questão${q.d!=null?' — veja a versão repetida, que pode ter.':'.'}</p>`;
+      h+='</div>'}}
+  $('quiz').innerHTML=h;
+  if(!a)$('quiz').querySelector('.opts').insertAdjacentHTML('beforebegin','<p class="hint">Toque na alternativa para escolher e depois em Confirmar. O ✕ ao lado risca a alternativa.</p>');
+  $('prev').disabled=idx===0;const sel=!a&&(st[q.id]||{}).sel;
+  $('next').textContent=sel?'Confirmar '+sel.toUpperCase():idx===set.length-1?'Ver resultado':(a?'Próxima':'Pular');
+  $('next').classList.toggle('pri',!!(a||sel))}
+
+function S(){const id=set[idx].q.id;return st[id]||(st[id]={x:[]})}
+function pick(l){const s=S();if(s.x.includes(l))s.x=s.x.filter(v=>v!==l);s.sel=s.sel===l?null:l;render()}
+function cross(l){const s=S();s.x=s.x.includes(l)?s.x.filter(v=>v!==l):[...s.x,l];if(s.sel===l)s.sel=null;render()}
+$('quiz').addEventListener('click',e=>{const x=e.target.closest('.x');if(x){cross(x.dataset.x);return}
+  const b=e.target.closest('.opt');if(!b||b.disabled)return;pick(b.dataset.l)});
+function answer(l){const {q}=set[idx];if(session[q.id])return;
+  const ok=!!q.g&&l===q.g;session[q.id]={pick:l,ok};
+  if(q.g)hist[q.id]={ok,pick:l,t:Date.now()};else hist[q.id]={ok:false,na:true,pick:l,t:Date.now()};
+  save();render();const fb=document.querySelector('.fb');fb&&fb.scrollIntoView({behavior:'smooth',block:'nearest'})}
+$('next').addEventListener('click',()=>{const q=set[idx].q,s=st[q.id];if(!session[q.id]&&s&&s.sel){answer(s.sel);return}
+  if(idx<set.length-1){idx++;render();window.scrollTo(0,0)}else end()});
+$('prev').addEventListener('click',()=>{if(idx>0){idx--;render();window.scrollTo(0,0)}});
+$('exit').addEventListener('click',()=>Object.keys(session).length?end():show('home'));
+document.addEventListener('keydown',e=>{if($('quiz').classList.contains('hide'))return;
+  const k=e.key.toLowerCase();if(/^[a-e]$/.test(k)&&!session[set[idx].q.id]){const o=set[idx].q.o.find(o=>o.l===k);if(o)e.shiftKey?cross(k):pick(k)}
+  else if(k==='arrowright'||k==='enter')$('next').click();else if(k==='arrowleft')$('prev').click()});
+
+function end(){
+  const items=set.filter(s=>session[s.q.id]),graded=items.filter(s=>s.q.g),ok=graded.filter(s=>session[s.q.id].ok),wrong=graded.filter(s=>!session[s.q.id].ok);
+  const pct=graded.length?Math.round(100*ok.length/graded.length):0;
+  $('end').innerHTML=`<h1>${ok.length} de ${graded.length} certas</h1><p class="lead">${pct}% de acerto nesta rodada${items.length<set.length?` · ${set.length-items.length} questões puladas`:''}.</p>
+  <div class="row"><button class="btn pri" id="redo" ${wrong.length?'':'disabled'}>Refazer as ${wrong.length} erradas</button><button class="btn" id="home2">Voltar ao início</button></div>
+  <div class="list">${items.map((s,i)=>{const a=session[s.q.id];return `<button class="li" data-i="${set.indexOf(s)}"><span class="dot ${s.q.g?(a.ok?'ok':'bad'):''}"></span><span><small>Prova ${s.q.p} · Q${s.q.n} · marcou ${esc(a.pick.toUpperCase())}${s.q.g?' · certa '+esc(s.q.g.toUpperCase()):' · sem gabarito'}</small><br>${esc(s.q.s.slice(0,120))}…</span></button>`}).join('')}</div>`;
+  show('end');$('toptxt').textContent='Resultado';$('barfill').style.width='100%';
+  $('redo').onclick=()=>{const l=wrong.map(s=>s.q);$('shufo').checked&&0;start(l)};
+  $('home2').onclick=()=>show('home');
+  $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
+
+try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.host))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+fetch('questoes.json').then(r=>r.json()).then(d=>{Q=d;d.forEach(q=>byId[q.id]=q);
+  $('loadmsg').textContent=`${d.length} questões das Provas 1, 2 e 3, com gabarito e correção. Toque numa alternativa e a resposta certa aparece na hora. Seu histórico fica salvo neste aparelho.`;stats()})
+.catch(()=>{$('loadmsg').textContent='Não consegui carregar as questões. Recarregue a página.'});
+}
+</script>
+</body>
+</html>
