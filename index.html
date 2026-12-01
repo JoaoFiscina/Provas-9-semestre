@@ -90,6 +90,18 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .li small{color:var(--mute)}
 .dot{width:12px;height:12px;border-radius:50%;margin-top:6px;background:var(--line)}.dot.ok{background:var(--ok)}.dot.bad{background:var(--bad)}
 .hide{display:none!important}
+.tabs{display:flex;gap:6px;padding:0 0 10px}
+.tabs button{flex:1;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-weight:700}
+.tabs button[aria-selected=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.srch{width:100%;min-height:48px;font-size:16px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin:14px 0 10px}
+.area{margin:26px 0 8px;font-family:"Source Serif 4",Georgia,serif;font-size:22px}
+.kc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 10px}
+.kc h3{font-size:16.5px;margin:0 0 4px}
+.kc p{margin:0 0 8px}
+.kc .src{display:flex;flex-wrap:wrap;gap:6px}
+.kc .src button{font-size:13px;min-height:34px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--brandbg);color:var(--brand)}
+.key{background:var(--brandbg);border-radius:10px;padding:12px;font-size:15.5px}
+.cnt{color:var(--mute);font-size:14px}
 .pg{display:grid;gap:8px;margin:6px 0 12px}
 .pgr{display:grid;grid-template-columns:5.5em minmax(0,1fr) auto;gap:10px;align-items:center;font-size:15px}
 .pgb{height:10px;border-radius:99px;background:var(--line);overflow:hidden;display:flex}
@@ -103,6 +115,7 @@ textarea{width:100%;min-height:96px;font:14px/1.4 ui-monospace,monospace;padding
 </head>
 <body>
 <header class="top"><div class="wrap topin" id="topin"><b>Banco de Questões</b><span id="toptxt">Provas 1, 2 e 3</span></div><div class="bar"><i id="barfill" style="width:0"></i></div></header>
+<div class="wrap" style="padding-top:10px"><div class="tabs" role="tablist" id="tabs"><button role="tab" data-t="home" aria-selected="true">Questões</button><button role="tab" data-t="rev" aria-selected="false">Revisão</button></div></div>
 
 <main class="wrap">
   <section id="home" class="home">
@@ -154,6 +167,14 @@ textarea{width:100%;min-height:96px;font:14px/1.4 ui-monospace,monospace;padding
     </div>
   </section>
 
+  <section id="rev" class="home hide">
+    <h1>Revisão geral</h1>
+    <p class="lead">O ponto-chave de cada questão, sem repetir as que caem em mais de uma prova. Toque em "Prova X · Qn" para treinar a questão.</p>
+    <input class="srch" id="rq" type="search" placeholder="Buscar tema: DPP, ITU, vacina, osteoporose…" aria-label="Buscar na revisão">
+    <div class="seg" id="ra"></div>
+    <p class="cnt" id="rc"></p>
+    <div id="rl"></div>
+  </section>
   <section id="quiz" class="q hide" aria-live="polite"></section>
 
   <section id="end" class="home hide"></section>
@@ -170,7 +191,7 @@ textarea{width:100%;min-height:96px;font:14px/1.4 ui-monospace,monospace;padding
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
-let st={},prev0={},Q=[],byId={},hist={},set=[],idx=0,session={},opts={p:'all',m:'all'};
+let fromRev=false,st={},prev0={},Q=[],byId={},hist={},set=[],idx=0,session={},opts={p:'all',m:'all'};
 try{hist=JSON.parse(localStorage.getItem('bq-hist')||'{}')}catch(e){hist={}}
 const save=()=>{try{localStorage.setItem('bq-hist',JSON.stringify(hist))}catch(e){}};
 
@@ -207,19 +228,42 @@ $('imp').addEventListener('click',()=>{let r;try{r=decode($('impbox').value)}cat
   let add=0;for(const[id,h]of Object.entries(r)){if(!hist[id]||(h.t||0)>(hist[id].t||0)){hist[id]=h;add++}}
   save();stats();$('impbox').value='';$('impmsg').textContent=`Importado: ${add} questões atualizadas. Total feito: ${Object.keys(hist).length}.`});
 
+let ra='all';
+function rev(){
+  const areas=[...new Set(Q.map(q=>q.a))];
+  $('ra').innerHTML=['all',...areas].map(a=>`<button data-v="${esc(a)}" aria-pressed="${ra===a}">${a==='all'?'Todas':esc(a)}</button>`).join('');
+  const s=$('rq').value.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const seen=new Set(),items=[];
+  for(const q of Q){const key=q.d??q.id;if(seen.has(key))continue;seen.add(key);
+    if(ra!=='all'&&q.a!==ra)continue;
+    const txt=(q.tm+' '+q.k+' '+q.s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+    if(s&&!txt.includes(s))continue;items.push(q)}
+  $('rc').textContent=`${items.length} pontos-chave`;
+  let h='';for(const a of areas){const g=items.filter(q=>q.a===a);if(!g.length)continue;
+    h+=`<h2 class="area">${esc(a)}</h2>`+g.map(q=>{const all=Q.filter(x=>q.d!=null?x.d===q.d:x.id===q.id);
+      const done=all.map(x=>hist[x.id]).filter(Boolean);const st=done.length?(done.some(h=>h.ok)?' ✓':' ✗'):'';
+      return `<div class="kc"><h3>${esc(q.tm)}${st}</h3><p>${md(q.k)}</p><div class="src">${all.map(x=>`<button data-q="${esc(x.id)}">Prova ${x.p} · Q${x.n}</button>`).join('')}</div></div>`}).join('')}
+  $('rl').innerHTML=h||'<p class="mut">Nada encontrado.</p>'}
+$('rq').addEventListener('input',rev);
+$('ra').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ra=b.dataset.v;rev()});
+$('rl').addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(!b)return;const q=byId[b.dataset.q];
+  set=[{q,order:q.o}];fromRev=true;idx=0;session={};st={};prev0=JSON.parse(JSON.stringify(hist));show('quiz');render()});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.t)});
+
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 
 function start(list){
   set=list.map(q=>({q,order:$('shufo').checked?shuffle(q.o):q.o}));
   if($('shuf').checked)set=shuffle(set);
-  idx=0;session={};st={};prev0=JSON.parse(JSON.stringify(hist));show('quiz');render()}
+  fromRev=false;idx=0;session={};st={};prev0=JSON.parse(JSON.stringify(hist));show('quiz');render()}
 $('start').addEventListener('click',()=>start(filtered()));
 $('reset').addEventListener('click',()=>{
   if($('reset').dataset.c){hist={};save();stats();$('resetmsg').textContent='Histórico zerado.';delete $('reset').dataset.c;$('reset').textContent='Zerar histórico'}
   else{$('reset').dataset.c=1;$('reset').textContent='Confirmar: zerar?';$('resetmsg').textContent='Toque de novo para apagar o histórico deste aparelho.'}});
 
-function show(v){for(const s of['home','quiz','end'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');window.scrollTo(0,0);
-  if(v==='home'){$('toptxt').textContent='Provas 1, 2 e 3';$('barfill').style.width='0';stats()}}
+function show(v){$('tabs').parentElement.classList.toggle('hide',v==='quiz');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);for(const s of['home','quiz','end','rev'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');window.scrollTo(0,0);
+  if(v==='home'){$('toptxt').textContent='Provas 1, 2 e 3';$('barfill').style.width='0';stats()}
+  if(v==='rev'){$('toptxt').textContent='Revisão';$('barfill').style.width='0';rev()}}
 
 function dupTags(q){if(q.d==null)return'';return Q.filter(x=>x.d===q.d&&x.id!==q.id).map(x=>`<span class="tag">Também na Prova ${x.p}, Q${x.n}</span>`).join('')}
 
@@ -240,9 +284,10 @@ function render(){
   if(a){
     const go=q.o.find(o=>o.l===q.g);
     if(!q.g){const x=q.o.find(o=>o.mk==='x');
-      h+=`<div class="fb na"><h2>Sem gabarito oficial</h2><p>O print original não mostra a resposta certa${x?`; só indica que a alternativa <b>${esc(x.l.toUpperCase())}</b> está errada`:''}.</p></div>`}
+      h+=`<div class="fb na"><h2>Sem gabarito oficial</h2><p>O print original não mostra a resposta certa${x?`; só indica que a alternativa <b>${esc(x.l.toUpperCase())}</b> está errada`:''}.</p>${q.k?`<p class="key"><b>Ponto-chave — ${esc(q.tm)}:</b> ${md(q.k)}</p>`:''}</div>`}
     else{h+=`<div class="fb ${a.ok?'ok':'bad'}"><h2>${a.ok?'Acertou':'Errou'}</h2><p>Resposta certa: <b>${esc(q.g.toUpperCase())}</b>${a.ok?'':` · você marcou <b>${esc(a.pick.toUpperCase())}</b>`}</p>`;
       if(q.gt&&/^\(/.test(q.gt))h+=`<p class="mut">${md(q.gt)}</p>`;
+      if(q.k)h+=`<p class="key"><b>Ponto-chave — ${esc(q.tm)}:</b> ${md(q.k)}</p>`;
       if(q.c)h+=`<p class="ex"><b>Correção:</b> ${md(q.c)}</p>`;
       if(q.x)h+=`<p class="ex">${md(q.x)}</p>`;
       if(!q.c&&!q.x&&!go?.c)h+=`<p class="mut">A prova não trazia explicação para esta questão${q.d!=null?' — veja a versão repetida, que pode ter.':'.'}</p>`;
@@ -250,7 +295,7 @@ function render(){
   $('quiz').innerHTML=h;
   if(!a)$('quiz').querySelector('.opts').insertAdjacentHTML('beforebegin','<p class="hint">Toque na alternativa para escolher e depois em Confirmar. O ✕ ao lado risca a alternativa.</p>');
   $('prev').disabled=idx===0;const sel=!a&&(st[q.id]||{}).sel;
-  $('next').textContent=sel?'Confirmar '+sel.toUpperCase():idx===set.length-1?'Ver resultado':(a?'Próxima':'Pular');
+  $('next').textContent=sel?'Confirmar '+sel.toUpperCase():idx===set.length-1?(fromRev?'Voltar à revisão':'Ver resultado'):(a?'Próxima':'Pular');
   $('next').classList.toggle('pri',!!(a||sel))}
 
 function S(){const id=set[idx].q.id;return st[id]||(st[id]={x:[]})}
@@ -263,9 +308,9 @@ function answer(l){const {q}=set[idx];if(session[q.id])return;
   if(q.g)hist[q.id]={ok,pick:l,t:Date.now()};else hist[q.id]={ok:false,na:true,pick:l,t:Date.now()};
   save();render();const fb=document.querySelector('.fb');fb&&fb.scrollIntoView({behavior:'smooth',block:'nearest'})}
 $('next').addEventListener('click',()=>{const q=set[idx].q,s=st[q.id];if(!session[q.id]&&s&&s.sel){answer(s.sel);return}
-  if(idx<set.length-1){idx++;render();window.scrollTo(0,0)}else end()});
+  if(idx<set.length-1){idx++;render();window.scrollTo(0,0)}else fromRev?show('rev'):end()});
 $('prev').addEventListener('click',()=>{if(idx>0){idx--;render();window.scrollTo(0,0)}});
-$('exit').addEventListener('click',()=>Object.keys(session).length?end():show('home'));
+$('exit').addEventListener('click',()=>fromRev?show('rev'):Object.keys(session).length?end():show('home'));
 document.addEventListener('keydown',e=>{if($('quiz').classList.contains('hide'))return;
   const k=e.key.toLowerCase();if(/^[a-e]$/.test(k)&&!session[set[idx].q.id]){const o=set[idx].q.o.find(o=>o.l===k);if(o)e.shiftKey?cross(k):pick(k)}
   else if(k==='arrowright'||k==='enter')$('next').click();else if(k==='arrowleft')$('prev').click()});
