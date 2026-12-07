@@ -90,6 +90,10 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .li small{color:var(--mute)}
 .dot{width:12px;height:12px;border-radius:50%;margin-top:6px;background:var(--line)}.dot.ok{background:var(--ok)}.dot.bad{background:var(--bad)}
 .hide{display:none!important}
+.upd{margin-left:auto;min-height:36px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:700;color:var(--brand)}
+.notice{background:var(--note);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0}
+.notice h2{font-size:19px;margin:0 0 6px}.notice ul{margin:8px 0 10px;padding-left:18px}.notice li{margin:6px 0}
+.notice .row{gap:8px}.newv{background:var(--brandbg)}
 .tabs{display:flex;gap:6px;padding:0 0 10px}
 .tabs button{flex:1;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-weight:700}
 .tabs button[aria-selected=true]{background:var(--brand);border-color:var(--brand);color:#fff}
@@ -114,13 +118,15 @@ textarea{width:100%;min-height:96px;font:14px/1.4 ui-monospace,monospace;padding
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap topin" id="topin"><b>Banco de Questões</b><span id="toptxt">Provas 1, 2 e 3</span></div><div class="bar"><i id="barfill" style="width:0"></i></div></header>
+<header class="top"><div class="wrap topin" id="topin"><b>Banco de Questões</b><span id="toptxt">Provas 1, 2 e 3</span><button class="upd" id="upd" title="Baixa a versão mais recente do app">Atualizar</button></div><div class="bar"><i id="barfill" style="width:0"></i></div></header>
 <div class="wrap" style="padding-top:10px"><div class="tabs" role="tablist" id="tabs"><button role="tab" data-t="home" aria-selected="true">Questões</button><button role="tab" data-t="rev" aria-selected="false">Revisão</button></div></div>
 
 <main class="wrap">
   <section id="home" class="home">
     <h1>Treino de questões</h1>
     <p class="lead" id="loadmsg">Carregando questões…</p>
+    <div class="notice newv hide" id="newv"><h2>Nova versão disponível</h2><p>O app foi atualizado. Toque em Atualizar para carregar a versão nova.</p><div class="row"><button class="btn pri" id="newvbtn">Atualizar agora</button></div></div>
+    <div class="notice hide" id="chg"></div>
     <div class="grid" id="cfg">
       <div class="card">
         <span class="lbl">Prova</span>
@@ -326,8 +332,28 @@ function end(){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
+const APP_VERSION='2026-12-06';
+async function hardUpdate(){$('upd').textContent='Atualizando…';
+  try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}
+  try{const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}catch(e){}
+  location.reload()}
+$('upd').addEventListener('click',hardUpdate);$('newvbtn').addEventListener('click',hardUpdate);
+let UPD=null;
+function showChanges(){if(!UPD)return;let seen='';try{seen=localStorage.getItem('bq-seen-upd')||''}catch(e){}
+  const novas=UPD.changes.filter(c=>c.v>seen);
+  if(!novas.length){$('chg').classList.add('hide');return}
+  const items=novas.flatMap(c=>c.items);
+  $('chg').innerHTML=`<h2>Algumas questões foram corrigidas</h2><p class="mut">Atualização de ${esc(novas[0].date)}. Seu histórico dessas questões foi zerado para você refazer.</p><ul>${items.map(i=>`<li><b>${esc(i.label)}:</b> ${esc(i.text)} <button class="btn" style="min-height:34px;padding:4px 10px" data-go="${esc(i.id)}">Ver questão</button></li>`).join('')}</ul><div class="row"><button class="btn pri" id="chgok">Entendi</button></div>`;
+  $('chg').classList.remove('hide');
+  $('chgok').onclick=()=>{try{localStorage.setItem('bq-seen-upd',UPD.version)}catch(e){}$('chg').classList.add('hide')};
+  $('chg').querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{const q=byId[b.dataset.go];if(!q)return;set=[{q,order:q.o}];fromRev=true;idx=0;session={};st={};prev0=JSON.parse(JSON.stringify(hist));show('quiz');render()})}
+function loadUpdates(){return fetch('updates.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(u=>{UPD=u;
+  let fixed='';try{fixed=localStorage.getItem('bq-fixed')||''}catch(e){}
+  if(fixed<u.version){for(const c of u.changes)if(c.v>fixed)for(const i of c.items)delete hist[i.id];save();try{localStorage.setItem('bq-fixed',u.version)}catch(e){}}
+  if(u.version>APP_VERSION)$('newv').classList.remove('hide');
+  showChanges();stats()}).catch(()=>{})}
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.host))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
-fetch('questoes.json').then(r=>r.json()).then(d=>{Q=d;d.forEach(q=>byId[q.id]=q);
+fetch('questoes.json?v='+APP_VERSION,{cache:'no-store'}).then(r=>r.json()).then(d=>{Q=d;d.forEach(q=>byId[q.id]=q);loadUpdates();
   $('loadmsg').textContent=`${d.length} questões das Provas 1, 2 e 3, com gabarito e correção. Toque numa alternativa e a resposta certa aparece na hora. Seu histórico fica salvo neste aparelho.`;stats()})
 .catch(()=>{$('loadmsg').textContent='Não consegui carregar as questões. Recarregue a página.'});
 }

@@ -1,0 +1,17 @@
+{
+ "version": "2026-12-06",
+ "changes": [
+  {
+   "date": "06/12/2026",
+   "title": "Questões corrigidas",
+   "items": [
+    {
+     "id": "3-26",
+     "label": "Prova 3 · Q26 (família de Tereza e Mário)",
+     "text": "A questão vinha no formato confuso do Moodle e mostrava o gabarito como \"A\". Agora as alternativas são os tipos de família, e o gabarito é D (família matrimonial no estágio tardio da vida), igual à Prova 1 Q29."
+    }
+   ],
+   "v": "2026-12-06"
+  }
+ ]
+}
