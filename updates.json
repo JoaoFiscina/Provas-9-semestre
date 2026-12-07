@@ -1,9 +1,24 @@
 {
- "version": "2026-12-06.2",
+ "version": "2026-12-07",
  "changes": [
+  {
+   "v": "2026-12-07",
+   "date": "07/12/2026",
+   "title": "Novidades no app",
+   "items": [],
+   "notes": [
+    "As 3 provas foram conferidas de novo contra os originais: nenhum gabarito mudou.",
+    "Com \"Esconder questões repetidas\" ligado, o que você fez numa cópia da questão agora vale para as outras, inclusive em \"Que errei\" e \"Não respondidas\".",
+    "As questões sem gabarito oficial (Prova 3, Q113 a Q116) não contam mais como erro.",
+    "A rodada fica salva: se fechar o app ou atualizar, toque em \"Continuar de onde parou\".",
+    "As questões repetidas da Prova 3 agora mostram a correção da mesma questão na Prova 1 ou 2.",
+    "Quando houver versão nova, o botão Atualizar no topo fica azul."
+   ]
+  },
   {
    "v": "2026-12-06.2",
    "date": "06/12/2026",
+   "ts": "2026-12-06T22:50:13-03:00",
    "title": "Questões corrigidas",
    "items": [
     {
@@ -19,7 +34,9 @@
    ]
   },
   {
+   "v": "2026-12-06",
    "date": "06/12/2026",
+   "ts": "2026-12-06T22:47:32-03:00",
    "title": "Questões corrigidas",
    "items": [
     {
@@ -27,8 +44,7 @@
      "label": "Prova 3 · Q26 (família de Tereza e Mário)",
      "text": "A questão vinha no formato confuso do Moodle e mostrava o gabarito como \"A\". Agora as alternativas são os tipos de família, e o gabarito é D (família matrimonial no estágio tardio da vida), igual à Prova 1 Q29."
     }
-   ],
-   "v": "2026-12-06"
+   ]
   }
  ]
 }
