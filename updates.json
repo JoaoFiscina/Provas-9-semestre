@@ -1,6 +1,23 @@
 {
- "version": "2026-12-06",
+ "version": "2026-12-06.2",
  "changes": [
+  {
+   "v": "2026-12-06.2",
+   "date": "06/12/2026",
+   "title": "Questões corrigidas",
+   "items": [
+    {
+     "id": "1-13",
+     "label": "Prova 1 · Q13 (Pâmela, contato de tuberculose)",
+     "text": "O gabarito estava B. O certo é A: pedir radiografia de tórax e PPD e tratar infecção latente (isoniazida ou rifampicina) se PPD ≥ 5 mm com radiografia normal."
+    },
+    {
+     "id": "1-26",
+     "label": "Prova 1 · Q26 (rastreio de doença renal no DM2)",
+     "text": "O gabarito estava D. O certo é C: relação albumina/creatinina na urina e creatinina sérica logo após o diagnóstico e depois anualmente (não a cada 5 anos)."
+    }
+   ]
+  },
   {
    "date": "06/12/2026",
    "title": "Questões corrigidas",
