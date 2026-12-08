@@ -435,7 +435,7 @@ function loadUpdates(first){return fetch('updates.json?t='+Date.now(),{cache:'no
   showChanges();if(!$('home').classList.contains('hide')){stats();showResume()}}).catch(()=>{})}
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.host)){
   const had=!!navigator.serviceWorker.controller;
-  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had)markNew()});
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&Q.length)loadUpdates(false)}); // só acende se o updates.json publicado for mais novo que esta página
   navigator.serviceWorker.register('sw.js').catch(()=>{})}}catch(e){}
 // app que fica aberto em segundo plano (celular) confere se há versão nova ao voltar para a tela
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Q.length)loadUpdates(false)});
