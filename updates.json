@@ -1,6 +1,16 @@
 {
- "version": "2026-12-07",
+ "version": "2026-12-08",
  "changes": [
+  {
+   "v": "2026-12-08",
+   "date": "08/12/2026",
+   "title": "Novidades no app",
+   "items": [],
+   "notes": [
+    "As 53 questões da Prova 3 que vinham sem nenhuma explicação agora têm uma \"Correção sugerida por IA\". Ela aparece marcada como feita por IA e pode conter erros: confira na bibliografia.",
+    "Mais 4 arquivos de prova (2024.2 e 2025.1, com e sem respostas) foram conferidos: são as mesmas Provas 1 e 2 que já estão no app, então nenhuma questão nova entrou e nenhum gabarito mudou."
+   ]
+  },
   {
    "v": "2026-12-07",
    "date": "07/12/2026",

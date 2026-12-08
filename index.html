@@ -35,7 +35,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .topin{display:flex;align-items:center;gap:12px;padding:10px 16px;font-size:14px;color:var(--mute)}
 .topin #toptxt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.topin b{color:var(--ink)}
+.topin b{color:var(--ink);white-space:nowrap}
 .bar{height:4px;background:var(--line)}.bar i{display:block;height:100%;background:var(--brand);transition:width .25s}
 .home{padding:28px 0 40px}
 .lead{color:var(--mute);margin:10px 0 22px;max-width:60ch}
@@ -128,6 +128,11 @@ textarea{width:100%;min-height:96px;font:14px/1.4 ui-monospace,monospace;padding
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute);margin:0 0 6px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 details.imgd{margin:-8px 0 16px;font-size:15px;color:var(--mute)}
+.fb .ia{background:var(--card);border:1.5px dashed var(--line);white-space:normal}
+.fb .ia p{margin:0 0 8px}.fb .ia p:last-child{margin:0;white-space:pre-wrap}
+.iah{font-weight:700;color:var(--brand)}
+.iah::before{content:"IA";display:inline-block;font-size:11.5px;letter-spacing:.04em;padding:1px 6px;margin-right:8px;border-radius:6px;background:var(--brand);color:var(--card);vertical-align:1px}
+.iasub{font-size:13.5px;color:var(--mute)}
 details.imgd summary{cursor:pointer;min-height:36px;display:flex;align-items:center}
 .src2{font-size:13.5px;color:var(--mute);margin:4px 0 0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -350,15 +355,18 @@ function render(){
     const go=q.o.find(o=>o.l===q.g);
     // as cópias repetidas da Prova 3 quase nunca trazem correção: usa a da mesma questão em outra prova
     const tw=!q.c&&q.d!=null?Q.find(x=>x.d===q.d&&x.id!==q.id&&x.c):null;
+    // correção escrita por IA para as questões que a prova não explicava (campo cia), sempre identificada
+    const ia=!q.c&&!tw&&q.cia?`<div class="ex ia"><p class="iah">Correção sugerida por IA</p><p class="iasub">A prova não trazia explicação. Este texto foi escrito por inteligência artificial e pode conter erros: confira na bibliografia.</p><p>${md(q.cia)}</p></div>`:'';
     if(!q.g){const x=q.o.find(o=>o.mk==='x');
-      h+=`<div class="fb na"><h2>Sem gabarito oficial</h2><p>O print original não mostra a resposta certa${x?`; só indica que a alternativa <b>${esc(x.l.toUpperCase())}</b> está errada`:''}. Esta questão não conta como acerto nem como erro.</p>${q.k?`<p class="key"><b>Ponto-chave — ${esc(q.tm)}:</b> ${md(q.k)}</p>`:''}</div>`}
+      h+=`<div class="fb na"><h2>Sem gabarito oficial</h2><p>O print original não mostra a resposta certa${x?`; só indica que a alternativa <b>${esc(x.l.toUpperCase())}</b> está errada`:''}. Esta questão não conta como acerto nem como erro.</p>${q.k?`<p class="key"><b>Ponto-chave — ${esc(q.tm)}:</b> ${md(q.k)}</p>`:''}${ia}</div>`}
     else{h+=`<div class="fb ${a.ok?'ok':'bad'}"><h2>${a.ok?'Acertou':'Errou'}</h2><p>Resposta certa: <b>${esc(q.g.toUpperCase())}</b>${a.ok?'':` · você marcou <b>${esc(a.pick.toUpperCase())}</b>`}</p>`;
       if(q.gt&&/^\(/.test(q.gt))h+=`<p class="mut">${md(q.gt)}</p>`;
       if(q.k)h+=`<p class="key"><b>Ponto-chave — ${esc(q.tm)}:</b> ${md(q.k)}</p>`;
       if(q.c)h+=`<p class="ex"><b>Correção:</b> ${md(q.c)}</p>`;
       else if(tw)h+=`<p class="ex"><b>Correção</b> (da Prova ${tw.p}, Q${tw.n}, que é a mesma questão): ${md(tw.c)}</p>`;
       if(q.x)h+=`<p class="ex">${md(q.x)}</p>`;
-      if(!q.c&&!tw&&!q.x&&!go?.c&&!q.k)h+=`<p class="mut">A prova não trazia explicação para esta questão.</p>`;
+      h+=ia;
+      if(!q.c&&!tw&&!q.x&&!go?.c&&!q.k&&!ia)h+=`<p class="mut">A prova não trazia explicação para esta questão.</p>`;
       h+='</div>'}}
   $('quiz').innerHTML=h;
   if(!a)$('quiz').querySelector('.opts').insertAdjacentHTML('beforebegin','<p class="hint">Toque na alternativa para escolher e depois em Confirmar. O ✕ ao lado risca a alternativa.</p>');
@@ -398,7 +406,7 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-07';
+const APP_VERSION='2026-12-08';
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}
   try{const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}catch(e){}
