@@ -61,7 +61,24 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .q{padding:20px 0 120px}
 .tag{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--brand);background:var(--brandbg);padding:4px 10px;border-radius:999px;margin:0 6px 6px 0}
-.stem{white-space:pre-wrap;margin:10px 0 16px}
+.stem{white-space:pre-wrap;margin:10px 0 16px;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+mark.hl{background:#ffe36e;color:#1b1b1b;border-radius:3px;padding:0 1px;cursor:pointer}
+.hlbar{position:fixed;left:50%;transform:translateX(-50%);bottom:84px;z-index:30;display:flex;gap:8px;padding:6px;border-radius:14px;background:var(--card);border:1px solid var(--line);box-shadow:0 6px 22px rgba(0,0,0,.22)}
+.hlbar button{min-height:44px;padding:6px 16px;border-radius:10px;border:0;font-weight:700;background:#ffe36e;color:#1b1b1b}
+.hlbar button.ghost{background:transparent;color:var(--ink)}
+details.note{margin:14px 0 4px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+details.note summary{cursor:pointer;padding:12px 14px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:8px}
+details.note summary::-webkit-details-marker{display:none}
+details.note summary small{font-weight:400;color:var(--mute)}
+details.note textarea{display:block;width:calc(100% - 28px);margin:0 14px 8px;min-height:110px;font:inherit;font-size:16px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
+details.note .mut{margin:0 14px 12px;font-size:13px}
+.nb{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 10px}
+.nb .nbh{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 6px}
+.nb .nbh button{font-size:13px;min-height:34px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--brandbg);color:var(--brand);font-weight:700}
+.nb .nbh small{color:var(--mute)}
+.nb .nbt{white-space:pre-wrap;margin:0 0 6px}
+.nb .nbg{margin:4px 0 0;font-size:14.5px}
+.nb .nbg mark{background:#ffe36e;color:#1b1b1b;border-radius:3px;padding:0 2px}
 .fig{margin:0 0 16px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
 .fig img{display:block;width:100%;height:auto}
 .opts{display:grid;gap:10px}
@@ -140,7 +157,7 @@ details.imgd summary{cursor:pointer;min-height:36px;display:flex;align-items:cen
 </head>
 <body>
 <header class="top"><div class="wrap topin" id="topin"><b>Banco de Questões</b><span id="toptxt">Provas 1, 2 e 3</span><button class="upd" id="upd" title="Baixa a versão mais recente do app">Atualizar</button></div><div class="bar"><i id="barfill" style="width:0"></i></div></header>
-<div class="wrap" style="padding-top:10px"><div class="tabs" role="tablist" id="tabs"><button role="tab" data-t="home" aria-selected="true">Questões</button><button role="tab" data-t="rev" aria-selected="false">Revisão</button></div></div>
+<div class="wrap" style="padding-top:10px"><div class="tabs" role="tablist" id="tabs"><button role="tab" data-t="home" aria-selected="true">Questões</button><button role="tab" data-t="rev" aria-selected="false">Revisão</button><button role="tab" data-t="cad" aria-selected="false">Caderno</button></div></div>
 
 <main class="wrap">
   <section id="home" class="home">
@@ -185,7 +202,7 @@ details.imgd summary{cursor:pointer;min-height:36px;display:flex;align-items:cen
         <h2>Seu progresso</h2>
         <div class="legend"><span><i style="background:var(--ok)"></i>acertou</span><span><i style="background:var(--bad)"></i>errou</span><span><i style="background:var(--mute);opacity:.45"></i>sem gabarito</span></div>
         <div class="pg" id="pg"></div>
-        <p class="mut">Para levar o progresso a outro aparelho: copie o código aqui e cole no outro em "Importar". As questões feitas nos dois são somadas, e vale a resposta mais recente.</p>
+        <p class="mut">Para levar o progresso a outro aparelho: copie o código aqui e cole no outro em "Importar". As questões feitas nos dois são somadas, e vale a resposta mais recente. O código leva também seus grifos e o Caderno.</p>
         <div class="row"><button class="btn" id="exp">Copiar código do progresso</button></div>
         <textarea id="expbox" class="hide" readonly aria-label="Código do progresso"></textarea>
         <p class="msg" id="expmsg"></p>
@@ -205,7 +222,16 @@ details.imgd summary{cursor:pointer;min-height:36px;display:flex;align-items:cen
     <p class="cnt" id="rc"></p>
     <div id="rl"></div>
   </section>
+  <section id="cad" class="home hide">
+    <h1>Caderno</h1>
+    <p class="lead">Suas anotações e grifos, com link para cada questão. Para anotar, abra uma questão e toque em "Anotação".</p>
+    <input class="srch" id="cq" type="search" placeholder="Buscar nas anotações…" aria-label="Buscar no caderno">
+    <div class="row" style="margin:0 0 10px"><button class="btn" id="cadcp">Copiar caderno como texto</button></div>
+    <p class="msg" id="cadmsg"></p>
+    <div id="cl"></div>
+  </section>
   <section id="quiz" class="q hide" aria-live="polite"></section>
+  <div class="hlbar hide" id="hlbar"><button id="hlgo" type="button">Grifar</button><button id="hlno" type="button" class="ghost">Cancelar</button></div>
 
   <section id="end" class="home hide"></section>
 </main>
@@ -261,21 +287,32 @@ function stats(){
 function progress(){
   $('pg').innerHTML=[1,2,3].map(p=>{const b=Q.filter(q=>q.p===p),f=b.filter(q=>hist[q.id]),na=f.filter(q=>hist[q.id].na).length,k=f.filter(q=>hist[q.id].ok).length,w=f.length-k-na,n=b.length||1;
     return `<div class="pgr"><span>Prova ${p}</span><span class="pgb" title="${k} certas, ${w} erradas${na?`, ${na} sem gabarito`:''}"><i class="k" style="width:${100*k/n}%"></i><i class="w" style="width:${100*w/n}%"></i><i class="n" style="width:${100*na/n}%"></i></span><span>${f.length}/${b.length}</span></div>`}).join('')}
+// código do progresso: BQ2 leva histórico, anotações e grifos; BQ1 (versões antigas) só o histórico
+const b64e=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))),b64d=s=>JSON.parse(decodeURIComponent(escape(atob(s))));
 function encode(){const o={};for(const[id,h]of Object.entries(hist))o[id]=[h.ok?1:0,h.pick,Math.round((h.t||0)/1000)];
-  return 'BQ1:'+btoa(unescape(encodeURIComponent(JSON.stringify(o))))}
-function decode(s){s=s.trim().replace(/\s+/g,'');if(!s.startsWith('BQ1:'))throw 0;const o=JSON.parse(decodeURIComponent(escape(atob(s.slice(4)))));
-  const r={};for(const[id,a]of Object.entries(o)){if(!byId[id]||!Array.isArray(a))continue;r[id]={ok:!!a[0],pick:String(a[1]||'').slice(0,1),t:(+a[2]||0)*1000,na:!byId[id].g}}return r}
+  const n={};for(const[k,v]of Object.entries(NOTES))n[k]=[v.t,Math.round((v.u||0)/1000),v.id];
+  return 'BQ2:'+b64e({h:o,n,g:HL})}
+function decode(s){s=s.trim().replace(/\s+/g,'');let o,n={},g={};
+  if(s.startsWith('BQ1:'))o=b64d(s.slice(4));else if(s.startsWith('BQ2:')){const x=b64d(s.slice(4));o=x.h||{};n=x.n||{};g=x.g||{}}else throw 0;
+  const r={};for(const[id,a]of Object.entries(o)){if(!byId[id]||!Array.isArray(a))continue;r[id]={ok:!!a[0],pick:String(a[1]||'').slice(0,1),t:(+a[2]||0)*1000,na:!byId[id].g}}
+  const nn={};for(const[k,a]of Object.entries(n)){if(!Array.isArray(a)||!byId[a[2]]||!String(a[0]||'').trim())continue;nn[k]={t:String(a[0]).slice(0,20000),u:(+a[1]||0)*1000,id:a[2]}}
+  const gg={};for(const[id,rs]of Object.entries(g)){if(!byId[id]||!Array.isArray(rs))continue;const m=mergeR(rs);if(m.length)gg[id]=m}
+  return{h:r,n:nn,g:gg}}
 // quando cada questão teve o gabarito corrigido: respostas anteriores a isso não valem mais
 function fixTimes(){const m={};for(const c of UPD?.changes||[]){const ts=c.ts?Date.parse(c.ts):Date.parse(String(c.v).slice(0,10)+'T23:59:59-03:00');
   for(const i of c.items||[])if(!(m[i.id]>=ts))m[i.id]=ts}return m}
-$('exp').addEventListener('click',async()=>{const c=encode(),n=Object.keys(hist).length,box=$('expbox');box.value=c;box.classList.remove('hide');
-  try{await navigator.clipboard.writeText(c);$('expmsg').textContent=`Copiado: ${n} questões feitas. Cole no outro aparelho.`}
-  catch(e){box.focus();box.select();$('expmsg').textContent=`Selecionei o código (${n} questões). Copie manualmente.`}});
-$('imp').addEventListener('click',()=>{let r;try{r=decode($('impbox').value)}catch(e){$('impmsg').textContent='Código inválido. Confira se copiou inteiro (começa com BQ1:).';return}
-  const ft=fixTimes();let add=0,old=0;
-  for(const[id,h]of Object.entries(r)){if(ft[id]&&(h.t||0)<ft[id]){old++;continue}if(!hist[id]||(h.t||0)>(hist[id].t||0)){hist[id]=h;add++}}
-  save();stats();$('impbox').value='';
-  $('impmsg').textContent=`Importado: ${add} ${add===1?'questão atualizada':'questões atualizadas'}. Total feito: ${Object.keys(hist).length}.`+(old?` ${old===1?'1 resposta antiga de questão que foi corrigida ficou':old+' respostas antigas de questões que foram corrigidas ficaram'} de fora.`:'')});
+$('exp').addEventListener('click',async()=>{const c=encode(),n=Object.keys(hist).length,a=Object.keys(NOTES).length,box=$('expbox');box.value=c;box.classList.remove('hide');
+  const extra=a?` e ${a} anotaç${a===1?'ão':'ões'}`:'';
+  try{await navigator.clipboard.writeText(c);$('expmsg').textContent=`Copiado: ${n} questões feitas${extra}. Cole no outro aparelho.`}
+  catch(e){box.focus();box.select();$('expmsg').textContent=`Selecionei o código (${n} questões${extra}). Copie manualmente.`}});
+$('imp').addEventListener('click',()=>{let r;try{r=decode($('impbox').value)}catch(e){$('impmsg').textContent='Código inválido. Confira se copiou inteiro (começa com BQ1: ou BQ2:).';return}
+  const ft=fixTimes();let add=0,old=0,na=0;
+  for(const[id,h]of Object.entries(r.h)){if(ft[id]&&(h.t||0)<ft[id]){old++;continue}if(!hist[id]||(h.t||0)>(hist[id].t||0)){hist[id]=h;add++}}
+  // anotação: fica a editada por último; grifos: soma os dos dois aparelhos
+  for(const[k,v]of Object.entries(r.n))if(!NOTES[k]||v.u>(NOTES[k].u||0)){NOTES[k]=v;na++}
+  for(const[id,rs]of Object.entries(r.g))HL[id]=mergeR([...(HL[id]||[]),...rs]);
+  save();saveNotes();saveHL();stats();$('impbox').value='';
+  $('impmsg').textContent=`Importado: ${add} ${add===1?'questão atualizada':'questões atualizadas'}${na?`, ${na} anotaç${na===1?'ão':'ões'}`:''}. Total feito: ${Object.keys(hist).length}.`+(old?` ${old===1?'1 resposta antiga de questão que foi corrigida ficou':old+' respostas antigas de questões que foram corrigidas ficaram'} de fora.`:'')});
 
 let ra='all';
 function rev(){
@@ -295,7 +332,7 @@ function rev(){
   $('rl').innerHTML=h||'<p class="mut">Nada encontrado.</p>'}
 $('rq').addEventListener('input',rev);
 $('ra').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ra=b.dataset.v;rev()});
-function openOne(q){set=[{q,order:q.o}];fromRev=true;idx=0;session={};st={};prev0=JSON.parse(JSON.stringify(hist));show('quiz');render()}
+function openOne(q,back='rev'){set=[{q,order:q.o}];fromRev=back;idx=0;session={};st={};prev0=JSON.parse(JSON.stringify(hist));show('quiz');render()}
 $('rl').addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b&&byId[b.dataset.q])openOne(byId[b.dataset.q])});
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.t)});
 
@@ -330,9 +367,68 @@ $('reset').addEventListener('click',()=>{
   if($('reset').dataset.c){hist={};save();stats();showResume();$('resetmsg').textContent='Histórico zerado.';delete $('reset').dataset.c;$('reset').textContent='Zerar histórico'}
   else{$('reset').dataset.c=1;$('reset').textContent='Confirmar: zerar?';$('resetmsg').textContent='Toque de novo para apagar o histórico deste aparelho.'}});
 
-function show(v){$('tabs').parentElement.classList.toggle('hide',v==='quiz');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);for(const s of['home','quiz','end','rev'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');window.scrollTo(0,0);
+function show(v){$('tabs').parentElement.classList.toggle('hide',v==='quiz');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);lastSel=null;$('hlbar').classList.add('hide');for(const s of['home','quiz','end','rev','cad'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');window.scrollTo(0,0);
   if(v==='home'){$('toptxt').textContent='Provas 1, 2 e 3';$('barfill').style.width='0';stats();showResume()}
-  if(v==='rev'){$('toptxt').textContent='Revisão';$('barfill').style.width='0';rev()}}
+  if(v==='rev'){$('toptxt').textContent='Revisão';$('barfill').style.width='0';rev()}
+  if(v==='cad'){$('toptxt').textContent='Caderno';$('barfill').style.width='0';cad()}}
+
+// grifos (bq-hl): {id:[[início,fim],…]} em posições de caractere do enunciado daquela questão
+// anotações (bq-notes): {chave:{t,u,id}}; a chave é a do grupo de repetidas, então a nota acompanha a questão em todas as provas
+let HL={},NOTES={};
+try{HL=JSON.parse(LS.get('bq-hl','{}'))||{}}catch(e){HL={}}
+try{NOTES=JSON.parse(LS.get('bq-notes','{}'))||{}}catch(e){NOTES={}}
+const saveHL=()=>LS.set('bq-hl',JSON.stringify(HL)),saveNotes=()=>LS.set('bq-notes',JSON.stringify(NOTES));
+const nkey=q=>q.d==null?q.id:'d'+q.d;
+function mergeR(rs){rs=(rs||[]).filter(r=>Array.isArray(r)&&+r[1]>+r[0]).map(r=>[+r[0],+r[1]]).sort((a,b)=>a[0]-b[0]);const o=[];
+  for(const r of rs){const l=o[o.length-1];if(l&&r[0]<=l[1])l[1]=Math.max(l[1],r[1]);else o.push(r)}return o}
+// envolve os trechos grifados em <mark>; vai do último para o primeiro para os cortes não deslocarem os anteriores
+function paintHL(el,rs){if(!rs?.length)return;const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),nodes=[];let n,pos=0;
+  while(n=tw.nextNode()){nodes.push([n,pos]);pos+=n.nodeValue.length}
+  for(let i=rs.length-1;i>=0;i--){const r=rs[i];for(let j=nodes.length-1;j>=0;j--){const[node,start]=nodes[j],end=start+node.nodeValue.length;
+    if(end<=r[0]||start>=r[1])continue;const rg=document.createRange();rg.setStart(node,Math.max(r[0],start)-start);rg.setEnd(node,Math.min(r[1],end)-start);
+    const m=document.createElement('mark');m.className='hl';m.dataset.r=i;m.title='Toque para apagar o grifo';try{rg.surroundContents(m)}catch(e){}}}}
+const plain=q=>{const d=document.createElement('div');d.innerHTML=md(q.s);return d.textContent};
+// seleção dentro do enunciado → barra "Grifar"
+function selInStem(){const sel=getSelection(),el=document.querySelector('#quiz .stem');
+  if(!el||!sel||sel.isCollapsed||!sel.rangeCount)return null;const r=sel.getRangeAt(0);
+  if(!el.contains(r.startContainer)||!el.contains(r.endContainer))return null;
+  const pre=document.createRange();pre.selectNodeContents(el);pre.setEnd(r.startContainer,r.startOffset);
+  const a=pre.toString().length,b=a+r.toString().length;return b>a?[a,b]:null}
+// guarda a última seleção válida: no celular o toque no botão pode desfazer a seleção antes do clique
+let lastSel=null,hlT=0;
+document.addEventListener('selectionchange',()=>{const r=!$('quiz').classList.contains('hide')&&selInStem();
+  clearTimeout(hlT);if(r){lastSel={id:set[idx]?.q.id,r};$('hlbar').classList.remove('hide')}
+  else hlT=setTimeout(()=>{if(!selInStem()){lastSel=null;$('hlbar').classList.add('hide')}},600)});
+for(const ev of['pointerdown','mousedown'])$('hlbar').addEventListener(ev,e=>e.preventDefault()); // não deixa o toque no botão desfazer a seleção
+$('hlgo').addEventListener('click',()=>{const q=set[idx]?.q,r=selInStem()||(lastSel&&lastSel.id===q?.id?lastSel.r:null);lastSel=null;if(!r||!q){$('hlbar').classList.add('hide');return}
+  HL[q.id]=mergeR([...(HL[q.id]||[]),r]);saveHL();getSelection().removeAllRanges();$('hlbar').classList.add('hide');keepScroll(render)});
+$('hlno').addEventListener('click',()=>{lastSel=null;getSelection().removeAllRanges();$('hlbar').classList.add('hide')});
+function unHL(i){const q=set[idx].q;HL[q.id]=(HL[q.id]||[]).filter((_,k)=>k!==+i);if(!HL[q.id].length)delete HL[q.id];saveHL();keepScroll(render)}
+const keepScroll=f=>{const y=scrollY;f();scrollTo(0,y)};
+function noteUI(q){const n=NOTES[nkey(q)],t=n?.t||'';
+  return `<details class="note"${t?' open':''}><summary>Anotação <small>${t?'salva no Caderno':'toque para escrever'}</small></summary><textarea id="notebox" placeholder="Escreva aqui. Fica salvo sozinho e aparece no Caderno, com link para esta questão.">${esc(t)}</textarea><p class="mut" id="notemsg">${n?'Última edição: '+new Date(n.u).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}):''}</p></details>`}
+$('quiz').addEventListener('input',e=>{if(e.target.id!=='notebox')return;const q=set[idx].q,k=nkey(q),t=e.target.value;
+  if(t.trim())NOTES[k]={t,u:Date.now(),id:q.id};else delete NOTES[k];saveNotes();
+  const m=$('notemsg');if(m)m.textContent=t.trim()?'Salvo.':'Anotação apagada.'});
+// Caderno: anotações e grifos, da mais recente para a mais antiga, cada uma com link para a questão
+function cadItems(){const m=new Map();
+  for(const[k,n]of Object.entries(NOTES)){const q=byId[n.id]||Q.find(x=>nkey(x)===k);if(q)m.set(k,{q,n,u:n.u||0,g:[]})}
+  for(const[id,rs]of Object.entries(HL)){const q=byId[id];if(!q||!rs?.length)continue;const k=nkey(q),it=m.get(k)||{q,n:null,u:0,g:[]};
+    const tx=plain(q);for(const r of rs)it.g.push(tx.slice(r[0],r[1]));m.set(k,it)}
+  return[...m.values()].sort((a,b)=>b.u-a.u||a.q.p-b.q.p||a.q.n-b.q.n)}
+const fold=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+function cad(){const s=fold($('cq').value.trim()),all=cadItems();
+  const items=all.filter(it=>!s||fold(it.q.tm+' '+(it.n?.t||'')+' '+it.g.join(' ')).includes(s));
+  $('cadcp').disabled=!all.length;
+  if(!all.length){$('cl').innerHTML='<p class="mut">Seu caderno está vazio. Abra uma questão, toque em "Anotação" e escreva; ou selecione um trecho do enunciado e toque em "Grifar".</p>';return}
+  $('cl').innerHTML=items.map(it=>{const q=it.q;
+    return `<div class="nb"><div class="nbh">${grp(q).map(x=>`<button data-q="${esc(x.id)}">Prova ${x.p} · Q${x.n}</button>`).join('')}<small>${esc(q.tm)}${it.u?' · '+new Date(it.u).toLocaleDateString('pt-BR'):''}</small></div>${it.n?`<p class="nbt">${esc(it.n.t)}</p>`:''}${it.g.length?`<p class="nbg">Grifos: ${it.g.map(g=>`<mark>${esc(g)}</mark>`).join(' · ')}</p>`:''}</div>`}).join('')||'<p class="mut">Nada encontrado.</p>'}
+$('cq').addEventListener('input',cad);
+$('cl').addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b&&byId[b.dataset.q])openOne(byId[b.dataset.q],'cad')});
+$('cadcp').addEventListener('click',async()=>{const t=cadItems().map(it=>{const q=it.q;
+    return `${grp(q).map(x=>`Prova ${x.p} Q${x.n}`).join(' / ')} — ${q.tm}\n${it.n?it.n.t+'\n':''}${it.g.length?'Grifos: '+it.g.map(g=>'"'+g+'"').join('; ')+'\n':''}`}).join('\n');
+  try{await navigator.clipboard.writeText(t);$('cadmsg').textContent='Caderno copiado. Cole onde quiser (WhatsApp, Notas, Docs).'}
+  catch(e){$('cadmsg').textContent='Não consegui copiar automaticamente neste navegador.'}});
 
 function dupTags(q){if(q.d==null)return'';return Q.filter(x=>x.d===q.d&&x.id!==q.id).map(x=>`<span class="tag">Também na Prova ${x.p}, Q${x.n}</span>`).join('')}
 
@@ -368,8 +464,11 @@ function render(){
       h+=ia;
       if(!q.c&&!tw&&!q.x&&!go?.c&&!q.k&&!ia)h+=`<p class="mut">A prova não trazia explicação para esta questão.</p>`;
       h+='</div>'}}
-  $('quiz').innerHTML=h;
-  if(!a)$('quiz').querySelector('.opts').insertAdjacentHTML('beforebegin','<p class="hint">Toque na alternativa para escolher e depois em Confirmar. O ✕ ao lado risca a alternativa.</p>');
+  const nOpen=$('quiz').dataset.q===q.id&&$('quiz').querySelector('details.note')?.open;
+  h+=noteUI(q);
+  $('quiz').innerHTML=h;$('quiz').dataset.q=q.id;if(nOpen)$('quiz').querySelector('details.note').open=true;
+  paintHL($('quiz').querySelector('.stem'),HL[q.id]);
+  if(!a)$('quiz').querySelector('.opts').insertAdjacentHTML('beforebegin','<p class="hint">Toque na alternativa para escolher e depois em Confirmar. O ✕ ao lado risca a alternativa. Selecione um trecho do enunciado para grifar.</p>');
   $('prev').disabled=idx===0;const sel=!a&&(st[q.id]||{}).sel;
   $('next').textContent=sel?'Confirmar '+sel.toUpperCase():idx===set.length-1?(fromRev?'Voltar':'Ver resultado'):(a?'Próxima':'Pular');
   $('next').classList.toggle('pri',!!(a||sel));
@@ -378,18 +477,19 @@ function render(){
 function S(){const id=set[idx].q.id;return st[id]||(st[id]={x:[]})}
 function pick(l){const s=S();if(s.x.includes(l))s.x=s.x.filter(v=>v!==l);s.sel=s.sel===l?null:l;render()}
 function cross(l){const s=S();s.x=s.x.includes(l)?s.x.filter(v=>v!==l):[...s.x,l];if(s.sel===l)s.sel=null;render()}
-$('quiz').addEventListener('click',e=>{const x=e.target.closest('.x');if(x){cross(x.dataset.x);return}
+$('quiz').addEventListener('click',e=>{const mk=e.target.closest('mark.hl');if(mk&&getSelection().isCollapsed){unHL(mk.dataset.r);return}
+  const x=e.target.closest('.x');if(x){cross(x.dataset.x);return}
   const b=e.target.closest('.opt');if(!b||b.disabled)return;pick(b.dataset.l)});
 function answer(l){const {q}=set[idx];if(session[q.id])return;
   const ok=!!q.g&&l===q.g;session[q.id]={pick:l,ok};
   if(q.g)hist[q.id]={ok,pick:l,t:Date.now()};else hist[q.id]={ok:false,na:true,pick:l,t:Date.now()};
   save();render();const fb=document.querySelector('.fb');fb&&fb.scrollIntoView({behavior:'smooth',block:'nearest'})}
 $('next').addEventListener('click',()=>{const q=set[idx].q,s=st[q.id];if(!session[q.id]&&s&&s.sel){answer(s.sel);return}
-  if(idx<set.length-1){idx++;render();window.scrollTo(0,0)}else fromRev?show('rev'):end(true)});
+  if(idx<set.length-1){idx++;render();window.scrollTo(0,0)}else fromRev?show(fromRev):end(true)});
 $('prev').addEventListener('click',()=>{if(idx>0){idx--;render();window.scrollTo(0,0)}});
 // "Sair" no meio da rodada mostra o resultado parcial e deixa "Continuar de onde parou" na tela inicial
-$('exit').addEventListener('click',()=>fromRev?show('rev'):Object.keys(session).length?end(false):show('home'));
-document.addEventListener('keydown',e=>{if($('quiz').classList.contains('hide'))return;
+$('exit').addEventListener('click',()=>fromRev?show(fromRev):Object.keys(session).length?end(false):show('home'));
+document.addEventListener('keydown',e=>{if($('quiz').classList.contains('hide')||e.target.closest?.('textarea,input'))return;
   const k=e.key.toLowerCase();if(/^[a-e]$/.test(k)&&!session[set[idx].q.id]){const o=set[idx].q.o.find(o=>o.l===k);if(o)e.shiftKey?cross(k):pick(k)}
   else if(k==='arrowright'||k==='enter'){e.preventDefault();$('next').click()}else if(k==='arrowleft')$('prev').click()});
 
@@ -406,7 +506,7 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-08';
+const APP_VERSION='2026-12-08.1';
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}
   try{const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}catch(e){}
@@ -422,7 +522,7 @@ function showChanges(){if(!UPD)return;const seen=LS.get('bq-seen-upd','');
   $('chg').innerHTML=h+'<div class="row"><button class="btn pri" id="chgok">Entendi</button></div>';
   $('chg').classList.remove('hide');
   $('chgok').onclick=()=>{LS.set('bq-seen-upd',UPD.version);$('chg').classList.add('hide')};
-  $('chg').querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{const q=byId[b.dataset.go];if(q)openOne(q)})}
+  $('chg').querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{const q=byId[b.dataset.go];if(q)openOne(q,'home')})}
 function loadUpdates(first){return fetch('updates.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(u=>{UPD=u;
   if(cmpV(u.version,APP_VERSION)>0){
     // esta página é mais velha que a publicada: recarrega sozinha uma vez; se não der, acende o botão

@@ -1,6 +1,17 @@
 {
- "version": "2026-12-08",
+ "version": "2026-12-08.1",
  "changes": [
+  {
+   "v": "2026-12-08.1",
+   "date": "08/12/2026",
+   "title": "Novidades no app",
+   "items": [],
+   "notes": [
+    "Grifo: selecione um trecho do enunciado e toque em \"Grifar\". O grifo fica salvo na questão; toque nele para apagar.",
+    "Anotações e Caderno: em cada questão há o campo \"Anotação\", que salva sozinho. A nova aba Caderno reúne todas as anotações e grifos, com link para abrir cada questão, busca e um botão para copiar tudo como texto.",
+    "Os enunciados agora ficam justificados. O código de \"Copiar progresso\" passou a levar também os grifos e as anotações."
+   ]
+  },
   {
    "v": "2026-12-08",
    "date": "08/12/2026",
