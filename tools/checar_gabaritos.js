@@ -78,6 +78,19 @@ const bv = /BQB_V='([^']+)'/.exec(html);
 if (!bv || !/^\d+\.\d$/.test(bv[1])) erros.push(`BQB_V ausente ou fora do formato N.N (${bv && bv[1]})`);
 else console.log(`assinatura: BQB - V. ${bv[1]}`);
 for (const q of d) for (let i = 0; i < q.o.length; i++) for (let j = i + 1; j < q.o.length; j++) if (sim(q.o[i].t, q.o[j].t) > 0.93) avisos.push(`${q.id}: alternativas ${q.o[i].l} e ${q.o[j].l} quase idênticas, confira o gabarito no original`);
+// cartões: cada um aponta para uma questão que existe, tipo conhecido, frente e verso preenchidos, ids únicos
+if (fs.existsSync(path.join(root, 'cartoes.json'))) {
+  const CR = JSON.parse(fs.readFileSync(path.join(root, 'cartoes.json'), 'utf8')), ids = new Set();
+  const byQ = Object.fromEntries(d.map(q => [q.id, q]));
+  for (const c of CR) {
+    if (ids.has(c.id)) erros.push(`cartão ${c.id} repetido`); ids.add(c.id);
+    if (!byQ[c.q]) erros.push(`cartão ${c.id} aponta para questão inexistente ${c.q}`);
+    if (!['pegadinha', 'tratamento', 'corte', 'chave'].includes(c.t)) erros.push(`cartão ${c.id} com tipo ${c.t}`);
+    if (!String(c.f || '').trim() || !String(c.v || '').trim()) erros.push(`cartão ${c.id} sem frente ou verso`);
+    if (byQ[c.q] && byQ[c.q].a !== c.a) avisos.push(`cartão ${c.id}: área diferente da questão ${c.q}`);
+  }
+  console.log('cartões', CR.length);
+} else erros.push('cartoes.json ausente');
 // resumo
 const by = (f) => d.reduce((m, q) => (m[f(q)] = (m[f(q)] || 0) + 1, m), {});
 console.log('por prova', by(q => q.p)); console.log('por área', by(q => q.a));

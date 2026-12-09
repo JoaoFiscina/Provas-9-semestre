@@ -1,0 +1,1352 @@
+[
+ {
+  "id": "d1-1",
+  "q": "1-2",
+  "a": "Clínica Médica",
+  "tm": "DM2 descompensado",
+  "p": 3,
+  "t": "corte",
+  "f": "DM2 com emagrecimento: a partir de qual glicemia de jejum ou HbA1c se insuliniza já?",
+  "v": "GJ > 250–300 mg/dL ou HbA1c > 9–10% com sintomas catabólicos → insulina (NPH) já; orais podem ser associados depois. Internar só se CAD/EHH."
+ },
+ {
+  "id": "d1-2",
+  "q": "1-2",
+  "a": "Clínica Médica",
+  "tm": "DM2 descompensado",
+  "p": 3,
+  "t": "pegadinha",
+  "f": "DM2 muito descompensado (HbA1c 13%) e emagrecendo, sem CAD/EHH: internar ou insulinizar no ambulatório?",
+  "v": "Insulinizar no ambulatório (NPH). Internação só para emergência hiperglicêmica (CAD, EHH) ou instabilidade clínica."
+ },
+ {
+  "id": "d28-1",
+  "q": "1-28",
+  "a": "Clínica Médica",
+  "tm": "Hérnia de hiato e DRGE",
+  "p": 3,
+  "t": "chave",
+  "f": "Por que a hérnia de hiato favorece a DRGE?",
+  "v": "Re-refluxo: o ácido retido no saco herniário volta ao esôfago quando o EEI relaxa, somado à perda do pinçamento crural."
+ },
+ {
+  "id": "d28-2",
+  "q": "1-28",
+  "a": "Clínica Médica",
+  "tm": "Hérnia de hiato e DRGE",
+  "p": 3,
+  "t": "pegadinha",
+  "f": "DRGE: quando NÃO fazer prova terapêutica com IBP e pedir EDA de início?",
+  "v": "Idade > 40–45 anos (consenso brasileiro), sinais de alarme ou achado estrutural (ex.: hérnia de hiato na imagem) → EDA."
+ },
+ {
+  "id": "d28-3",
+  "q": "1-28",
+  "a": "Clínica Médica",
+  "tm": "Hérnia de hiato e DRGE",
+  "p": 3,
+  "t": "pegadinha",
+  "f": "pHmetria de 24 h normal afasta DRGE? Estenose péptica é diferencial da DRGE?",
+  "v": "Não afasta (sensibilidade limitada, refluxo não ácido, variação diária). Estenose péptica é complicação da DRGE, não diferencial."
+ },
+ {
+  "id": "d43-1",
+  "q": "2-15",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Cancro mole e rastreio de IST",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Úlceras genitais múltiplas, dolorosas, de fundo sujo e odor fétido: qual a principal hipótese?",
+  "v": "Cancro mole (Haemophilus ducreyi). Sífilis primária = lesão única, indolor, fundo limpo e borda endurecida; herpes = vesículas que viram úlceras rasas e limpas."
+ },
+ {
+  "id": "d43-2",
+  "q": "2-15",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Cancro mole e rastreio de IST",
+  "p": 2,
+  "t": "tratamento",
+  "f": "Sífilis primária: qual o esquema de penicilina benzatina?",
+  "v": "2.400.000 UI IM em dose única (1,2 milhão em cada glúteo). O esquema de 3 doses semanais é para sífilis tardia/latente tardia ou de duração ignorada."
+ },
+ {
+  "id": "d43-3",
+  "q": "2-15",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Cancro mole e rastreio de IST",
+  "p": 2,
+  "t": "chave",
+  "f": "Paciente com uma IST diagnosticada: qual conduta é obrigatória além de tratar?",
+  "v": "Rastrear outras ISTs (HIV, sífilis, hepatites B e C; clamídia/gonococo se disponível), atualizar vacinas, orientar preservativo/contracepção e avaliar e tratar parcerias mesmo sem lesão."
+ },
+ {
+  "id": "d54-1",
+  "q": "2-27",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Colo curto e prematuridade",
+  "p": 2,
+  "t": "corte",
+  "f": "Colo uterino curto no USG do 2º trimestre: qual o ponto de corte?",
+  "v": "≤ 25 mm (medida entre 16–24 semanas; de rotina no morfológico de 19–24 semanas)."
+ },
+ {
+  "id": "d54-2",
+  "q": "2-27",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Colo curto e prematuridade",
+  "p": 2,
+  "t": "tratamento",
+  "f": "Colo ≤ 25 mm em gestante assintomática: qual o esquema de progesterona?",
+  "v": "Progesterona natural micronizada vaginal 200 mg à noite, do diagnóstico até 36 semanas e 6 dias (+ vigilância de infecções cervicovaginais e urinárias)."
+ },
+ {
+  "id": "d54-3",
+  "q": "2-27",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Colo curto e prematuridade",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Profilaxia intraparto para estreptococo do grupo B previne parto prematuro?",
+  "v": "Não. Ela previne sepse neonatal precoce; não tem papel na prevenção do trabalho de parto prematuro nem é indicada pelo colo curto."
+ },
+ {
+  "id": "d16-1",
+  "q": "1-17",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Contraindicação à TH",
+  "p": 2,
+  "t": "chave",
+  "f": "Pós-menopausa com fogachos e sangramento vaginal recente não investigado: pode iniciar terapia hormonal?",
+  "v": "Não. Sangramento vaginal de causa desconhecida contraindica TH até investigar (USG TV ± biópsia, risco de câncer de endométrio)."
+ },
+ {
+  "id": "d16-2",
+  "q": "1-17",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Contraindicação à TH",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Idade de 56 anos ou HAS controlada contraindicam terapia hormonal?",
+  "v": "Não. Janela de oportunidade: < 60 anos e < 10 anos de menopausa. HAS controlada não contraindica (preferir via transdérmica)."
+ },
+ {
+  "id": "d23-1",
+  "q": "1-24",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Critérios de elegibilidade OMS",
+  "p": 2,
+  "t": "chave",
+  "f": "Tabagista ≥ 35 anos: quais métodos contraceptivos são categoria 1 da OMS?",
+  "v": "Os sem estrogênio: DIU de cobre, DIU de levonorgestrel, minipílula (e demais só de progestágeno)."
+ },
+ {
+  "id": "d23-2",
+  "q": "1-24",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Critérios de elegibilidade OMS",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Anel vaginal e adesivo transdérmico podem ser usados por tabagista ≥ 35 anos?",
+  "v": "Não. São métodos combinados (contêm estrogênio): mesmas restrições da pílula combinada — categoria 3 (< 15 cigarros/dia) ou 4 (≥ 15 cigarros/dia)."
+ },
+ {
+  "id": "d30-1",
+  "q": "1-30",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "DM diagnosticado na gestação",
+  "p": 2,
+  "t": "corte",
+  "f": "TOTG 75 g na gestação: quais valores definem DMG?",
+  "v": "Pelo menos um: jejum 92–125; 1 h ≥ 180; 2 h 153–199 mg/dL."
+ },
+ {
+  "id": "d30-2",
+  "q": "1-30",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "DM diagnosticado na gestação",
+  "p": 2,
+  "t": "corte",
+  "f": "Quais glicemias na gestação definem DM prévio (diagnosticado na gestação)?",
+  "v": "Jejum ≥ 126 mg/dL e/ou 2 h do TOTG ≥ 200 mg/dL. Valor de 1 h alto (≥ 180), por maior que seja, só define DMG."
+ },
+ {
+  "id": "d4-1",
+  "q": "1-5",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "DPP",
+  "p": 2,
+  "t": "tratamento",
+  "f": "DPP com feto vivo e parto vaginal não iminente: qual a conduta?",
+  "v": "Amniotomia + cesárea de urgência, com estabilização materna. Tocólise e corticoide para ganhar tempo estão contraindicados; via vaginal só se parto iminente."
+ },
+ {
+  "id": "d52-1",
+  "q": "2-25",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Espessamento endometrial em uso de TH",
+  "p": 2,
+  "t": "corte",
+  "f": "Pós-menopausa: pontos de corte de espessura endometrial ao USG TV conforme uso de TH?",
+  "v": "Sem TH: ≥ 4 mm. Em TH assintomática: > 8 mm. Em TH com sangramento: > 5 mm. Espessado → biópsia (padrão-ouro: histeroscopia com biópsia dirigida)."
+ },
+ {
+  "id": "d52-2",
+  "q": "2-25",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Espessamento endometrial em uso de TH",
+  "p": 2,
+  "t": "tratamento",
+  "f": "Hiperplasia endometrial sem atipia: qual o tratamento de primeira linha?",
+  "v": "Progestágeno (DIU de levonorgestrel ou oral) com controle histológico. Histerectomia é para hiperplasia com atipia ou falha clínica."
+ },
+ {
+  "id": "d15-1",
+  "q": "1-16",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Estadiamento do câncer de colo",
+  "p": 2,
+  "t": "corte",
+  "f": "Câncer de colo com hidronefrose: qual o estádio FIGO?",
+  "v": "IIIB, independentemente do tamanho do tumor (hidronefrose/rim excluso = acometimento de parede pélvica). Estádio IV exige mucosa de bexiga/reto ou metástase à distância."
+ },
+ {
+  "id": "d15-2",
+  "q": "1-16",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Estadiamento do câncer de colo",
+  "p": 2,
+  "t": "tratamento",
+  "f": "Câncer de colo a partir de IIB (ou tumor > 4 cm): qual o tratamento?",
+  "v": "Quimiorradioterapia (radioterapia externa + braquiterapia com cisplatina concomitante). Wertheim-Meigs só nos estádios iniciais (até IB/IIA)."
+ },
+ {
+  "id": "d7-1",
+  "q": "1-8",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Herpes genital",
+  "p": 2,
+  "t": "tratamento",
+  "f": "Herpes genital: duração do antiviral no 1º episódio vs recorrência?",
+  "v": "Primoinfecção: 7–10 dias (ex.: aciclovir 400 mg VO 8/8 h). Recorrência: ~5 dias. A droga certa com a duração da recorrência é o distrator."
+ },
+ {
+  "id": "d7-2",
+  "q": "1-8",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Herpes genital",
+  "p": 2,
+  "t": "chave",
+  "f": "Úlceras genitais: a que doença corresponde cada esquema — azitromicina 1 g DU e doxiciclina 21 dias?",
+  "v": "Azitromicina 1 g DU: cancro mole (e clamídia). Doxiciclina 21 dias: linfogranuloma venéreo (também donovanose)."
+ },
+ {
+  "id": "d2-1",
+  "q": "1-3",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Período expulsivo prolongado",
+  "p": 2,
+  "t": "corte",
+  "f": "Sem analgesia, a partir de quanto tempo o período expulsivo é prolongado?",
+  "v": "> 3 h em nulípara e > 2 h em multípara."
+ },
+ {
+  "id": "d2-2",
+  "q": "1-3",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Período expulsivo prolongado",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Expulsivo prolongado, cefálico em plano +3, bolsa rota e BCF normal: qual a via?",
+  "v": "Parto vaginal operatório (fórcipe ou vácuo), não cesárea. Variedade occipitoposterior não impede; cabeça em +3 afasta desproporção absoluta."
+ },
+ {
+  "id": "d47-1",
+  "q": "2-19",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Pico hipertensivo no puerpério",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Metildopa serve para tratar pico hipertensivo (PA ≥ 160x110) na gestante ou puérpera?",
+  "v": "Não: início de ação lento, é droga de manutenção. Crise: hidralazina IV ou nifedipino VO; depois exames (afastar PE sobreposta) e anti-hipertensivo de horário."
+ },
+ {
+  "id": "d55-1",
+  "q": "2-28",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Pré-eclâmpsia grave em trabalho de parto",
+  "p": 2,
+  "t": "chave",
+  "f": "Pré-eclâmpsia com sinais de gravidade já em trabalho de parto, feto bem: tocólise? Qual a via?",
+  "v": "Tocólise contraindicada: internar, sulfato de magnésio, hidralazina, exames e parto. Via vaginal preferida; PE não é, por si, indicação de cesárea."
+ },
+ {
+  "id": "d31-1",
+  "q": "2-1",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Puberdade tardia",
+  "p": 2,
+  "t": "corte",
+  "f": "Puberdade tardia na menina: qual a definição?",
+  "v": "Ausência de telarca (M1) aos 13 anos."
+ },
+ {
+  "id": "d31-2",
+  "q": "2-1",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Puberdade tardia",
+  "p": 2,
+  "t": "chave",
+  "f": "Qual a causa mais comum de puberdade tardia e como ela é diagnosticada?",
+  "v": "Atraso constitucional do crescimento e da puberdade, mas é diagnóstico de exclusão: investigar (idade óssea, LH, FSH, estradiol, TSH, prolactina). RNM de crânio só se sinais neurológicos ou LH/FSH baixos."
+ },
+ {
+  "id": "d36-1",
+  "q": "2-7",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Síndrome geniturinária da menopausa",
+  "p": 2,
+  "t": "tratamento",
+  "f": "Síndrome geniturinária da menopausa (secura, dispareunia) com fogachos leves e TVP prévia: o que prescrever?",
+  "v": "Estrogênio vaginal tópico em baixa dose (absorção sistêmica mínima). TH sistêmica (oral ou transdérmica) não é necessária; ISRS só ajuda fogacho, não a atrofia."
+ },
+ {
+  "id": "d17-1",
+  "q": "1-18",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Síndrome HELLP / pré-eclâmpsia grave a termo",
+  "p": 2,
+  "t": "chave",
+  "f": "PE grave/HELLP a termo (PA 170x120, plaquetas 95 mil, TGO 170): cesárea imediata?",
+  "v": "Não. Primeiro estabilizar: sulfato de magnésio + hidralazina IV; depois interromper a gestação. Conduta expectante não cabe a termo."
+ },
+ {
+  "id": "d53-1",
+  "q": "2-26",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Amebíase",
+  "p": 2,
+  "t": "tratamento",
+  "f": "Colite amebiana (E. histolytica) na criança: droga e duração?",
+  "v": "Metronidazol 35–50 mg/kg/dia 8/8 h por 10 dias (ou tinidazol 50 mg/kg ou secnidazol 30 mg/kg em dose única), podendo associar amebicida luminal (teclosan/etofamida)."
+ },
+ {
+  "id": "d51-1",
+  "q": "2-24",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Atraso de fala",
+  "p": 2,
+  "t": "corte",
+  "f": "IMC/idade em menores de 5 anos: escore Z para risco de sobrepeso e sobrepeso?",
+  "v": "> +1 a +2 Z = risco de sobrepeso; > +2 a +3 = sobrepeso; > +3 = obesidade. (Em ≥ 5 anos, > +1 já é sobrepeso.)"
+ },
+ {
+  "id": "d51-2",
+  "q": "2-24",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Atraso de fala",
+  "p": 2,
+  "t": "chave",
+  "f": "Criança com atraso de fala mas boa interação social: primeiro exame?",
+  "v": "Avaliação auditiva (audiometria/impedanciometria). Encaminhar à fonoaudiologia após excluir perda auditiva."
+ },
+ {
+  "id": "d14-1",
+  "q": "1-15",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Atraso do desenvolvimento / sinais de TEA",
+  "p": 2,
+  "t": "corte",
+  "f": "Marcos de linguagem: quantas palavras se esperam aos 18 meses e aos 2 anos?",
+  "v": "18 meses: ≥ 10 palavras (até 25). 2 anos: 50–200 palavras e frases de 2 palavras (substantivo + verbo)."
+ },
+ {
+  "id": "d14-2",
+  "q": "1-15",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Atraso do desenvolvimento / sinais de TEA",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "IMC/idade com escore Z entre -1 e -2: é magreza?",
+  "v": "Não, é eutrofia. Magreza começa abaixo de -2 Z (magreza acentuada < -3)."
+ },
+ {
+  "id": "d14-3",
+  "q": "1-15",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Atraso do desenvolvimento / sinais de TEA",
+  "p": 2,
+  "t": "chave",
+  "f": "2 anos sem fala, não atende pelo nome, sem contato visual, mas ouve: conduta?",
+  "v": "Atraso do desenvolvimento com sinais de alerta para TEA → encaminhar para avaliação especializada (neurologista), não só fonoaudiologia."
+ },
+ {
+  "id": "d10-1",
+  "q": "1-11",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Atualização vacinal",
+  "p": 2,
+  "t": "corte",
+  "f": "Vacina rotavírus: idade máxima para 1ª e 2ª doses?",
+  "v": "1ª dose até 3 meses e 15 dias; 2ª até 7 meses e 29 dias (risco de invaginação). Não entra na atualização de cartão atrasado após essas idades."
+ },
+ {
+  "id": "d10-2",
+  "q": "1-11",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Atualização vacinal",
+  "p": 2,
+  "t": "chave",
+  "f": "Influenza em criança < 9 anos vacinada pela primeira vez: quantas doses?",
+  "v": "Duas doses, com intervalo de 30 dias. Nos anos seguintes, dose única anual."
+ },
+ {
+  "id": "d10-3",
+  "q": "1-11",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Atualização vacinal",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Resfriado sem febre (ou febre baixa) contraindica vacinar?",
+  "v": "Não, é falsa contraindicação. Só doença febril moderada/grave justifica adiar; cartão atrasado → aplicar já, simultaneamente, tudo o que falta."
+ },
+ {
+  "id": "d40-1",
+  "q": "2-12",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Desidratação grave (plano C)",
+  "p": 2,
+  "t": "tratamento",
+  "f": "Plano C (desidratação grave/choque) em < 5 anos: volume e tempo da expansão?",
+  "v": "Cristaloide (SF 0,9% ou Ringer) 20 mL/kg em 30 min, repetir até melhora. Ex.: 15 kg → 300 mL. Sonolência ou TEC > 5 s indicam via venosa."
+ },
+ {
+  "id": "d11-1",
+  "q": "1-12",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Desidratação plano B",
+  "p": 2,
+  "t": "tratamento",
+  "f": "Plano B (desidratação sem gravidade): volume, tempo e local do SRO?",
+  "v": "50–100 mL/kg em 4–6 h, na unidade de saúde, sob supervisão. Ex.: 16 kg → mínimo 800 mL. Gastróclise só se não aceitar via oral/vômitos persistentes."
+ },
+ {
+  "id": "d11-2",
+  "q": "1-12",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Desidratação plano B",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Criança hipoativa e desidratada, mas que aceita líquidos e sem sinais de choque: plano B ou C?",
+  "v": "Plano B. Plano C exige letargia/sonolência, incapacidade de beber ou sinais de choque (pulso débil, TEC > 5 s)."
+ },
+ {
+  "id": "d34-1",
+  "q": "2-5",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Desnutrição moderada internada",
+  "p": 2,
+  "t": "corte",
+  "f": "Desnutrição aguda: faixas de P/A (escore Z) para moderada e grave?",
+  "v": "Moderada: entre -2 e -3 Z. Grave: < -3 Z ou edema. A gravidade aguda é definida pelo P/A (ou IMC/I), não pelo P/I."
+ },
+ {
+  "id": "d34-2",
+  "q": "2-5",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Desnutrição moderada internada",
+  "p": 2,
+  "t": "tratamento",
+  "f": "Desnutrido moderado internado por doença aguda: dieta hipocalórica (protocolo OMS)?",
+  "v": "Não: dieta hipercalórica com monitorização antropométrica. O protocolo da OMS em fases (estabilização hipocalórica) é para desnutrição grave."
+ },
+ {
+  "id": "d21-1",
+  "q": "1-22",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Ganho de peso do RN",
+  "p": 2,
+  "t": "corte",
+  "f": "RN: perda de peso máxima aceitável e quando recupera o peso de nascimento?",
+  "v": "Perda de até 10% nos primeiros dias; recupera o peso de nascimento entre 10 e 15 dias. Acima do PN aos 10 dias = ganho adequado → manter aleitamento exclusivo."
+ },
+ {
+  "id": "d5-1",
+  "q": "1-6",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Giardíase",
+  "p": 2,
+  "t": "tratamento",
+  "f": "Giardíase na criança: droga e duração?",
+  "v": "Metronidazol 15 mg/kg/dia 8/8 h por 5–7 dias (ou tinidazol/secnidazol em dose única). Albendazol só serve em 5 dias (400 mg/dia), não em dose única; amebíase pede 10 dias de metronidazol."
+ },
+ {
+  "id": "d45-1",
+  "q": "2-17",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Icterícia do aleitamento",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Icterícia por baixa ingesta × icterícia do leite materno: como diferenciar?",
+  "v": "Baixa ingesta: 1ª semana, dificuldade de mamar, perda de peso > 10% (agrava a icterícia fisiológica via circulação êntero-hepática). Leite materno: tardia (após 1ª semana), bebê bem e ganhando peso."
+ },
+ {
+  "id": "d9-1",
+  "q": "1-10",
+  "a": "Pediatria e Neonatologia",
+  "tm": "ITU no lactente",
+  "p": 2,
+  "t": "corte",
+  "f": "Urocultura por cateterismo vesical: a partir de quantas UFC/mL confirma ITU?",
+  "v": "≥ 1.000 UFC/mL. (Jato médio: ≥ 100.000, ou ≥ 50.000 com piúria; punção suprapúbica: qualquer crescimento.)"
+ },
+ {
+  "id": "d56-1",
+  "q": "2-30",
+  "a": "Pediatria e Neonatologia",
+  "tm": "ITU por jato médio",
+  "p": 2,
+  "t": "corte",
+  "f": "Urocultura por jato médio na criança: quais critérios confirmam ITU?",
+  "v": "≥ 100.000 UFC/mL, ou ≥ 50.000 UFC/mL associado a leucocitúria (piúria) no sumário de urina."
+ },
+ {
+  "id": "d46-1",
+  "q": "2-18",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Passos iniciais da reanimação neonatal",
+  "p": 2,
+  "t": "corte",
+  "f": "Reanimação neonatal: em quanto tempo os passos iniciais e qual a temperatura da sala?",
+  "v": "Até 30 segundos (calor, leve extensão do pescoço, aspirar só se secreção, secar), depois avaliar FC e respiração. Sala de parto a 23–25 °C."
+ },
+ {
+  "id": "d46-2",
+  "q": "2-18",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Passos iniciais da reanimação neonatal",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "RN com líquido meconial: intubar e aspirar a traqueia de rotina?",
+  "v": "Não. Mecônio não muda os passos iniciais; posição é de LEVE extensão do pescoço, nunca hiperextensão."
+ },
+ {
+  "id": "d6-1",
+  "q": "1-7",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Reanimação neonatal (RN não vigoroso)",
+  "p": 2,
+  "t": "chave",
+  "f": "RN ≥ 34 sem não vigoroso (hipotônico, respiração irregular): clampeamento e local?",
+  "v": "Clampeamento imediato e berço de calor radiante para os passos iniciais. Clampeamento tardio no colo materno é só para RN vigoroso; saco plástico é para < 34 semanas."
+ },
+ {
+  "id": "d49-1",
+  "q": "2-22",
+  "a": "Pediatria e Neonatologia",
+  "tm": "RN de mãe bacilífera",
+  "p": 2,
+  "t": "tratamento",
+  "f": "RN de mãe com TB bacilífera: aleitamento, BCG e profilaxia?",
+  "v": "Manter aleitamento (mãe de máscara). Não dar BCG ao nascer: isoniazida por 3 meses → PPD. Não reator: BCG; reator: isoniazida por mais 3 meses."
+ },
+ {
+  "id": "d12-1",
+  "q": "1-13",
+  "a": "Pediatria e Neonatologia",
+  "tm": "TB: contato infantil",
+  "p": 2,
+  "t": "corte",
+  "f": "Criança < 10 anos assintomática, contato de TB pulmonar: conduta e corte do PPD?",
+  "v": "RX de tórax + PPD. RX normal e PPD ≥ 5 mm → tratar ILTB (isoniazida ou rifampicina). PPD < 5 mm → repetir em 8 semanas."
+ },
+ {
+  "id": "d41-1",
+  "q": "2-13",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Vacinação do prematuro",
+  "p": 2,
+  "t": "chave",
+  "f": "Prematuro: vacinar pela idade cronológica ou corrigida?",
+  "v": "Cronológica. A idade corrigida serve para crescimento e desenvolvimento, não para o calendário vacinal."
+ },
+ {
+  "id": "d41-2",
+  "q": "2-13",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Vacinação do prematuro",
+  "p": 2,
+  "t": "corte",
+  "f": "BCG no prematuro/baixo peso: a partir de que peso?",
+  "v": "≥ 2.000 g."
+ },
+ {
+  "id": "d41-3",
+  "q": "2-13",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Vacinação do prematuro",
+  "p": 2,
+  "t": "corte",
+  "f": "Palivizumabe pelo Ministério da Saúde: quem tem indicação?",
+  "v": "Prematuros ≤ 28 semanas, ou doença pulmonar crônica da prematuridade/cardiopatia congênita (independente da IG), no período sazonal do VSR."
+ },
+ {
+  "id": "d18-1",
+  "q": "1-19",
+  "a": "Clínica Médica",
+  "tm": "Dislipidemia em prevenção secundária",
+  "p": 2,
+  "t": "corte",
+  "f": "IAM prévio: categoria de risco CV e meta de LDL (diretriz brasileira 2017)?",
+  "v": "Risco muito alto: reduzir LDL > 50% (virgem de tratamento) e LDL < 50 mg/dL, com estatina de alta potência."
+ },
+ {
+  "id": "d18-2",
+  "q": "1-19",
+  "a": "Clínica Médica",
+  "tm": "Dislipidemia em prevenção secundária",
+  "p": 2,
+  "t": "tratamento",
+  "f": "Quais são as estatinas de alta potência e suas doses?",
+  "v": "Atorvastatina 40–80 mg ou rosuvastatina 20–40 mg. Sinvastatina 40 mg é moderada potência; 10 mg é baixa."
+ },
+ {
+  "id": "d18-3",
+  "q": "1-19",
+  "a": "Clínica Médica",
+  "tm": "Dislipidemia em prevenção secundária",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Prevenção secundária com TG 329 e LDL 215: fibrato ou estatina primeiro?",
+  "v": "Estatina de alta potência (alvo é o LDL). Fibrato só se TG ≥ 500 mg/dL (risco de pancreatite) ou TG alto persistente apesar da estatina."
+ },
+ {
+  "id": "d39-1",
+  "q": "2-10",
+  "a": "Clínica Médica",
+  "tm": "DRD com albuminúria",
+  "p": 2,
+  "t": "corte",
+  "f": "DM2 com doença renal: quais critérios de TFG/albuminúria indicam iSGLT2 (SBD 2022)?",
+  "v": "TFG 30–60 mL/min/1,73 m² ou albuminúria > 200 mg/g → iSGLT2 para reduzir progressão renal e morte."
+ },
+ {
+  "id": "d39-2",
+  "q": "2-10",
+  "a": "Clínica Médica",
+  "tm": "DRD com albuminúria",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Paciente em losartana com PA fora da meta e albuminúria: pode somar enalapril?",
+  "v": "Não: IECA + BRA (duplo bloqueio) é contraindicado (hipercalemia, piora renal, hipotensão). Somar outra classe, ex.: anlodipino."
+ },
+ {
+  "id": "d19-1",
+  "q": "1-20",
+  "a": "Clínica Médica",
+  "tm": "Efeito adverso: edema",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Edema maleolar por anlodipino: mecanismo e por que diurético não resolve?",
+  "v": "Vasodilatação arteriolar pré-capilar sem venodilatação → ↑ pressão hidrostática capilar, não retenção de sódio. Melhora com redução de dose ou associação a IECA/BRA."
+ },
+ {
+  "id": "d24-1",
+  "q": "1-25",
+  "a": "Clínica Médica",
+  "tm": "Osteoporose: critério",
+  "p": 2,
+  "t": "corte",
+  "f": "Densitometria (pós-menopausa/homem ≥ 50 anos): T-escore de osteopenia e de osteoporose?",
+  "v": "Osteoporose: T ≤ -2,5. Osteopenia: T entre -1,0 e -2,5. Normal: ≥ -1,0."
+ },
+ {
+  "id": "d24-2",
+  "q": "1-25",
+  "a": "Clínica Médica",
+  "tm": "Osteoporose: critério",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Quando usar Z-escore em vez de T-escore na densitometria?",
+  "v": "Crianças, mulheres na pré-menopausa e homens < 50 anos. Z ≤ -2,0 = 'abaixo do esperado para a idade', não osteoporose."
+ },
+ {
+  "id": "d25-1",
+  "q": "2-2",
+  "a": "Clínica Médica",
+  "tm": "Osteoporose: qual exame",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Densitometria com coluna T -2,6 e fêmur T -1,0: qual o diagnóstico?",
+  "v": "Osteoporose: vale o menor T-escore entre os sítios centrais (coluna lombar, colo do fêmur, fêmur total); basta um ≤ -2,5."
+ },
+ {
+  "id": "d48-1",
+  "q": "2-20",
+  "a": "Clínica Médica",
+  "tm": "PA elevada sem lesão aguda",
+  "p": 2,
+  "t": "corte",
+  "f": "PA 160x100 sem lesão aguda de órgão-alvo: é urgência hipertensiva? Conduta?",
+  "v": "Não. Urgência: PA ≥ 180x120 sem LOA aguda; emergência: com LOA aguda. Aqui: atender no dia, ajustar medicação e adesão, sem resgate."
+ },
+ {
+  "id": "d26-1",
+  "q": "1-26",
+  "a": "Clínica Médica",
+  "tm": "Rastreio de doença renal no DM2",
+  "p": 2,
+  "t": "corte",
+  "f": "Rastreio de doença renal do diabetes: quando começar no DM2 e no DM1?",
+  "v": "DM2: logo ao diagnóstico, depois anual. DM1: após 5 anos de doença (a partir dos 11 anos). Exames: albumina/creatinina urinária + creatinina (TFG)."
+ },
+ {
+  "id": "d0-1",
+  "q": "1-1",
+  "a": "Saúde Coletiva e MFC",
+  "tm": "Autocuidado e educação em saúde",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Pedagogia da transmissão vs problematizadora: qual leva o saber técnico a quem 'não sabe'?",
+  "v": "A da transmissão (vertical, tradicional). A problematizadora/transformadora (freireana) parte do saber e da realidade do usuário e constrói com ele."
+ },
+ {
+  "id": "d29-1",
+  "q": "1-29",
+  "a": "Saúde Coletiva e MFC",
+  "tm": "Ciclo de vida familiar",
+  "p": 2,
+  "t": "chave",
+  "f": "Defina família monoparental, recomposta e anaparental.",
+  "v": "Monoparental: um só dos pais com os filhos. Recomposta: recasamento com filhos de uniões anteriores. Anaparental: sem os pais (ex.: irmãos)."
+ },
+ {
+  "id": "d29-2",
+  "q": "1-29",
+  "a": "Saúde Coletiva e MFC",
+  "tm": "Ciclo de vida familiar",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Casal idoso, casado há 45 anos, filhos já fora de casa: arranjo e fase do ciclo vital?",
+  "v": "Família matrimonial no estágio tardio da vida (o ninho vazio/lançamento dos filhos já passou)."
+ },
+ {
+  "id": "d38-1",
+  "q": "2-9",
+  "a": "Saúde Coletiva e MFC",
+  "tm": "Projeto Terapêutico Singular",
+  "p": 2,
+  "t": "chave",
+  "f": "O que é o Projeto Terapêutico Singular (PTS) e quando usar?",
+  "v": "Conjunto de condutas articuladas para indivíduo, família ou grupo, construído em discussão de equipe interdisciplinar. Indicado em casos complexos com várias demandas/vulnerabilidades."
+ },
+ {
+  "id": "d27-1",
+  "q": "1-27",
+  "a": "Saúde Coletiva e MFC",
+  "tm": "Redes de Atenção à Saúde",
+  "p": 2,
+  "t": "chave",
+  "f": "Quais são os elementos da estrutura operacional das RAS e quem é o centro ordenador?",
+  "v": "APS (centro de comunicação e ordenadora), pontos de atenção secundários/terciários, sistemas de apoio, sistemas logísticos e governança. Conselho de Saúde é controle social."
+ },
+ {
+  "id": "d37-1",
+  "q": "2-8",
+  "a": "Saúde Coletiva e MFC",
+  "tm": "Sistemas de informação e notificação",
+  "p": 2,
+  "t": "chave",
+  "f": "Documento-base de cada sistema: SIM, SINASC, SIH e SINAN?",
+  "v": "SIM: Declaração de Óbito. SINASC: Declaração de Nascido Vivo. SIH: AIH. SINAN: ficha de notificação/investigação."
+ },
+ {
+  "id": "d37-2",
+  "q": "2-8",
+  "a": "Saúde Coletiva e MFC",
+  "tm": "Sistemas de informação e notificação",
+  "p": 2,
+  "t": "chave",
+  "f": "Cite agravos de saúde do trabalhador de notificação compulsória ao SINAN.",
+  "v": "Câncer relacionado ao trabalho, PAIR, pneumoconioses, LER/DORT, dermatoses ocupacionais, transtornos mentais do trabalho, intoxicações exógenas, acidentes graves e com material biológico."
+ },
+ {
+  "id": "d3-1",
+  "q": "1-4",
+  "a": "Previdência e Saúde do Trabalhador",
+  "tm": "Afastamento e INSS",
+  "p": 2,
+  "t": "corte",
+  "f": "Afastamento do empregado CLT por doença: quem paga os primeiros dias e quando vai à perícia do INSS?",
+  "v": "Empresa paga os 15 primeiros dias; a partir do 16º dia, perícia do INSS para auxílio-doença (auxílio por incapacidade temporária)."
+ },
+ {
+  "id": "d50-1",
+  "q": "2-23",
+  "a": "Previdência e Saúde do Trabalhador",
+  "tm": "Auxílio-doença comum x acidentário",
+  "p": 2,
+  "t": "pegadinha",
+  "f": "Segurado baleado fora do trabalho, incapacidade temporária: auxílio-doença comum ou acidentário?",
+  "v": "Comum (previdenciário). Acidentário exige nexo com o trabalho (acidente típico, de trajeto ou doença ocupacional), não o mecanismo da lesão."
+ },
+ {
+  "id": "d50-2",
+  "q": "2-23",
+  "a": "Previdência e Saúde do Trabalhador",
+  "tm": "Auxílio-doença comum x acidentário",
+  "p": 2,
+  "t": "chave",
+  "f": "BPC (LOAS): para quem é e por que não serve a segurado com incapacidade temporária?",
+  "v": "Benefício assistencial, sem contribuição, para idoso ≥ 65 anos ou pessoa com deficiência de longo prazo de baixa renda. Não cobre incapacidade temporária."
+ },
+ {
+  "id": "3-45-1",
+  "q": "3-45",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Amenorreia com FSH alto",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "Amenorreia com FSH alto e estrogênio baixo: como se classifica?",
+  "v": "Hipogonadismo hipergonadotrófico (falha ovariana). Antes dos 40 anos: insuficiência ovariana prematura. Kallmann é hipo-hipo; Asherman é causa uterina (hormônios normais)."
+ },
+ {
+  "id": "3-9-1",
+  "q": "3-9",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Cesárea perimortem",
+  "p": 1,
+  "t": "corte",
+  "f": "Cesárea perimortem: quando iniciar e qual a meta de extração fetal?",
+  "v": "Iniciar no 4º minuto de PCR sem retorno da circulação; extrair o feto até o 5º minuto. Manter RCP durante o procedimento."
+ },
+ {
+  "id": "3-9-2",
+  "q": "3-9",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Cesárea perimortem",
+  "p": 1,
+  "t": "chave",
+  "f": "Cesárea perimortem: quem pode fazer e qual incisão?",
+  "v": "Qualquer médico/especialista presente na assistência. Incisão a critério do cirurgião (não obrigatoriamente longitudinal); não depende de bradicardia fetal."
+ },
+ {
+  "id": "3-43-1",
+  "q": "3-43",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Diagnóstico de DM na gestação",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "TOTG 75 g para DMG: qual o limite da 1ª hora?",
+  "v": "≥ 180 mg/dL (jejum ≥ 92; 2 h ≥ 153). Distratores comuns: 160 ou 153 na 1ª hora."
+ },
+ {
+  "id": "3-74-1",
+  "q": "3-74",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Diagnóstico de ectópica",
+  "p": 1,
+  "t": "chave",
+  "f": "Qual é o padrão de referência para diagnóstico precoce de gravidez ectópica?",
+  "v": "USG transvaginal + beta-hCG quantitativo (seriado). Útero vazio com beta-hCG acima da zona discriminatória (~1.500–3.500 mUI/mL) sugere ectópica. Qualitativo não localiza a gestação."
+ },
+ {
+  "id": "3-74-2",
+  "q": "3-74",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Diagnóstico de ectópica",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "Qual é a tríade clássica da gravidez ectópica?",
+  "v": "Atraso menstrual + dor abdominal + sangramento vaginal (não corrimento)."
+ },
+ {
+  "id": "3-73-1",
+  "q": "3-73",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "DIP: diagnóstico",
+  "p": 1,
+  "t": "chave",
+  "f": "DIP: o que esta prova considerou correto sobre o diagnóstico?",
+  "v": "Solicitar hemograma e exame de imagem (US, TC ou RM) para fechar diagnóstico e tratar. Na prática o diagnóstico é clínico; a imagem é essencial para abscesso tubo-ovariano."
+ },
+ {
+  "id": "3-114-1",
+  "q": "3-114",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Distocias no partograma (sem gabarito oficial)",
+  "p": 1,
+  "t": "corte",
+  "f": "Parto precipitado (taquitócico): em quanto tempo ocorre dilatação, descida e expulsão?",
+  "v": "≤ 4 horas (não 8 h)."
+ },
+ {
+  "id": "3-114-2",
+  "q": "3-114",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Distocias no partograma (sem gabarito oficial)",
+  "p": 1,
+  "t": "corte",
+  "f": "Partograma: critérios de fase ativa prolongada, parada secundária da dilatação e da descida?",
+  "v": "Fase ativa prolongada: dilatação < 1 cm/h. Parada secundária da dilatação: mesma dilatação por ≥ 2 h. Parada secundária da descida: sem descida ≥ 1 h após dilatação completa."
+ },
+ {
+  "id": "3-11-1",
+  "q": "3-11",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Ectópica: metotrexato",
+  "p": 1,
+  "t": "tratamento",
+  "f": "Ectópica íntegra: critérios para metotrexato e controle?",
+  "v": "Estável, massa < 3,5 cm, sem BCF, beta-hCG < 5.000 (subindo). Controlar beta-hCG no D4 e D7 após MTX."
+ },
+ {
+  "id": "3-106-1",
+  "q": "3-106",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Escolha da via da TH",
+  "p": 1,
+  "t": "chave",
+  "f": "TH na menopausa já decidida: qual exame define a via (oral × transdérmica)?",
+  "v": "Perfil lipídico. Triglicérides alto → estradiol transdérmico (o oral eleva TG pela primeira passagem hepática). Mamografia é rastreio prévio obrigatório, mas não define a via."
+ },
+ {
+  "id": "3-109-1",
+  "q": "3-109",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Fatores de risco para DMG",
+  "p": 1,
+  "t": "corte",
+  "f": "Glicemia de jejum no 1º trimestre: qual valor já define DMG? E 91 mg/dL?",
+  "v": "≥ 92 mg/dL (92–125) = DMG; ≥ 126 = diabetes prévio (overt). 91 é normal, mas não dispensa o TOTG 75 g entre 24 e 28 semanas (rastreio universal)."
+ },
+ {
+  "id": "3-109-2",
+  "q": "3-109",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Fatores de risco para DMG",
+  "p": 1,
+  "t": "chave",
+  "f": "Quais dados da história obstétrica são fatores de risco para DMG?",
+  "v": "Macrossomia prévia (≥ 4.000 g), óbito fetal sem causa, DMG prévio, além de obesidade, idade ≥ 35 anos e DM em parente de 1º grau. Número de gestações e glicemia de jejum < 92 não são."
+ },
+ {
+  "id": "3-111-1",
+  "q": "3-111",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Fatores de risco para HPP",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "Trombofilia e síndrome de Sheehan são fatores de risco para hemorragia pós-parto?",
+  "v": "Não. Trombofilia predispõe a trombose; Sheehan é consequência da HPP. Fatores de risco seguem os 4 T: Tônus (polidrâmnio, gemelar, macrossomia, TP prolongado, multiparidade), Trauma (inversão), Tecido (acretismo), Trombina (von Willebrand)."
+ },
+ {
+  "id": "3-104-1",
+  "q": "3-104",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "HPP refratária",
+  "p": 1,
+  "t": "tratamento",
+  "f": "Atonia uterina que não cede a massagem, ocitocina e misoprostol: qual o próximo passo antes da cirurgia?",
+  "v": "Tamponamento com balão intrauterino. Se falhar → cirurgia (suturas compressivas, ligaduras, histerectomia)."
+ },
+ {
+  "id": "3-104-2",
+  "q": "3-104",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "HPP refratária",
+  "p": 1,
+  "t": "tratamento",
+  "f": "Profilaxia de HPP no 3º período: qual droga e dose (OMS/MS)?",
+  "v": "Ocitocina 10 UI IM logo após o nascimento, para toda parturiente. Não é 20 UI nem 'após o 4º período'."
+ },
+ {
+  "id": "3-104-3",
+  "q": "3-104",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "HPP refratária",
+  "p": 1,
+  "t": "tratamento",
+  "f": "Ácido tranexâmico na HPP: dose e janela de uso?",
+  "v": "1 g EV em 10 min, junto com os uterotônicos, iniciado em até 3 h do parto (pode repetir 1 g após 30 min se persistir). Após 3 h, não há benefício."
+ },
+ {
+  "id": "3-72-1",
+  "q": "3-72",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Iminência de eclâmpsia",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "Iminência de eclâmpsia (cefaleia, epigastralgia em barra, PA 170×110): cesárea imediata?",
+  "v": "Não. Primeiro estabilizar: sulfato de magnésio + anti-hipertensivo rápido (hidralazina EV ou nifedipina VO) para PA ≥ 160×110. Só depois decidir momento e via do parto."
+ },
+ {
+  "id": "3-44-1",
+  "q": "3-44",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "LSIL (lesão de baixo grau)",
+  "p": 1,
+  "t": "corte",
+  "f": "Citologia com LSIL (LIEBG): conduta pelo MS conforme a idade?",
+  "v": "≥ 25 anos: repetir citologia em 6 meses (2 alteradas → colposcopia). < 25 anos: repetir em 3 anos. Não biopsiar nem fazer CAF de início."
+ },
+ {
+  "id": "3-113-1",
+  "q": "3-113",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Partograma (sem gabarito oficial)",
+  "p": 1,
+  "t": "corte",
+  "f": "Partograma: como definir parada secundária da dilatação × da descida?",
+  "v": "Dilatação: mesma dilatação por ≥ 2 h na fase ativa. Descida: dilatação completa e apresentação parada por ≥ 1 h. (Parto precipitado: dilatação + expulsão em ≤ 4 h.)"
+ },
+ {
+  "id": "3-116-1",
+  "q": "3-116",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Pré-eclâmpsia grave a termo (sem gabarito oficial)",
+  "p": 1,
+  "t": "tratamento",
+  "f": "Pré-eclâmpsia com sinais de gravidade a termo (38 sem): qual a conduta?",
+  "v": "Anti-hipertensivo (hidralazina ou nifedipina) + sulfato de magnésio + interrupção da gestação após estabilização. Não aguardar o trabalho de parto nem 'observar 4 h'."
+ },
+ {
+  "id": "3-79-1",
+  "q": "3-79",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Pré-eclâmpsia grave pré-termo",
+  "p": 1,
+  "t": "tratamento",
+  "f": "Pré-eclâmpsia grave com 32 semanas: pilares da conduta?",
+  "v": "Internar; sulfato de magnésio (ataque + manutenção); controle da PA; corticoide (< 34 sem); vitalidade fetal; diurese e reflexos; exames para HELLP/lesão renal. Atenção: é SULFATO, não 'hidróxido' de magnésio."
+ },
+ {
+  "id": "3-79-2",
+  "q": "3-79",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Pré-eclâmpsia grave pré-termo",
+  "p": 1,
+  "t": "tratamento",
+  "f": "Sulfato de magnésio (Zuspan): dose e o que monitorar?",
+  "v": "Ataque 4 g EV em 10–20 min; manutenção 1 g/h por 24 h. Suspender se reflexo patelar abolido, FR < 16 irpm ou diurese < 25 mL/h; antídoto: gluconato de cálcio 1 g EV."
+ },
+ {
+  "id": "3-10-1",
+  "q": "3-10",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "RCP na gestante",
+  "p": 1,
+  "t": "chave",
+  "f": "RCP na gestante (útero ≥ 20 semanas): qual a manobra específica durante as compressões?",
+  "v": "Deslocamento manual do útero para a esquerda (alivia a compressão aortocava). Desfibrilação com a mesma energia da não gestante."
+ },
+ {
+  "id": "3-10-2",
+  "q": "3-10",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "RCP na gestante",
+  "p": 1,
+  "t": "corte",
+  "f": "Cesárea perimortem: a partir de que IG e após quanto tempo de PCR sem RCE?",
+  "v": "> 20 semanas, decidir aos 4 minutos de RCP sem retorno da circulação (feto extraído até ~5 min). Não esperar 10 minutos."
+ },
+ {
+  "id": "3-115-1",
+  "q": "3-115",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Risco de TEV na gestação (sem gabarito oficial)",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "Infecção (ex.: ITU) na gestação/puerpério aumenta o risco de TEV?",
+  "v": "Sim: infecção sistêmica é fator de risco transitório (RCOG), assim como obesidade, imobilidade, LES/trombofilia, hiperêmese, cesárea e pré-eclâmpsia. Hipertireoidismo não costuma constar na lista."
+ },
+ {
+  "id": "3-77-1",
+  "q": "3-77",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Sangramento menstrual aumentado agudo",
+  "p": 1,
+  "t": "tratamento",
+  "f": "Sangramento menstrual intenso agudo, ciclos regulares, estável: qual droga para conter a perda?",
+  "v": "Ácido tranexâmico (antifibrinolítico). Progesterona é a escolha no sangramento anovulatório; aqui os ciclos são ovulatórios."
+ },
+ {
+  "id": "3-112-1",
+  "q": "3-112",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Sequência na atonia",
+  "p": 1,
+  "t": "tratamento",
+  "f": "HPP por atonia: sequência inicial correta?",
+  "v": "Massagem uterina → ocitocina → metilergometrina → misoprostol → balão de tamponamento → cirurgia. Ácido tranexâmico associado precocemente."
+ },
+ {
+  "id": "3-112-2",
+  "q": "3-112",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Sequência na atonia",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "Qual uterotônico da HPP é contraindicado em hipertensas?",
+  "v": "Metilergometrina (ergot, vasoconstritor). Na hipertensa pula-se para o misoprostol."
+ },
+ {
+  "id": "3-70-1",
+  "q": "3-70",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "SUA (PALM-COEIN)",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "Qual a causa MAIS COMUM de sangramento uterino na pós-menopausa?",
+  "v": "Atrofia endometrial. O câncer de endométrio (~10%) é a causa mais importante de excluir, não a mais frequente."
+ },
+ {
+  "id": "3-75-1",
+  "q": "3-75",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "SUA na perimenopausa",
+  "p": 1,
+  "t": "chave",
+  "f": "PALM-COEIN: causa mais comum de SUA na perimenopausa?",
+  "v": "Disfunção ovulatória (SUA-O, anovulação) — causa não estrutural. PALM = estruturais (pólipo, adenomiose, leiomioma, malignidade); COEIN = não estruturais."
+ },
+ {
+  "id": "3-107-1",
+  "q": "3-107",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Trabalho de parto prematuro avançado",
+  "p": 1,
+  "t": "corte",
+  "f": "Trabalho de parto prematuro: até que IG se faz tocólise e corticoide?",
+  "v": "Até 33s6d. Com ≥ 34 semanas em fase ativa → internar e assistir o parto (sem tocólise/corticoide de rotina); lembrar profilaxia para GBS se cultura desconhecida."
+ },
+ {
+  "id": "3-91-1",
+  "q": "3-91",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Tratamento ambulatorial da DIP (MS)",
+  "p": 1,
+  "t": "tratamento",
+  "f": "DIP leve: esquema ambulatorial do Ministério da Saúde?",
+  "v": "Ceftriaxona 500 mg IM dose única + doxiciclina 100 mg VO 12/12 h por 14 dias + metronidazol 500 mg VO 12/12 h por 14 dias. Não se repete a ceftriaxona."
+ },
+ {
+  "id": "3-91-2",
+  "q": "3-91",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Tratamento ambulatorial da DIP (MS)",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "Usuária de DIU com DIP: retirar o DIU no diagnóstico?",
+  "v": "Não de rotina; manter e tratar (reavaliar retirada se sem melhora em 48–72 h). Peri-hepatite da DIP = síndrome de Fitz-Hugh-Curtis."
+ },
+ {
+  "id": "3-78-1",
+  "q": "3-78",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "TVP na gestação",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "TVP na gestação: qual membro e segmento predominam?",
+  "v": "Membro inferior ESQUERDO (~85%) e segmento iliofemoral — a artéria ilíaca comum direita comprime a veia ilíaca esquerda."
+ },
+ {
+  "id": "3-102-1",
+  "q": "3-102",
+  "a": "Ginecologia e Obstetrícia",
+  "tm": "Via da TH",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "Tabagismo, hipertrigliceridemia ou colecistopatia contraindicam a TH da menopausa?",
+  "v": "Não contraindicam: orientam a via transdérmica (a oral piora TG, vesícula e risco trombótico). Contraindicações absolutas: câncer de mama/endométrio, TEV, doença hepática grave, sangramento não esclarecido."
+ },
+ {
+  "id": "3-83-1",
+  "q": "3-83",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Alimentação complementar",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "Alimentação complementar aos 6 meses: frutas antes da papa salgada? Liquidificar?",
+  "v": "Sem ordem pré-definida; papa salgada já completa desde a introdução, amassada (não liquidificada nem semilíquida)."
+ },
+ {
+  "id": "3-80-1",
+  "q": "3-80",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Bebê sacudido",
+  "p": 1,
+  "t": "chave",
+  "f": "Qual achado é mais sugestivo de síndrome do bebê sacudido?",
+  "v": "Hemorragia retiniana. Fraturas de costela indicam maus-tratos em geral, mas o que aponta para a sacudida é a hemorragia retiniana."
+ },
+ {
+  "id": "3-98-1",
+  "q": "3-98",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Coreia de Sydenham: profilaxia",
+  "p": 1,
+  "t": "tratamento",
+  "f": "Febre reumática (coreia) sem cardite: duração da profilaxia secundária?",
+  "v": "Penicilina benzatina por 5 anos após o surto ou até 21 anos (o que for mais longo). O prazo depende da cardite, não das provas inflamatórias."
+ },
+ {
+  "id": "3-85-1",
+  "q": "3-85",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Crescimento esperado no 1º ano",
+  "p": 1,
+  "t": "corte",
+  "f": "Crescimento no 1º ano: quando dobra e triplica o peso e quanto cresce?",
+  "v": "Dobra o peso aos 4–6 meses e triplica com 1 ano. Comprimento: ~+15 cm no 1º semestre e ~+25 cm no 1º ano."
+ },
+ {
+  "id": "3-94-1",
+  "q": "3-94",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Desnutrição grave: estabilização",
+  "p": 1,
+  "t": "tratamento",
+  "f": "Desnutrição grave, fase de estabilização (OMS): prioridades e aporte?",
+  "v": "Tratar/prevenir hipotermia, hipoglicemia, infecção e distúrbios hidroeletrolíticos; dieta VO com aporte reduzido. Evitar expansão volêmica (risco de ICC); recuperar peso só na reabilitação."
+ },
+ {
+  "id": "3-89-1",
+  "q": "3-89",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Disenteria",
+  "p": 1,
+  "t": "chave",
+  "f": "Diarreia aguda na criança: quando há indicação de antibiótico desde o início?",
+  "v": "Disenteria (sangue nas fezes) com febre alta/toxemia: etiologia bacteriana invasiva → antibiótico (ex.: ciprofloxacino ou ceftriaxona)."
+ },
+ {
+  "id": "3-99-1",
+  "q": "3-99",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Giardíase",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "Giardíase vs amebíase (ambas metronidazol): como diferenciar pelo padrão da diarreia?",
+  "v": "Giárdia: disabsortiva, delgado (fezes amareladas/gordurosas, distensão, flatulência). Ameba: disentérica, cólon (muco e sangue)."
+ },
+ {
+  "id": "3-93-1",
+  "q": "3-93",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Hepatite A: profilaxia",
+  "p": 1,
+  "t": "chave",
+  "f": "Hepatite A: quem recebe profilaxia pós-exposição e até quando?",
+  "v": "Contatos suscetíveis, até 2 semanas: vacina; imunoglobulina em < 1 ano. Quem já desenvolveu hepatite A não precisa de profilaxia."
+ },
+ {
+  "id": "3-81-1",
+  "q": "3-81",
+  "a": "Pediatria e Neonatologia",
+  "tm": "ITU no lactente",
+  "p": 1,
+  "t": "corte",
+  "f": "Urocultura por cateterismo vesical: a partir de quantas UFC/mL confirma ITU?",
+  "v": "≥ 1.000 UFC/mL. (Jato médio: ≥ 100.000.) Saco coletor tem até 80% de falso-positivos: só vale se negativo."
+ },
+ {
+  "id": "3-81-2",
+  "q": "3-81",
+  "a": "Pediatria e Neonatologia",
+  "tm": "ITU no lactente",
+  "p": 1,
+  "t": "chave",
+  "f": "Qual o agente mais comum de ITU comunitária na criança?",
+  "v": "E. coli uropatogênica (~80%). Lactente em bom estado com pielonefrite nem sempre precisa ser internado."
+ },
+ {
+  "id": "3-101-1",
+  "q": "3-101",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Sepse neonatal tardia",
+  "p": 1,
+  "t": "corte",
+  "f": "Sepse neonatal precoce vs tardia: corte de tempo e origem?",
+  "v": "Precoce: < 48 h, flora materna. Tardia: após 48–72 h, hospitalar (prematuro, internação longa, ventilação mecânica, NPT, cateter). Sempre hemocultura e líquor."
+ },
+ {
+  "id": "3-100-1",
+  "q": "3-100",
+  "a": "Pediatria e Neonatologia",
+  "tm": "TB na criança",
+  "p": 1,
+  "t": "chave",
+  "f": "TB na criança < 10 anos: precisa de baciloscopia para tratar? Qual esquema?",
+  "v": "Não: escore clínico ≥ 40 basta (criança pequena não expectora). Esquema RIP: rifampicina + isoniazida + pirazinamida."
+ },
+ {
+  "id": "3-82-1",
+  "q": "3-82",
+  "a": "Pediatria e Neonatologia",
+  "tm": "Vacinas aos 2 meses",
+  "p": 1,
+  "t": "chave",
+  "f": "Calendário PNI: quais vacinas aos 2 meses?",
+  "v": "Penta (DTP + Hib + hepatite B), VIP, rotavírus e pneumocócica 10-valente (além de BCG e hepatite B ao nascer). Prematuro segue a idade cronológica."
+ },
+ {
+  "id": "3-49-1",
+  "q": "3-49",
+  "a": "Clínica Médica",
+  "tm": "Efeitos dos tiazídicos",
+  "p": 1,
+  "t": "chave",
+  "f": "Efeitos metabólicos/eletrolíticos da hidroclorotiazida?",
+  "v": "Hiponatremia, hipocalemia, hiperuricemia (gota), hiperglicemia e dislipidemia. Losartana, ao contrário, eleva K e reduz ácido úrico."
+ },
+ {
+  "id": "3-71-1",
+  "q": "3-71",
+  "a": "Clínica Médica",
+  "tm": "RCP (ACLS)",
+  "p": 1,
+  "t": "corte",
+  "f": "RCP no adulto: duração do ciclo, tempo de checagem de pulso, profundidade e relação sem via aérea avançada?",
+  "v": "Ciclos de 2 min; checar ritmo/pulso em ≤ 10 s; compressão de 5–6 cm; 30:2. Com via aérea avançada: 1 ventilação a cada 6 s. Trocar compressor a cada 2 min."
+ },
+ {
+  "id": "3-71-2",
+  "q": "3-71",
+  "a": "Clínica Médica",
+  "tm": "RCP (ACLS)",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "Carga de desfibrilação: monofásico vs bifásico? Assistolia leva choque?",
+  "v": "Monofásico 360 J; bifásico 120–200 J (ou carga máxima se desconhecida). Assistolia não é chocável: RCP + epinefrina."
+ },
+ {
+  "id": "2-21-1",
+  "q": "2-21",
+  "a": "Clínica Médica",
+  "tm": "Risco cardiovascular alto",
+  "p": 1,
+  "t": "corte",
+  "f": "Prevenção primária: qual valor de LDL já classifica alto risco CV sem escore?",
+  "v": "LDL ≥ 190 mg/dL → alto risco: estatina de alta potência + MEV, redução ≥ 50% e meta LDL < 70 mg/dL."
+ },
+ {
+  "id": "3-48-1",
+  "q": "3-48",
+  "a": "Saúde Coletiva e MFC",
+  "tm": "PNAB 2017",
+  "p": 1,
+  "t": "chave",
+  "f": "Que ações a PNAB 2017 (Portaria 2.436) incluiu explicitamente no escopo da atenção básica?",
+  "v": "Cuidados paliativos, redução de danos e vigilância em saúde, além de promoção, prevenção, diagnóstico, tratamento e reabilitação."
+ },
+ {
+  "id": "3-60-1",
+  "q": "3-60",
+  "a": "Previdência e Saúde do Trabalhador",
+  "tm": "Transtorno mental e benefício",
+  "p": 1,
+  "t": "pegadinha",
+  "f": "Transtorno mental incapacitante em vigilante, sem nexo ocupacional demonstrado: qual benefício?",
+  "v": "Auxílio-doença comum por incapacidade temporária. Profissão estressante não basta: acidentário exige nexo reconhecido pela perícia."
+ }
+]
