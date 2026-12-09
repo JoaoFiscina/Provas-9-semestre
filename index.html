@@ -64,7 +64,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .stem{white-space:pre-wrap;margin:10px 0 16px;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 mark.hl{background:#ffe36e;color:#1b1b1b;border-radius:3px;padding:0 1px;cursor:pointer}
 .hlbar{position:fixed;left:50%;transform:translateX(-50%);bottom:84px;z-index:30;display:flex;gap:8px;padding:6px;border-radius:14px;background:var(--card);border:1px solid var(--line);box-shadow:0 6px 22px rgba(0,0,0,.22)}
-.hlbar button{min-height:44px;padding:6px 16px;border-radius:10px;border:0;font-weight:700;background:#ffe36e;color:#1b1b1b}
+.hlbar button{white-space:nowrap;min-height:44px;padding:6px 16px;border-radius:10px;border:0;font-weight:700;background:#ffe36e;color:#1b1b1b}
 .hlbar button.ghost{background:transparent;color:var(--ink)}
 details.note{margin:14px 0 4px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
 details.note summary{cursor:pointer;padding:12px 14px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:8px}
@@ -132,6 +132,8 @@ details.note .mut{margin:0 14px 12px;font-size:13px}
 .pgb i{display:block;height:100%}.pgb .k{background:var(--ok)}.pgb .w{background:var(--bad)}
 textarea{width:100%;min-height:96px;font:14px/1.4 ui-monospace,monospace;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
 .msg{font-size:14px;min-height:1.4em;margin:6px 0 0}
+.tag.hltog{border:1px dashed var(--brand);cursor:pointer;font:inherit;font-size:13px}
+.tag.hltog[aria-pressed=false]{color:var(--mute);border-color:var(--line);background:transparent}
 .tag.done{color:var(--mute);background:transparent;border:1px solid var(--line)}
 .mut{color:var(--mute);font-size:14px}
 .upd.hot{background:var(--brand);border-color:var(--brand);color:#fff}
@@ -187,6 +189,8 @@ details.imgd summary{cursor:pointer;min-height:36px;display:flex;align-items:cen
         <span class="sub" id="dedupsub">Muitas questões caem em mais de uma prova. Ligado, cada uma aparece só uma vez, e o que você fez numa cópia vale para as outras.</span>
         <label class="chk"><input type="checkbox" id="shuf"> Ordem aleatória</label>
         <label class="chk"><input type="checkbox" id="shufo"> Embaralhar alternativas</label>
+        <label class="chk"><input type="checkbox" id="hlauto" checked> Grifar ao selecionar texto</label>
+        <span class="sub">Ligado, o trecho que você seleciona no enunciado já fica grifado e continua selecionado para copiar. Desligado, aparece o botão Grifar.</span>
       </div>
       <div class="stats">
         <div class="stat"><b id="sN">–</b><span>no filtro</span></div>
@@ -367,7 +371,7 @@ $('reset').addEventListener('click',()=>{
   if($('reset').dataset.c){hist={};save();stats();showResume();$('resetmsg').textContent='Histórico zerado.';delete $('reset').dataset.c;$('reset').textContent='Zerar histórico'}
   else{$('reset').dataset.c=1;$('reset').textContent='Confirmar: zerar?';$('resetmsg').textContent='Toque de novo para apagar o histórico deste aparelho.'}});
 
-function show(v){$('tabs').parentElement.classList.toggle('hide',v==='quiz');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);lastSel=null;$('hlbar').classList.add('hide');for(const s of['home','quiz','end','rev','cad'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');window.scrollTo(0,0);
+function show(v){$('tabs').parentElement.classList.toggle('hide',v==='quiz');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);hideBar();for(const s of['home','quiz','end','rev','cad'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');window.scrollTo(0,0);
   if(v==='home'){$('toptxt').textContent='Provas 1, 2 e 3';$('barfill').style.width='0';stats();showResume()}
   if(v==='rev'){$('toptxt').textContent='Revisão';$('barfill').style.width='0';rev()}
   if(v==='cad'){$('toptxt').textContent='Caderno';$('barfill').style.width='0';cad()}}
@@ -394,15 +398,44 @@ function selInStem(){const sel=getSelection(),el=document.querySelector('#quiz .
   if(!el.contains(r.startContainer)||!el.contains(r.endContainer))return null;
   const pre=document.createRange();pre.selectNodeContents(el);pre.setEnd(r.startContainer,r.startOffset);
   const a=pre.toString().length,b=a+r.toString().length;return b>a?[a,b]:null}
-// guarda a última seleção válida: no celular o toque no botão pode desfazer a seleção antes do clique
-let lastSel=null,hlT=0;
+// grifo automático (bq-hlauto, ligado por padrão): ao terminar a seleção o trecho já fica grifado e continua selecionado, para poder copiar
+let hlAuto=LS.get('bq-hlauto','1')!=='0',lastSel=null,hlT=0,autoT=0,undoHL=null,ptrDown=false;
+const hlTogTxt=()=>`Grifar ao selecionar: ${hlAuto?'ligado':'desligado'}`;
+function setHlAuto(v){hlAuto=v;LS.set('bq-hlauto',v?'1':'0');$('hlauto').checked=v;
+  const b=document.querySelector('#quiz .hltog');if(b){b.setAttribute('aria-pressed',v);b.textContent=hlTogTxt()}
+  const h=document.querySelector('#quiz .hint');if(h)h.textContent=hintTxt();hideBar()}
+const hintTxt=()=>'Toque na alternativa para escolher e depois em Confirmar. O ✕ ao lado risca a alternativa. '+(hlAuto?'Selecione um trecho do enunciado e ele já fica grifado.':'Selecione um trecho do enunciado e toque em Grifar.');
+$('hlauto').checked=hlAuto;$('hlauto').addEventListener('change',e=>setHlAuto(e.target.checked));
+// posição de caractere → nó de texto, para refazer a seleção depois de pintar o grifo
+function posAt(el,off){const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n,p=0,last=null;
+  while(n=tw.nextNode()){const L=n.nodeValue.length;if(off<=p+L)return[n,off-p];p+=L;last=n}return last?[last,last.nodeValue.length]:[el,0]}
+function reselect(el,r){const[a,ao]=posAt(el,r[0]),[b,bo]=posAt(el,r[1]),rg=document.createRange();rg.setStart(a,ao);rg.setEnd(b,bo);const s=getSelection();s.removeAllRanges();s.addRange(rg)}
+function barMode(){const auto=hlAuto;$('hlgo').textContent=auto?'Copiar':'Grifar';$('hlno').textContent=auto?(undoHL?'Desfazer grifo':'Fechar'):'Cancelar'}
+function hideBar(){lastSel=null;undoHL=null;$('hlbar').classList.add('hide')}
+function autoHL(){if(!hlAuto||ptrDown)return;const q=set[idx]?.q,r=selInStem(),el=document.querySelector('#quiz .stem');if(!q||!r||!el)return;
+  const cur=HL[q.id]||[],merged=mergeR([...cur,r]);
+  if(JSON.stringify(merged)===JSON.stringify(cur)){barMode();return} // trecho já estava grifado: só oferece copiar
+  undoHL={id:q.id,prev:cur.map(x=>x.slice())};HL[q.id]=merged;saveHL();
+  el.innerHTML=md(q.s);paintHL(el,HL[q.id]);reselect(el,r);lastSel={id:q.id,r};barMode()}
 document.addEventListener('selectionchange',()=>{const r=!$('quiz').classList.contains('hide')&&selInStem();
-  clearTimeout(hlT);if(r){lastSel={id:set[idx]?.q.id,r};$('hlbar').classList.remove('hide')}
-  else hlT=setTimeout(()=>{if(!selInStem()){lastSel=null;$('hlbar').classList.add('hide')}},600)});
+  clearTimeout(hlT);clearTimeout(autoT);
+  if(r){if(!lastSel||lastSel.r[0]!==r[0]||lastSel.r[1]!==r[1])undoHL=null;
+    lastSel={id:set[idx]?.q.id,r};barMode();$('hlbar').classList.remove('hide');autoT=setTimeout(autoHL,450)}
+  else hlT=setTimeout(()=>{if(!selInStem())hideBar()},600)});
+// no computador só grifa quando solta o mouse (grifar no meio do arraste atrapalharia a seleção)
+document.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&!e.target.closest('#hlbar'))ptrDown=true});
+document.addEventListener('pointerup',()=>{if(ptrDown){ptrDown=false;clearTimeout(autoT);autoT=setTimeout(autoHL,30)}});
+document.addEventListener('pointercancel',()=>{ptrDown=false});
 for(const ev of['pointerdown','mousedown'])$('hlbar').addEventListener(ev,e=>e.preventDefault()); // não deixa o toque no botão desfazer a seleção
-$('hlgo').addEventListener('click',()=>{const q=set[idx]?.q,r=selInStem()||(lastSel&&lastSel.id===q?.id?lastSel.r:null);lastSel=null;if(!r||!q){$('hlbar').classList.add('hide');return}
-  HL[q.id]=mergeR([...(HL[q.id]||[]),r]);saveHL();getSelection().removeAllRanges();$('hlbar').classList.add('hide');keepScroll(render)});
-$('hlno').addEventListener('click',()=>{lastSel=null;getSelection().removeAllRanges();$('hlbar').classList.add('hide')});
+$('hlgo').addEventListener('click',async()=>{const q=set[idx]?.q,r=selInStem()||(lastSel&&lastSel.id===q?.id?lastSel.r:null);
+  if(!r||!q){hideBar();return}
+  if(hlAuto){const t=plain(q).slice(r[0],r[1]);let ok=false;
+    try{await navigator.clipboard.writeText(t);ok=true}catch(e){try{ok=document.execCommand('copy')}catch(e2){}}
+    $('hlgo').textContent=ok?'Copiado':'Não copiou';setTimeout(()=>{getSelection().removeAllRanges();hideBar()},700);return}
+  HL[q.id]=mergeR([...(HL[q.id]||[]),r]);saveHL();getSelection().removeAllRanges();hideBar();keepScroll(render)});
+$('hlno').addEventListener('click',()=>{const q=set[idx]?.q;
+  if(hlAuto&&undoHL&&q&&undoHL.id===q.id){if(undoHL.prev.length)HL[q.id]=undoHL.prev;else delete HL[q.id];saveHL();getSelection().removeAllRanges();hideBar();keepScroll(render);return}
+  getSelection().removeAllRanges();hideBar()});
 function unHL(i){const q=set[idx].q;HL[q.id]=(HL[q.id]||[]).filter((_,k)=>k!==+i);if(!HL[q.id].length)delete HL[q.id];saveHL();keepScroll(render)}
 const keepScroll=f=>{const y=scrollY;f();scrollTo(0,y)};
 function noteUI(q){const n=NOTES[nkey(q)],t=n?.t||'';
@@ -438,7 +471,7 @@ function render(){
   $('toptxt').textContent=`${idx+1} de ${set.length} · ${right}/${done} certas`;
   $('barfill').style.width=(100*(idx+1)/set.length)+'%';
   const pv=prev0[q.id];
-  let h=`<span class="tag">Prova ${q.p} · Questão ${q.n}</span>${pv?`<span class="tag done">Já feita: ${pv.na?'sem gabarito':pv.ok?'acertou':'errou'}</span>`:''}${dupTags(q)}<div class="stem">${md(q.s)}</div>`;
+  let h=`<span class="tag">Prova ${q.p} · Questão ${q.n}</span>${pv?`<span class="tag done">Já feita: ${pv.na?'sem gabarito':pv.ok?'acertou':'errou'}</span>`:''}${dupTags(q)}<button class="tag hltog" type="button" aria-pressed="${hlAuto}" title="Liga ou desliga o grifo automático ao selecionar texto">${hlTogTxt()}</button><div class="stem">${md(q.s)}</div>`;
   if(q.img)h+=`<figure class="fig"><img src="${esc(q.img)}" alt="Imagem da questão${q.imgd?': '+esc(q.imgd):''}"></figure>`;
   if(q.imgd)h+=`<details class="imgd"><summary>Descrição da imagem em texto</summary><p>${md(q.imgd)}</p></details>`;
   h+='<div class="opts">'+order.map(o=>{
@@ -468,7 +501,7 @@ function render(){
   h+=noteUI(q);
   $('quiz').innerHTML=h;$('quiz').dataset.q=q.id;if(nOpen)$('quiz').querySelector('details.note').open=true;
   paintHL($('quiz').querySelector('.stem'),HL[q.id]);
-  if(!a)$('quiz').querySelector('.opts').insertAdjacentHTML('beforebegin','<p class="hint">Toque na alternativa para escolher e depois em Confirmar. O ✕ ao lado risca a alternativa. Selecione um trecho do enunciado para grifar.</p>');
+  if(!a)$('quiz').querySelector('.opts').insertAdjacentHTML('beforebegin','<p class="hint">'+hintTxt()+'</p>');
   $('prev').disabled=idx===0;const sel=!a&&(st[q.id]||{}).sel;
   $('next').textContent=sel?'Confirmar '+sel.toUpperCase():idx===set.length-1?(fromRev?'Voltar':'Ver resultado'):(a?'Próxima':'Pular');
   $('next').classList.toggle('pri',!!(a||sel));
@@ -477,7 +510,7 @@ function render(){
 function S(){const id=set[idx].q.id;return st[id]||(st[id]={x:[]})}
 function pick(l){const s=S();if(s.x.includes(l))s.x=s.x.filter(v=>v!==l);s.sel=s.sel===l?null:l;render()}
 function cross(l){const s=S();s.x=s.x.includes(l)?s.x.filter(v=>v!==l):[...s.x,l];if(s.sel===l)s.sel=null;render()}
-$('quiz').addEventListener('click',e=>{const mk=e.target.closest('mark.hl');if(mk&&getSelection().isCollapsed){unHL(mk.dataset.r);return}
+$('quiz').addEventListener('click',e=>{if(e.target.closest('.hltog')){setHlAuto(!hlAuto);return}const mk=e.target.closest('mark.hl');if(mk&&getSelection().isCollapsed){unHL(mk.dataset.r);return}
   const x=e.target.closest('.x');if(x){cross(x.dataset.x);return}
   const b=e.target.closest('.opt');if(!b||b.disabled)return;pick(b.dataset.l)});
 function answer(l){const {q}=set[idx];if(session[q.id])return;
@@ -506,7 +539,7 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-08.1';
+const APP_VERSION='2026-12-08.2';
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}
   try{const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}catch(e){}

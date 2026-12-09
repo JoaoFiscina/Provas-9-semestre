@@ -1,6 +1,15 @@
 {
- "version": "2026-12-08.1",
+ "version": "2026-12-08.2",
  "changes": [
+  {
+   "v": "2026-12-08.2",
+   "date": "08/12/2026",
+   "title": "Novidades no app",
+   "items": [],
+   "notes": [
+    "Agora o grifo é automático: selecionou um trecho do enunciado, ele já fica grifado e continua selecionado para você copiar (pelo menu do celular ou pelo botão Copiar). Se grifou sem querer, toque em \"Desfazer grifo\". Para voltar ao jeito antigo, com o botão Grifar, toque em \"Grifar ao selecionar: ligado\" na questão ou desmarque a opção na tela inicial."
+   ]
+  },
   {
    "v": "2026-12-08.1",
    "date": "08/12/2026",
