@@ -116,6 +116,16 @@ details.note .mut{margin:0 14px 12px;font-size:13px}
 .notice .row{gap:8px}.newv{background:var(--brandbg)}
 .tabs{display:flex;gap:6px;padding:0 0 10px}
 .tabs button{flex:1;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-weight:700}
+.tabs button{min-width:0;padding:0 4px;position:relative}
+.tabs button.hasnew::after{content:"";position:absolute;top:7px;right:7px;width:8px;height:8px;border-radius:50%;background:var(--bad)}
+@media (max-width:420px){.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.35fr);gap:4px}.tabs button{font-size:14px;padding:0 4px}}
+.atu{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 10px}
+.atuh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 4px}
+.atuh span{color:var(--mute)}
+.atu ul{margin:6px 0 0;padding-left:20px}.atu li{margin:0 0 6px}
+.atus{margin:6px 0 0;font-size:14.5px;color:var(--mute)}
+.tag.novo{margin:0;color:#fff;background:var(--brand)}
+.btn.mini{min-height:34px;padding:4px 10px;font-size:14px}
 .tabs button[aria-selected=true]{background:var(--brand);border-color:var(--brand);color:#fff}
 .srch{width:100%;min-height:48px;font-size:16px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin:14px 0 10px}
 .area{margin:26px 0 8px;font-family:"Source Serif 4",Georgia,serif;font-size:22px}
@@ -159,7 +169,7 @@ details.imgd summary{cursor:pointer;min-height:36px;display:flex;align-items:cen
 </head>
 <body>
 <header class="top"><div class="wrap topin" id="topin"><b>Banco de Questões</b><span id="toptxt">Provas 1, 2 e 3</span><button class="upd" id="upd" title="Baixa a versão mais recente do app">Atualizar</button></div><div class="bar"><i id="barfill" style="width:0"></i></div></header>
-<div class="wrap" style="padding-top:10px"><div class="tabs" role="tablist" id="tabs"><button role="tab" data-t="home" aria-selected="true">Questões</button><button role="tab" data-t="rev" aria-selected="false">Revisão</button><button role="tab" data-t="cad" aria-selected="false">Caderno</button></div></div>
+<div class="wrap" style="padding-top:10px"><div class="tabs" role="tablist" id="tabs"><button role="tab" data-t="home" aria-selected="true">Questões</button><button role="tab" data-t="rev" aria-selected="false">Revisão</button><button role="tab" data-t="cad" aria-selected="false">Caderno</button><button role="tab" data-t="atu" aria-selected="false">Atualizações</button></div></div>
 
 <main class="wrap">
   <section id="home" class="home">
@@ -233,6 +243,11 @@ details.imgd summary{cursor:pointer;min-height:36px;display:flex;align-items:cen
     <div class="row" style="margin:0 0 10px"><button class="btn" id="cadcp">Copiar caderno como texto</button></div>
     <p class="msg" id="cadmsg"></p>
     <div id="cl"></div>
+  </section>
+  <section id="atu" class="home hide">
+    <h1>Atualizações</h1>
+    <p class="lead">Tudo o que mudou no app e nas questões, da mais recente para a mais antiga.</p>
+    <div id="al"></div>
   </section>
   <section id="quiz" class="q hide" aria-live="polite"></section>
   <div class="hlbar hide" id="hlbar"><button id="hlgo" type="button">Grifar</button><button id="hlno" type="button" class="ghost">Cancelar</button></div>
@@ -371,10 +386,11 @@ $('reset').addEventListener('click',()=>{
   if($('reset').dataset.c){hist={};save();stats();showResume();$('resetmsg').textContent='Histórico zerado.';delete $('reset').dataset.c;$('reset').textContent='Zerar histórico'}
   else{$('reset').dataset.c=1;$('reset').textContent='Confirmar: zerar?';$('resetmsg').textContent='Toque de novo para apagar o histórico deste aparelho.'}});
 
-function show(v){$('tabs').parentElement.classList.toggle('hide',v==='quiz');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);hideBar();for(const s of['home','quiz','end','rev','cad'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');window.scrollTo(0,0);
+function show(v){$('tabs').parentElement.classList.toggle('hide',v==='quiz');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);hideBar();for(const s of['home','quiz','end','rev','cad','atu'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');window.scrollTo(0,0);
   if(v==='home'){$('toptxt').textContent='Provas 1, 2 e 3';$('barfill').style.width='0';stats();showResume()}
   if(v==='rev'){$('toptxt').textContent='Revisão';$('barfill').style.width='0';rev()}
-  if(v==='cad'){$('toptxt').textContent='Caderno';$('barfill').style.width='0';cad()}}
+  if(v==='cad'){$('toptxt').textContent='Caderno';$('barfill').style.width='0';cad()}
+  if(v==='atu'){$('toptxt').textContent='Atualizações';$('barfill').style.width='0';atu()}}
 
 // grifos (bq-hl): {id:[[início,fim],…]} em posições de caractere do enunciado daquela questão
 // anotações (bq-notes): {chave:{t,u,id}}; a chave é a do grupo de repetidas, então a nota acompanha a questão em todas as provas
@@ -463,6 +479,18 @@ $('cadcp').addEventListener('click',async()=>{const t=cadItems().map(it=>{const 
   try{await navigator.clipboard.writeText(t);$('cadmsg').textContent='Caderno copiado. Cole onde quiser (WhatsApp, Notas, Docs).'}
   catch(e){$('cadmsg').textContent='Não consegui copiar automaticamente neste navegador.'}});
 
+// aba Atualizações: histórico completo do updates.json, do mais novo para o mais antigo
+let atuSeen=null;
+function atu(){const el=$('al');if(!UPD){el.innerHTML='<p class="mut">Não consegui carregar as atualizações agora. Confira a internet e abra a aba de novo.</p>';return}
+  if(atuSeen==null)atuSeen=LS.get('bq-seen-upd','');
+  el.innerHTML=UPD.changes.map(c=>{const nova=cmpV(c.v,atuSeen)>0;
+    return `<div class="atu"><div class="atuh"><b>${esc(c.date||'')}</b><span>${esc(c.title||'')}</span>${nova?'<span class="tag novo">Nova</span>':''}</div>`+
+      (c.items?.length?`<p class="atus">Questões corrigidas (o histórico delas foi zerado para refazer):</p><ul>${c.items.map(i=>`<li><b>${esc(i.label)}:</b> ${esc(i.text)} ${byId[i.id]?`<button class="btn mini" data-go="${esc(i.id)}">Ver questão</button>`:''}</li>`).join('')}</ul>`:'')+
+      (c.notes?.length?`<ul>${c.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:'')+'</div>'}).join('');
+  // abriu a aba = viu tudo: some o aviso da tela inicial e o ponto da aba
+  LS.set('bq-seen-upd',UPD.version);$('chg').classList.add('hide');atuDot()}
+function atuDot(){const t=document.querySelector('#tabs [data-t=atu]');if(t)t.classList.toggle('hasnew',!!UPD&&cmpV(UPD.version,LS.get('bq-seen-upd',''))>0)}
+$('al').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b&&byId[b.dataset.go])openOne(byId[b.dataset.go],'atu')});
 function dupTags(q){if(q.d==null)return'';return Q.filter(x=>x.d===q.d&&x.id!==q.id).map(x=>`<span class="tag">Também na Prova ${x.p}, Q${x.n}</span>`).join('')}
 
 function render(){
@@ -539,7 +567,7 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-08.2';
+const APP_VERSION='2026-12-08.3';
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}
   try{const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}catch(e){}
@@ -552,9 +580,10 @@ function showChanges(){if(!UPD)return;const seen=LS.get('bq-seen-upd','');
   const items=novas.flatMap(c=>c.items||[]),notes=novas.flatMap(c=>c.notes||[]);let h='';
   if(items.length)h+=`<h2>Algumas questões foram corrigidas</h2><p class="mut">Atualização de ${esc(novas.find(c=>c.items?.length).date)}. Seu histórico dessas questões foi zerado para você refazer.</p><ul>${items.map(i=>`<li><b>${esc(i.label)}:</b> ${esc(i.text)} <button class="btn" style="min-height:34px;padding:4px 10px" data-go="${esc(i.id)}">Ver questão</button></li>`).join('')}</ul>`;
   if(notes.length)h+=`<h2>${items.length?'E no app':'Novidades no app'}</h2><ul>${notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`;
-  $('chg').innerHTML=h+'<div class="row"><button class="btn pri" id="chgok">Entendi</button></div>';
+  $('chg').innerHTML=h+'<div class="row"><button class="btn pri" id="chgok">Entendi</button><button class="btn" id="chgall">Ver todas as atualizações</button></div>';
   $('chg').classList.remove('hide');
-  $('chgok').onclick=()=>{LS.set('bq-seen-upd',UPD.version);$('chg').classList.add('hide')};
+  $('chgok').onclick=()=>{LS.set('bq-seen-upd',UPD.version);$('chg').classList.add('hide');atuDot()};
+  $('chgall').onclick=()=>show('atu');
   $('chg').querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{const q=byId[b.dataset.go];if(q)openOne(q,'home')})}
 function loadUpdates(first){return fetch('updates.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(u=>{UPD=u;
   if(cmpV(u.version,APP_VERSION)>0){
@@ -565,7 +594,7 @@ function loadUpdates(first){return fetch('updates.json?t='+Date.now(),{cache:'no
   const fixed=LS.get('bq-fixed','');
   if(!fixed&&!Object.keys(hist).length){LS.set('bq-fixed',u.version);LS.set('bq-seen-upd',u.version)} // primeira vez no app: não há o que avisar
   else if(cmpV(fixed,u.version)<0){for(const c of u.changes)if(cmpV(c.v,fixed)>0)for(const i of c.items||[])delete hist[i.id];save();LS.set('bq-fixed',u.version)}
-  showChanges();if(!$('home').classList.contains('hide')){stats();showResume()}}).catch(()=>{})}
+  showChanges();atuDot();if(!$('atu').classList.contains('hide'))atu();if(!$('home').classList.contains('hide')){stats();showResume()}}).catch(()=>{})}
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.host)){
   const had=!!navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&Q.length)loadUpdates(false)}); // só acende se o updates.json publicado for mais novo que esta página
