@@ -540,7 +540,7 @@ function atu(){const el=$('al');if(!UPD){el.innerHTML='<p class="mut">Não conse
       (c.notes?.length?`<ul>${c.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:'')+'</div>'}).join('');
   // abriu a aba = viu tudo: some o aviso da tela inicial e o ponto da aba
   LS.set('bq-seen-upd',UPD.version);$('chg').classList.add('hide');atuDot()}
-function atuDot(){const t=document.querySelector('#tabs [data-t=atu]');if(t)t.classList.toggle('hasnew',!!UPD&&cmpV(UPD.version,LS.get('bq-seen-upd',''))>0)}
+function atuDot(){const t=document.querySelector('#tabs [data-t=atu]');if(t)t.classList.toggle('hasnew',!!UPD?.changes?.length&&cmpV(UPD.changes[0].v,LS.get('bq-seen-upd',''))>0)}
 $('al').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b&&byId[b.dataset.go])openOne(byId[b.dataset.go],'atu')});
 // explicação por IA, alternativa por alternativa (campo ia: {r resumo, a {letra:{ok,t}}, p pegadinha, f fontes}), sempre identificada como IA
 function iaBlock(q,order,a){const x=q.ia;
@@ -600,7 +600,7 @@ $('quiz').addEventListener('click',e=>{if(e.target.closest('.hltog')){setHlAuto(
 function answer(l){const {q}=set[idx];if(session[q.id])return;
   const ok=!!q.g&&l===q.g;session[q.id]={pick:l,ok};
   if(q.g)hist[q.id]={ok,pick:l,t:Date.now()};else hist[q.id]={ok:false,na:true,pick:l,t:Date.now()};
-  save();render();const fb=document.querySelector('.fb');fb&&fb.scrollIntoView({behavior:'smooth',block:'nearest'})}
+  save();keepScroll(render)} // a página fica onde está: o resultado aparece logo abaixo das alternativas, sem rolar
 $('next').addEventListener('click',()=>{const q=set[idx].q,s=st[q.id];if(!session[q.id]&&s&&s.sel){answer(s.sel);return}
   if(idx<set.length-1){idx++;render();window.scrollTo(0,0)}else fromRev?show(fromRev):end(true)});
 $('prev').addEventListener('click',()=>{if(idx>0){idx--;render();window.scrollTo(0,0)}});
@@ -624,7 +624,7 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-08.5';
+const APP_VERSION='2026-12-08.6';
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}
   try{const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}catch(e){}
