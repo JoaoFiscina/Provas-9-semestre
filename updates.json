@@ -1,6 +1,15 @@
 {
- "version": "2026-12-09",
+ "version": "2026-12-09.1",
  "changes": [
+  {
+   "v": "2026-12-09.1",
+   "date": "09/12/2026",
+   "title": "Marcar para ver depois",
+   "items": [],
+   "notes": [
+    "Marcar questões para ver depois: em cada questão, toque em \"☆ Ver depois\" (fica amarelo, \"★ Marcada\"). Na tela inicial, o filtro \"Marcadas\" em \"Quais questões\" junta todas para treinar de novo. A marca vale para a questão em todas as provas em que ela caiu, e vai junto no código do progresso. Para desmarcar, toque de novo."
+   ]
+  },
   {
    "v": "2026-12-09",
    "date": "09/12/2026",

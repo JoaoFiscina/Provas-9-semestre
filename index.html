@@ -148,6 +148,10 @@ details.note .mut{margin:0 14px 12px;font-size:13px}
 textarea{width:100%;min-height:96px;font:14px/1.4 ui-monospace,monospace;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
 .msg{font-size:14px;min-height:1.4em;margin:6px 0 0}
 .tag.hltog{border:1px dashed var(--brand);cursor:pointer;font:inherit;font-size:13px}
+.tag.mktog{border:1px dashed var(--line);background:transparent;color:var(--mute);cursor:pointer;font:inherit;font-size:13px}
+.tag.mktog[aria-pressed=true]{border:1px solid #c98a00;background:#fff4d6;color:#7a5200;font-weight:700}
+:root[data-theme=dark] .tag.mktog[aria-pressed=true]{background:#3a2e10;color:#ffd277;border-color:#a07a20}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .tag.mktog[aria-pressed=true]{background:#3a2e10;color:#ffd277;border-color:#a07a20}}
 .tag.hltog[aria-pressed=false]{color:var(--mute);border-color:var(--line);background:transparent}
 .tag.done{color:var(--mute);background:transparent;border:1px solid var(--line)}
 .mut{color:var(--mute);font-size:14px}
@@ -230,6 +234,7 @@ details.imgd summary{cursor:pointer;min-height:36px;display:flex;align-items:cen
           <button data-v="all" aria-pressed="true">Todas</button>
           <button data-v="new" aria-pressed="false">Não respondidas</button>
           <button data-v="wrong" aria-pressed="false">Que errei</button>
+          <button data-v="mark" aria-pressed="false">Marcadas</button>
         </div>
         <label class="chk"><input type="checkbox" id="dedup" checked> Esconder questões repetidas</label>
         <span class="sub" id="dedupsub">Muitas questões caem em mais de uma prova. Ligado, cada uma aparece só uma vez, e o que você fez numa cópia vale para as outras.</span>
@@ -252,7 +257,7 @@ details.imgd summary{cursor:pointer;min-height:36px;display:flex;align-items:cen
         <h2>Seu progresso</h2>
         <div class="legend"><span><i style="background:var(--ok)"></i>acertou</span><span><i style="background:var(--bad)"></i>errou</span><span><i style="background:var(--mute);opacity:.45"></i>sem gabarito</span></div>
         <div class="pg" id="pg"></div>
-        <p class="mut">Para levar o progresso a outro aparelho: copie o código aqui e cole no outro em "Importar". As questões feitas nos dois são somadas, e vale a resposta mais recente. O código leva também seus grifos, o Caderno e o que você marcou nos Cartões.</p>
+        <p class="mut">Para levar o progresso a outro aparelho: copie o código aqui e cole no outro em "Importar". As questões feitas nos dois são somadas, e vale a resposta mais recente. O código leva também seus grifos, o Caderno, as questões marcadas e o que você marcou nos Cartões.</p>
         <div class="row"><button class="btn" id="exp">Copiar código do progresso</button></div>
         <textarea id="expbox" class="hide" readonly aria-label="Código do progresso"></textarea>
         <p class="msg" id="expmsg"></p>
@@ -339,6 +344,7 @@ function filtered(m=opts.m){
       if(!cur||(hist[q.id]?.t||0)>(hist[cur.id]?.t||0))keep.set(k,q)}
     r=r.filter(q=>keep.get(q.d==null?q.id:'d'+q.d)===q)}
   if(m==='new')r=r.filter(q=>!lastOf(q,dd));
+  if(m==='mark')r=r.filter(q=>MARK[nkey(q)]);
   if(m==='wrong')r=r.filter(q=>{const h=lastOf(q,dd);return h&&!h.na&&!h.ok});
   return r}
 function stats(){
@@ -346,7 +352,7 @@ function stats(){
   const ans=base.filter(q=>hist[q.id]&&q.g),ok=ans.filter(q=>hist[q.id].ok);
   $('sN').textContent=r.length;$('sA').textContent=base.filter(q=>hist[q.id]).length+'/'+base.length;
   $('sP').textContent=ans.length?Math.round(100*ok.length/ans.length)+'%':'–';
-  const lab={all:'Todas',new:'Não respondidas',wrong:'Que errei'};
+  const lab={all:'Todas',new:'Não respondidas',wrong:'Que errei',mark:'Marcadas'};
   for(const b of $('segM').children){const v=b.dataset.v;b.innerHTML=esc(lab[v])+`<small>${filtered(v).length}</small>`}
   progress();
   $('start').disabled=!r.length;$('start').textContent=r.length?`Começar (${r.length})`:'Nada neste filtro'}
@@ -358,14 +364,15 @@ function progress(){
 const b64e=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))),b64d=s=>JSON.parse(decodeURIComponent(escape(atob(s))));
 function encode(){const o={};for(const[id,h]of Object.entries(hist))o[id]=[h.ok?1:0,h.pick,Math.round((h.t||0)/1000)];
   const n={};for(const[k,v]of Object.entries(NOTES))n[k]=[v.t,Math.round((v.u||0)/1000),v.id];
-  return 'BQ2:'+b64e({h:o,n,g:HL,c:CRD})}
-function decode(s){s=s.trim().replace(/\s+/g,'');let o,n={},g={},c={};
-  if(s.startsWith('BQ1:'))o=b64d(s.slice(4));else if(s.startsWith('BQ2:')){const x=b64d(s.slice(4));o=x.h||{};n=x.n||{};g=x.g||{};c=x.c||{}}else throw 0;
+  return 'BQ2:'+b64e({h:o,n,g:HL,c:CRD,k:MARK})}
+function decode(s){s=s.trim().replace(/\s+/g,'');let o,n={},g={},c={},k={};
+  if(s.startsWith('BQ1:'))o=b64d(s.slice(4));else if(s.startsWith('BQ2:')){const x=b64d(s.slice(4));o=x.h||{};n=x.n||{};g=x.g||{};c=x.c||{};k=x.k||{}}else throw 0;
   const r={};for(const[id,a]of Object.entries(o)){if(!byId[id]||!Array.isArray(a))continue;r[id]={ok:!!a[0],pick:String(a[1]||'').slice(0,1),t:(+a[2]||0)*1000,na:!byId[id].g}}
   const nn={};for(const[k,a]of Object.entries(n)){if(!Array.isArray(a)||!byId[a[2]]||!String(a[0]||'').trim())continue;nn[k]={t:String(a[0]).slice(0,20000),u:(+a[1]||0)*1000,id:a[2]}}
   const gg={};for(const[id,rs]of Object.entries(g)){if(!byId[id]||!Array.isArray(rs))continue;const m=mergeR(rs);if(m.length)gg[id]=m}
   const cc={};for(const[id,a]of Object.entries(c))if(Array.isArray(a)&&(a[0]===0||a[0]===1))cc[id]=[a[0],+a[1]||0];
-  return{h:r,n:nn,g:gg,c:cc}}
+  const kk={};for(const[key,t]of Object.entries(k))if(typeof t==='number')kk[key]=t;
+  return{h:r,n:nn,g:gg,c:cc,k:kk}}
 // quando cada questão teve o gabarito corrigido: respostas anteriores a isso não valem mais
 function fixTimes(){const m={};for(const c of UPD?.changes||[]){const ts=c.ts?Date.parse(c.ts):Date.parse(String(c.v).slice(0,10)+'T23:59:59-03:00');
   for(const i of c.items||[])if(!(m[i.id]>=ts))m[i.id]=ts}return m}
@@ -380,6 +387,7 @@ $('imp').addEventListener('click',()=>{let r;try{r=decode($('impbox').value)}cat
   for(const[k,v]of Object.entries(r.n))if(!NOTES[k]||v.u>(NOTES[k].u||0)){NOTES[k]=v;na++}
   for(const[id,rs]of Object.entries(r.g))HL[id]=mergeR([...(HL[id]||[]),...rs]);
   for(const[id,a]of Object.entries(r.c))if(!CRD[id]||a[1]>CRD[id][1])CRD[id]=a;saveCRD();
+  for(const[key,t]of Object.entries(r.k))if(!MARK[key])MARK[key]=t;saveMark();
   save();saveNotes();saveHL();stats();$('impbox').value='';
   $('impmsg').textContent=`Importado: ${add} ${add===1?'questão atualizada':'questões atualizadas'}${na?`, ${na} anotaç${na===1?'ão':'ões'}`:''}. Total feito: ${Object.keys(hist).length}.`+(old?` ${old===1?'1 resposta antiga de questão que foi corrigida ficou':old+' respostas antigas de questões que foram corrigidas ficaram'} de fora.`:'')});
 
@@ -497,6 +505,10 @@ function show(v){$('tabs').parentElement.classList.toggle('hide',v==='quiz');for
 let HL={},NOTES={};
 try{HL=JSON.parse(LS.get('bq-hl','{}'))||{}}catch(e){HL={}}
 try{NOTES=JSON.parse(LS.get('bq-notes','{}'))||{}}catch(e){NOTES={}}
+// marcadas para ver depois (bq-mark): {chave do grupo: quando}; a marca vale para todas as cópias repetidas
+let MARK={};try{MARK=JSON.parse(LS.get('bq-mark','{}'))||{}}catch(e){MARK={}}
+const saveMark=()=>LS.set('bq-mark',JSON.stringify(MARK));
+const mkTxt=on=>on?'★ Marcada para ver depois':'☆ Ver depois';
 const saveHL=()=>LS.set('bq-hl',JSON.stringify(HL)),saveNotes=()=>LS.set('bq-notes',JSON.stringify(NOTES));
 const nkey=q=>q.d==null?q.id:'d'+q.d;
 function mergeR(rs){rs=(rs||[]).filter(r=>Array.isArray(r)&&+r[1]>+r[0]).map(r=>[+r[0],+r[1]]).sort((a,b)=>a[0]-b[0]);const o=[];
@@ -641,7 +653,7 @@ function render(){
   $('toptxt').textContent=`${idx+1} de ${set.length} · ${right}/${done} certas`;
   $('barfill').style.width=(100*(idx+1)/set.length)+'%';
   const pv=prev0[q.id];
-  let h=`<span class="tag">Prova ${q.p} · Questão ${q.n}</span>${pv?`<span class="tag done">Já feita: ${pv.na?'sem gabarito':pv.ok?'acertou':'errou'}</span>`:''}${dupTags(q)}<button class="tag hltog" type="button" aria-pressed="${hlAuto}" title="Liga ou desliga o grifo automático ao selecionar texto">${hlTogTxt()}</button><div class="stem">${md(q.s)}</div>`;
+  let h=`<span class="tag">Prova ${q.p} · Questão ${q.n}</span>${pv?`<span class="tag done">Já feita: ${pv.na?'sem gabarito':pv.ok?'acertou':'errou'}</span>`:''}${dupTags(q)}<button class="tag mktog" type="button" aria-pressed="${!!MARK[nkey(q)]}" title="Marca esta questão para rever depois (filtro Marcadas na tela inicial)">${mkTxt(!!MARK[nkey(q)])}</button><button class="tag hltog" type="button" aria-pressed="${hlAuto}" title="Liga ou desliga o grifo automático ao selecionar texto">${hlTogTxt()}</button><div class="stem">${md(q.s)}</div>`;
   if(q.img)h+=`<figure class="fig"><img src="${esc(q.img)}" alt="Imagem da questão${q.imgd?': '+esc(q.imgd):''}"></figure>`;
   if(q.imgd)h+=`<details class="imgd"><summary>Descrição da imagem em texto</summary><p>${md(q.imgd)}</p></details>`;
   h+='<div class="opts">'+order.map(o=>{
@@ -680,7 +692,8 @@ function render(){
 function S(){const id=set[idx].q.id;return st[id]||(st[id]={x:[]})}
 function pick(l){const s=S();if(s.x.includes(l))s.x=s.x.filter(v=>v!==l);s.sel=s.sel===l?null:l;render()}
 function cross(l){const s=S();s.x=s.x.includes(l)?s.x.filter(v=>v!==l):[...s.x,l];if(s.sel===l)s.sel=null;render()}
-$('quiz').addEventListener('click',e=>{if(e.target.closest('.hltog')){setHlAuto(!hlAuto);return}const mk=e.target.closest('mark.hl');if(mk&&getSelection().isCollapsed){unHL(mk.dataset.r);return}
+$('quiz').addEventListener('click',e=>{if(e.target.closest('.hltog')){setHlAuto(!hlAuto);return}
+  const mb=e.target.closest('.mktog');if(mb){const q=set[idx]?.q;if(!q)return;const k=nkey(q);if(MARK[k])delete MARK[k];else MARK[k]=Date.now();saveMark();const on=!!MARK[k];mb.setAttribute('aria-pressed',on);mb.textContent=mkTxt(on);return}const mk=e.target.closest('mark.hl');if(mk&&getSelection().isCollapsed){unHL(mk.dataset.r);return}
   const x=e.target.closest('.x');if(x){cross(x.dataset.x);return}
   const b=e.target.closest('.opt');if(!b||b.disabled)return;pick(b.dataset.l)});
 function answer(l){const {q}=set[idx];if(session[q.id])return;
@@ -710,9 +723,9 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-09';
+const APP_VERSION='2026-12-09.1';
 // versão que aparece na assinatura: sobe 0.1 a cada atualização publicada (0.9 → 1.0)
-const BQB_V='0.2';
+const BQB_V='0.3';
 $('sig').textContent=`BQB - V. ${BQB_V} - João Fiscina`;
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}
