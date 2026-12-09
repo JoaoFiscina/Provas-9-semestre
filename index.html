@@ -626,8 +626,8 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-08.6';
-$('sig').innerHTML=`Banco de Questões · versão ${APP_VERSION} · <span style="white-space:nowrap">feito por João Fiscina</span>`;
+const APP_VERSION='2026-12-08.7';
+$('sig').textContent='BQB - V. 0.1 - João Fiscina';
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}
   try{const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}catch(e){}
