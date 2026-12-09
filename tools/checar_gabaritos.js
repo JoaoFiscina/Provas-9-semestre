@@ -74,6 +74,9 @@ if (cmpV(U.version, U.changes[0].v) < 0) erros.push('updates.version mais velha 
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const av = /APP_VERSION='([^']+)'/.exec(html)[1];
 if (av !== U.version) erros.push(`APP_VERSION ${av} ≠ updates.version ${U.version}`);
+const bv = /BQB_V='([^']+)'/.exec(html);
+if (!bv || !/^\d+\.\d$/.test(bv[1])) erros.push(`BQB_V ausente ou fora do formato N.N (${bv && bv[1]})`);
+else console.log(`assinatura: BQB - V. ${bv[1]}`);
 for (const q of d) for (let i = 0; i < q.o.length; i++) for (let j = i + 1; j < q.o.length; j++) if (sim(q.o[i].t, q.o[j].t) > 0.93) avisos.push(`${q.id}: alternativas ${q.o[i].l} e ${q.o[j].l} quase idênticas, confira o gabarito no original`);
 // resumo
 const by = (f) => d.reduce((m, q) => (m[f(q)] = (m[f(q)] || 0) + 1, m), {});
