@@ -78,6 +78,7 @@ details.note .mut{margin:0 14px 12px;font-size:13px}
 .nb .nbh small{color:var(--mute)}
 .nb .nbt{white-space:pre-wrap;margin:0 0 6px}
 .nb .nbg{margin:4px 0 0;font-size:14.5px}
+.sig{margin:28px auto 22px;padding:0 16px;text-align:center;font-size:12.5px;color:var(--mute);opacity:.75;letter-spacing:.01em}
 .errsum{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 12px}.errsum p{margin:0 0 6px}.errsum ul{margin:0 0 10px;padding-left:20px;font-size:15px}.errsum li{margin:0 0 4px}
 .nb.err .errl{margin:6px 0 2px;padding:6px 10px;border-radius:8px;border-left:4px solid var(--line)}.nb.err .errl.bad{border-left-color:var(--bad);background:color-mix(in srgb,var(--bad) 8%,transparent)}.nb.err .errl.ok{border-left-color:var(--ok);background:color-mix(in srgb,var(--ok) 8%,transparent)}
 .errw{margin:2px 0 6px 14px;font-size:14.5px;color:var(--mute)}.errk{margin:8px 0 0;font-size:15px}
@@ -268,6 +269,7 @@ details.imgd summary{cursor:pointer;min-height:36px;display:flex;align-items:cen
 
   <section id="end" class="home hide"></section>
 </main>
+<p class="sig" id="sig"></p>
 
 <nav class="foot hide" id="foot"><div class="wrap row">
   <button class="btn" id="prev">Anterior</button>
@@ -400,7 +402,7 @@ $('reset').addEventListener('click',()=>{
   if($('reset').dataset.c){hist={};save();stats();showResume();$('resetmsg').textContent='Histórico zerado.';delete $('reset').dataset.c;$('reset').textContent='Zerar histórico'}
   else{$('reset').dataset.c=1;$('reset').textContent='Confirmar: zerar?';$('resetmsg').textContent='Toque de novo para apagar o histórico deste aparelho.'}});
 
-function show(v){$('tabs').parentElement.classList.toggle('hide',v==='quiz');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);hideBar();for(const s of['home','quiz','end','rev','cad','atu'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');window.scrollTo(0,0);
+function show(v){$('tabs').parentElement.classList.toggle('hide',v==='quiz');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);hideBar();$('sig').classList.toggle('hide',v==='quiz');for(const s of['home','quiz','end','rev','cad','atu'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');window.scrollTo(0,0);
   if(v==='home'){$('toptxt').textContent='Provas 1, 2 e 3';$('barfill').style.width='0';stats();showResume()}
   if(v==='rev'){$('toptxt').textContent='Revisão';$('barfill').style.width='0';rev()}
   if(v==='cad'){$('toptxt').textContent='Caderno';$('barfill').style.width='0';cad()}
@@ -625,6 +627,7 @@ function end(fin){
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
 const APP_VERSION='2026-12-08.6';
+$('sig').innerHTML=`Banco de Questões · versão ${APP_VERSION} · <span style="white-space:nowrap">feito por João Fiscina</span>`;
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}
   try{const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}catch(e){}
