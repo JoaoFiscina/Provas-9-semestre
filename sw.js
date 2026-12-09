@@ -1,4 +1,4 @@
-const C='bq-v19',F=['./','./index.html','./questoes.json','./cartoes.json','./updates.json','./manifest.json','./img/q92.jpg','./img/q113.jpg','./img/icon-180.png','./img/icon-512.png'];
+const C='bq-v20',F=['./','./index.html','./questoes.json','./cartoes.json','./updates.json','./manifest.json','./img/q92.jpg','./img/q113.jpg','./img/icon-180.png','./img/icon-512.png'];
 // guarda no cache sem a query (?t=…, ?v=…), para não criar uma cópia nova a cada abertura
 const key=u=>{const x=new URL(u);x.search='';return x.href};
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)));self.skipWaiting()});

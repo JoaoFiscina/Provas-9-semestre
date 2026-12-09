@@ -1,6 +1,15 @@
 {
- "version": "2026-12-09.1",
+ "version": "2026-12-09.2",
  "changes": [
+  {
+   "v": "2026-12-09.2",
+   "date": "09/12/2026",
+   "title": "Visual mais suave",
+   "items": [],
+   "notes": [
+    "Visual novo, mais suave. Na tela inicial, em Aparência, escolha o tema: Automático (segue o celular), Claro ou Escuro. O escuro agora é suave, sem preto puro. Em Tamanho do texto, deixe a letra maior ou menor. A troca de telas ficou com uma transição leve."
+   ]
+  },
   {
    "v": "2026-12-09.1",
    "date": "09/12/2026",
