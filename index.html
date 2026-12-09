@@ -162,6 +162,15 @@ details.imgd{margin:-8px 0 16px;font-size:15px;color:var(--mute)}
 .iah{font-weight:700;color:var(--brand)}
 .iah::before{content:"IA";display:inline-block;font-size:11.5px;letter-spacing:.04em;padding:1px 6px;margin-right:8px;border-radius:6px;background:var(--brand);color:var(--card);vertical-align:1px}
 .iasub{font-size:13.5px;color:var(--mute)}
+.fb .iax p:last-child{white-space:normal}
+.iaal{list-style:none;margin:6px 0 10px;padding:0;display:grid;gap:8px}
+.iaal li{display:grid;grid-template-columns:28px 1fr;gap:8px;align-items:start;padding:8px 10px;border-radius:10px;background:var(--bg);border:1px solid var(--line);text-align:left}
+.iaal li .L{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--line);font-weight:700;font-size:13.5px;text-transform:uppercase}
+.iaal li.ok{border-color:var(--ok)}.iaal li.ok .L{background:var(--ok);border-color:var(--ok);color:#fff}
+.iaal li.pk .L{border-color:var(--bad);color:var(--bad)}
+.iaal li small{display:block;font-weight:700;font-size:12.5px;color:var(--mute);margin:0 0 2px}
+.iaal li.ok small{color:var(--ok)}.iaal li.pk small{color:var(--bad)}
+.iapg{font-size:15px}.iaf{font-size:13px;color:var(--mute)}
 details.imgd summary{cursor:pointer;min-height:36px;display:flex;align-items:center}
 .src2{font-size:13.5px;color:var(--mute);margin:4px 0 0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -491,6 +500,11 @@ function atu(){const el=$('al');if(!UPD){el.innerHTML='<p class="mut">Não conse
   LS.set('bq-seen-upd',UPD.version);$('chg').classList.add('hide');atuDot()}
 function atuDot(){const t=document.querySelector('#tabs [data-t=atu]');if(t)t.classList.toggle('hasnew',!!UPD&&cmpV(UPD.version,LS.get('bq-seen-upd',''))>0)}
 $('al').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b&&byId[b.dataset.go])openOne(byId[b.dataset.go],'atu')});
+// explicação por IA, alternativa por alternativa (campo ia: {r resumo, a {letra:{ok,t}}, p pegadinha, f fontes}), sempre identificada como IA
+function iaBlock(q,order,a){const x=q.ia;
+  const li=order.map(o=>{const v=x.a?.[o.l];if(!v)return'';const pk=a&&a.pick===o.l&&!v.ok;
+    return `<li class="${v.ok?'ok':pk?'pk':''}"><span class="L">${esc(o.l)}</span><span><small>${v.ok?(q.g?'Resposta':'Resposta provável'):'Não é a resposta'}${a&&a.pick===o.l?' · você marcou':''}</small>${md(v.t)}</span></li>`}).join('');
+  return `<div class="ex ia iax"><p class="iah">Explicação por alternativa</p><p class="iasub">Escrita por inteligência artificial com base na correção da prova e em diretrizes. Pode conter erros: confira na bibliografia.</p><p>${md(x.r)}</p><ul class="iaal">${li}</ul>${x.p?`<p class="iapg"><b>Pegadinha:</b> ${md(x.p)}</p>`:''}${x.f?.length?`<p class="iaf">Base: ${x.f.map(esc).join('; ')}</p>`:''}</div>`}
 function dupTags(q){if(q.d==null)return'';return Q.filter(x=>x.d===q.d&&x.id!==q.id).map(x=>`<span class="tag">Também na Prova ${x.p}, Q${x.n}</span>`).join('')}
 
 function render(){
@@ -513,7 +527,7 @@ function render(){
     // as cópias repetidas da Prova 3 quase nunca trazem correção: usa a da mesma questão em outra prova
     const tw=!q.c&&q.d!=null?Q.find(x=>x.d===q.d&&x.id!==q.id&&x.c):null;
     // correção escrita por IA para as questões que a prova não explicava (campo cia), sempre identificada
-    const ia=!q.c&&!tw&&q.cia?`<div class="ex ia"><p class="iah">Correção sugerida por IA</p><p class="iasub">A prova não trazia explicação. Este texto foi escrito por inteligência artificial e pode conter erros: confira na bibliografia.</p><p>${md(q.cia)}</p></div>`:'';
+    const ia=q.ia?iaBlock(q,order,a):!q.c&&!tw&&q.cia?`<div class="ex ia"><p class="iah">Correção sugerida por IA</p><p class="iasub">A prova não trazia explicação. Este texto foi escrito por inteligência artificial e pode conter erros: confira na bibliografia.</p><p>${md(q.cia)}</p></div>`:'';
     if(!q.g){const x=q.o.find(o=>o.mk==='x');
       h+=`<div class="fb na"><h2>Sem gabarito oficial</h2><p>O print original não mostra a resposta certa${x?`; só indica que a alternativa <b>${esc(x.l.toUpperCase())}</b> está errada`:''}. Esta questão não conta como acerto nem como erro.</p>${q.k?`<p class="key"><b>Ponto-chave — ${esc(q.tm)}:</b> ${md(q.k)}</p>`:''}${ia}</div>`}
     else{h+=`<div class="fb ${a.ok?'ok':'bad'}"><h2>${a.ok?'Acertou':'Errou'}</h2><p>Resposta certa: <b>${esc(q.g.toUpperCase())}</b>${a.ok?'':` · você marcou <b>${esc(a.pick.toUpperCase())}</b>`}</p>`;
@@ -567,7 +581,7 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-08.3';
+const APP_VERSION='2026-12-08.4';
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}
   try{const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}catch(e){}

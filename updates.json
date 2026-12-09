@@ -1,6 +1,15 @@
 {
- "version": "2026-12-08.3",
+ "version": "2026-12-08.4",
  "changes": [
+  {
+   "v": "2026-12-08.4",
+   "date": "08/12/2026",
+   "title": "Novidades no app",
+   "items": [],
+   "notes": [
+    "Todas as 176 questões ganharam uma \"Explicação por alternativa\": depois de responder, você vê o raciocínio do caso, por que cada alternativa está certa ou errada, a pegadinha da questão e a base usada (Ministério da Saúde, SBP, FEBRASGO e outras). O texto foi escrito por IA a partir da correção da prova e das diretrizes, aparece identificado como IA e pode conter erros. A correção oficial da prova continua aparecendo como antes, quando existe."
+   ]
+  },
   {
    "v": "2026-12-08.3",
    "date": "08/12/2026",

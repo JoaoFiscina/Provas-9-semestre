@@ -34,6 +34,13 @@ for (const q of d) {
   if (!q.g) info.push(`${q.id}: sem gabarito`);
   if (q.cia && q.g) { const m = /\*\*([A-E])\*\*/.exec(q.cia); if (!m) avisos.push(`${q.id}: correção por IA sem letra em negrito`); else if (m[1].toLowerCase() !== q.g) erros.push(`${q.id}: correção por IA cita ${m[1]} mas o gabarito é ${q.g}`); }
   if (q.c && q.cia) erros.push(`${q.id}: tem correção oficial e por IA ao mesmo tempo`);
+  // explicação por alternativa (ia): cobre todas as letras, só uma é a resposta e ela é o gabarito
+  if (q.ia) { const A = q.ia.a || {}, ok = Object.keys(A).filter(l => A[l].ok);
+    if (!q.ia.r) erros.push(`${q.id}: explicação por IA sem resumo`);
+    for (const l of L) if (!A[l] || !String(A[l].t || '').trim()) erros.push(`${q.id}: explicação por IA sem a alternativa ${l}`);
+    for (const l of Object.keys(A)) if (!L.includes(l)) erros.push(`${q.id}: explicação por IA cita alternativa ${l} que não existe`);
+    if (ok.length !== 1) erros.push(`${q.id}: explicação por IA marca ${ok.length} alternativas como resposta`);
+    else if (q.g && ok[0] !== q.g) erros.push(`${q.id}: explicação por IA marca ${ok[0]} mas o gabarito é ${q.g}`); }
   if (q.img && !fs.existsSync(path.join(root, q.img))) erros.push(`${q.id}: imagem ${q.img} não existe`);
   if (q.g && q.gt) {
     const gt = q.gt.replace(/\(.*?\)\s*$/, '').trim().replace(/^["() ]+|["() ]+$/g, '');
@@ -70,7 +77,7 @@ const by = (f) => d.reduce((m, q) => (m[f(q)] = (m[f(q)] || 0) + 1, m), {});
 console.log('por prova', by(q => q.p)); console.log('por área', by(q => q.a));
 console.log('gabaritos', by(q => q.g)); console.log('nº alternativas', by(q => q.o.length));
 console.log('grupos de repetidas', nGrupos, 'questões em grupos', Object.values(grp).flat().length);
-console.log('com comentário geral c', d.filter(q => q.c).length, '| com x', d.filter(q => q.x).length, '| correção por IA', d.filter(q => q.cia).length, '| sem nenhuma explicação (nem da cópia repetida)', d.filter(q => !q.c && !q.x && !q.cia && !(q.o.find(o => o.l === q.g) || {}).c && !(q.d != null && d.some(x => x.d === q.d && x.c))).map(q => q.id).join(' '));
+console.log('com comentário geral c', d.filter(q => q.c).length, '| com x', d.filter(q => q.x).length, '| correção por IA', d.filter(q => q.cia).length, '| explicação por alternativa', d.filter(q => q.ia).length, '| sem nenhuma explicação (nem da cópia repetida)', d.filter(q => !q.c && !q.x && !q.cia && !(q.o.find(o => o.l === q.g) || {}).c && !(q.d != null && d.some(x => x.d === q.d && x.c))).map(q => q.id).join(' '));
 info.forEach(x => console.log('INFO ', x)); avisos.forEach(x => console.log('AVISO', x)); erros.forEach(x => console.log('ERRO ', x));
 console.log(`${d.length} questões, ${erros.length} erros, ${avisos.length} avisos`);
 process.exit(erros.length ? 1 : 0);
