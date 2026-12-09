@@ -1,6 +1,15 @@
 {
- "version": "2026-12-08.4",
+ "version": "2026-12-08.5",
  "changes": [
+  {
+   "v": "2026-12-08.5",
+   "date": "08/12/2026",
+   "title": "Novidades no app",
+   "items": [],
+   "notes": [
+    "Relatório do que errei: na aba Caderno, toque em \"O que errei\". Aparecem as questões cuja última tentativa foi erro, agrupadas por área e tema, com o que você marcou, a resposta certa, o porquê de cada uma e o ponto-chave. Dá para refazer todas de uma vez ou copiar o relatório como texto. Quando você acerta uma questão depois, ela sai do relatório. No fim de cada rodada também há o botão \"Ver relatório do que errei\"."
+   ]
+  },
   {
    "v": "2026-12-08.4",
    "date": "08/12/2026",

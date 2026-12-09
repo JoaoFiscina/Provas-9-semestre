@@ -78,6 +78,10 @@ details.note .mut{margin:0 14px 12px;font-size:13px}
 .nb .nbh small{color:var(--mute)}
 .nb .nbt{white-space:pre-wrap;margin:0 0 6px}
 .nb .nbg{margin:4px 0 0;font-size:14.5px}
+.errsum{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 12px}.errsum p{margin:0 0 6px}.errsum ul{margin:0 0 10px;padding-left:20px;font-size:15px}.errsum li{margin:0 0 4px}
+.nb.err .errl{margin:6px 0 2px;padding:6px 10px;border-radius:8px;border-left:4px solid var(--line)}.nb.err .errl.bad{border-left-color:var(--bad);background:color-mix(in srgb,var(--bad) 8%,transparent)}.nb.err .errl.ok{border-left-color:var(--ok);background:color-mix(in srgb,var(--ok) 8%,transparent)}
+.errw{margin:2px 0 6px 14px;font-size:14.5px;color:var(--mute)}.errk{margin:8px 0 0;font-size:15px}
+.iatag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;padding:0 5px;margin-right:6px;border-radius:5px;background:var(--brand);color:var(--card);vertical-align:1px}
 .nb .nbg mark{background:#ffe36e;color:#1b1b1b;border-radius:3px;padding:0 2px}
 .fig{margin:0 0 16px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
 .fig img{display:block;width:100%;height:auto}
@@ -247,7 +251,8 @@ details.imgd summary{cursor:pointer;min-height:36px;display:flex;align-items:cen
   </section>
   <section id="cad" class="home hide">
     <h1>Caderno</h1>
-    <p class="lead">Suas anotações e grifos, com link para cada questão. Para anotar, abra uma questão e toque em "Anotação".</p>
+    <div class="seg" id="cadseg" style="margin:0 0 6px"><button data-v="notas" aria-pressed="true">Anotações</button><button data-v="erros" aria-pressed="false">O que errei</button></div>
+    <p class="lead" id="cadlead">Suas anotações e grifos, com link para cada questão. Para anotar, abra uma questão e toque em "Anotação".</p>
     <input class="srch" id="cq" type="search" placeholder="Buscar nas anotações…" aria-label="Buscar no caderno">
     <div class="row" style="margin:0 0 10px"><button class="btn" id="cadcp">Copiar caderno como texto</button></div>
     <p class="msg" id="cadmsg"></p>
@@ -475,7 +480,7 @@ function cadItems(){const m=new Map();
     const tx=plain(q);for(const r of rs)it.g.push(tx.slice(r[0],r[1]));m.set(k,it)}
   return[...m.values()].sort((a,b)=>b.u-a.u||a.q.p-b.q.p||a.q.n-b.q.n)}
 const fold=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
-function cad(){const s=fold($('cq').value.trim()),all=cadItems();
+function cad(){$('cadseg').children[1].innerHTML='O que errei'+(Q.length?`<small>${errItems().length}</small>`:'');if(cadMode==='erros')return cadErr();const s=fold($('cq').value.trim()),all=cadItems();
   const items=all.filter(it=>!s||fold(it.q.tm+' '+(it.n?.t||'')+' '+it.g.join(' ')).includes(s));
   $('cadcp').disabled=!all.length;
   if(!all.length){$('cl').innerHTML='<p class="mut">Seu caderno está vazio. Abra uma questão, toque em "Anotação" e escreva; ou selecione um trecho do enunciado e toque em "Grifar".</p>';return}
@@ -483,10 +488,47 @@ function cad(){const s=fold($('cq').value.trim()),all=cadItems();
     return `<div class="nb"><div class="nbh">${grp(q).map(x=>`<button data-q="${esc(x.id)}">Prova ${x.p} · Q${x.n}</button>`).join('')}<small>${esc(q.tm)}${it.u?' · '+new Date(it.u).toLocaleDateString('pt-BR'):''}</small></div>${it.n?`<p class="nbt">${esc(it.n.t)}</p>`:''}${it.g.length?`<p class="nbg">Grifos: ${it.g.map(g=>`<mark>${esc(g)}</mark>`).join(' · ')}</p>`:''}</div>`}).join('')||'<p class="mut">Nada encontrado.</p>'}
 $('cq').addEventListener('input',cad);
 $('cl').addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b&&byId[b.dataset.q])openOne(byId[b.dataset.q],'cad')});
-$('cadcp').addEventListener('click',async()=>{const t=cadItems().map(it=>{const q=it.q;
+$('cadcp').addEventListener('click',async()=>{if(cadMode==='erros'){try{await navigator.clipboard.writeText(errText());$('cadmsg').textContent='Relatório copiado. Cole onde quiser (WhatsApp, Notas, Docs).'}catch(e){$('cadmsg').textContent='Não consegui copiar automaticamente neste navegador.'}return}
+  const t=cadItems().map(it=>{const q=it.q;
     return `${grp(q).map(x=>`Prova ${x.p} Q${x.n}`).join(' / ')} — ${q.tm}\n${it.n?it.n.t+'\n':''}${it.g.length?'Grifos: '+it.g.map(g=>'"'+g+'"').join('; ')+'\n':''}`}).join('\n');
   try{await navigator.clipboard.writeText(t);$('cadmsg').textContent='Caderno copiado. Cole onde quiser (WhatsApp, Notas, Docs).'}
   catch(e){$('cadmsg').textContent='Não consegui copiar automaticamente neste navegador.'}});
+
+// Relatório "O que errei": questões cuja última tentativa (contando as cópias repetidas) foi erro; acertou depois, sai do relatório
+let cadMode='notas';
+function errItems(){const seen=new Set(),out=[];
+  for(const q of Q){const k=nkey(q);if(seen.has(k))continue;seen.add(k);
+    const last=lastOf(q,true);if(!last||last.na||last.ok)continue;
+    out.push({q:grp(q).find(x=>hist[x.id]===last)||q,h:last})}
+  return out.sort((a,b)=>a.q.a.localeCompare(b.q.a)||a.q.tm.localeCompare(b.q.tm)||(b.h.t||0)-(a.h.t||0))}
+// por que a alternativa está certa/errada: comentário da prova se houver, senão a explicação por IA (identificada)
+function why(q,l){const o=q.o.find(x=>x.l===l);if(o?.c)return{t:o.c,ia:false};const v=q.ia?.a?.[l];return v?{t:v.t,ia:true}:null}
+function errCard(it){const q=it.q,p=it.h.pick,g=q.g,op=q.o.find(o=>o.l===p),og=q.o.find(o=>o.l===g),wp=why(q,p),wg=why(q,g),n=NOTES[nkey(q)];
+  const w=x=>x?`<p class="errw">${x.ia?'<span class="iatag">IA</span>':'<b>Prova:</b> '}${md(x.t)}</p>`:'';
+  return `<div class="nb err"><div class="nbh">${grp(q).map(x=>`<button data-q="${esc(x.id)}">Prova ${x.p} · Q${x.n}</button>`).join('')}<small>${esc(q.tm)}${it.h.t?' · errou em '+new Date(it.h.t).toLocaleDateString('pt-BR'):''}</small></div>
+    <p class="nbt" style="margin:0 0 8px">${esc(q.s.length>220?q.s.slice(0,220)+'…':q.s)}</p>
+    <p class="errl bad"><b>Você marcou ${esc((p||'').toUpperCase())}:</b> ${md(op?.t||'')}</p>${w(wp)}
+    <p class="errl ok"><b>Certa ${esc((g||'').toUpperCase())}:</b> ${md(og?.t||'')}</p>${w(wg)}
+    ${q.k?`<p class="errk"><b>Ponto-chave:</b> ${md(q.k)}</p>`:''}${n?`<p class="errk"><b>Sua anotação:</b> ${esc(n.t)}</p>`:''}</div>`}
+function errSummary(all){const by=new Map();for(const it of all){const a=it.q.a;if(!by.has(a))by.set(a,new Map());const t=by.get(a);t.set(it.q.tm,(t.get(it.q.tm)||0)+1)}
+  return [...by].map(([a,t])=>{const n=[...t.values()].reduce((x,y)=>x+y,0);return `<li><b>${esc(a)}: ${n}</b> · ${[...t].sort((x,y)=>y[1]-x[1]).map(([tm,c])=>esc(tm)+(c>1?` (${c})`:'')).join(', ')}</li>`}).join('')}
+function cadErr(){const s=fold($('cq').value.trim()),all=errItems();
+  $('cadcp').disabled=!all.length;
+  if(!all.length){$('cl').innerHTML='<p class="mut">Nenhum erro por enquanto. Quando você errar uma questão, ela entra aqui com a resposta certa e a explicação. Se acertar depois, ela sai do relatório.</p>';return}
+  const items=all.filter(it=>!s||fold(it.q.a+' '+it.q.tm+' '+it.q.s+' '+(it.q.k||'')).includes(s));
+  let h=`<div class="errsum"><p><b>${all.length} ${all.length===1?'questão':'questões'}</b> com a última tentativa errada.</p><ul>${errSummary(all)}</ul><div class="row"><button class="btn pri" id="errredo">Refazer ${all.length===1?'a questão errada':'as '+all.length+' erradas'}</button></div></div>`;
+  let area='';for(const it of items){if(it.q.a!==area){area=it.q.a;h+=`<h2 class="area">${esc(area)}</h2>`}h+=errCard(it)}
+  $('cl').innerHTML=h+(items.length?'':'<p class="mut">Nada encontrado.</p>');
+  $('errredo').onclick=()=>start(all.map(it=>it.q))}
+function errText(){const all=errItems();if(!all.length)return'';let t=`Relatório do que errei (${all.length} questões)\n`,area='';
+  const strip=s=>String(s||'').replace(/\*\*?/g,'');
+  for(const it of all){const q=it.q,p=it.h.pick,g=q.g,wp=why(q,p),wg=why(q,g);if(q.a!==area){area=q.a;t+=`\n== ${area} ==\n`}
+    t+=`\n${grp(q).map(x=>`Prova ${x.p} Q${x.n}`).join(' / ')} — ${q.tm}\nMarquei ${p.toUpperCase()}: ${strip(q.o.find(o=>o.l===p)?.t)}\n${wp?(wp.ia?'(IA) ':'')+strip(wp.t)+'\n':''}Certa ${g.toUpperCase()}: ${strip(q.o.find(o=>o.l===g)?.t)}\n${wg?(wg.ia?'(IA) ':'')+strip(wg.t)+'\n':''}${q.k?'Ponto-chave: '+strip(q.k)+'\n':''}`}
+  return t}
+function setCadMode(m){cadMode=m;for(const b of $('cadseg').children)b.setAttribute('aria-pressed',b.dataset.v===m);
+  $('cadlead').textContent=m==='erros'?'As questões que você errou (vale a última tentativa), com a resposta certa e o porquê. Ao acertar depois, ela sai daqui.':'Suas anotações e grifos, com link para cada questão. Para anotar, abra uma questão e toque em "Anotação".';
+  $('cq').placeholder=m==='erros'?'Buscar nos erros: tema, área…':'Buscar nas anotações…';$('cadcp').textContent=m==='erros'?'Copiar relatório como texto':'Copiar caderno como texto';$('cadmsg').textContent='';cad()}
+$('cadseg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setCadMode(b.dataset.v)});
 
 // aba Atualizações: histórico completo do updates.json, do mais novo para o mais antigo
 let atuSeen=null;
@@ -573,15 +615,16 @@ function end(fin){
   const items=set.filter(s=>session[s.q.id]),graded=items.filter(s=>s.q.g),ok=graded.filter(s=>session[s.q.id].ok),wrong=graded.filter(s=>!session[s.q.id].ok);
   const pct=graded.length?Math.round(100*ok.length/graded.length):0,left=set.length-items.length;
   $('end').innerHTML=`<h1>${ok.length} de ${graded.length} certas</h1><p class="lead">${pct}% de acerto nesta rodada${left?` · ${left} ${fin?'questões puladas':'questões ainda não feitas'}`:''}.</p>
-  <div class="row"><button class="btn pri" id="redo" ${wrong.length?'':'disabled'}>Refazer as ${wrong.length} erradas</button>${!fin&&left?'<button class="btn" id="cont">Continuar a rodada</button>':''}<button class="btn" id="home2">Voltar ao início</button></div>
+  <div class="row"><button class="btn pri" id="redo" ${wrong.length?'':'disabled'}>Refazer as ${wrong.length} erradas</button>${wrong.length?'<button class="btn" id="errrep">Ver relatório do que errei</button>':''}${!fin&&left?'<button class="btn" id="cont">Continuar a rodada</button>':''}<button class="btn" id="home2">Voltar ao início</button></div>
   <div class="list">${items.map(s=>{const a=session[s.q.id];return `<button class="li" data-i="${set.indexOf(s)}"><span class="dot ${s.q.g?(a.ok?'ok':'bad'):''}"></span><span><small>Prova ${s.q.p} · Q${s.q.n} · marcou ${esc(a.pick.toUpperCase())}${s.q.g?' · certa '+esc(s.q.g.toUpperCase()):' · sem gabarito'}</small><br>${esc(s.q.s.slice(0,120))}…</span></button>`}).join('')}</div>`;
   show('end');$('toptxt').textContent='Resultado';$('barfill').style.width='100%';
   $('redo').onclick=()=>start(wrong.map(s=>s.q));
+  if($('errrep'))$('errrep').onclick=()=>{cadMode='erros';show('cad');setCadMode('erros')};
   if($('cont'))$('cont').onclick=()=>{show('quiz');render()};
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-08.4';
+const APP_VERSION='2026-12-08.5';
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}
   try{const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}catch(e){}
