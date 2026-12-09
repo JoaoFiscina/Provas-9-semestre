@@ -63,11 +63,14 @@ for (const [k, qs] of Object.entries(grp)) { nGrupos++;
 }
 // updates.json
 const vre = /^\d{4}-\d{2}-\d{2}(\.\d+)?$/;
+// compara "AAAA-MM-DD.N" com o N numérico (.10 vem depois de .9), igual ao app
+const cmpV = (a, b) => { const x = String(a).split('.'), y = String(b).split('.'); return x[0] !== y[0] ? (x[0] < y[0] ? -1 : 1) : (+x[1] || 0) - (+y[1] || 0); };
 if (!vre.test(U.version)) erros.push('updates.version fora do formato');
 U.changes.forEach((c, i) => { if (!c.v) erros.push(`updates.changes[${i}] sem v`);
-  if (i && c.v >= U.changes[i - 1].v) erros.push(`updates.changes fora de ordem em ${i}`);
+  if (i && cmpV(c.v, U.changes[i - 1].v) >= 0) erros.push(`updates.changes fora de ordem em ${i}`);
   for (const it of c.items) if (!ids.has(it.id)) erros.push(`updates: id ${it.id} não existe`); });
-if (U.changes[0].v !== U.version) erros.push('updates.version ≠ changes[0].v');
+// a versão pode passar da última nota (publicação sem novidade para avisar), nunca ficar atrás dela
+if (cmpV(U.version, U.changes[0].v) < 0) erros.push('updates.version mais velha que changes[0].v');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const av = /APP_VERSION='([^']+)'/.exec(html)[1];
 if (av !== U.version) erros.push(`APP_VERSION ${av} ≠ updates.version ${U.version}`);
