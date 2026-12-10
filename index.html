@@ -38,7 +38,11 @@ h1{font-size:calc(clamp(30px,6vw,44px)*var(--fz))}h2{font-size:calc(22px*var(--f
 button{font:inherit;color:inherit;cursor:pointer}
 :is(button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid var(--brand);outline-offset:2px}
 .wrap{max-width:760px;margin:0 auto;padding:0 16px}
-.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);transition:transform .18s cubic-bezier(.16,1,.3,1)}
+.top.is-hidden:not(:focus-within){transform:translateY(calc(-100% + 5px))}
+.q-hud{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0 0 4px}
+.q-hud .tag{margin:0}
+.q-hud span.tag:not(.done){background:transparent;padding:4px 0;color:var(--mute);letter-spacing:.03em;font-variant-numeric:tabular-nums}
 .topin{display:flex;align-items:center;gap:12px;padding:10px 16px;font-size:calc(14px*var(--fz));color:var(--mute)}
 .topin #toptxt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .topin b{color:var(--ink);white-space:nowrap}
@@ -527,7 +531,7 @@ $('reset').addEventListener('click',()=>{
   if($('reset').dataset.c){hist={};save();stats();showResume();$('resetmsg').textContent='Histórico zerado.';delete $('reset').dataset.c;$('reset').textContent='Zerar histórico'}
   else{$('reset').dataset.c=1;$('reset').textContent='Confirmar: zerar?';$('resetmsg').textContent='Toque de novo para apagar o histórico deste aparelho.'}});
 
-function show(v){$('tabs').parentElement.classList.toggle('hide',v==='quiz');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);hideBar();$('sig').classList.toggle('hide',v==='quiz');for(const s of['home','quiz','end','rev','cad','crd','atu'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');const el=$(v);if(el){el.classList.remove('view-in');void el.offsetWidth;el.classList.add('view-in')}window.scrollTo(0,0);
+function show(v){document.querySelector(".top").classList.remove("is-hidden");$('tabs').parentElement.classList.toggle('hide',v==='quiz');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);hideBar();$('sig').classList.toggle('hide',v==='quiz');for(const s of['home','quiz','end','rev','cad','crd','atu'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');const el=$(v);if(el){el.classList.remove('view-in');void el.offsetWidth;el.classList.add('view-in')}window.scrollTo(0,0);
   if(v==='home'){$('toptxt').textContent='Provas 1, 2 e 3';$('barfill').style.width='0';stats();showResume()}
   if(v==='rev'){$('toptxt').textContent='Revisão';$('barfill').style.width='0';rev()}
   if(v==='cad'){$('toptxt').textContent='Caderno';$('barfill').style.width='0';cad()}
@@ -599,6 +603,11 @@ $('hlno').addEventListener('click',()=>{const q=set[idx]?.q;
   if(hlAuto&&undoHL&&q&&undoHL.id===q.id){if(undoHL.prev.length)HL[q.id]=undoHL.prev;else delete HL[q.id];saveHL();getSelection().removeAllRanges();hideBar();keepScroll(render);return}
   getSelection().removeAllRanges();hideBar()});
 function unHL(i){const q=set[idx].q;HL[q.id]=(HL[q.id]||[]).filter((_,k)=>k!==+i);if(!HL[q.id].length)delete HL[q.id];saveHL();keepScroll(render)}
+/* barra superior some ao rolar para baixo na questão e volta ao subir; a barra de progresso fica sempre visível */
+{const top=document.querySelector(".top"),rm=matchMedia("(prefers-reduced-motion:reduce)");let lastY=scrollY,tick=false;
+addEventListener("scroll",()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;const y=scrollY,d=y-lastY;
+if(rm.matches||y<80||$("quiz").classList.contains("hide")){top.classList.remove("is-hidden");lastY=y;return}
+if(d>8){top.classList.add("is-hidden");lastY=y}else if(d<-8){top.classList.remove("is-hidden");lastY=y}})},{passive:true})}
 const keepScroll=f=>{const y=scrollY;f();scrollTo(0,y)};
 function noteUI(q){const n=NOTES[nkey(q)],t=n?.t||'';
   return `<details class="note"${t?' open':''}><summary>Anotação <small>${t?'salva no Caderno':'toque para escrever'}</small></summary><textarea id="notebox" placeholder="Escreva aqui. Fica salvo sozinho e aparece no Caderno, com link para esta questão.">${esc(t)}</textarea><p class="mut" id="notemsg">${n?'Última edição: '+new Date(n.u).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}):''}</p></details>`}
@@ -687,7 +696,7 @@ function render(){
   $('toptxt').textContent=`${idx+1} de ${set.length} · ${right}/${done} certas`;
   $('barfill').style.width=(100*(idx+1)/set.length)+'%';
   const pv=prev0[q.id];
-  let h=`<span class="tag">Prova ${q.p} · Questão ${q.n}</span>${pv?`<span class="tag done">Já feita: ${pv.na?'sem gabarito':pv.ok?'acertou':'errou'}</span>`:''}${dupTags(q)}<button class="tag mktog" type="button" aria-pressed="${!!MARK[nkey(q)]}" title="Marca esta questão para rever depois (filtro Marcadas na tela inicial)">${mkTxt(!!MARK[nkey(q)])}</button><button class="tag hltog" type="button" aria-pressed="${hlAuto}" title="Liga ou desliga o grifo automático ao selecionar texto">${hlTogTxt()}</button><div class="stem">${md(q.s)}</div>`;
+  let h=`<div class="q-hud"><span class="tag">Prova ${q.p} · Questão ${q.n}</span>${pv?`<span class="tag done">Já feita: ${pv.na?'sem gabarito':pv.ok?'acertou':'errou'}</span>`:''}${dupTags(q)}<button class="tag mktog" type="button" aria-pressed="${!!MARK[nkey(q)]}" title="Marca esta questão para rever depois (filtro Marcadas na tela inicial)">${mkTxt(!!MARK[nkey(q)])}</button><button class="tag hltog" type="button" aria-pressed="${hlAuto}" title="Liga ou desliga o grifo automático ao selecionar texto">${hlTogTxt()}</button></div><div class="stem">${md(q.s)}</div>`;
   if(q.img)h+=`<figure class="fig"><img src="${esc(q.img)}" alt="Imagem da questão${q.imgd?': '+esc(q.imgd):''}"></figure>`;
   if(q.imgd)h+=`<details class="imgd"><summary>Descrição da imagem em texto</summary><p>${md(q.imgd)}</p></details>`;
   h+='<div class="opts">'+order.map(o=>{
@@ -757,9 +766,9 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-09.4';
+const APP_VERSION='2026-12-09.5';
 // versão que aparece na assinatura: sobe 0.1 a cada atualização publicada (0.9 → 1.0)
-const BQB_V='0.6';
+const BQB_V='0.7';
 $('sig').textContent=`BQB - V. ${BQB_V} - João Fiscina`;
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}

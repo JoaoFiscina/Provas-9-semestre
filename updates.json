@@ -1,6 +1,15 @@
 {
- "version": "2026-12-09.4",
+ "version": "2026-12-09.5",
  "changes": [
+  {
+   "v": "2026-12-09.5",
+   "date": "09/12/2026",
+   "title": "Leitura mais limpa",
+   "items": [],
+   "notes": [
+    "Leitura mais limpa: na questão, os dados (prova, número, “também na Prova…”) ficam discretos para destacar o enunciado, e a barra de cima se esconde quando você rola para ler, voltando assim que você sobe. A barra de progresso continua sempre visível."
+   ]
+  },
   {
    "v": "2026-12-09.4",
    "date": "09/12/2026",
