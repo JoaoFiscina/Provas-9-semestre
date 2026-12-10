@@ -232,3 +232,10 @@ test('1:1: um item do lote 2 não absorve duas do lote 1', () => {
   const c = deduplicarSobreposicaoComAvisos([a1, b1, a2]);
   assert.equal(c.questoes.length, 2);
 });
+
+test('numeros_lidos: só formatação (espaço, vírgula, mmHg) não é divergência', () => {
+  const a = q({ numeros_lidos: ['10 anos', '1,5', 'mm Hg'] });
+  const b = q({ numeros_lidos: ['10anos', '1.5', 'mmHg'] });
+  assert.equal(cruzar([a], [b]).divergencias.length, 0);
+  assert.equal(cruzar([q({ numeros_lidos: ['10 anos'] })], [q({ numeros_lidos: ['15 anos'] })]).divergencias.length, 1);
+});

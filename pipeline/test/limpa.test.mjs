@@ -22,3 +22,33 @@ test('limparEnunciado remove "Escolha uma opção:" final, só no fim', () => {
   assert.equal(limparEnunciado('Escolha uma opção: e depois mais texto'), 'Escolha uma opção: e depois mais texto');
   assert.equal(limparEnunciado(undefined), undefined);
 });
+
+import { normNumeroLido, limparAlternativas, limitarConfianca } from '../lib/limpa.mjs';
+
+test('limparEnunciado com acentos decompostos (NFD)', () => {
+  const nfd = 'Sobre a PCR:\nEscolha uma opção:'.normalize('NFD');
+  assert.equal(limparEnunciado(nfd), 'Sobre a PCR:');
+});
+
+test('limparAlternativas limpa o rodapé da última alternativa', () => {
+  const o = [{ l: 'A', t: 'um' }, { l: 'B', t: 'dois\nEscolha uma opção:' }];
+  assert.deepEqual(limparAlternativas(o), [{ l: 'A', t: 'um' }, { l: 'B', t: 'dois' }]);
+  assert.equal(limparAlternativas(undefined), undefined);
+});
+
+test('normNumeroLido ignora só formatação', () => {
+  assert.equal(normNumeroLido('mm Hg'), normNumeroLido('mmHg'));
+  assert.equal(normNumeroLido('10 anos'), normNumeroLido('10anos'));
+  assert.equal(normNumeroLido('1,5'), normNumeroLido('1.5'));
+  assert.equal(normNumeroLido(' 22,800 '), '22.800');
+  assert.equal(normNumeroLido('(95)'), '95');
+  assert.notEqual(normNumeroLido('95'), normNumeroLido('85'));
+  assert.notEqual(normNumeroLido('10 anos'), normNumeroLido('15 anos'));
+});
+
+test('limitarConfianca: dica verde nunca passa de media', () => {
+  assert.equal(limitarConfianca({ g_evidencia: 'Dica verde: visto', g_confianca: 'alta' }).g_confianca, 'media');
+  assert.equal(limitarConfianca({ g_evidencia: 'dica verde', g_confianca: 'baixa' }).g_confianca, 'baixa');
+  assert.equal(limitarConfianca({ g_evidencia: 'a: A resposta correta é', g_confianca: 'alta' }).g_confianca, 'alta');
+  assert.equal(limitarConfianca({ g_evidencia: null, g_confianca: 'alta' }).g_confianca, 'alta');
+});

@@ -1,5 +1,5 @@
 import { norm, trigramas, jaccard, distEdicao, assinatura } from './normaliza.mjs';
-import { normLetra } from './limpa.mjs';
+import { normLetra, normNumeroLido } from './limpa.mjs';
 
 const LIMITE_RUIDO = 0.02;
 const JANELA = 2;
@@ -160,7 +160,7 @@ function comparar(a, b) {
   const sa = assinatura(textoTotal(a));
   const sb = assinatura(textoTotal(b));
   if (sa.numeros.join('|') !== sb.numeros.join('|')) push('numeros', `A=[${sa.numeros}] B=[${sb.numeros}]`);
-  const nl = (x) => (Array.isArray(x.numeros_lidos) ? x.numeros_lidos.map((v) => String(v).trim()) : []);
+  const nl = (x) => (Array.isArray(x.numeros_lidos) ? x.numeros_lidos.map(normNumeroLido).filter(Boolean) : []);
   const la0 = nl(a);
   const lb0 = nl(b);
   if ([...la0].sort().join('|') !== [...lb0].sort().join('|')) {
