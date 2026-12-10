@@ -13,19 +13,43 @@ const q = (o = {}, id) => ({ id, ...base, ...o });
 test('textos idênticos => repetida', () => {
   assert.equal(classificarPar(q(), q()).tipo, 'repetida');
 });
-test('número 5 -> 50 => não repetida', () => {
-  const r = classificarPar(q({ s: 'Paciente usa 5 comprimidos ao dia de uma medicação para pressão alta há muito tempo e procura atendimento. Qual a conduta?' }),
-    q({ s: 'Paciente usa 50 comprimidos ao dia de uma medicação para pressão alta há muito tempo e procura atendimento. Qual a conduta?' }));
-  assert.notEqual(r.tipo, 'repetida');
+// Enunciado e alternativas longos: uma troca de palavra mantém sim >= 0,92,
+// então só as travas (números, negações, gabarito) separam os pares.
+const longo = (n) => Array.from({ length: n }, (_, i) => 'termo' + i).join(' ');
+const longa = (extra) => ({
+  s: `Paciente em seguimento ambulatorial ${extra} ${longo(120)}. Qual a conduta?`,
+  o: alts(`conduta um ${longo(25)}`, `conduta dois ${longo(25)}`, `conduta tres ${longo(25)}`),
 });
-test('2,5 equivale a 2.5', () => {
-  const s = (n) => `Paciente recebe dose de ${n} mg por quilo de peso corporal ao dia durante o tratamento prolongado da infecção. Qual a conduta mais adequada?`;
-  assert.equal(classificarPar(q({ s: s('2,5') }), q({ s: s('2.5') })).tipo, 'repetida');
+
+test('número 5 -> 50 => cinza só pela trava de números', () => {
+  const r = classificarPar(q(longa('usa 5 comprimidos')), q(longa('usa 50 comprimidos')));
+  assert.ok(r.sim >= 0.92, 'sim=' + r.sim);
+  assert.equal(r.tipo, 'cinza');
+  assert.match(r.motivo, /números/);
 });
-test('correta -> incorreta => não repetida', () => {
-  const s = (w) => `Sobre o tratamento do infarto agudo do miocárdio com supradesnivelamento do segmento ST, assinale a alternativa ${w}:`;
-  const r = classificarPar(q({ s: s('correta') }), q({ s: s('incorreta') }));
-  assert.notEqual(r.tipo, 'repetida');
+test('correta -> incorreta => cinza só pela trava de negações', () => {
+  const r = classificarPar(q(longa('assinale a correta')), q(longa('assinale a incorreta')));
+  assert.ok(r.sim >= 0.92, 'sim=' + r.sim);
+  assert.equal(r.tipo, 'cinza');
+  assert.match(r.motivo, /negações/);
+});
+test('negação movida do enunciado para a alternativa => não repetida', () => {
+  const a = q({ s: longa('nao').s, o: alts('x ' + longo(20), 'y ' + longo(20)) });
+  const b = q({ s: longa('').s, o: alts('x nao ' + longo(20), 'y ' + longo(20)) });
+  assert.notEqual(classificarPar(a, b).tipo, 'repetida');
+});
+test('gabarito diferente => cinza; ausente => sem efeito', () => {
+  const base = longa('x');
+  const r = classificarPar(q({ ...base, g: 'a' }), q({ ...base, g: 'b' }));
+  assert.equal(r.tipo, 'cinza');
+  assert.match(r.motivo, /gabarito diferente/);
+  assert.equal(classificarPar(q({ ...base, g: 'a' }), q({ ...base })).tipo, 'repetida');
+});
+test('gabarito comparado pelo texto quando alternativas embaralhadas', () => {
+  const base = longa('x');
+  const inv = [...base.o].reverse().map((x, i) => ({ l: 'ABC'[i], t: x.t }));
+  // A (texto "conduta um") vs C no embaralhado (também "conduta um") => mesmo gabarito
+  assert.equal(classificarPar(q({ ...base, g: 'A' }), q({ s: base.s, o: inv, g: 'C' })).tipo, 'repetida');
 });
 test('alternativas embaralhadas => repetida', () => {
   const o = [...base.o].reverse().map((a, i) => ({ l: 'ABCDE'[i], t: a.t }));
@@ -65,6 +89,36 @@ test('agrupar lista cinzas sem atribuir dup', () => {
   assert.equal(r.cinzas[0].a, 'a');
 });
 
+test('agrupar: nova que liga dois grupos existentes não funde nem atribui', () => {
+  const e1 = { ...q({}, 'e1'), dup: 'g_aaaaaaaa' };
+  const e2 = { ...q({}, 'e2'), dup: 'g_bbbbbbbb' };
+  const r = agrupar([q({}, 'n1')], [e1, e2], 'm1');
+  assert.deepEqual(r.atribuicoes, []);
+  assert.ok(r.cinzas.some((c) => c.motivo === 'liga grupos diferentes'));
+});
+test('agrupar: fundador = menor id, independente da ordem das novas', () => {
+  const ids = ['1-9', '1-10', '1-2', '2-1'];
+  const mk = (arr) => arr.map((id) => q({}, id));
+  const r1 = agrupar(mk(ids), [], 'm1');
+  const r2 = agrupar(mk([...ids].reverse()), [], 'm1');
+  const r3 = agrupar(mk([ids[2], ids[0], ids[3], ids[1]]), [], 'm1');
+  assert.deepEqual(r1, r2);
+  assert.deepEqual(r1, r3);
+  assert.equal(r1.atribuicoes.length, 4);
+  assert.equal(new Set(r1.atribuicoes.map((a) => a.dup)).size, 1);
+  assert.equal(r1.atribuicoes[0].dup, agrupar([q({}, '1-2'), q({}, 'zz')], [], 'm1').atribuicoes[0].dup);
+});
+test('agrupar: idempotente ao devolver a saída como existentes', () => {
+  const novas = [q({}, 'n1'), q({}, 'n2'), q({ s: 'Tema outro sobre cirurgia geral abdome agudo inflamatório em adultos', o: alts('a1 b1', 'c1 d1') }, 'n3')];
+  const r1 = agrupar(novas, [], 'm1');
+  const dupDe = new Map(r1.atribuicoes.map((a) => [a.id, a.dup]));
+  const existentes = novas.map((n) => ({ ...n, ...(dupDe.has(n.id) ? { dup: dupDe.get(n.id) } : {}) }));
+  const r2 = agrupar([], existentes, 'm1');
+  assert.deepEqual(r2.atribuicoes, []);
+  const r3 = agrupar([q({}, 'n4')], existentes, 'm1');
+  assert.deepEqual(r3.atribuicoes, [{ id: 'n4', dup: dupDe.get('n1') }]);
+});
+
 test('fidelidade com questoes.json', () => {
   const todas = JSON.parse(readFileSync(new URL('../../questoes.json', import.meta.url), 'utf8'));
   const grupos = new Map();
@@ -88,5 +142,6 @@ test('fidelidade com questoes.json', () => {
   }
   console.log(`fidelidade: ${ok}/${grupos.size} grupos recuperados; falsas repetidas entre grupos: ${falsas.length}; cinza dentro de grupos: ${cinzas}; falhos: ${falhos}`);
   assert.deepEqual(falsas, []);
-  assert.ok(ok >= 55, `recuperados ${ok}/${grupos.size}`);
+  assert.equal(grupos.size, 57);
+  assert.equal(ok, 57, `recuperados ${ok}/${grupos.size}`);
 });

@@ -40,6 +40,6 @@ export function distEdicao(a, b) {
 export function assinatura(s) {
   const texto = String(s ?? '');
   const numeros = texto.toLowerCase().match(/\d+(?:[.,]\d+)?/g) ?? [];
-  const negacoes = norm(texto).match(/\b(?:nao|nunca|exceto|incorreta|falsa|errada)\b/g) ?? [];
+  const negacoes = norm(texto).match(/\b(?:nao|nunca|exceto|incorretas?|incorretos?|falsas?|falsos?|errad[ao]s?)\b/g) ?? [];
   return { numeros, negacoes };
 }

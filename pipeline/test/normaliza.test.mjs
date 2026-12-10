@@ -32,3 +32,9 @@ test('assinatura', () => {
   assert.deepEqual(assinatura('Não use 2,5 mg. Nunca não'), { numeros: ['2,5'], negacoes: ['nao', 'nunca', 'nao'] });
   assert.deepEqual(assinatura('nada'), { numeros: [], negacoes: [] });
 });
+
+test('assinatura: negações no plural e no masculino', () => {
+  assert.deepEqual(assinatura('Assinale as incorretas, os falsos e as erradas').negacoes, ['incorretas', 'falsos', 'erradas']);
+  assert.deepEqual(assinatura('Item incorreto, falso ou errado').negacoes, ['incorreto', 'falso', 'errado']);
+  assert.deepEqual(assinatura('falsamente correto').negacoes, []);
+});
