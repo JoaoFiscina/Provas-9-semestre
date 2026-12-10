@@ -2,6 +2,46 @@
   "versao": 1,
   "semestres": [
     {
+      "id": "s01",
+      "titulo": "1º semestre",
+      "materias": []
+    },
+    {
+      "id": "s02",
+      "titulo": "2º semestre",
+      "materias": []
+    },
+    {
+      "id": "s03",
+      "titulo": "3º semestre",
+      "materias": []
+    },
+    {
+      "id": "s04",
+      "titulo": "4º semestre",
+      "materias": []
+    },
+    {
+      "id": "s05",
+      "titulo": "5º semestre",
+      "materias": []
+    },
+    {
+      "id": "s06",
+      "titulo": "6º semestre",
+      "materias": []
+    },
+    {
+      "id": "s07",
+      "titulo": "7º semestre",
+      "materias": []
+    },
+    {
+      "id": "s08",
+      "titulo": "8º semestre",
+      "materias": []
+    },
+    {
       "id": "s09",
       "titulo": "9º semestre",
       "materias": [
@@ -631,6 +671,21 @@
           }
         }
       ]
+    },
+    {
+      "id": "s10",
+      "titulo": "10º semestre",
+      "materias": []
+    },
+    {
+      "id": "s11",
+      "titulo": "11º semestre",
+      "materias": []
+    },
+    {
+      "id": "s12",
+      "titulo": "12º semestre",
+      "materias": []
     }
   ],
   "provas": [

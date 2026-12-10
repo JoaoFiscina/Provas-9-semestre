@@ -1,6 +1,15 @@
 {
- "version": "2026-12-10.1",
+ "version": "2026-12-10.2",
  "changes": [
+  {
+   "v": "2026-12-10.2",
+   "date": "10/12/2026",
+   "title": "Escolha onde estudar",
+   "items": [],
+   "notes": [
+    "Na tela inicial, \"Onde estudar\" agora deixa escolher semestre, matéria e prova. O 9º semestre já está lá, com as mesmas questões e o mesmo progresso de antes; os outros semestres aparecem como \"ainda sem provas\" e vão sendo preenchidos. Em cada prova, as questões que já caíram em prova mais antiga da matéria ficam de fora do treino por padrão (são contadas como repetidas)."
+   ]
+  },
   {
    "v": "2026-12-10.1",
    "date": "10/12/2026",

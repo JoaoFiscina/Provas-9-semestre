@@ -6,7 +6,7 @@ import vm from 'node:vm';
 const raiz = new URL('../../', import.meta.url);
 const src = fs.readFileSync(new URL('sw.js', raiz), 'utf8');
 const cat = JSON.parse(fs.readFileSync(new URL('dados/catalogo.json', raiz), 'utf8'));
-const SHELL = 'bq-shell-v26', DATA = 'bq-data-v1';
+const SHELL = 'bq-shell-v27', DATA = 'bq-data-v1';
 
 function carregar({ existentes = [], falhaRede = false, cacheado = null } = {}) {
   const ls = {}, abertos = [], addAll = {}, puts = {}, apagados = [];
@@ -36,7 +36,9 @@ test('todo caminho pré-cacheado existe no disco e as provas batem com o catálo
   for (const l of Object.values(t.addAll)) for (const p of l)
     if (p !== './') assert.ok(fs.existsSync(new URL(p, raiz)), 'falta ' + p);
   const arqs = []; for (const s of cat.semestres) for (const m of s.materias) for (const p of m.provas) if (!arqs.includes(p.arquivo)) arqs.push(p.arquivo);
-  assert.deepEqual(t.addAll[DATA], arqs.map(a => './' + a));
+  // o pré-cache guarda as provas do legado; as cadastradas depois entram no cache de dados na primeira visita online (rede primeiro)
+  assert.ok(t.addAll[DATA].length >= 3);
+  for (const p of t.addAll[DATA]) assert.ok(arqs.includes(p.slice(2)), 'pré-cache fora do catálogo: ' + p);
 });
 test('install abre exatamente os dois caches com as listas certas', async () => {
   const t = carregar(); const e = t.evento(); t.ls.install(e); await tudo(e);

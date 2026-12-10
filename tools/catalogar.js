@@ -52,12 +52,24 @@ const materias = areas.map(function (area) {
   return { id: 's09-' + slug(area), titulo: area, tipo: 'area', filtroArea: area, provas: lista, grupos: grupos };
 });
 
+// preserva o que já foi cadastrado fora do 9º (tools/adicionar_prova.js); regenera só o 9º legado
+const arqCat = path.join(raiz, 'dados', 'catalogo.json');
+const antigo = fs.existsSync(arqCat) ? JSON.parse(fs.readFileSync(arqCat, 'utf8')) : { semestres: [], provas: [] };
+const porId = {};
+(antigo.semestres || []).forEach(function (s) { porId[s.id] = s; });
+const semestres = [];
+for (let n = 1; n <= 12; n++) {
+  const id = 's' + String(n).padStart(2, '0');
+  if (id === 's09') semestres.push({ id: id, titulo: '9º semestre', materias: materias });
+  else semestres.push(porId[id] || { id: id, titulo: n + 'º semestre', materias: [] });
+}
+const idsLegado = provas.map(function (p) { return p.id; });
 const catalogo = {
   versao: 1,
-  semestres: [{ id: 's09', titulo: '9º semestre', materias: materias }],
+  semestres: semestres,
   provas: provas.map(function (p) {
     return { id: p.id, ordem: p.ordem, titulo: p.titulo, questoes: p.questoes.map(function (q) { return q.id; }) };
-  })
+  }).concat((antigo.provas || []).filter(function (p) { return idsLegado.indexOf(p.id) === -1; }))
 };
 fs.writeFileSync(path.join(raiz, 'dados', 'catalogo.json'), JSON.stringify(catalogo, null, 2) + '\n');
 materias.forEach(function (m) {

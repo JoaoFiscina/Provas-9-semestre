@@ -13,7 +13,7 @@ const ler = (p) => JSON.parse(fs.readFileSync(path.join(raiz, p), 'utf8'));
 const legado = ler('questoes.json');
 const provas = [1, 2, 3].map((n) => ler(`dados/provas/s09/p${n}.json`));
 const cat = ler('dados/catalogo.json');
-const materias = cat.semestres[0].materias;
+const materias = cat.semestres.find(s => s.id === 's09').materias;
 
 test('p1+p2+p3 reproduzem questoes.json (176, mesma ordem, deep-equal)', () => {
   const todas = provas.flatMap((p) => p.questoes);

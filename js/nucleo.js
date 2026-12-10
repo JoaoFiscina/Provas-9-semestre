@@ -79,5 +79,74 @@
     return out;
   }
 
-  return { gk: gk, idValido: idValido, numProva: numProva, rotuloProva: rotuloProva, montarQ: montarQ };
+
+  // ---- escopo de estudo: semestre > matéria > prova (nulls = sem filtro naquele nível) ----
+  function indicePid(cat) {
+    var m = {};
+    provas(cat).forEach(function (p) { (p.questoes || []).forEach(function (id) { m[id] = p.id; }); });
+    return m;
+  }
+
+  function achaSemestre(cat, id) {
+    var ss = (cat && cat.semestres) || [];
+    for (var i = 0; i < ss.length; i++) if (ss[i].id === id) return ss[i];
+    return null;
+  }
+
+  function materiasDoEscopo(cat, esc) {
+    if (!esc || !esc.s) return null;
+    var sem = achaSemestre(cat, esc.s);
+    if (!sem) return [];
+    return (sem.materias || []).filter(function (m) { return !esc.m || m.id === esc.m; });
+  }
+
+  // [{materia, prova}] das provas visíveis no escopo (uma entrada por matéria e prova)
+  function provasDoEscopo(cat, esc) {
+    var ms = materiasDoEscopo(cat, esc), out = [];
+    (ms || []).forEach(function (m) { (m.provas || []).forEach(function (p) {
+      if (!esc.p || p.id === esc.p) out.push({ materia: m, prova: p });
+    }); });
+    return out;
+  }
+
+  // Set com os ids das questões do escopo; null quando o escopo é "tudo"
+  function idsDoEscopo(cat, esc, qs, pid) {
+    if (!esc || !esc.s) return null;
+    var ps = provasDoEscopo(cat, esc), out = new Set();
+    qs.forEach(function (q) {
+      for (var i = 0; i < ps.length; i++) {
+        var m = ps[i].materia;
+        if (ps[i].prova.id === pid[q.id] && (m.filtroArea == null || m.filtroArea === q.a)) { out.add(q.id); return; }
+      }
+    });
+    return out;
+  }
+
+  // escopo salvo que não existe mais no catálogo volta para "tudo"
+  function escopoValido(cat, esc) {
+    var vazio = { s: null, m: null, p: null };
+    if (!esc || !esc.s || !achaSemestre(cat, esc.s)) return vazio;
+    var sem = achaSemestre(cat, esc.s), mat = null;
+    if (esc.m) {
+      (sem.materias || []).forEach(function (m) { if (m.id === esc.m) mat = m; });
+      if (!mat) return { s: esc.s, m: null, p: null };
+    }
+    if (esc.p) {
+      if (!mat || !(mat.provas || []).some(function (p) { return p.id === esc.p; })) return { s: esc.s, m: esc.m, p: null };
+    }
+    return { s: esc.s, m: esc.m || null, p: esc.p || null };
+  }
+
+  function rotuloEscopo(cat, esc) {
+    if (!esc || !esc.s) return 'Todas as provas';
+    var sem = achaSemestre(cat, esc.s), t = sem ? sem.titulo : esc.s;
+    if (esc.m) {
+      var ms = materiasDoEscopo(cat, esc);
+      if (ms[0]) t = ms[0].titulo;
+      if (esc.p) { var ps = provasDoEscopo(cat, esc); if (ps[0]) t += ' · ' + ps[0].prova.titulo; }
+    }
+    return t;
+  }
+
+  return { indicePid: indicePid, materiasDoEscopo: materiasDoEscopo, provasDoEscopo: provasDoEscopo, idsDoEscopo: idsDoEscopo, escopoValido: escopoValido, rotuloEscopo: rotuloEscopo, gk: gk, idValido: idValido, numProva: numProva, rotuloProva: rotuloProva, montarQ: montarQ };
 });

@@ -26,12 +26,13 @@ const sim = (x, y) => { const a = norm(x), b = norm(y); return a.length + b.leng
 const erros = [], avisos = [], info = [];
 // questoes.json é só a cópia legada (fonte de dividir_legado.js e de clientes antigos em cache): não pode divergir do catálogo
 if (!fs.existsSync(path.join(root, 'questoes.json'))) erros.push('questoes.json (cópia legada) ausente');
-else if (!require('util').isDeepStrictEqual(rd('questoes.json'), d)) erros.push('questoes.json (cópia legada) diverge das provas em dados/');
+else if (!require('util').isDeepStrictEqual(rd('questoes.json'), d.filter(q => q.p != null))) erros.push('questoes.json (cópia legada) diverge das provas em dados/');
 const junk = /A ?t ?i ?v ?i ?d ?a ?d ?e +a ?n ?t ?e ?r ?i ?o ?r|At ivi dade|Seguir para\.\.\.|Sala Telepresencial|Conselho de Série|ava\.bahiana|Página \d+ de \d+/i;
 const ids = new Set();
 for (const q of d) {
   if (ids.has(q.id)) erros.push(`${q.id}: id duplicado`); ids.add(q.id);
-  if (q.id !== `${q.p}-${q.n}`) erros.push(`${q.id}: id não bate com p/n (${q.p}-${q.n})`);
+  if (q.p == null) { if (!/^s\d+-[a-z0-9-]+\.q\d+$/.test(q.id)) erros.push(`${q.id}: id fora do formato <prova>.q<n>`); }
+  else if (q.id !== `${q.p}-${q.n}`) erros.push(`${q.id}: id não bate com p/n (${q.p}-${q.n})`);
   for (const k of ['s', 'o', 'a', 'tm', 'k']) if (q[k] == null || q[k] === '') avisos.push(`${q.id}: campo ${k} vazio`);
   const L = q.o.map(o => o.l);
   if (new Set(L).size !== L.length) erros.push(`${q.id}: letras repetidas ${L}`);

@@ -1,4 +1,4 @@
-const S='bq-shell-v26',D='bq-data-v1';
+const S='bq-shell-v27',D='bq-data-v1';
 const FS=['./','./index.html','./cartoes.json','./updates.json','./manifest.json','./js/nucleo.js','./dados/catalogo.json','./img/q92.jpg','./img/q113.jpg','./img/icon-180.png','./img/icon-512.png'];
 // provas: caminhos fixos (tools/testes/sw.test.mjs confere que batem com dados/catalogo.json)
 const FD=['./dados/provas/s09/p1.json','./dados/provas/s09/p2.json','./dados/provas/s09/p3.json'];

@@ -18,22 +18,22 @@ test('montarQ reproduz questoes.json (176, mesma ordem)', () => {
   assert.deepEqual(q, rd('questoes.json'));
 });
 test('arquivo ausente no catálogo', () => {
-  const c = clone(cat); delete c.semestres[0].materias[0].provas[0].arquivo;
+  const c = clone(cat); delete c.semestres.find(s => s.id === 's09').materias[0].provas[0].arquivo;
   assert.throws(() => montarQ(c, carrega()), /sem arquivo/);
 });
 test('arquivo não carregado', () => {
-  const m = carrega(); delete m[cat.semestres[0].materias[0].provas[0].arquivo];
+  const m = carrega(); delete m[cat.semestres.find(s => s.id === 's09').materias[0].provas[0].arquivo];
   assert.throws(() => montarQ(cat, m), /não carregado/);
 });
 test('questoes não é array', () => {
-  const m = carrega(); m[cat.semestres[0].materias[0].provas[0].arquivo].questoes = {};
+  const m = carrega(); m[cat.semestres.find(s => s.id === 's09').materias[0].provas[0].arquivo].questoes = {};
   assert.throws(() => montarQ(cat, m), /sem lista/);
 });
 test('contagem diferente do catálogo', () => {
-  const m = carrega(); m[cat.semestres[0].materias[0].provas[0].arquivo].questoes.pop();
+  const m = carrega(); m[cat.semestres.find(s => s.id === 's09').materias[0].provas[0].arquivo].questoes.pop();
   assert.throws(() => montarQ(cat, m), /contagem/);
 });
 test('ordem ausente', () => {
-  const c = clone(cat); delete c.semestres[0].materias[0].provas[1].ordem;
+  const c = clone(cat); delete c.semestres.find(s => s.id === 's09').materias[0].provas[1].ordem;
   assert.throws(() => montarQ(c, carrega()), /sem ordem/);
 });
