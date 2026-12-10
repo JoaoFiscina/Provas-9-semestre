@@ -210,3 +210,25 @@ test('lotes diferentes com gabarito diferente => uma questão e aviso de gabarit
   assert.equal(r.questoes.length, 1);
   assert.equal(r.avisos[0].tipo, 'gabarito');
 });
+
+test('gêmeas quase idênticas na mesma página em cada lote: cada uma funde com a sua par (best-match, 1:1)', () => {
+  const a1 = q({ n: null, lote: '7-10', s: longo + 'dose de 5 mg ao dia' });
+  const a2 = q({ n: null, lote: '7-10', s: longo + 'dose de 7 mg ao dia' });
+  const b1 = q({ n: null, lote: '10-13', s: longo + 'dose de 5 mg ao dia' });
+  const b2 = q({ n: null, lote: '10-13', s: longo + 'dose de 7 mg ao dia' });
+  for (const ordem of [[a1, a2, b1, b2], [a1, a2, b2, b1]]) {
+    const r = deduplicarSobreposicaoComAvisos(ordem);
+    assert.equal(r.questoes.length, 2);
+    assert.equal(r.avisos.filter((v) => /leitura diferente/.test(v.detalhe)).length, 0); // cada uma achou a sua cópia exata
+  }
+});
+
+test('1:1: um item do lote 2 não absorve duas do lote 1', () => {
+  const a1 = q({ n: null, lote: '7-10', s: longo + 'dose de 5 mg ao dia' });
+  const a2 = q({ n: null, lote: '7-10', s: longo + 'dose de 7 mg ao dia' });
+  const b1 = q({ n: null, lote: '10-13', s: longo + 'dose de 5 mg ao dia' });
+  const r = deduplicarSobreposicaoComAvisos([a1, a2, b1]);
+  assert.equal(r.questoes.length, 2);
+  const c = deduplicarSobreposicaoComAvisos([a1, b1, a2]);
+  assert.equal(c.questoes.length, 2);
+});

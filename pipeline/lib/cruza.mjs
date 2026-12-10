@@ -40,7 +40,8 @@ export function juntarCortes(questoes) {
 
 function mesmaQuestao(a, b) {
   if (a.pag !== b.pag) return { mesma: false, ambigua: false };
-  if (razao(normTotal(a), normTotal(b)) > LIMITE_RUIDO) return { mesma: false, ambigua: false };
+  const dist = razao(normTotal(a), normTotal(b));
+  if (dist > LIMITE_RUIDO) return { mesma: false, ambigua: false };
   const sa = assinatura(textoTotal(a));
   const sb = assinatura(textoTotal(b));
   const difs = [];
@@ -52,33 +53,36 @@ function mesmaQuestao(a, b) {
   // Mesma página lida em lotes diferentes (sobreposição): é a mesma questão lida duas vezes;
   // leituras diferentes viram divergência em vez de questão duplicada.
   const entreLotes = a.lote != null && b.lote != null && a.lote !== b.lote;
-  if (entreLotes && !nDif) return { mesma: true, ambigua: false, difs };
-  return { mesma: igual, ambigua: !igual };
+  if (entreLotes && !nDif) return { mesma: true, ambigua: false, difs, dist, entreLotes };
+  return { mesma: igual, ambigua: !igual, difs, dist };
 }
 
 export function deduplicarSobreposicaoComAvisos(questoes) {
   const out = [];
   const avisos = [];
+  const absorvidos = []; // por índice de out: lotes já fundidos nele (1:1 entre lotes)
   for (const x of questoes) {
     let dup = -1;
+    let melhor = null;
     let ambigua = false;
     for (let k = 0; k < out.length; k++) {
       const r = mesmaQuestao(out[k], x);
       if (r.mesma) {
-        dup = k;
-        for (const d of r.difs ?? []) avisos.push({ pag: x.pag, tipo: d.tipo, detalhe: `leitura diferente na sobreposicao: ${d.detalhe}` });
-        break;
-      }
-      if (r.ambigua) ambigua = true;
+        if (r.entreLotes && absorvidos[k].has(x.lote)) continue;
+        if (!melhor || r.dist < melhor.dist) { melhor = r; dup = k; }
+      } else if (r.ambigua) ambigua = true;
     }
     if (dup >= 0) {
+      for (const d of melhor.difs ?? []) avisos.push({ pag: x.pag, tipo: d.tipo, detalhe: `leitura diferente na sobreposicao: ${d.detalhe}` });
+      if (x.lote != null) absorvidos[dup].add(x.lote);
       const ant = out[dup];
-      const melhor = alts(x).length > alts(ant).length ||
+      const maior = alts(x).length > alts(ant).length ||
         (alts(x).length === alts(ant).length && textoTotal(x).length > textoTotal(ant).length);
-      if (melhor) out[dup] = x;
+      if (maior) out[dup] = x;
     } else {
       if (ambigua) avisos.push({ pag: x.pag, detalhe: 'sobreposicao ambigua' });
       out.push(x);
+      absorvidos.push(new Set(x.lote != null ? [x.lote] : []));
     }
   }
   return { questoes: out, avisos };
