@@ -1,6 +1,15 @@
 {
- "version": "2026-12-09.3",
+ "version": "2026-12-09.4",
  "changes": [
+  {
+   "v": "2026-12-09.4",
+   "date": "09/12/2026",
+   "title": "Mais conforto ao responder",
+   "items": [],
+   "notes": [
+    "Mais conforto ao responder: a alternativa escolhida ganha um brilho suave, as alternativas ficam um pouco mais espaçadas em telas maiores, a barra de baixo se destaca melhor no escuro e os botões afundam levemente ao toque."
+   ]
+  },
   {
    "v": "2026-12-09.3",
    "date": "09/12/2026",
