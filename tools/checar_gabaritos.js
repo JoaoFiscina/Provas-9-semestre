@@ -3,7 +3,11 @@
    ids, letras, imagens, grupos de repetidas, updates.json e APP_VERSION. Sai com código 1 se houver erro. */
 const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, "..");
-const d = JSON.parse(fs.readFileSync(path.join(root, 'questoes.json'), 'utf8'));
+const rd = p => JSON.parse(fs.readFileSync(path.join(root, p), 'utf8'));
+// questões montadas pelo catálogo, igual ao app (BQ.montarQ)
+const cat = rd('dados/catalogo.json'), arquivos = {};
+for (const s of cat.semestres) for (const m of s.materias) for (const p of m.provas) arquivos[p.arquivo] = rd(p.arquivo);
+const d = require('../js/nucleo.js').montarQ(cat, arquivos);
 const U = JSON.parse(fs.readFileSync(path.join(root, 'updates.json'), 'utf8'));
 const norm = s => (s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
 // Ratcliff/Obershelp (como difflib, sem heurística autojunk)
@@ -20,6 +24,9 @@ function matches(a, b) {
 }
 const sim = (x, y) => { const a = norm(x), b = norm(y); return a.length + b.length ? 2 * matches(a, b) / (a.length + b.length) : 1; };
 const erros = [], avisos = [], info = [];
+// questoes.json é só a cópia legada (fonte de dividir_legado.js e de clientes antigos em cache): não pode divergir do catálogo
+if (!fs.existsSync(path.join(root, 'questoes.json'))) erros.push('questoes.json (cópia legada) ausente');
+else if (!require('util').isDeepStrictEqual(rd('questoes.json'), d)) erros.push('questoes.json (cópia legada) diverge das provas em dados/');
 const junk = /A ?t ?i ?v ?i ?d ?a ?d ?e +a ?n ?t ?e ?r ?i ?o ?r|At ivi dade|Seguir para\.\.\.|Sala Telepresencial|Conselho de Série|ava\.bahiana|Página \d+ de \d+/i;
 const ids = new Set();
 for (const q of d) {
