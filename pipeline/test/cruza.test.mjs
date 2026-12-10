@@ -244,3 +244,10 @@ test('numeros_lidos: unidade solta de um lado só não é divergência; dígito 
   assert.equal(cruzar([q({ numeros_lidos: ['anos', 'horas', '160x100'] })], [q({ numeros_lidos: ['160', '100'] })]).divergencias.length, 0);
   assert.equal(cruzar([q({ numeros_lidos: ['5mm'] })], [q({ numeros_lidos: ['9mm'] })]).divergencias.length, 1);
 });
+
+test('numeros_lidos: 5 mg vs 5 g e <5 vs >5 divergem; 10 anos vs 10 não', () => {
+  const d = (x, y) => cruzar([q({ numeros_lidos: x })], [q({ numeros_lidos: y })]).divergencias.length;
+  assert.equal(d(['5 mg'], ['5 g']), 1);
+  assert.equal(d(['<5'], ['>5']), 1);
+  assert.equal(d(['10 anos'], ['10']), 0);
+});

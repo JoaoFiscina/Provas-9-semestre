@@ -1,5 +1,5 @@
 import { norm, trigramas, jaccard, distEdicao, assinatura } from './normaliza.mjs';
-import { normLetra, tokensNumericos } from './limpa.mjs';
+import { normLetra, compararNumerosLidos } from './limpa.mjs';
 
 const LIMITE_RUIDO = 0.02;
 const JANELA = 2;
@@ -160,13 +160,8 @@ function comparar(a, b) {
   const sa = assinatura(textoTotal(a));
   const sb = assinatura(textoTotal(b));
   if (sa.numeros.join('|') !== sb.numeros.join('|')) push('numeros', `A=[${sa.numeros}] B=[${sb.numeros}]`);
-  const nl = (x) => tokensNumericos(x.numeros_lidos);
-  const la0 = nl(a);
-  const lb0 = nl(b);
-  if ([...la0].sort().join('|') !== [...lb0].sort().join('|')) {
-    const tira = (xs, ys) => { const r = [...ys]; return xs.filter((v) => { const i = r.indexOf(v); if (i >= 0) { r.splice(i, 1); return false; } return true; }); };
-    push('numeros', `numeros_lidos A=[${tira(la0, lb0)}] B=[${tira(lb0, la0)}]`);
-  }
+  const dn = compararNumerosLidos(a.numeros_lidos, b.numeros_lidos);
+  if (dn) push('numeros', `numeros_lidos A=[${dn.a}] B=[${dn.b}]`);
   if (sa.negacoes.join('|') !== sb.negacoes.join('|')) push('negacao', `A=[${sa.negacoes}] B=[${sb.negacoes}]`);
   if (div.length === 0) {
     if (norm(a.s) !== norm(b.s)) push('texto', `enunciado ${diffPalavras(a.s, b.s)}`);

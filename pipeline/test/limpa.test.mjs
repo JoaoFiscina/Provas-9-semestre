@@ -53,13 +53,35 @@ test('limitarConfianca: dica verde nunca passa de media', () => {
   assert.equal(limitarConfianca({ g_evidencia: null, g_confianca: 'alta' }).g_confianca, 'alta');
 });
 
-import { tokensNumericos } from '../lib/limpa.mjs';
+import { compararNumerosLidos, lerNumeros } from '../lib/limpa.mjs';
 
-test('tokensNumericos: só os números, sem unidades soltas nem formatação', () => {
-  assert.deepEqual(tokensNumericos(['anos', 'horas']), []);
-  assert.deepEqual(tokensNumericos(['160x100']), ['100', '160']);
-  assert.deepEqual(tokensNumericos(['160', '100']), ['100', '160']);
-  assert.deepEqual(tokensNumericos(['1,5 mg', '22,800']), ['1.5', '22.800']);
-  assert.deepEqual(tokensNumericos(['10-valente', 'pcv-10']), ['10', '10']);
-  assert.deepEqual(tokensNumericos(undefined), []);
+const dif = (a, b) => compararNumerosLidos(a, b) !== null;
+
+test('compararNumerosLidos: unidade diferente nos dois lados, comparador e sinal divergem', () => {
+  assert.ok(dif(['5 mg'], ['5 g']));
+  assert.ok(dif(['<5'], ['>5']));
+  assert.ok(dif(['<5'], ['≥5']));
+  assert.ok(dif(['>5'], ['≥5']));
+  assert.ok(dif(['-5'], ['5']));
+  assert.ok(dif(['0,5'], ['5']));
+  assert.ok(dif(['10 anos'], ['15 anos']));
+  assert.ok(dif(['5mm'], ['9mm']));
+  assert.ok(dif(['95'], []));
+});
+
+test('compararNumerosLidos: ruído de formatação e unidade só de um lado não diverge', () => {
+  assert.ok(!dif(['10 anos'], ['10']));
+  assert.ok(!dif(['mm Hg', '95 mm Hg'], ['mmHg', '95mmHg']));
+  assert.ok(!dif(['0,5'], ['0.5']));
+  assert.ok(!dif(['anos', 'horas'], []));
+  assert.ok(!dif(['160x100'], ['160', '100']));
+  assert.ok(!dif(['10-valente', 'pcv-10'], ['10', '10']));
+  assert.ok(!dif(['5 mg'], ['5mg']));
+  assert.ok(!dif(['≥5'], ['>=5']));
+  assert.ok(!dif(undefined, undefined));
+});
+
+test('lerNumeros extrai sinal, número e unidade', () => {
+  assert.deepEqual(lerNumeros(['≥ 5,5 mg/dl']), [{ num: '5.5', sinal: '≥', unidade: 'mg/dl' }]);
+  assert.deepEqual(lerNumeros(['10 anos de idade']), [{ num: '10', sinal: null, unidade: 'anos' }]);
 });
