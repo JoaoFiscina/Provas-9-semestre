@@ -12,6 +12,7 @@ import { promptExtracao, promptVerificacao } from './lib/prompts.mjs';
 import { cruzar, numerar } from './lib/cruza.mjs';
 import { agrupar } from './lib/repetidas.mjs';
 import { norm } from './lib/normaliza.mjs';
+import { normLetra, limparEnunciado } from './lib/limpa.mjs';
 
 const ETAPAS = ['preparar', 'extrair', 'cruzar', 'verificar', 'repetidas', 'relatorio'];
 const ESPERA_COTA_MS = 5 * 60 * 60 * 1000;
@@ -103,7 +104,7 @@ async function extrair(ctx) {
       },
       (todas) => {
         const valida = (q) => Number.isInteger(q.pag) && q.pag >= l.pagIni && q.pag <= l.pagFim;
-        const questoes = todas.filter(valida).map(({ pag_original, ...q }) => q);
+        const questoes = todas.filter(valida).map(({ pag_original, ...q }) => ({ ...q, s: limparEnunciado(q.s), g_letra: normLetra(q.g_letra) }));
         const invalidas = todas.filter((q) => !valida(q)).map((q) => q.pag_original ?? null);
         arq.dados.lotes[l.id] = { pagIni: l.pagIni, pagFim: l.pagFim, questoes, invalidas };
         gravarJson(arq.cam, arq.dados);
@@ -136,11 +137,11 @@ function avaliarGabarito(consolidado, divergencias, verifs) {
   for (const dv of divergencias) if (dv.tipo === 'gabarito') add(dv.pag, `A e B divergem: ${dv.detalhe}`);
   for (const q of consolidado) {
     const rot = `questão ${q.n ?? q.seq}`;
-    if (q.g_letra == null) add(q.pag, `${rot}: sem marca de gabarito`);
+    if (normLetra(q.g_letra) == null) add(q.pag, `${rot}: sem marca de gabarito`);
     else if (q.g_confianca !== 'alta') add(q.pag, `${rot}: confiança ${q.g_confianca}`);
     const v = verifs[q.seq];
     if (!v) add(q.pag, `${rot}: sem retorno do verificador`);
-    else if ((v.g_letra ?? null) !== (q.g_letra ?? null)) add(q.pag, `${rot}: verificador=${v.g_letra ?? 'null'} difere de A/B=${q.g_letra ?? 'null'}`);
+    else if (normLetra(v.g_letra) !== normLetra(q.g_letra)) add(q.pag, `${rot}: verificador=${normLetra(v.g_letra) ?? 'null'} difere de A/B=${normLetra(q.g_letra) ?? 'null'}`);
     else if (v.g_confianca !== 'alta') add(q.pag, `${rot}: verificador com confiança ${v.g_confianca}`);
   }
   return pend;
@@ -189,7 +190,7 @@ async function verificar(ctx) {
         return qs.map((q, k) => {
           const v = casadas[k];
           return v
-            ? { ...v, seq: q.seq, pag: q.pag, g_letra: v.g_letra ?? null }
+            ? { ...v, seq: q.seq, pag: q.pag, g_letra: normLetra(v.g_letra) }
             : { seq: q.seq, pag: q.pag, g_letra: null, g_confianca: 'baixa' };
         });
       },

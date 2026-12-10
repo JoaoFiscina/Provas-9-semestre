@@ -166,3 +166,8 @@ test('numerar sem buracos', () => {
   const r2 = numerar([q({ n: 1 }), q({ n: 2, pag: 2 })]);
   assert.deepEqual(r2.map((x) => x.seq), [1, 2]);
 });
+
+test('g_letra em caixas diferentes não diverge', () => {
+  const r = cruzar([q({ g_letra: 'a' })], [q({ g_letra: 'A' })]);
+  assert.equal(r.divergencias.length, 0);
+});

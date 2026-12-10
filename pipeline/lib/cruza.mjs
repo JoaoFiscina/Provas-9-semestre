@@ -1,4 +1,5 @@
 import { norm, trigramas, jaccard, distEdicao, assinatura } from './normaliza.mjs';
+import { normLetra } from './limpa.mjs';
 
 const LIMITE_RUIDO = 0.02;
 const JANELA = 2;
@@ -44,7 +45,7 @@ function mesmaQuestao(a, b) {
   const sb = assinatura(textoTotal(b));
   const igual = sa.numeros.join('|') === sb.numeros.join('|') &&
     sa.negacoes.join('|') === sb.negacoes.join('|') &&
-    (a.g_letra ?? null) === (b.g_letra ?? null) &&
+    normLetra(a.g_letra) === normLetra(b.g_letra) &&
     (a.n == null || b.n == null || a.n === b.n);
   return { mesma: igual, ambigua: !igual };
 }
@@ -137,8 +138,8 @@ function comparar(a, b) {
   const pag = a.pag;
   const div = [];
   const push = (tipo, detalhe) => div.push({ pag, tipo, detalhe });
-  const ga = a.g_letra ?? null;
-  const gb = b.g_letra ?? null;
+  const ga = normLetra(a.g_letra);
+  const gb = normLetra(b.g_letra);
   if (ga !== gb) push('gabarito', `A=${ga} B=${gb}`);
   if (alts(a).length !== alts(b).length) push('n_alternativas', `A=${alts(a).length} B=${alts(b).length}`);
   if (Boolean(a.tem_figura) !== Boolean(b.tem_figura)) push('figura', `A=${Boolean(a.tem_figura)} B=${Boolean(b.tem_figura)}`);

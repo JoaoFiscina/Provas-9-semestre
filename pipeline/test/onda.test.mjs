@@ -231,3 +231,24 @@ test('página fora do lote vira pendência de página', async () => {
   assert.ok(rel.pendencias_humano.some((x) => x.tipo === 'pagina'));
   assert.equal(lerJ(join(raiz, 'O1', 'p1', 'consolidado.json')).length, 4);
 });
+
+test('verificador devolvendo letra minúscula não gera pendência', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const g = fakeGemini({ verif: { 1: 'a', 2: 'a', 3: 'a', 4: 'a' } });
+  const rel = await rodarOnda(manifesto(), opts(g, raiz));
+  assert.deepEqual(rel.pendencias_humano, []);
+  assert.equal(rel.status, 'concluida');
+});
+
+test('Escolha uma opção: no fim do enunciado é removido na extração', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const base = fakeGemini();
+  const g = async (a) => {
+    const r = await base(a);
+    return { resposta: r.resposta.replace(/Qual a conduta\?/g, 'Qual a conduta?\\nEscolha uma opção:') };
+  };
+  await rodarOnda(manifesto(), opts(g, raiz));
+  const c = lerJ(join(raiz, 'O1', 'p1', 'consolidado.json'));
+  assert.ok(c.every((x) => !/escolha uma op/i.test(x.s)));
+  assert.ok(c.some((x) => x.s.endsWith('Qual a conduta?')));
+});
