@@ -48,3 +48,43 @@ test('verificação: somente JSON, itens listados, sem g_letra preenchido', () =
   assert.match(p, /relativo ao trecho anexado/);
   assert.match(p, /conhecimento médico/i);
 });
+
+const itens = [{ pag: 1, inicio_enunciado: 'Paciente', qtd_alt: 4 }];
+const regrasGabarito = (p) => {
+  assert.match(p, /A resposta correta é: …/);
+  assert.match(p, /Resposta correta: …/);
+  assert.match(p, /Gabarito: …/);
+  assert.match(p, /\(a\)[\s\S]*\(b\)[\s\S]*\(c\)[\s\S]*null/);
+  assert.match(p, /NUNCA use[\s\S]*selecionou[\s\S]*X vermelho[\s\S]*círculo/);
+  assert.match(p, /visto verde[\s\S]*dica fraca[\s\S]*"media"/);
+  assert.match(p, /"a", "b", "dica verde" ou "nenhuma"/);
+  assert.match(p, /conhecimento médico/i);
+  assert.doesNotMatch(p, /\bem [A-E]\b|Gabarito:\s*[A-E]/);
+};
+
+test('regras de gabarito (prioridade a/b/c, nunca a marca do aluno) em A, B e verificação', () => {
+  regrasGabarito(promptExtracao({ pagIni: 1, pagFim: 3, variante: 'A' }));
+  regrasGabarito(promptExtracao({ pagIni: 1, pagFim: 3, variante: 'B' }));
+  regrasGabarito(promptVerificacao({ itens }));
+});
+
+test('extração: transcrição literal, sem texto de interface, feedback não é alternativa', () => {
+  for (const variante of ['A', 'B']) {
+    const p = promptExtracao({ pagIni: 1, pagFim: 3, variante });
+    assert.match(p, /EXATAMENTE como está impresso, inclusive erros de digitação/);
+    assert.match(p, /não corrija a ortografia/);
+    assert.match(p, /Escolha uma opção:/);
+    assert.match(p, /Marcar questão/);
+    assert.match(p, /caixas de feedback NÃO são alternativas/i);
+    assert.match(p, /a\., b\., c\., d\., e\./);
+  }
+});
+
+test('extração: releitura de números dígito por dígito e campo numeros_lidos', () => {
+  for (const variante of ['A', 'B']) {
+    const p = promptExtracao({ pagIni: 1, pagFim: 3, variante });
+    assert.match(p, /dígito por dígito/);
+    assert.match(p, /"numeros_lidos"/);
+    assert.ok(p.slice(p.indexOf('{"questoes"')).includes('"numeros_lidos"'));
+  }
+});
