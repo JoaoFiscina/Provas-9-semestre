@@ -362,8 +362,10 @@ details.dd>.ddb{padding:0 18px 16px}</style>
   <button class="btn pri" id="next">Próxima</button>
 </div></nav>
 
+<script src="js/nucleo.js"></script>
 <script>
 {
+const {gk}=window.BQ;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
@@ -386,17 +388,17 @@ setTheme(LS.get('bq-theme','auto'));setFz(LS.get('bq-fz','1'));
 ['dedup','shuf','shufo'].forEach(i=>$(i).addEventListener('change',stats));
 
 // mesma questão em outras provas (campo d)
-const grp=q=>q.d==null?[q]:Q.filter(x=>x.d===q.d);
+const grp=q=>Q.filter(x=>gk(x)===gk(q));
 // última tentativa nesta questão; com "Esconder repetidas" ligado, vale a última em qualquer cópia dela
 function lastOf(q,dd){let b=null;for(const x of dd?grp(q):[q]){const h=hist[x.id];if(h&&(!b||(h.t||0)>(b.t||0)))b=h}return b}
 function filtered(m=opts.m){
   const dd=$('dedup').checked;
   let r=Q.filter(q=>opts.p==='all'||q.p==+opts.p);
   if(dd){const keep=new Map();
-    for(const q of r){const k=q.d==null?q.id:'d'+q.d,cur=keep.get(k);
+    for(const q of r){const k=gk(q),cur=keep.get(k);
       // de cada grupo de repetidas fica a cópia feita por último (ou a primeira, se nenhuma foi feita)
       if(!cur||(hist[q.id]?.t||0)>(hist[cur.id]?.t||0))keep.set(k,q)}
-    r=r.filter(q=>keep.get(q.d==null?q.id:'d'+q.d)===q)}
+    r=r.filter(q=>keep.get(gk(q))===q)}
   if(m==='new')r=r.filter(q=>!lastOf(q,dd));
   if(m==='mark')r=r.filter(q=>MARK[nkey(q)]);
   if(m==='wrong')r=r.filter(q=>{const h=lastOf(q,dd);return h&&!h.na&&!h.ok});
@@ -500,7 +502,7 @@ function rev(){
   $('ra').innerHTML=['all',...areas].map(a=>`<button data-v="${esc(a)}" aria-pressed="${ra===a}">${a==='all'?'Todas':esc(a)}</button>`).join('');
   const s=$('rq').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
   const seen=new Set(),items=[];
-  for(const q of Q){const key=q.d??q.id;if(seen.has(key))continue;seen.add(key);
+  for(const q of Q){const key=gk(q);if(seen.has(key))continue;seen.add(key);
     if(ra!=='all'&&q.a!==ra)continue;
     const txt=(q.tm+' '+q.k+' '+q.s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
     if(s&&!txt.includes(s))continue;items.push(q)}
@@ -564,7 +566,7 @@ let MARK={};try{MARK=JSON.parse(LS.get('bq-mark','{}'))||{}}catch(e){MARK={}}
 const saveMark=()=>LS.set('bq-mark',JSON.stringify(MARK));
 const mkTxt=on=>on?'★ Marcada para ver depois':'☆ Ver depois';
 const saveHL=()=>LS.set('bq-hl',JSON.stringify(HL)),saveNotes=()=>LS.set('bq-notes',JSON.stringify(NOTES));
-const nkey=q=>q.d==null?q.id:'d'+q.d;
+const nkey=gk;
 function mergeR(rs){rs=(rs||[]).filter(r=>Array.isArray(r)&&+r[1]>+r[0]).map(r=>[+r[0],+r[1]]).sort((a,b)=>a[0]-b[0]);const o=[];
   for(const r of rs){const l=o[o.length-1];if(l&&r[0]<=l[1])l[1]=Math.max(l[1],r[1]);else o.push(r)}return o}
 // envolve os trechos grifados em <mark>; vai do último para o primeiro para os cortes não deslocarem os anteriores
@@ -704,7 +706,7 @@ function iaBlock(q,order,a){const x=q.ia;
   const li=order.map(o=>{const v=x.a?.[o.l];if(!v)return'';const pk=a&&a.pick===o.l&&!v.ok;
     return `<li class="${v.ok?'ok':pk?'pk':''}"><span class="L">${esc(o.l)}</span><span><small>${v.ok?(q.g?'Resposta':'Resposta provável'):'Não é a resposta'}${a&&a.pick===o.l?' · você marcou':''}</small>${md(v.t)}</span></li>`}).join('');
   return `<div class="ex ia iax"><p class="iah">Explicação por alternativa</p><p class="iasub">Escrita por inteligência artificial com base na correção da prova e em diretrizes. Pode conter erros: confira na bibliografia.</p><p>${md(x.r)}</p><ul class="iaal">${li}</ul>${x.p?`<p class="iapg"><b>Pegadinha:</b> ${md(x.p)}</p>`:''}${x.f?.length?`<p class="iaf">Base: ${x.f.map(esc).join('; ')}</p>`:''}</div>`}
-function dupTags(q){if(q.d==null)return'';return Q.filter(x=>x.d===q.d&&x.id!==q.id).map(x=>`<span class="tag">Também na Prova ${x.p}, Q${x.n}</span>`).join('')}
+function dupTags(q){return Q.filter(x=>gk(x)===gk(q)&&x.id!==q.id).map(x=>`<span class="tag">Também na Prova ${x.p}, Q${x.n}</span>`).join('')}
 
 function render(){
   const {q,order}=set[idx],a=session[q.id];
@@ -724,7 +726,7 @@ function render(){
   if(a){
     const go=q.o.find(o=>o.l===q.g);
     // as cópias repetidas da Prova 3 quase nunca trazem correção: usa a da mesma questão em outra prova
-    const tw=!q.c&&q.d!=null?Q.find(x=>x.d===q.d&&x.id!==q.id&&x.c):null;
+    const tw=!q.c?Q.find(x=>gk(x)===gk(q)&&x.id!==q.id&&x.c):null;
     // correção escrita por IA para as questões que a prova não explicava (campo cia), sempre identificada
     const ia=q.ia?iaBlock(q,order,a):!q.c&&!tw&&q.cia?`<div class="ex ia"><p class="iah">Correção sugerida por IA</p><p class="iasub">A prova não trazia explicação. Este texto foi escrito por inteligência artificial e pode conter erros: confira na bibliografia.</p><p>${md(q.cia)}</p></div>`:'';
     if(!q.g){const x=q.o.find(o=>o.mk==='x');

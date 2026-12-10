@@ -36,3 +36,11 @@ test('numProva / rotuloProva', () => {
   assert.equal(rotuloProva({ id: 's09-x-p1.q01' }, cat), 'Prova Especial');
   assert.equal(rotuloProva({ id: 's09-y-p2.q01' }, cat), 'Prova 5');
 });
+test('rotuloProva com catalogo nulo em id de formato novo nao lanca', () => {
+  assert.doesNotThrow(() => rotuloProva({ id: 's09-x-p1.q01' }, null));
+  assert.equal(rotuloProva({ id: 's09-x-p1.q01' }, null), 'Prova 0');
+});
+test('numeros legados de p continuam valendo', () => {
+  assert.equal(rotuloProva({ id: '2-5', p: 2 }, null), 'Prova 2');
+  assert.equal(numProva({ id: '2-5', p: 2 }, null), 2);
+});
