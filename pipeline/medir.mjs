@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Mede a extração do pipeline (consolidado.json) contra os dados verificados (questoes.json).
 // Casamento por similaridade do enunciado normalizado (não por posição).
-// falsos_repetidos = questões esperadas sem par na extração (sumiram, p.ex. por dedup indevida de sobreposição);
-// extras = extraídas sem par (inclui duplicatas que sobraram).
+// falsos_repetidos = extraídas que duplicam uma esperada já casada com outra extraída (duplicata que sobrou);
+// nao_encontradas = esperadas sem nenhuma extraída; extras = todas as extraídas sem par.
+// Todos os percentuais usam as ESPERADAS como denominador; *_sobre_encontradas usa só as casadas.
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { norm, trigramas, jaccard } from './lib/normaliza.mjs';
@@ -56,6 +57,7 @@ export function medir(consolidadoPath, questoesJsonPath, provaNumero) {
   const ausentes = esp.filter((_, j) => !usadoE.has(j));
   for (const e of ausentes) divergencias.push({ n: e.n, campo: 'ausente', esperado: e.s.slice(0, 80), obtido: null });
   const extras = ext.filter((_, i) => !usadoX.has(i));
+  const duplicadas = ext.filter((_, i) => !usadoX.has(i) && cand.some((c) => c.i === i && usadoE.has(c.j))).length;
   for (const x of extras) divergencias.push({ n: x.n ?? x.seq ?? null, campo: 'extra', esperado: null, obtido: String(x.s ?? '').slice(0, 80) });
   return {
     extraidas: ext.length,
@@ -63,11 +65,14 @@ export function medir(consolidadoPath, questoesJsonPath, provaNumero) {
     casadas: pares.length,
     enunciado_exato_pct: pct(enun, esp.length),
     alternativas_exatas_pct: pct(altOk, esp.length),
-    gabarito_certo_pct: pct(gabOk, pares.length),
+    gabarito_certo_pct: pct(gabOk, esp.length),
+    gabarito_certo_pct_sobre_encontradas: pct(gabOk, pares.length),
     gabarito_null: gabNull,
-    numeracao_ok_pct: pct(numOk, pares.length),
+    numeracao_ok_pct: pct(numOk, esp.length),
+    numeracao_ok_pct_sobre_encontradas: pct(numOk, pares.length),
     divergencias,
-    falsos_repetidos: ausentes.length,
+    falsos_repetidos: duplicadas,
+    nao_encontradas: ausentes.length,
     extras: extras.length,
   };
 }

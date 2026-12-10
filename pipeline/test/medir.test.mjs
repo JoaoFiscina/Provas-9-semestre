@@ -60,11 +60,16 @@ test('enunciado, alternativa, gabarito e numeracao divergentes', () => {
   assert.ok(tipos.includes('3:numeracao'));
 });
 
-test('questao esperada ausente conta como falso repetido (perdida)', () => {
+test('questao esperada ausente: nao_encontradas, nao falso repetido, e baixa gabarito/numeracao (denominador = esperadas)', () => {
   const [c, q] = arquivos([ext(1, S1, 'a'), ext(2, S3, 'c')], [esp(1, S1, 'a'), esp(2, S2, 'b'), esp(3, S3, 'c')]);
   const r = medir(c, q, 7);
-  assert.equal(r.falsos_repetidos, 1);
+  assert.equal(r.nao_encontradas, 1);
+  assert.equal(r.falsos_repetidos, 0);
   assert.equal(r.enunciado_exato_pct, 66.7);
+  assert.equal(r.gabarito_certo_pct, 66.7);
+  assert.equal(r.gabarito_certo_pct_sobre_encontradas, 100);
+  assert.equal(r.numeracao_ok_pct, 33.3); // S3 veio com seq 2, esperado 3
+  assert.equal(r.numeracao_ok_pct_sobre_encontradas, 50);
   assert.ok(r.divergencias.some((d) => d.n === 2 && d.campo === 'ausente'));
 });
 
@@ -73,6 +78,8 @@ test('extra duplicada nao casa duas vezes com a mesma esperada', () => {
   const r = medir(c, q, 7);
   assert.equal(r.extraidas, 2);
   assert.equal(r.extras, 1);
+  assert.equal(r.falsos_repetidos, 1);
+  assert.equal(r.nao_encontradas, 0);
   assert.equal(r.enunciado_exato_pct, 100);
 });
 
