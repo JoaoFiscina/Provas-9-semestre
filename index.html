@@ -365,7 +365,7 @@ details.dd>.ddb{padding:0 18px 16px}</style>
 <script src="js/nucleo.js"></script>
 <script>
 {
-const {gk}=window.BQ;
+const {gk,numProva,rotuloProva}=window.BQ;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
@@ -393,7 +393,7 @@ const grp=q=>Q.filter(x=>gk(x)===gk(q));
 function lastOf(q,dd){let b=null;for(const x of dd?grp(q):[q]){const h=hist[x.id];if(h&&(!b||(h.t||0)>(b.t||0)))b=h}return b}
 function filtered(m=opts.m){
   const dd=$('dedup').checked;
-  let r=Q.filter(q=>opts.p==='all'||q.p==+opts.p);
+  let r=Q.filter(q=>opts.p==='all'||numProva(q)==+opts.p);
   if(dd){const keep=new Map();
     for(const q of r){const k=gk(q),cur=keep.get(k);
       // de cada grupo de repetidas fica a cópia feita por último (ou a primeira, se nenhuma foi feita)
@@ -404,7 +404,7 @@ function filtered(m=opts.m){
   if(m==='wrong')r=r.filter(q=>{const h=lastOf(q,dd);return h&&!h.na&&!h.ok});
   return r}
 function stats(){
-  const r=filtered(),base=Q.filter(q=>opts.p==='all'||q.p==+opts.p);
+  const r=filtered(),base=Q.filter(q=>opts.p==='all'||numProva(q)==+opts.p);
   const ans=base.filter(q=>hist[q.id]&&q.g),ok=ans.filter(q=>hist[q.id].ok);
   $('sN').textContent=r.length;$('sA').textContent=base.filter(q=>hist[q.id]).length+'/'+base.length;
   $('sP').textContent=ans.length?Math.round(100*ok.length/ans.length)+'%':'–';
@@ -414,7 +414,7 @@ function stats(){
   $('start').disabled=!r.length;$('start').textContent=r.length?`Começar (${r.length})`:'Nada neste filtro'}
 
 function progress(){
-  $('pg').innerHTML=[1,2,3].map(p=>{const b=Q.filter(q=>q.p===p),f=b.filter(q=>hist[q.id]),na=f.filter(q=>hist[q.id].na).length,k=f.filter(q=>hist[q.id].ok).length,w=f.length-k-na,n=b.length||1;
+  $('pg').innerHTML=[1,2,3].map(p=>{const b=Q.filter(q=>numProva(q)===p),f=b.filter(q=>hist[q.id]),na=f.filter(q=>hist[q.id].na).length,k=f.filter(q=>hist[q.id].ok).length,w=f.length-k-na,n=b.length||1;
     return `<div class="pgr"><span>Prova ${p}</span><span class="pgb" title="${k} certas, ${w} erradas${na?`, ${na} sem gabarito`:''}"><i class="k" style="width:${100*k/n}%"></i><i class="w" style="width:${100*w/n}%"></i><i class="n" style="width:${100*na/n}%"></i></span><span>${f.length}/${b.length}</span></div>`}).join('')}
 // código do progresso: BQ2 leva histórico, anotações e grifos; BQ1 (versões antigas) só o histórico
 const b64e=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))),b64d=s=>JSON.parse(decodeURIComponent(escape(atob(s))));
@@ -510,7 +510,7 @@ function rev(){
   let h='';for(const a of areas){const g=items.filter(q=>q.a===a);if(!g.length)continue;
     h+=`<h2 class="area">${esc(a)}</h2>`+g.map(q=>{const all=grp(q),last=lastOf(q,true);
       const st=!last?'':last.na?' ·':last.ok?' ✓':' ✗';
-      return `<div class="kc"><h3>${esc(q.tm)}${st}</h3><p>${md(q.k)}</p><div class="src">${all.map(x=>`<button data-q="${esc(x.id)}">Prova ${x.p} · Q${x.n}</button>`).join('')}</div></div>`}).join('')}
+      return `<div class="kc"><h3>${esc(q.tm)}${st}</h3><p>${md(q.k)}</p><div class="src">${all.map(x=>`<button data-q="${esc(x.id)}">${rotuloProva(x)} · Q${x.n}</button>`).join('')}</div></div>`}).join('')}
   $('rl').innerHTML=h||'<p class="mut">Nada encontrado.</p>'}
 $('rq').addEventListener('input',rev);
 $('ra').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ra=b.dataset.v;rev()});
@@ -534,7 +534,7 @@ function loadSess(){let s;try{s=JSON.parse(LS.get(SK,'null'))}catch(e){return nu
   const ses={};for(const[id,p]of Object.entries(s.ses||{})){const q=byId[id],h=hist[id];if(q&&h&&h.pick===p)ses[id]={pick:p,ok:!!q.g&&p===q.g}}
   return{items,idx:Math.min(Math.max(0,+s.idx||0),items.length-1),ses}}
 function showResume(){const s=Q.length&&loadSess(),el=$('resume');if(!s){el.classList.add('hide');return}
-  const done=Object.keys(s.ses).length,ps=[...new Set(s.items.map(x=>x.q.p))].sort();
+  const done=Object.keys(s.ses).length,ps=[...new Set(s.items.map(x=>numProva(x.q)))].sort();
   el.innerHTML=`<h2>Continuar de onde parou</h2><p>Questão ${s.idx+1} de ${s.items.length} · ${ps.length===1?'Prova '+ps[0]:'Provas '+ps.join(', ')} · ${done} respondida${done===1?'':'s'} nesta rodada.</p><div class="row"><button class="btn pri" id="resgo">Continuar</button><button class="btn" id="resno">Descartar rodada</button></div>`;
   el.classList.remove('hide');
   $('resgo').onclick=()=>{set=s.items;idx=s.idx;session=s.ses;st={};fromRev=false;prev0=JSON.parse(JSON.stringify(hist));for(const id in session)delete prev0[id];show('quiz');render()};
@@ -637,19 +637,19 @@ function cadItems(){const m=new Map();
   for(const[k,n]of Object.entries(NOTES)){const q=byId[n.id]||Q.find(x=>nkey(x)===k);if(q)m.set(k,{q,n,u:n.u||0,g:[]})}
   for(const[id,rs]of Object.entries(HL)){const q=byId[id];if(!q||!rs?.length)continue;const k=nkey(q),it=m.get(k)||{q,n:null,u:0,g:[]};
     const tx=plain(q);for(const r of rs)it.g.push(tx.slice(r[0],r[1]));m.set(k,it)}
-  return[...m.values()].sort((a,b)=>b.u-a.u||a.q.p-b.q.p||a.q.n-b.q.n)}
+  return[...m.values()].sort((a,b)=>b.u-a.u||numProva(a.q)-numProva(b.q)||a.q.n-b.q.n)}
 const fold=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 function cad(){$('cadseg').children[1].innerHTML='O que errei'+(Q.length?`<small>${errItems().length}</small>`:'');if(cadMode==='erros')return cadErr();const s=fold($('cq').value.trim()),all=cadItems();
   const items=all.filter(it=>!s||fold(it.q.tm+' '+(it.n?.t||'')+' '+it.g.join(' ')).includes(s));
   $('cadcp').disabled=!all.length;
   if(!all.length){$('cl').innerHTML='<p class="mut">Seu caderno está vazio. Abra uma questão, toque em "Anotação" e escreva; ou selecione um trecho do enunciado e toque em "Grifar".</p>';return}
   $('cl').innerHTML=items.map(it=>{const q=it.q;
-    return `<div class="nb"><div class="nbh">${grp(q).map(x=>`<button data-q="${esc(x.id)}">Prova ${x.p} · Q${x.n}</button>`).join('')}<small>${esc(q.tm)}${it.u?' · '+new Date(it.u).toLocaleDateString('pt-BR'):''}</small></div>${it.n?`<p class="nbt">${esc(it.n.t)}</p>`:''}${it.g.length?`<p class="nbg">Grifos: ${it.g.map(g=>`<mark>${esc(g)}</mark>`).join(' · ')}</p>`:''}</div>`}).join('')||'<p class="mut">Nada encontrado.</p>'}
+    return `<div class="nb"><div class="nbh">${grp(q).map(x=>`<button data-q="${esc(x.id)}">${rotuloProva(x)} · Q${x.n}</button>`).join('')}<small>${esc(q.tm)}${it.u?' · '+new Date(it.u).toLocaleDateString('pt-BR'):''}</small></div>${it.n?`<p class="nbt">${esc(it.n.t)}</p>`:''}${it.g.length?`<p class="nbg">Grifos: ${it.g.map(g=>`<mark>${esc(g)}</mark>`).join(' · ')}</p>`:''}</div>`}).join('')||'<p class="mut">Nada encontrado.</p>'}
 $('cq').addEventListener('input',cad);
 $('cl').addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b&&byId[b.dataset.q])openOne(byId[b.dataset.q],'cad')});
 $('cadcp').addEventListener('click',async()=>{if(cadMode==='erros'){try{await navigator.clipboard.writeText(errText());$('cadmsg').textContent='Relatório copiado. Cole onde quiser (WhatsApp, Notas, Docs).'}catch(e){$('cadmsg').textContent='Não consegui copiar automaticamente neste navegador.'}return}
   const t=cadItems().map(it=>{const q=it.q;
-    return `${grp(q).map(x=>`Prova ${x.p} Q${x.n}`).join(' / ')} — ${q.tm}\n${it.n?it.n.t+'\n':''}${it.g.length?'Grifos: '+it.g.map(g=>'"'+g+'"').join('; ')+'\n':''}`}).join('\n');
+    return `${grp(q).map(x=>`${rotuloProva(x)} Q${x.n}`).join(' / ')} — ${q.tm}\n${it.n?it.n.t+'\n':''}${it.g.length?'Grifos: '+it.g.map(g=>'"'+g+'"').join('; ')+'\n':''}`}).join('\n');
   try{await navigator.clipboard.writeText(t);$('cadmsg').textContent='Caderno copiado. Cole onde quiser (WhatsApp, Notas, Docs).'}
   catch(e){$('cadmsg').textContent='Não consegui copiar automaticamente neste navegador.'}});
 
@@ -664,7 +664,7 @@ function errItems(){const seen=new Set(),out=[];
 function why(q,l){const o=q.o.find(x=>x.l===l);if(o?.c)return{t:o.c,ia:false};const v=q.ia?.a?.[l];return v?{t:v.t,ia:true}:null}
 function errCard(it){const q=it.q,p=it.h.pick,g=q.g,op=q.o.find(o=>o.l===p),og=q.o.find(o=>o.l===g),wp=why(q,p),wg=why(q,g),n=NOTES[nkey(q)];
   const w=x=>x?`<p class="errw">${x.ia?'<span class="iatag">IA</span>':'<b>Prova:</b> '}${md(x.t)}</p>`:'';
-  return `<div class="nb err"><div class="nbh">${grp(q).map(x=>`<button data-q="${esc(x.id)}">Prova ${x.p} · Q${x.n}</button>`).join('')}<small>${esc(q.tm)}${it.h.t?' · errou em '+new Date(it.h.t).toLocaleDateString('pt-BR'):''}</small></div>
+  return `<div class="nb err"><div class="nbh">${grp(q).map(x=>`<button data-q="${esc(x.id)}">${rotuloProva(x)} · Q${x.n}</button>`).join('')}<small>${esc(q.tm)}${it.h.t?' · errou em '+new Date(it.h.t).toLocaleDateString('pt-BR'):''}</small></div>
     <p class="nbt" style="margin:0 0 8px">${esc(q.s.length>220?q.s.slice(0,220)+'…':q.s)}</p>
     <p class="errl bad"><b>Você marcou ${esc((p||'').toUpperCase())}:</b> ${md(op?.t||'')}</p>${w(wp)}
     <p class="errl ok"><b>Certa ${esc((g||'').toUpperCase())}:</b> ${md(og?.t||'')}</p>${w(wg)}
@@ -682,7 +682,7 @@ function cadErr(){const s=fold($('cq').value.trim()),all=errItems();
 function errText(){const all=errItems();if(!all.length)return'';let t=`Relatório do que errei (${all.length} questões)\n`,area='';
   const strip=s=>String(s||'').replace(/\*\*?/g,'');
   for(const it of all){const q=it.q,p=it.h.pick,g=q.g,wp=why(q,p),wg=why(q,g);if(q.a!==area){area=q.a;t+=`\n== ${area} ==\n`}
-    t+=`\n${grp(q).map(x=>`Prova ${x.p} Q${x.n}`).join(' / ')} — ${q.tm}\nMarquei ${p.toUpperCase()}: ${strip(q.o.find(o=>o.l===p)?.t)}\n${wp?(wp.ia?'(IA) ':'')+strip(wp.t)+'\n':''}Certa ${g.toUpperCase()}: ${strip(q.o.find(o=>o.l===g)?.t)}\n${wg?(wg.ia?'(IA) ':'')+strip(wg.t)+'\n':''}${q.k?'Ponto-chave: '+strip(q.k)+'\n':''}`}
+    t+=`\n${grp(q).map(x=>`${rotuloProva(x)} Q${x.n}`).join(' / ')} — ${q.tm}\nMarquei ${p.toUpperCase()}: ${strip(q.o.find(o=>o.l===p)?.t)}\n${wp?(wp.ia?'(IA) ':'')+strip(wp.t)+'\n':''}Certa ${g.toUpperCase()}: ${strip(q.o.find(o=>o.l===g)?.t)}\n${wg?(wg.ia?'(IA) ':'')+strip(wg.t)+'\n':''}${q.k?'Ponto-chave: '+strip(q.k)+'\n':''}`}
   return t}
 function setCadMode(m){cadMode=m;for(const b of $('cadseg').children)b.setAttribute('aria-pressed',b.dataset.v===m);
   $('cadlead').textContent=m==='erros'?'As questões que você errou (vale a última tentativa), com a resposta certa e o porquê. Ao acertar depois, ela sai daqui.':'Suas anotações e grifos, com link para cada questão. Para anotar, abra uma questão e toque em "Anotação".';
@@ -706,7 +706,7 @@ function iaBlock(q,order,a){const x=q.ia;
   const li=order.map(o=>{const v=x.a?.[o.l];if(!v)return'';const pk=a&&a.pick===o.l&&!v.ok;
     return `<li class="${v.ok?'ok':pk?'pk':''}"><span class="L">${esc(o.l)}</span><span><small>${v.ok?(q.g?'Resposta':'Resposta provável'):'Não é a resposta'}${a&&a.pick===o.l?' · você marcou':''}</small>${md(v.t)}</span></li>`}).join('');
   return `<div class="ex ia iax"><p class="iah">Explicação por alternativa</p><p class="iasub">Escrita por inteligência artificial com base na correção da prova e em diretrizes. Pode conter erros: confira na bibliografia.</p><p>${md(x.r)}</p><ul class="iaal">${li}</ul>${x.p?`<p class="iapg"><b>Pegadinha:</b> ${md(x.p)}</p>`:''}${x.f?.length?`<p class="iaf">Base: ${x.f.map(esc).join('; ')}</p>`:''}</div>`}
-function dupTags(q){return Q.filter(x=>gk(x)===gk(q)&&x.id!==q.id).map(x=>`<span class="tag">Também na Prova ${x.p}, Q${x.n}</span>`).join('')}
+function dupTags(q){return Q.filter(x=>gk(x)===gk(q)&&x.id!==q.id).map(x=>`<span class="tag">Também na ${rotuloProva(x)}, Q${x.n}</span>`).join('')}
 
 function render(){
   const {q,order}=set[idx],a=session[q.id];
@@ -714,7 +714,7 @@ function render(){
   $('toptxt').textContent=`${idx+1} de ${set.length} · ${right}/${done} certas`;
   $('barfill').style.width=(100*(idx+1)/set.length)+'%';
   const pv=prev0[q.id];
-  let h=`<div class="q-hud"><span class="tag">Prova ${q.p} · Questão ${q.n}</span>${pv?`<span class="tag done">Já feita: ${pv.na?'sem gabarito':pv.ok?'acertou':'errou'}</span>`:''}${dupTags(q)}<button class="tag mktog" type="button" aria-pressed="${!!MARK[nkey(q)]}" title="Marca esta questão para rever depois (filtro Marcadas na tela inicial)">${mkTxt(!!MARK[nkey(q)])}</button><button class="tag hltog" type="button" aria-pressed="${hlAuto}" title="Liga ou desliga o grifo automático ao selecionar texto">${hlTogTxt()}</button></div><div class="stem">${md(q.s)}</div>`;
+  let h=`<div class="q-hud"><span class="tag">${rotuloProva(q)} · Questão ${q.n}</span>${pv?`<span class="tag done">Já feita: ${pv.na?'sem gabarito':pv.ok?'acertou':'errou'}</span>`:''}${dupTags(q)}<button class="tag mktog" type="button" aria-pressed="${!!MARK[nkey(q)]}" title="Marca esta questão para rever depois (filtro Marcadas na tela inicial)">${mkTxt(!!MARK[nkey(q)])}</button><button class="tag hltog" type="button" aria-pressed="${hlAuto}" title="Liga ou desliga o grifo automático ao selecionar texto">${hlTogTxt()}</button></div><div class="stem">${md(q.s)}</div>`;
   if(q.img)h+=`<figure class="fig"><img src="${esc(q.img)}" alt="Imagem da questão${q.imgd?': '+esc(q.imgd):''}"></figure>`;
   if(q.imgd)h+=`<details class="imgd"><summary>Descrição da imagem em texto</summary><p>${md(q.imgd)}</p></details>`;
   h+='<div class="opts">'+order.map(o=>{
@@ -735,7 +735,7 @@ function render(){
       if(q.gt&&/^\(/.test(q.gt))h+=`<p class="mut">${md(q.gt)}</p>`;
       if(q.k)h+=`<p class="key"><b>Ponto-chave — ${esc(q.tm)}:</b> ${md(q.k)}</p>`;
       if(q.c)h+=`<p class="ex"><b>Correção:</b> ${md(q.c)}</p>`;
-      else if(tw)h+=`<p class="ex"><b>Correção</b> (da Prova ${tw.p}, Q${tw.n}, que é a mesma questão): ${md(tw.c)}</p>`;
+      else if(tw)h+=`<p class="ex"><b>Correção</b> (da ${rotuloProva(tw)}, Q${tw.n}, que é a mesma questão): ${md(tw.c)}</p>`;
       if(q.x)h+=`<p class="ex">${md(q.x)}</p>`;
       h+=ia;
       if(!q.c&&!tw&&!q.x&&!go?.c&&!q.k&&!ia)h+=`<p class="mut">A prova não trazia explicação para esta questão.</p>`;
@@ -776,7 +776,7 @@ function end(fin){
   const pct=graded.length?Math.round(100*ok.length/graded.length):0,left=set.length-items.length;
   $('end').innerHTML=`<h1>${ok.length} de ${graded.length} certas</h1><p class="lead">${pct}% de acerto nesta rodada${left?` · ${left} ${fin?'questões puladas':'questões ainda não feitas'}`:''}.</p>
   <div class="row"><button class="btn pri" id="redo" ${wrong.length?'':'disabled'}>Refazer as ${wrong.length} erradas</button>${wrong.length?'<button class="btn" id="errrep">Ver relatório do que errei</button>':''}${!fin&&left?'<button class="btn" id="cont">Continuar a rodada</button>':''}<button class="btn" id="home2">Voltar ao início</button></div>
-  <div class="list">${items.map(s=>{const a=session[s.q.id];return `<button class="li" data-i="${set.indexOf(s)}"><span class="dot ${s.q.g?(a.ok?'ok':'bad'):''}"></span><span><small>Prova ${s.q.p} · Q${s.q.n} · marcou ${esc(a.pick.toUpperCase())}${s.q.g?' · certa '+esc(s.q.g.toUpperCase()):' · sem gabarito'}</small><br>${esc(s.q.s.slice(0,120))}…</span></button>`}).join('')}</div>`;
+  <div class="list">${items.map(s=>{const a=session[s.q.id];return `<button class="li" data-i="${set.indexOf(s)}"><span class="dot ${s.q.g?(a.ok?'ok':'bad'):''}"></span><span><small>${rotuloProva(s.q)} · Q${s.q.n} · marcou ${esc(a.pick.toUpperCase())}${s.q.g?' · certa '+esc(s.q.g.toUpperCase()):' · sem gabarito'}</small><br>${esc(s.q.s.slice(0,120))}…</span></button>`}).join('')}</div>`;
   show('end');$('toptxt').textContent='Resultado';$('barfill').style.width='100%';
   $('redo').onclick=()=>start(wrong.map(s=>s.q));
   if($('errrep'))$('errrep').onclick=()=>{cadMode='erros';show('cad');setCadMode('erros')};
@@ -822,7 +822,7 @@ try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.tes
 // app que fica aberto em segundo plano (celular) confere se há versão nova ao voltar para a tela
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Q.length)loadUpdates(false)});
 fetch('questoes.json?v='+APP_VERSION,{cache:'no-store'}).then(r=>r.json()).then(d=>{Q=d;d.forEach(q=>byId[q.id]=q);
-  for(const b of $('segP').children)if(b.dataset.v!=='all')b.innerHTML=`Prova ${b.dataset.v}<small>${Q.filter(q=>q.p==+b.dataset.v).length}</small>`;
+  for(const b of $('segP').children)if(b.dataset.v!=='all')b.innerHTML=`Prova ${b.dataset.v}<small>${Q.filter(q=>numProva(q)==+b.dataset.v).length}</small>`;
   $('loadmsg').textContent=`${d.length} questões com gabarito e correção na hora. Seu histórico fica salvo neste aparelho.`;
   stats();showResume();loadUpdates(true)})
 .catch(()=>{$('loadmsg').textContent='Não consegui carregar as questões. Recarregue a página.'});
