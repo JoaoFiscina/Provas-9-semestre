@@ -1,0 +1,2027 @@
+{
+  "id": "s09-p1",
+  "semestre": 9,
+  "titulo": "Prova 1",
+  "periodo": "2025.1",
+  "ordem": 1,
+  "questoes": [
+    {
+      "id": "1-1",
+      "p": 1,
+      "n": 1,
+      "s": "O autocuidado é uma ação desenvolvida em situações concretas da vida na qual a pessoa a dirige para si mesma, ou para regular os fatores que afetam seu próprio desenvolvimento, atividades em benefício da vida, saúde e bem-estar. Sobre o autocuidado em saúde é correto afirmar:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Ter uma dieta equilibrada, controlar o peso, praticar regularmente exercícios físicos e controlar continuamente a glicemia e pressão arterial são condições necessárias e suficientes para manutenção da saúde e a qualidade de vida da população",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "As estratégias educativas adotadas, as rodas de conversas, campanhas educativas, palestras  dialogadas e orientações individuais e em grupo, se fundamentam na perspectiva da educação em saúde e tem o potencial de estimular a autonomia e a conscientização para o autocuidado em saúde.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Usar corretamente as medicações e ter bons hábitos de vida promove a autonomia e fortalece o autocuidado e, consequentemente, dispensa a necessidade do usuário frequentar regularmente um serviço de saúde.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "A pedagogia da transformação tem como objetivo levar o conhecimento técnico científico de saúde à população que não tem conhecimento suficiente para promover mudanças em seu estilo de vida.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "b",
+      "gt": "As estratégias educativas adotadas, as rodas de conversas, campanhas educativas, palestras dialogadas e orientações individuais e em grupo, se fundamentam na perspectiva da educação em saúde e tem o potencial de estimular a autonomia e a conscientização para o autocuidado em saúde.",
+      "c": "As estratégias educativas adotadas, as rodas de conversas, campanhas educativas, palestras dialogadas e orientações individuais e em grupo, se fundamentam na perspectiva da educação em saúde e tem o potencial de estimular a autonomia e a conscientização sobre o autocuidado em saúde. REFERÊNCIA Educação em saúde como estratégia para a adesão ao autocuidado e às práticas de saúde em uma unidade de saúde da família - Gabriel Fernandes de Sousa1, Karolinny Donato Pinto de Oliveira, Sandra Maria Dias de Queiroz",
+      "x": "",
+      "img": null,
+      "d": 0,
+      "a": "Saúde Coletiva e MFC",
+      "tm": "Autocuidado e educação em saúde",
+      "k": "Educação em saúde dialogada (rodas, grupos, orientações) estimula autonomia e autocuidado. Errado: hábitos \"suficientes\" sozinhos, dispensar o serviço de saúde, ou pedagogia \"transmissiva\" de cima para baixo.",
+      "ia": {
+        "r": "A questão pede a afirmação correta sobre **autocuidado** e testa a diferença entre educação em saúde dialógica e o modelo tradicional, transmissivo. O autocuidado se fortalece quando o usuário ganha autonomia e consciência crítica, e isso vem de estratégias participativas (rodas, grupos, orientações dialogadas), não de listas de hábitos nem do afastamento do serviço.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Dieta, controle de peso, exercício e controle de glicemia e PA são importantes, mas não são **necessários e suficientes**: saúde e qualidade de vida dependem também de determinantes sociais, vínculo com o serviço, saúde mental e condições de vida. O termo absoluto derruba a alternativa."
+          },
+          "b": {
+            "ok": true,
+            "t": "Rodas de conversa, campanhas, palestras dialogadas e orientações individuais ou em grupo são estratégias de **educação em saúde** que, quando dialógicas, estimulam autonomia e conscientização, que é exatamente a base do autocuidado."
+          },
+          "c": {
+            "ok": false,
+            "t": "Autocuidado não substitui o acompanhamento: ele é feito em parceria com a equipe de saúde, e o usuário com doença crônica continua precisando de seguimento regular na APS para rastreio, ajuste de tratamento e prevenção de complicações."
+          },
+          "d": {
+            "ok": false,
+            "t": "O que a alternativa descreve é a **pedagogia da transmissão** (tradicional, vertical), em que o técnico deposita conhecimento num público visto como sem saber. A pedagogia problematizadora ou transformadora, de inspiração freireana, parte do saber e da realidade do usuário e constrói o conhecimento com ele."
+          }
+        },
+        "p": "Termos absolutos como *necessárias e suficientes* e *dispensa* costumam marcar a alternativa errada em questões de Saúde Coletiva.",
+        "f": [
+          "Ministério da Saúde. Política Nacional de Educação Popular em Saúde (2013)",
+          "Paulo Freire. Pedagogia do Oprimido",
+          "Ministério da Saúde. Cadernos de Atenção Básica: estratégias para o cuidado da pessoa com doença crônica (2014)"
+        ]
+      }
+    },
+    {
+      "id": "1-2",
+      "p": 1,
+      "n": 2,
+      "s": "Dorinha, 43 anos, teve Diabetes gestacional e permaneceu, desde então, tratando a condição com Metformina. Estava sem acompanhamento há muitos anos e, durante a pandemia, parou de seu cuidar. Hoje, ela retornou à consulta que agendou porque estava emagrecendo com exames que você solicitou no mês passado, mostrando glicemia em jejum 325 mg/dL e HbA1C 13,2%. Sobre o caso, é correto afirmar:",
+      "o": [
+        {
+          "l": "a",
+          "t": "A insulina NPH é o tratamento de escolha, sendo possível usar antidiabéticos orais posteriormente",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Os antidiabéticos orais podem ser tentados juntamente com mudança do estilo de vida",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "A paciente precisa ser internada para controle glicêmico rigoroso",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Não há dados suficientes para determinar o melhor tratamento neste momento",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "a",
+      "gt": "A insulina NPH é o tratamento de escolha, sendo possível usar antidiabéticos orais posteriormente",
+      "c": "A paciente do caso apresenta perda ponderal associada a glicemia em jejum maior que 250 mg/dL e hemoglobina glicada maior que 9%, estando sob risco de uma emergência em diabetes ou evento cardiovascular. Por isso, faz-se necessário redução urgente da glicemia, obtendo-se através do tratamento com Insulina. Com o controle glicêmico, pode-se associar antiadiabético oral, porém a escolha da medicação vai depender das características clínicas da paciente. Diretrizes Sociedade Brasileira de Diabetes, 2021-2022.",
+      "x": "",
+      "img": null,
+      "d": 1,
+      "a": "Clínica Médica",
+      "tm": "DM2 descompensado",
+      "k": "Perda de peso + GJ > 250 ou HbA1c > 9% (catabolismo) → insulina já (NPH); antidiabético oral depois. Internar só se emergência (CAD/EHH).",
+      "ia": {
+        "r": "O dado-chave é a **perda de peso** associada a glicemia de jejum de 325 mg/dL e HbA1c de 13,2%: é DM2 muito descompensado com sinais de catabolismo (glicotoxicidade, insulinopenia relativa). Nessa situação a diretriz da SBD indica **insulinização imediata**, e depois de controlar a glicemia é possível associar ou retornar a antidiabéticos orais. A questão testa quando insulinizar já ao diagnóstico ou na descompensação.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Com sintomas catabólicos (emagrecimento), glicemia acima de 250-300 mg/dL ou HbA1c acima de 9-10%, a SBD recomenda iniciar **insulina** (a NPH basal é a opção disponível no SUS). Com o controle da glicotoxicidade, antidiabéticos orais podem ser associados ou retomados conforme o perfil da paciente."
+          },
+          "b": {
+            "ok": false,
+            "t": "Antidiabéticos orais com mudança do estilo de vida não bastam com HbA1c de 13,2% e emagrecimento: eles reduzem em média 1 a 1,5 ponto da HbA1c, e a paciente catabólica precisa de redução rápida da glicemia com insulina."
+          },
+          "c": {
+            "ok": false,
+            "t": "Internação fica reservada para emergências hiperglicêmicas, como **cetoacidose diabética** ou **estado hiperglicêmico hiperosmolar**, ou instabilidade clínica. Nada no caso sugere isso, e a insulinização pode ser iniciada no ambulatório."
+          },
+          "d": {
+            "ok": false,
+            "t": "Os dados são suficientes: glicemia de jejum, HbA1c e o quadro clínico de catabolismo já definem a indicação de insulina, sem necessidade de mais exames para decidir a conduta inicial."
+          }
+        },
+        "p": "Achar que, por ser DM2, sempre se começa com oral: perda de peso com glicemia muito alta indica insulina já.",
+        "f": [
+          "Diretrizes da Sociedade Brasileira de Diabetes 2021-2022",
+          "Diretriz da Sociedade Brasileira de Diabetes 2023"
+        ]
+      }
+    },
+    {
+      "id": "1-3",
+      "p": 1,
+      "n": 3,
+      "s": "Parturiente, risco habitual, 26anos com gestação 38 semanas em Trabalho de parto espontâneo e sem bloqueio neuroaxial. partograma registra dilatação completa há 4h, bolsa rota, liquido amniótico claro, apresentação cefálico em OP e plano +3 de De Lee, com BCF 136bpm antes, durante e após as contrações. O diagnóstico e conduta mais adequada são:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Periodo expulsivo prolongado, cesárea",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Periodo expulsivo adequado, continuação do periodo expulsivo",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Periodo expulsivo prolongado, parto vaginal operatório",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Desproporção cefalopélvica absoluta, cesárea",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "c",
+      "gt": "Periodo expulsivo prolongado, parto vaginal operatório",
+      "c": "Paciente encontra-se em periodo expulsivo prolongado com feto em plano +3, apresentação cefálico, em OP e bolsa rota com BCF 136 bpm, preenchendo os critérios para aplicação de fórceps ou vácuo extrator.",
+      "x": "",
+      "img": null,
+      "d": 2,
+      "a": "Ginecologia e Obstetrícia",
+      "tm": "Período expulsivo prolongado",
+      "k": "Sem analgesia: expulsivo > 3h em primípara (> 2h multípara) = prolongado. Plano +3, cefálico, BCF bom, bolsa rota → parto vaginal operatório (fórcipe/vácuo), não cesárea.",
+      "ia": {
+        "r": "A parturiente está com **dilatação completa há 4 horas** sem analgesia, o que caracteriza **período expulsivo prolongado** (mais de 3 h em nulípara e mais de 2 h em multípara sem analgesia). Como o feto está em apresentação cefálica, plano +3 de De Lee, bolsa rota e com BCF normal, estão preenchidas as condições para **parto vaginal operatório** (fórcipe ou vácuo extrator). A questão testa reconhecer o expulsivo prolongado e escolher a via adequada.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O diagnóstico está certo, mas a conduta não: com a cabeça em plano +3 (muito baixa na pelve) e vitalidade fetal preservada, a cesárea seria mais difícil e mórbida do que a extração instrumental, que está indicada."
+          },
+          "b": {
+            "ok": false,
+            "t": "Quatro horas de dilatação completa sem analgesia ultrapassam o limite esperado para o expulsivo em qualquer paridade, então ele não é adequado e não se deve simplesmente aguardar."
+          },
+          "c": {
+            "ok": true,
+            "t": "Expulsivo prolongado com apresentação cefálica insinuada em plano +3, dilatação completa, bolsa rota e BCF de 136 bpm cumpre os pré-requisitos para **fórcipe ou vácuo extrator**. A variedade occipitoposterior não impede o parto instrumental; o fórcipe pode inclusive ser usado para rotação."
+          },
+          "d": {
+            "ok": false,
+            "t": "Desproporção cefalopélvica absoluta não combina com a descida da cabeça até o plano +3: se o polo cefálico chegou tão baixo, passou pelo estreito superior e médio. O quadro é de expulsivo prolongado, provavelmente favorecido pela variedade posterior."
+          }
+        },
+        "p": "Associar automaticamente *período expulsivo prolongado* a cesárea: com plano baixo e feto bem, a via indicada é a instrumental.",
+        "f": [
+          "Zugaib Obstetrícia",
+          "Williams Obstetrics",
+          "Ministério da Saúde. Diretrizes Nacionais de Assistência ao Parto Normal (2017)",
+          "ACOG. Operative Vaginal Birth"
+        ]
+      }
+    },
+    {
+      "id": "1-4",
+      "p": 1,
+      "n": 4,
+      "s": "Em 10 de abril de 2022 o interno Josué realizou atendimento individual em saúde do adulto no CCVP a paciente Marília Freitas: sexo feminino, 34 anos, gestação de seis semanas, taquicárdica, obesidade 01, pressão arterial elevada, presença de edemas em membros superiores e inferiores, apresenta dificuldade para manter-se de pé. A paciente relata trabalhar como auxiliar de panificação diariamente das 06:00 às 13:00. Está muito preocupada pois iniciou no trabalho há menos de um mês, sendo o seu primeiro emprego. Relata que sua mãe faleceu há menos de um ano devido a complicações cardíacas. A partir da avaliação dos dados apresentados e com objetivo de realizar o encaminhamento de demandas psicossociais, o interno deverá:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Realizar encaminhamento para perícia no CAPS – G (Centro de Atenção Psicossocial das Getantes)",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Encaminhar para realizar perícia médica no INSS até o 15º dia após o atendimento médico.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "A paciente apresenta incapacidade temporária e deverá ser encaminhada para realizar perícia no  INSS no décimo sexto dia visando o benefício do Auxílio Doença Comum.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Encaminhar a paciente para realizar perícia na justiça do trabalho",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "c",
+      "gt": "A paciente apresenta incapacidade temporária e deverá ser encaminhada para realizar perícia no INSS no décimo sexto dia visando o benefício do Auxílio Doença Comum.",
+      "c": "A paciente apresenta incapacidade temporária e deverá ser encaminhada para realizar perícia no INSS no décimo sexto dia visando o benefício do Auxílio Doença Comum REFERÊNCIAS: ________. Apostila. A Aplicação das Políticas Sociais na Prática do Médico de Família. Postada no AVA em março de 2020 ________. Instrução Normativa nº 77/2015. Estabelece rotinas para agilizar e uniformizar o reconhecimento de direitos dos segurados e beneficiários da Previdência Social, com observância dos princípios estabelecidos no art. 37 da Constituição Federal de 1988. Brasília, DF: janeiro, 2015.",
+      "x": "",
+      "img": null,
+      "d": 3,
+      "a": "Previdência e Saúde do Trabalhador",
+      "tm": "Afastamento e INSS",
+      "k": "Empresa paga os 15 primeiros dias; a partir do 16º dia → perícia no INSS para auxílio-doença (benefício por incapacidade temporária).",
+      "ia": {
+        "r": "A questão trata do fluxo do afastamento do trabalhador celetista por incapacidade: os **15 primeiros dias** de afastamento são pagos pela empresa e, a partir do **16º dia**, o segurado é encaminhado à **perícia do INSS** para o benefício por incapacidade temporária (antigo auxílio-doença). Aqui a gestante tem hipertensão, edema e dificuldade de ficar de pé, configurando incapacidade temporária para a função.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "CAPS não faz perícia previdenciária e não existe *CAPS das gestantes*. O CAPS atende sofrimento psíquico grave e persistente; a perícia para benefício por incapacidade é atribuição do INSS."
+          },
+          "b": {
+            "ok": false,
+            "t": "O prazo está invertido: os primeiros 15 dias de afastamento do empregado são responsabilidade da empresa, e a perícia do INSS só entra a partir do 16º dia."
+          },
+          "c": {
+            "ok": true,
+            "t": "Para o empregado, a empresa paga os primeiros 15 dias e o INSS assume a partir do **16º dia**, após perícia médica, com o **auxílio-doença** (hoje chamado auxílio por incapacidade temporária). É a resposta do gabarito, ainda que o caso tenha ressalvas sobre carência."
+          },
+          "d": {
+            "ok": false,
+            "t": "A Justiça do Trabalho resolve conflitos entre empregado e empregador; ela não concede benefício previdenciário nem faz perícia para auxílio por incapacidade."
+          }
+        },
+        "p": "Confundir quem paga os primeiros 15 dias (empresa) com a perícia do INSS, que só começa no 16º dia.",
+        "f": [
+          "Lei 8.213/1991 (Planos de Benefícios da Previdência Social)",
+          "INSS. Instrução Normativa nº 77/2015"
+        ]
+      }
+    },
+    {
+      "id": "1-5",
+      "p": 1,
+      "n": 5,
+      "s": "Gestante de 33 semanas, deu entrada na Emergência da Maternidade com quadro de sangramento vaginal moderado de coloração escura, cólicas e sudorese. O exame físico revelou hipertonia uterina, BCF 140 bpm, PA: 110 x 60 mmHg, FC: 100 bpm, colo pérvio 2 cm e bolsa amniótica íntegra. Qual a conduta mais apropriada nesse caso?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Amniotomia e aguardar a evolução natural do parto",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Indução do parto com ocitocina",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Cesariana",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Administração de corticóide e uterolíticos",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "c",
+      "gt": "Cesariana",
+      "c": "O caso descreve sinais clássicos de Descolamento prematuro de placenta: útero hipertônico e sangramento vaginal escurecido. Como trata-se de gestante com feto vivo, deve-se realizar amniotomia e parto cesária para evitar óbito fetal",
+      "x": "",
+      "img": null,
+      "d": 4,
+      "a": "Ginecologia e Obstetrícia",
+      "tm": "DPP",
+      "k": "Sangue escuro + dor + hipertonia uterina = DPP. Feto vivo → amniotomia + cesárea (se não houver parto iminente).",
+      "ia": {
+        "r": "Sangramento vaginal **escuro**, dor, **hipertonia uterina** e taquicardia materna em gestante de 33 semanas são o quadro clássico de **descolamento prematuro de placenta (DPP)**. Com feto vivo e parto vaginal não iminente (colo com 2 cm), a conduta é **amniotomia e cesárea de urgência**, para evitar óbito fetal e coagulopatia materna. A questão testa reconhecer o DPP e saber que não se tenta prolongar a gestação.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A amniotomia faz parte da conduta (reduz a pressão intrauterina e a passagem de tromboplastina para a circulação materna), mas *aguardar a evolução natural* com feto vivo e colo de 2 cm expõe o feto a hipóxia e óbito. Parto vaginal só se for iminente."
+          },
+          "b": {
+            "ok": false,
+            "t": "Induzir com ocitocina num útero já hipertônico, com feto vivo e longe do parto, atrasa a resolução e piora a oxigenação fetal. A via vaginal com feto vivo só é aceitável se o parto estiver iminente."
+          },
+          "c": {
+            "ok": true,
+            "t": "No DPP com **feto vivo** e parto vaginal não iminente, a via mais rápida e segura é a **cesárea**, precedida de amniotomia quando possível, junto com estabilização materna (acesso venoso, reposição volêmica e avaliação da coagulação)."
+          },
+          "d": {
+            "ok": false,
+            "t": "Corticoide e tocolítico são conduta de trabalho de parto prematuro sem complicação. No DPP a tocólise é contraindicada, e não se deve adiar a resolução da gestação com feto vivo."
+          }
+        },
+        "p": "Ver 33 semanas e pensar em corticoide e tocólise: no DPP com feto vivo a prioridade é tirar o feto.",
+        "f": [
+          "Zugaib Obstetrícia",
+          "Williams Obstetrics",
+          "FEBRASGO. Protocolo de descolamento prematuro de placenta"
+        ]
+      }
+    },
+    {
+      "id": "1-6",
+      "p": 1,
+      "n": 6,
+      "s": "Fernanda, 7 anos, é atendida no ambulatório com queixa de diarreia intermitente e dor abdominal ha 6 meses, associados a flatulência, distensão abdominal, fezes com restos alimentares e perda ponderal de 3kg. Traz um parasitológico de fezes com presença de Giárdia lamblia. Em relação à escolha do medicamento e tempo de tratamento qual a conduta mais adequada?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Ivermectina por 2 dias.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Metronidazol, por 5 a 7 dias.",
+          "c": "Esta assertiva está correta ´porque entre as opções citadas o melhor tratamento para giardíase é o uso de metronidazol por 5-7 dias.",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Mebendazol por 3 dias.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Albendazol em dose única.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "b",
+      "gt": "Metronidazol, por 5 a 7 dias.",
+      "c": "Trata-se de uma criança de 7 anos com quadro de síndrome disabsortiva secundária a giardíase, um protozoário que parasita jejuno e duodeno. Dentre as opções terapêuticas para tratamento de giardíase, estão: Metronidazol - 15 mg/kg/dia, 3x/dia, por 5 a 7 dias Albendazol - 400mg/dia, 5 dias Tinidazol - 50mg/kg, dose única Secnidazol - 30 mg/kg, dose única Nitazoxanida - 7,5mg/kg /dose, 2x/dia por 3 dias Referência: Parasitoses intestinais: diagnóstico e tratamento. Documento científico. Sociedade Brasileira de Pediatria, 2020.",
+      "x": "",
+      "img": null,
+      "d": 5,
+      "a": "Pediatria e Neonatologia",
+      "tm": "Giardíase",
+      "k": "Diarreia crônica disabsortiva, flatulência, perda de peso → giárdia. Tratamento: metronidazol 5–7 dias (ou tinidazol/secnidazol dose única).",
+      "ia": {
+        "r": "Diarreia **crônica intermitente** com flatulência, distensão, fezes com restos alimentares e perda de peso é síndrome disabsortiva, e o parasitológico confirma **Giardia lamblia**, protozoário que parasita duodeno e jejuno. A questão testa a escolha do antiparasitário: para giardíase usa-se nitroimidazólico (**metronidazol 5 a 7 dias**, ou tinidazol/secnidazol em dose única), não anti-helmínticos clássicos.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Ivermectina é usada contra helmintos e ectoparasitas, como estrongiloidíase, escabiose e pediculose. Não tem ação sobre Giardia, que é um protozoário."
+          },
+          "b": {
+            "ok": true,
+            "t": "O **metronidazol** (cerca de 15 mg/kg/dia em 3 tomadas, por 5 a 7 dias) é tratamento de primeira linha para giardíase segundo a SBP. Alternativas: tinidazol ou secnidazol em dose única, nitazoxanida por 3 dias ou albendazol 400 mg/dia por 5 dias."
+          },
+          "c": {
+            "ok": false,
+            "t": "Mebendazol é anti-helmíntico (ascaridíase, tricuríase, ancilostomíase, enterobíase) e não é indicado para giardíase."
+          },
+          "d": {
+            "ok": false,
+            "t": "O albendazol tem alguma ação contra Giardia, mas só no esquema de **400 mg/dia por 5 dias**. Em dose única ele trata helmintos como Ascaris, não a giardíase."
+          }
+        },
+        "p": "O albendazol aparece em dose única, que é o esquema para verminose comum; para giárdia ele precisaria de 5 dias.",
+        "f": [
+          "Sociedade Brasileira de Pediatria. Parasitoses intestinais: diagnóstico e tratamento. Documento científico (2020)",
+          "Tratado de Pediatria da SBP"
+        ]
+      }
+    },
+    {
+      "id": "1-7",
+      "p": 1,
+      "n": 7,
+      "s": "Gestante primípara, com 26 anos, idade gestacional de 36 semanas, chega na maternidade com sangramento vaginal intenso, descorada, ausculta fetal de 90 bpm, sendo decidido por uma cesariana de urgência. O bebê nasce hipotônico e com respiração irregular. Qual ordem da sequência correta para o atendimento a este RN?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Está indicado iniciar VPP com balão e máscara e O2 a 100%, além de massagem cardíaca se FC < 80bpm.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Ligadura imediata do cordão, posicionar o RN com leve extensão do pescoço, no berço aquecido de  reanimação, aspirar boca e narinas se houver excesso de secreções, secar todo o corpo, desprezar os campos úmidos, reposicionar a cabeça com leve extensão do pescoço, avaliar FC e padrão respiratório.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Aguardar 1 a 3 minutos para clampear o cordão, prestar os primeiros cuidados em cima do tórax ou abdome materno, aguardar 30”, se FC <100bpm, levar para o berço de reanimação",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Ligadura imediata do cordão, receber o RN em saco plástico estéril, conduzir ao berço aquecido, posicionar cabeça em leve extensão, aspirar boca e narinas, retirar o saco plástico para secar o RN, reposicionar e avaliar em 30” FC e padrão respiratório.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "b",
+      "gt": "Ligadura imediata do cordão, posicionar o RN com leve extensão do pescoço, no berço aquecido de reanimação, aspirar boca e narinas se houver excesso de secreções, secar todo o corpo, desprezar os campos úmidos, reposicionar a cabeça com leve extensão do pescoço, avaliar FC e padrão respiratório.",
+      "c": "Deve-se proceder ao clampeamento imediato do cordão umbilical, uma vez que encontra-se hipotônico e com respiração irregular, ser levado ao berço aquecido de reanimação, posicionar a cabeça com leve extensão do pescoço (podendo usar coxim), aspirar boca e narinas caso tenha excesso de secreções, secar vigorosamente todo o corpo, inclusive cabeça, desprezar os campos úmidos, reposicionar cabeça e avaliar FC (contar em 6” e multiplicar por 10) . Todo o procedimento inicial deverá ser feito em 30”. Diretrizes Reanimação Neonatal em Sala de Parto RN maior ou igual a 34 semanas, Sociedade Brasileira de Pediatria, 2016",
+      "x": "",
+      "img": null,
+      "d": 6,
+      "a": "Pediatria e Neonatologia",
+      "tm": "Reanimação neonatal (RN não vigoroso)",
+      "k": "RN hipotônico/respiração irregular → clampeamento imediato, berço aquecido, cabeça em leve extensão, aspirar só se secreção, secar, desprezar campos úmidos, reposicionar e avaliar FC e respiração (em ~30 s).",
+      "ia": {
+        "r": "O RN de 36 semanas nasce **hipotônico e com respiração irregular**, ou seja, não vigoroso. Por isso não se faz clampeamento tardio no colo materno: o cordão é clampeado de imediato e o RN vai para o berço de calor radiante para os **passos iniciais** (manter temperatura, posicionar a cabeça em leve extensão, aspirar só se houver secreção, secar e desprezar campos úmidos), feitos em cerca de 30 segundos, seguidos da avaliação de FC e respiração. A questão testa a sequência correta da reanimação neonatal para RN ≥ 34 semanas.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Não se pula os passos iniciais direto para a VPP, e em RN ≥ 34 semanas a VPP começa com **ar ambiente (21%)**, não O2 a 100%. Massagem cardíaca é indicada com FC **< 60 bpm** após 30 s de VPP com técnica adequada, não < 80."
+          },
+          "b": {
+            "ok": true,
+            "t": "É a sequência dos **passos iniciais** da SBP para o RN não vigoroso: clampeamento imediato, berço aquecido, cabeça em leve extensão, aspiração de boca e narinas só se houver excesso de secreções, secagem do corpo e da cabeça, retirada dos campos úmidos, reposicionamento e avaliação de FC e respiração."
+          },
+          "c": {
+            "ok": false,
+            "t": "Clampeamento após 1 a 3 minutos e cuidados sobre o abdome ou tórax materno são para o RN **vigoroso** (respirando ou chorando, com bom tônus). Hipotonia e respiração irregular indicam clampeamento imediato e berço de reanimação."
+          },
+          "d": {
+            "ok": false,
+            "t": "O saco plástico é usado no RN **< 34 semanas** e, nesse caso, ele não é secado nem se retira o plástico. Para RN de 36 semanas a conduta é secar e desprezar os campos úmidos."
+          }
+        },
+        "p": "Misturar os fluxogramas: saco plástico é do prematuro < 34 semanas, e clampeamento tardio no colo materno é do RN vigoroso.",
+        "f": [
+          "Sociedade Brasileira de Pediatria. Reanimação do recém-nascido ≥ 34 semanas em sala de parto: diretrizes (2016 e 2022)"
+        ]
+      }
+    },
+    {
+      "id": "1-8",
+      "p": 1,
+      "n": 8,
+      "s": "Mulher de 24 anos comparece ao pronto atendimento com queixa de lesões ulceradas em região vulvar há cerca de 4 dias. Refere que lesões surgiram após sensação de ardor e queimação local e que no momento são bastante dolorosas. Ao exame: pequenas úlceras de fundo limpo e dolorosas em região perineal. Nega episódios anteriores. Considerando a principal hipótese diagnostica, qual a melhor opção de tratamento?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Azitromicina 1g dose única",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Aciclovir por 10 dias",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Doxiciclina por 21 dias",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Valaciclovir por 5 dias",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "b",
+      "gt": "Aciclovir por 10 dias",
+      "c": "O caso em questão apresenta um quadro altamente sugestivo de herpes genital. As lesões por herpes genital são caracterizadas pela presença de sintomas prodrômicos (como ardor, queimação e vermelhidão local), seguidos pelo surgimento de pequenas vesículas, que ulceram após alguns dias. Essas úlceras são dolorosas e com fundo limpo. O tratamento envolve o uso de medicações antivirais, como aciclovir, valaciclovir e fanciclovir, que devem ser utilizadas por 7-14 dias nos casos de primoinfecção e por 5 dias nos casos recorrentes. Tratado de Ginecologia Febrasgo, 2019",
+      "x": "",
+      "img": null,
+      "d": 7,
+      "a": "Ginecologia e Obstetrícia",
+      "tm": "Herpes genital",
+      "k": "Úlceras múltiplas dolorosas, fundo limpo, precedidas de ardor/queimação = herpes. 1º episódio: aciclovir 7–10 dias.",
+      "ia": {
+        "r": "Úlceras **múltiplas, pequenas, dolorosas e de fundo limpo**, precedidas de pródromo de ardor e queimação, em paciente sem episódios anteriores, configuram **primoinfecção por herpes genital**. A questão testa o diagnóstico diferencial das úlceras genitais e a duração do antiviral, que no primeiro episódio é mais longo (7 a 10 dias) do que na recorrência (cerca de 5 dias).",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Azitromicina 1 g dose única é usada no cancroide (úlcera dolorosa, fundo sujo, purulento) e em clamídia. Não tem ação sobre o herpes, que é viral."
+          },
+          "b": {
+            "ok": true,
+            "t": "No **primeiro episódio** de herpes genital o PCDT de IST indica aciclovir (por exemplo, 400 mg VO 8/8 h) por **7 a 10 dias**. O tratamento reduz a duração dos sintomas e da eliminação viral, mas não erradica o vírus latente."
+          },
+          "c": {
+            "ok": false,
+            "t": "Doxiciclina por 21 dias é o esquema do linfogranuloma venéreo e também usado na donovanose. Essas úlceras costumam ser indolores ou fugazes, diferentes do quadro doloroso com pródromo do herpes."
+          },
+          "d": {
+            "ok": false,
+            "t": "Valaciclovir é antiviral adequado para herpes, mas o esquema de **5 dias** corresponde à **recorrência**. Na primoinfecção o curso é de 7 a 10 dias."
+          }
+        },
+        "p": "A droga do item d é certa, mas a duração é da recorrência; o dado *nega episódios anteriores* define primoinfecção.",
+        "f": [
+          "Ministério da Saúde. PCDT para Atenção Integral às Pessoas com IST (2022)",
+          "Tratado de Ginecologia FEBRASGO (2019)"
+        ]
+      }
+    },
+    {
+      "id": "1-9",
+      "p": 1,
+      "n": 9,
+      "s": "Paula, 10 meses, é atendida na emergência com quadro de palidez há 15 dias, com piora nas últimas 24 horas, associada a edema de extremidades e olhos amarelos. Não traz exames anteriores. Ao exame: FC: 158bpm, hipocromia de mucosas: +++/4+, escleras ictéricas +/4+, baço palpável (3cm) e edema de mãos e pés. Realizou exames com Hb: 4,3g/dl (normocítica e normocrômica – policromasia e poquilocitose). Reticulócitos: 14%. Leucograma: 14.000 (diferencial normal). Plaquetas: 220.000. Qual a principal suspeita diagnóstica?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Anemia hemolítica autoimune.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Anemia ferropriva.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Anemia  falciforme.",
+          "c": "Esta assertiva está correta porque a criança apresenta anemia hemolítica com dactilite (edema em mãos e pés) sugestivas de doença falciforme.",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Leucemia aguda.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "c",
+      "gt": "Anemia falciforme.",
+      "c": "A anemia falciforme é muito prevalente no Brasil, especialmente na Bahia. Neste caso, não é apresentado o teste do pezinho, mas a criança apresenta anemia, icterícia e esplenomegalia, além do edema em mãos e pés, apresentação mais comum no primeiro ano de vida (Dactilite). Referência: Manual de diagnóstico e tratamento de doenças falciformes – Brasilia, ANVISA, 2021.",
+      "x": "",
+      "img": null,
+      "d": 8,
+      "a": "Pediatria e Neonatologia",
+      "tm": "Doença falciforme",
+      "k": "Lactente com anemia hemolítica (reticulócitos ↑, icterícia, esplenomegalia) + dactilite (edema mãos e pés) = falciforme.",
+      "ia": {
+        "r": "Lactente de 10 meses com **anemia normocítica grave**, **reticulocitose** (14%), icterícia e esplenomegalia tem anemia hemolítica, e o **edema de mãos e pés** (dactilite, síndrome mão-pé) é a manifestação inicial típica da **doença falciforme** no primeiro ano de vida, quando cai a hemoglobina fetal. A questão testa reconhecer a falciforme sem o resultado do teste do pezinho, num contexto de alta prevalência no Brasil, especialmente na Bahia.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Anemia hemolítica autoimune também cursa com reticulocitose e icterícia, mas não explica a **dactilite**, que decorre de vaso-oclusão nos ossos pequenos das mãos e pés e é sinal característico da doença falciforme. O diagnóstico exigiria Coombs direto positivo."
+          },
+          "b": {
+            "ok": false,
+            "t": "Anemia ferropriva é **microcítica e hipocrômica** e tem reticulócitos baixos, pois é anemia hipoproliferativa. Não causa icterícia, esplenomegalia nem dactilite."
+          },
+          "c": {
+            "ok": true,
+            "t": "Hemólise (reticulócitos altos, icterícia, poiquilocitose) mais esplenomegalia e **dactilite** em lactente apontam para anemia falciforme. A Hb de 4,3 g/dL com baço palpável também deve levantar suspeita de **sequestro esplênico**, complicação grave nessa faixa etária."
+          },
+          "d": {
+            "ok": false,
+            "t": "Leucemia aguda causa anemia **hipoproliferativa** (reticulócitos baixos) e costuma vir com plaquetopenia e alteração do leucograma. Aqui as plaquetas são normais, o diferencial é normal e há reticulocitose importante."
+          }
+        },
+        "p": "Lembrar que reticulócitos altos separam anemia hemolítica de ferropriva e leucemia, que cursam com reticulócitos baixos.",
+        "f": [
+          "Ministério da Saúde. Doença falciforme: condutas básicas para tratamento",
+          "Tratado de Pediatria da SBP"
+        ]
+      }
+    },
+    {
+      "id": "1-10",
+      "p": 1,
+      "n": 10,
+      "s": "Você atende na emergência Josefa, 5 meses, com febre (38º) há 2 dias, sem outros sintomas. Ao exame observa-se bom estado geral, Temp:38,5°C, FC:122bpm, FR:32irpm e exame segmentar normal. Você decide fazer coleta de urina por cateterismo que apresenta sumário com Hb: ++ e leucocitúria. Para diagnóstico de infecção urinária o que se espera encontrar na urocultura deste caso?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Crescimento acima de ≥ 100.000ufc/ml.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Crescimento acima de ≥ 50.000ufc/ml.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Crescimento  acima de ≥ 1.000ufc/ml.",
+          "c": "Esta assertiva está correta porque a obtenção de urina por cateterização vesical é uma opção segura e simples e a presença de crescimento bacteriano maior ou igual a 1.000ufc/ml, caracteriza a presença de ITU.",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Não é necessária a coleta de urocultura.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "c",
+      "gt": "Crescimento acima de ≥ 1.000ufc/ml.",
+      "c": "A infecção urinária (ITU) é uma causa frequente de febre sem sinais localizatórios na unidade de emergência, especialmente no sexo feminino. O padrão ouro para o diagnóstico é a urocultura. A obtenção de urina por cateterização vesical é uma opção segura e simples e a presença de crescimento bacteriano maior ou igual a 1.000ufc/ml, caracteriza a presença de ITU. Na criança que já apresenta controle esfincteriano deve-se coletar urina de jato médio, após assepsia prévia, sendo considerada positiva a contagem bacteriana maior ou igual a 100.000ufc/ml ou mais de 50.000ufc/ml associada com a análise de urina demonstrando evidência de leucocitúria. Referências: Infecção do trato urinário. Documento científico. Sociedade Brasileira de Pediatria, 2016.",
+      "x": "",
+      "img": null,
+      "d": 9,
+      "a": "Pediatria e Neonatologia",
+      "tm": "ITU no lactente",
+      "k": "Urina por cateterismo: ≥ 1.000 UFC/mL já confirma ITU (jato médio ≥ 100.000, ou ≥ 50.000 com piúria; punção: qualquer crescimento).",
+      "ia": {
+        "r": "Lactente de 5 meses com **febre sem sinais localizatórios** e sumário de urina alterado: a suspeita é ITU, e o padrão-ouro para confirmar é a **urocultura**. O ponto de corte depende do método de coleta, e por **cateterismo vesical** a urocultura é positiva com **≥ 1.000 UFC/mL** (SBP). A questão testa os pontos de corte conforme o tipo de coleta.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "≥ 100.000 UFC/mL é o critério para urina de **jato médio**, coletada em criança com controle esfincteriano, onde há mais risco de contaminação. Para cateterismo esse corte deixaria passar ITUs verdadeiras."
+          },
+          "b": {
+            "ok": false,
+            "t": "≥ 50.000 UFC/mL é usado no jato médio quando associado a leucocitúria (e é o corte da AAP para cateterismo). Pelo documento da SBP, para urina por cateterismo o limite é ≥ 1.000 UFC/mL."
+          },
+          "c": {
+            "ok": true,
+            "t": "Na urina colhida por **cateterismo vesical**, crescimento **≥ 1.000 UFC/mL** de um único patógeno caracteriza ITU, segundo a SBP. Na punção suprapúbica qualquer crescimento é significativo."
+          },
+          "d": {
+            "ok": false,
+            "t": "A urocultura é **indispensável**: é o padrão-ouro para o diagnóstico, define o agente e o antibiograma. Deve ser colhida antes do antibiótico em toda suspeita de ITU febril no lactente."
+          }
+        },
+        "p": "Usar o corte de 100.000 UFC/mL para qualquer coleta: o número cai conforme a coleta fica mais estéril (jato médio > cateterismo > punção).",
+        "f": [
+          "Sociedade Brasileira de Pediatria. Infecção do trato urinário. Documento científico (2016)",
+          "Tratado de Pediatria da SBP"
+        ]
+      }
+    },
+    {
+      "id": "1-11",
+      "p": 1,
+      "n": 11,
+      "s": "A mãe leva Pedro de 17 meses à unidade de saúde da família pois está com o cartão vacinal atrasado e quer atualizar. Justifica que ele sempre está gripado e que a técnica de enfermagem sempre contraindica a vacinação. Neste momento está sem queixas. Ao avaliar o cartão de Pedro você confirma que ele tomou apenas as vacinas até o 6º mês de vida. Assinale a melhor conduta imediata quanto a orientação vacinal desta criança.",
+      "o": [
+        {
+          "l": "a",
+          "t": "Concorda com a técnica de enfermagem e orienta que a criança “gripada” não pode receber vacinas e recomenda retornar após uma semana afebril.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Recomenda um reforço da pneumocócica 10-valente (PCV-10), meningocócica C conjugada, uma dose da Febre Amarela, DPT, Triplice viral e hepatite A e duas doses da influenza.",
+          "c": "Esta assertiva está correta porque deve ser atualizado o cartão de vacina e não perder esta oportunidade de orientar a família.",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Recomenda apenas uma dose da rotavírus, PCV-10, Meningo C Conjugada, Febre amarela, Influeza, Tripice viral e DPT, hepatite A.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Recomenda uma dose da vacina VIP-inativada, duas doses da vacina de rotavírus, uma dose da vacina de hepatite A, tríplice viral, uma dose da vacina de varicela, uma dose da febre amarela, e um reforço da DPT e duas dose da Influenza.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "b",
+      "gt": "Recomenda um reforço da pneumocócica 10-valente (PCV-10), meningocócica C conjugada, uma dose da Febre Amarela, DPT, Triplice viral e hepatite A e duas doses da influenza.",
+      "c": "Quando a criança está com cartão vacinal atrasado precisamos iniciar a vacinação de forma simultânea o mais rápido possível, seguindo a regra de realizá-las concomitantemente ou com intervalo mínimo de 30 dias entre a primeira e segunda dose. As únicas vacinas que devem seguir a recomendação de tempo é a vacina de Febre Amarela e a tríplice viral que devem ser feitas no mesmo dia ou no intervalo mínimo de 30 dias. Referência: Ministério da Saúde – Calendário Nacional de Vacinação da criança 2022.",
+      "x": "",
+      "img": null,
+      "d": 10,
+      "a": "Pediatria e Neonatologia",
+      "tm": "Atualização vacinal",
+      "k": "Resfriado sem febre alta não contraindica vacina (falsa contraindicação). Atualizar tudo que falta na visita: reforços PCV10 e MenC, febre amarela, DTP, tríplice viral, hepatite A, influenza.",
+      "ia": {
+        "r": "Criança de 17 meses que só recebeu vacinas até os 6 meses, sem queixas: **resfriado sem febre não contraindica vacinação**, e a conduta é atualizar o cartão já, aplicando simultaneamente tudo o que estiver em atraso. A questão testa as falsas contraindicações e o calendário do PNI entre 9 e 15 meses (febre amarela, reforços de pneumocócica e meningo C, tríplice viral, DTP, hepatite A) e a influenza na primovacinação.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Resfriado comum sem febre ou com febre baixa é **falsa contraindicação**. Adiar a vacina é perder oportunidade e manter a criança desprotegida; só doença febril moderada ou grave justifica adiar."
+          },
+          "b": {
+            "ok": true,
+            "t": "Inclui o que faltou após os 6 meses: **febre amarela** (9 meses), reforços de **PCV10** e **meningo C** e **tríplice viral** (12 meses), **DTP** e **hepatite A** (15 meses) e **duas doses de influenza** com intervalo de 30 dias por ser a primeira vez. É a melhor opção, embora o cartão completo ainda precise de reforço da pólio e da dose de varicela/tetraviral."
+          },
+          "c": {
+            "ok": false,
+            "t": "A vacina de **rotavírus** não pode ser aplicada após 7 meses e 29 dias, por risco de invaginação intestinal. Além disso, a influenza na primovacinação de criança menor de 9 anos exige duas doses, não uma."
+          },
+          "d": {
+            "ok": false,
+            "t": "Repete o erro do **rotavírus** fora da idade máxima e coloca VIP como se faltasse a série primária, que foi feita até os 6 meses (o que falta é o reforço da pólio)."
+          }
+        },
+        "p": "Rotavírus tem idade máxima (dose 1 até 3 meses e 15 dias, dose 2 até 7 meses e 29 dias) e não entra em atualização de cartão atrasado.",
+        "f": [
+          "Ministério da Saúde. Calendário Nacional de Vacinação da Criança (PNI)",
+          "Ministério da Saúde. Manual de Normas e Procedimentos para Vacinação",
+          "Sociedade Brasileira de Imunizações. Calendário de vacinação da criança"
+        ]
+      }
+    },
+    {
+      "id": "1-12",
+      "p": 1,
+      "n": 12,
+      "s": "Matheus, 4 anos, é atendido na emergência com quadro de diarreia há 3 dias, associado à vômitos, dor abdominal. Hoje está hipoativo e recusando dieta, porém aceita líquidos. Ao exame: criança chorosa, olhos fundos, sem lágrima, boca seca, sinal da prega desaparecendo lentamente, tempo de enchimento capilar de 4 segundos. Peso: 16kg. Qual a conduta mais adequada?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Soro de reidratação oral em domicilio, na dose de 200 ml após cada episódio de dejeção líquida.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Soro de reidratação via gastróclise na unidade de saúde, na dose de 320ml em uma hora.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Soro de reidratação oral sob supervisão na unidade de saúde, na dose mínima de 800ml em 4 a 6 horas.",
+          "c": "Esta assertiva está correta porque a criança apresenta desidratação plano B e deve ser feita hidratação com soro de reidratação oral (SRO) na unidade de saúde na dose de 50100ml/kg, no período de 4 a 6 horas.",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Hidratação por via venosa com soro fisiológico 0,9% na unidade de saúde, na dose de 320ml em 20 minutos, e repetir se necessário.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "c",
+      "gt": "Soro de reidratação oral sob supervisão na unidade de saúde, na dose mínima de 800ml em 4 a 6 horas.",
+      "c": "Trata-se de uma criança de 4 anos com diarreia aguda e sinais clínicos de desidratação, sem gravidade, sendo indicado o plano B de tratamento, que consiste na administração de soro de reidratação oral (SRO) supervisionado na unidade de saúde na dose de 50-100ml/kg, administrado lentamente, em pequenas alíquotas, no período de 4 a 6 horas. A criança precisa ser reavaliada frequentemente durante esse período e caso mude o estado de hidratação, deve-se mudar o plano de conduta. Caso a criança recuse a SRO, deve-se passar uma sonda nasogástrica e administrar o mesmo soro via gastróclise. Referência: Diarreia aguda: diagnóstico e tratamento. Documento científico. Sociedade Brasileira de Pediatria, 2017.",
+      "x": "",
+      "img": null,
+      "d": 11,
+      "a": "Pediatria e Neonatologia",
+      "tm": "Desidratação plano B",
+      "k": "Desidratado sem sinais de gravidade e aceitando líquido → plano B: SRO na unidade, 50–100 mL/kg em 4–6 h (16 kg ≈ 800 mL mínimo). Gastróclise só se recusar via oral.",
+      "ia": {
+        "r": "Criança com diarreia e **sinais de desidratação** (olhos fundos, sem lágrima, boca seca, prega desaparecendo lentamente, enchimento capilar prolongado), mas que **aceita líquidos** e não tem sinais de choque: é desidratação sem gravidade, **plano B**. O tratamento é SRO **supervisionado na unidade**, **50 a 100 mL/kg em 4 a 6 horas**, o que para 16 kg dá no mínimo 800 mL. A questão testa a classificação do estado de hidratação e o cálculo do plano.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "SRO em domicílio após cada evacuação é o **plano A**, para criança **sem** sinais de desidratação. Esta criança já está desidratada e precisa de reidratação supervisionada na unidade."
+          },
+          "b": {
+            "ok": false,
+            "t": "Gastróclise é alternativa só quando a criança não consegue ingerir o SRO (vômitos persistentes, recusa) ou não ganha peso com a via oral. Aqui ela aceita líquidos, e mesmo na gastróclise o volume seria o do plano B (cerca de 20-30 mL/kg/h)."
+          },
+          "c": {
+            "ok": true,
+            "t": "No **plano B** o SRO é dado na unidade, em pequenas alíquotas frequentes, na dose de **50 a 100 mL/kg em 4 a 6 horas**: com 16 kg, 800 a 1.600 mL. A criança é reavaliada com frequência e, quando hidratada, passa para o plano A."
+          },
+          "d": {
+            "ok": false,
+            "t": "Hidratação venosa com expansão rápida de soro fisiológico é o **plano C**, reservado para desidratação grave (letargia, incapacidade de beber, pulso fraco, enchimento capilar muito lentificado). A criança aceita líquidos e não está em choque."
+          }
+        },
+        "p": "*Hipoativo* pode puxar para o plano C, mas quem aceita líquidos e está choroso, sem choque, fica no plano B.",
+        "f": [
+          "Sociedade Brasileira de Pediatria. Diarreia aguda: diagnóstico e tratamento. Documento científico (2017)",
+          "Ministério da Saúde. Manejo do paciente com diarreia (cartaz dos planos A, B e C)"
+        ]
+      }
+    },
+    {
+      "id": "1-13",
+      "p": 1,
+      "n": 13,
+      "s": "A mãe de Pâmela, 3 anos, procurou atendimento na unidade de saúde da família porque seu esposo teve diagnóstico de tuberculose pulmonar há uma semana e ela não sabe se a criança tem tuberculose. Pâmela está bem, sem queixas. Ao exame, o peso é 16kg com exame segmentar normal. Qual a melhor conduta inicial neste caso?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Solicitar radiografia de tórax e PPD e iniciar tratamento para infecção latente com isoniazida ou rifampicina, se o PPD for ≥5mm e radiografia do tórax normal.",
+          "c": "Esta assertiva está correta porque criança < 10 anos contactante direto deve realizar radiografia de tórax e PPD e iniciar tratamento para infecção latente com isoniazida ou rifampicina, se o PPD for ≥5mm e radiografia do tórax normal.",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Solicitar radiografia de tórax e PPD e iniciar tratamento para infecção latente com isoniazida ou rifampicina, independente do PPD.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Iniciar tratamento para tuberculose com isoniazida + rifampicina + pirazinamida se PPD (Teste tuberculínico) ≥5mm, independente do resultado da radiografia de tórax.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Iniciar tratamento para tuberculose com etambutol + isoniazida + rifampicina e pirazinamida.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "a",
+      "gt": "Solicitar radiografia de tórax e PPD e iniciar tratamento para infecção latente com isoniazida ou rifampicina, se o PPD for ≥5mm e radiografia do tórax normal.",
+      "c": "Criança menor de 10 anos de idade, sem sintomas gerais ou respiratórios e contactante íntimo (mesmo domicílio) de bacilífero, deve realizar a radiografia de tórax e prova tuberculínica (PPD). Se a radiografia estiver sem alteração e PPD entre 0-4mm, repetir PPD em 8 semanas e se PPD≥ 5mm, tratar infecção latente de tuberculose. Se a criança apresentar sintomas deve investigar tuberculose ativa e tratar. Referência: Manual de recomendações para o controle da tuberculose no Brasil. Ministério da Saúde, 2019.",
+      "x": "",
+      "img": null,
+      "d": 12,
+      "a": "Pediatria e Neonatologia",
+      "tm": "TB: contato infantil",
+      "k": "Contato < 10 anos assintomático → RX tórax + PPD. RX normal e PPD ≥ 5 mm → tratar ILTB (isoniazida ou rifampicina). PPD < 5 → repetir em 8 semanas.",
+      "ia": {
+        "r": "Criança de 3 anos, **assintomática**, contato domiciliar de adulto com tuberculose pulmonar: a conduta do Ministério da Saúde é **radiografia de tórax e prova tuberculínica (PPD)**. Se o RX for normal e o **PPD ≥ 5 mm**, trata-se a **infecção latente (ILTB)**; se o PPD for < 5 mm, repete-se em 8 semanas. A questão testa a diferença entre investigar contato, tratar ILTB e tratar doença ativa.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Contato assintomático menor de 10 anos faz **RX de tórax e PPD**; com RX normal e **PPD ≥ 5 mm**, trata a ILTB com **isoniazida** (6 a 9 meses) ou **rifampicina** (4 meses, preferida em menores de 10 anos no manual de 2019)."
+          },
+          "b": {
+            "ok": false,
+            "t": "Tratar ILTB sem considerar o PPD não é a regra para criança de 3 anos. Essa estratégia de tratar independentemente do teste é reservada a situações específicas, como recém-nascido coabitante de caso bacilífero ou pessoas vivendo com HIV."
+          },
+          "c": {
+            "ok": false,
+            "t": "Tratar tuberculose ativa exige evidência de doença (sintomas, alteração radiológica, sistema de pontuação positivo). PPD positivo em criança assintomática indica infecção latente, e o RX é justamente o que separa ILTB de doença."
+          },
+          "d": {
+            "ok": false,
+            "t": "Não há indicação de esquema para doença ativa numa criança assintomática e ainda sem exames. Além disso, em menores de 10 anos o esquema básico é **RHZ**, sem etambutol."
+          }
+        },
+        "p": "Confundir ILTB (uma droga, criança assintomática com RX normal) com tuberculose ativa (esquema com várias drogas).",
+        "f": [
+          "Ministério da Saúde. Manual de Recomendações para o Controle da Tuberculose no Brasil (2019)"
+        ]
+      }
+    },
+    {
+      "id": "1-14",
+      "p": 1,
+      "n": 14,
+      "s": "Marcelo, 6 anos, é atendido na ambulatório com febre baixa, mal-estar há quatro dias e nas últimas 24 horas com o “com o corpo todo vermelho”. Sem outras queixas e com imunização completa. Ao exame, Temp: 38ºC, manchas eritematosas com predomínio nas bochechas, poupando o centro da face, além de exantema rendilhado nas extremidades e no tronco. Restante do exame segmentar normal. Qual o diagnóstico mais provável?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Mononucleose infecciosa.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Rubéola.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Sarampo.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Eritema  infeccioso.",
+          "c": "Esta assertiva está correta porque o eritema infeccioso é o mais característico no caso, já que o paciente apresentou febre baixa seguido de exantema rendilhado e a chamada \"face esbofeteada\".",
+          "mk": null
+        }
+      ],
+      "g": "d",
+      "gt": "Eritema infeccioso.",
+      "c": "As doenças exantemáticas são um conjunto de doenças que tem origem infecciosa, envolvimento sistêmico e rash cutâneo. Dentre estas, o eritema infeccioso é o mais característico no caso, já que o paciente apresentou febre baixa seguido de exantema rendilhado e a chamada \"face esbofeteada\". A inflamação do eritema infeccioso é ocasionada pelo parvovírus B19. Referência: Pediatria Ambulatorial. IMIP, 2a edição, 2017.",
+      "x": "",
+      "img": null,
+      "d": 13,
+      "a": "Pediatria e Neonatologia",
+      "tm": "Eritema infeccioso",
+      "k": "Febre baixa + \"face esbofeteada\" (bochechas, poupa o centro) + exantema rendilhado em tronco e membros = parvovírus B19.",
+      "ia": {
+        "r": "Febre baixa e mal-estar seguidos de **eritema nas bochechas poupando o centro da face** (face esbofeteada) e **exantema rendilhado** em tronco e extremidades, numa criança vacinada: é **eritema infeccioso** (quinta doença), causado pelo **parvovírus B19**. A questão testa o padrão de exantema característico de cada doença exantemática.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Mononucleose (Epstein-Barr) cursa com febre, faringite exsudativa, linfadenopatia cervical e esplenomegalia; o exantema é inespecífico e aparece sobretudo após uso de amoxicilina. O exame segmentar normal não combina."
+          },
+          "b": {
+            "ok": false,
+            "t": "Rubéola tem exantema maculopapular róseo que começa na face e desce rápido, com **linfadenopatia retroauricular e occipital** marcante. Não dá face esbofeteada, e a criança é vacinada com tríplice viral."
+          },
+          "c": {
+            "ok": false,
+            "t": "Sarampo tem febre alta, tosse, coriza, conjuntivite e manchas de Koplik antes do exantema maculopapular craniocaudal confluente. O quadro é muito mais grave, e a criança é vacinada."
+          },
+          "d": {
+            "ok": true,
+            "t": "O **parvovírus B19** produz a fase da face esbofeteada (eritema malar que poupa a região perioral) e depois o exantema **rendilhado** em tronco e membros, que pode reaparecer com calor ou exercício. O quadro geral costuma ser leve."
+          }
+        },
+        "p": "*Poupa o centro da face* e *rendilhado* são as palavras-chave do parvovírus B19.",
+        "f": [
+          "Tratado de Pediatria da SBP",
+          "IMIP. Pediatria Ambulatorial (2017)",
+          "Nelson Textbook of Pediatrics"
+        ]
+      }
+    },
+    {
+      "id": "1-15",
+      "p": 1,
+      "n": 15,
+      "s": "Sônia, 2 anos, é atendida no ambulatório porque sua mãe está preocupada com a magreza, o fato de ser muito calada e ainda não falar quase nada (apenas emite alguns sons), além de não atender quando é chamada pelo nome, porém a mãe acha que ela ouve bem porque gosta de desenhos na TV e corre para assistir quando ouve as músicas. Ao exame: bom estado geral, Peso: 13 kg (escore Z≈0) e comprimento de 97 cm (escore Z +2), índice de massa corpórea (IMC) = 13,82 (escore Z entre -1 e -2). Não fez contato visual na consulta e chorou bastante durante o exame. Na caderneta da criança não houve mudança das curvas. Assinale a alternativa correta.",
+      "o": [
+        {
+          "l": "a",
+          "t": "A criança está com desenvolvimento normal, devendo apenas ser encaminhada para um(a) fonoaudiólogo(a).",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Existe comprometimento do peso, devendo-se melhorar o aporte calórico.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "A criança tem sinal de atraso do  desenvolvimento e deve ser encaminhada para avaliação com neurologista.",
+          "c": "Esta assertiva está correta porque tem sinal de atraso do desenvolvimento e deve ser encaminhada para avaliação com neurologista.",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "O crescimento da criança está comprometido devido ao IMC.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "c",
+      "gt": "A criança tem sinal de atraso do desenvolvimento e deve ser encaminhada para avaliação com neurologista.",
+      "c": "Esta criança tem um atraso no desenvolvimento da linguagem. Segundo documento da Sociedade Brasileira de Pediatria, aos 18 meses a criança tem um vocabulário composto por pelo menos 10 palavras, podendo chegar a 25 ou mais; ao se aproximarem dos dois anos, já estão usando entre 50 e 200 palavras e formando frases com um substantivo e um verbo. A nova caderneta de vacinação (2021) traz a seguinte orientação: “nos casos confirmados de alterações específicas do desenvolvimento da criança, é responsabilidade dos profissionais do serviço de saúde articular e organizar todo o cuidado de que ela necessita nos vários serviços especializados de saúde, como centros de reabilitação. Referências: 1.Sociedade Brasileira de Pediatria, 2020. Campanha da Caderneta da Criança - Avaliação do Desenvolvimento de 18 a 24 meses. Ministério da Saúde. 2.Caderneta de Vacinação da Criança - Menina – Passaporte da Cidadania. 3ª edição – 2021.",
+      "x": "",
+      "img": null,
+      "d": 14,
+      "a": "Pediatria e Neonatologia",
+      "tm": "Atraso do desenvolvimento / sinais de TEA",
+      "k": "2 anos sem fala, não atende pelo nome, sem contato visual = atraso/sinal de alerta → encaminhar para avaliação (neuro). Crescimento normal (escores Z adequados).",
+      "ia": {
+        "r": "Aos 2 anos, a criança **não fala** (só emite sons), **não atende pelo nome** e **não faz contato visual**, embora ouça (corre ao ouvir a música da TV). São sinais de **atraso do desenvolvimento** e alerta para transtorno do espectro autista. O crescimento está adequado (peso e estatura com escore Z normal, curvas sem mudança). A questão testa a interpretação dos marcos de linguagem e dos índices antropométricos.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O desenvolvimento não está normal: aos 2 anos espera-se vocabulário de dezenas de palavras e frases de duas palavras, além de resposta ao nome. Fonoaudiologia é útil, mas sozinha não cobre a avaliação global de que a criança precisa."
+          },
+          "b": {
+            "ok": false,
+            "t": "Não há comprometimento de peso: peso para idade com escore Z próximo de 0 é adequado. O IMC entre -1 e -2 escore Z ainda é classificado como **eutrofia**, e as curvas não mudaram."
+          },
+          "c": {
+            "ok": true,
+            "t": "Ausência de fala, falta de resposta ao nome e de contato visual aos 2 anos são **sinais de alerta** e exigem encaminhamento para avaliação especializada (neuropediatria e equipe multiprofissional), sem esperar. Vale também aplicar o **M-CHAT** e checar a audição formalmente."
+          },
+          "d": {
+            "ok": false,
+            "t": "O crescimento é avaliado pela estatura para idade, que está em +2 escore Z (normal). IMC entre -1 e -2 é eutrofia, então não indica comprometimento."
+          }
+        },
+        "p": "Achar que IMC com escore Z entre -1 e -2 é magreza: magreza começa abaixo de -2.",
+        "f": [
+          "Sociedade Brasileira de Pediatria. Avaliação do desenvolvimento de 18 a 24 meses (2020)",
+          "Ministério da Saúde. Caderneta da Criança (2021)",
+          "Sociedade Brasileira de Pediatria. Manual de orientação: Transtorno do Espectro do Autismo (2019)"
+        ]
+      }
+    },
+    {
+      "id": "1-16",
+      "p": 1,
+      "n": 16,
+      "s": "Paciente de 35 anos vem ao pronto socorro com queixa de corrimento vaginal com odor e dor abdominal intensa. Ao exame ginecológico: lesão exofítica em colo uterino com cerca de 4 cm. Toque retal: endurecimento de paramétrio direito. Realizado TC de abdômen de urgência, com visualização de hidronefrose à direita. Qual o estadiamento inicial dessa paciente e o tratamento mais adequado?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Estádio IV. Quimioterapia",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Estádio III. Cirurgia de Werthaim-Meigs",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Estádio II. Cirurgia de Wertheim-Meigs",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Estádio III. Quimioterapia e radioterapia",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "d",
+      "gt": "Estádio III. Quimioterapia e radioterapia",
+      "c": "O estadiamento do câncer de colo do útero é determinado pelo tamanho e extensão do tumor, o acometimento de órgãos e estruturas adjacentes e presença de metástases à distância. A presença de hidronefrose nos exames de imagem é indício de acometimento de parede pélvica, pela invasão do ureter. Portanto, podemos dizer que o estadiamento inicial dessa paciente é o estádio III. Pacientes com tumores > 4cm ou a partir do estadiamento IIB (acometimento de paramétrio) apresentam melhor sobrevida quando tratadas primariamente com quimio e radioterapia. Tratado de Ginecologia da Febrasgo, 2019",
+      "x": "",
+      "img": null,
+      "d": 15,
+      "a": "Ginecologia e Obstetrícia",
+      "tm": "Estadiamento do câncer de colo",
+      "k": "Hidronefrose ou paramétrio até a parede pélvica = estádio III → quimio + radioterapia. Cirurgia (Wertheim-Meigs) só nos iniciais (até IB/IIA).",
+      "ia": {
+        "r": "Tumor de colo de cerca de 4 cm com **paramétrio endurecido** e **hidronefrose à direita**: pela FIGO, hidronefrose ou rim não funcionante por tumor define **estádio III** (IIIB), independentemente do tamanho da lesão. Tumores localmente avançados (a partir de IIB) são tratados com **quimiorradioterapia**, não com cirurgia. A questão testa o critério que sobe o estadiamento e a conduta por estádio.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Estádio IV exige invasão de **mucosa de bexiga ou reto** (IVA) ou **metástase à distância** (IVB), e nada disso foi descrito. Quimioterapia isolada não é o tratamento padrão do câncer de colo localmente avançado."
+          },
+          "b": {
+            "ok": false,
+            "t": "O estádio III está certo, mas a cirurgia de Wertheim-Meigs (histerectomia radical) não é indicada quando há invasão parametrial ou de parede pélvica. O tratamento é quimiorradioterapia."
+          },
+          "c": {
+            "ok": false,
+            "t": "A hidronefrose sobe o estadiamento para **III**, então não é estádio II. Mesmo no IIB (paramétrio sem chegar à parede) a cirurgia radical não é a primeira escolha."
+          },
+          "d": {
+            "ok": true,
+            "t": "Hidronefrose por compressão ou invasão ureteral define **estádio IIIB** pela FIGO, e o tratamento padrão é **radioterapia (externa e braquiterapia) com quimioterapia concomitante**, geralmente cisplatina."
+          }
+        },
+        "p": "Esquecer que hidronefrose, mesmo com tumor pequeno, coloca a paciente direto no estádio III.",
+        "f": [
+          "FIGO. Estadiamento do câncer de colo do útero (2018)",
+          "Tratado de Ginecologia FEBRASGO (2019)"
+        ]
+      }
+    },
+    {
+      "id": "1-17",
+      "p": 1,
+      "n": 17,
+      "s": "Mulher, 56 anos, vem com queixa de ondas de calor e sudorese noturna, além de irritabilidade, insônia e ganho de peso há 6 meses. DUM há 2 ano e 2 meses. Refere episódio de corrimento avermelhado por 1 semana há cerca de 1 mês. Hipertensa crônica em uso regular de medicações. Sobre a terapia de reposição hormonal neste caso é correto afirmar:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Está indicada e deve ser iniciada imediatamente devido às queixas intensas",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Está contraindicada pela idade da paciente",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Está contraindicada, pois a paciente é hipertensa",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Está contraindicada pelo sangramento vaginal",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "d",
+      "gt": "Está contraindicada pelo sangramento vaginal",
+      "c": "A paciente em questão apresenta indicação de realizar a terapia de reposição hormonal estroprogestativa, já que apresenta queixa de ondas de calor intensas, além de estar na janela de oportunidade para seu início (até 10 anos da menopausa). Porém, ela também apresenta a queixa de sangramento vaginal há 1 mês de causa desconhecida. Pacientes com sangramento pós menopausa devem ter o quadro investigado pela possibilidade de neoplasia endometrial como etiologia. Portanto, nessas pacientes está contraindicado o início da TRH até que o sangramento seja investigado. Protocolos Febrasgo, 2021",
+      "x": "",
+      "img": null,
+      "d": 16,
+      "a": "Ginecologia e Obstetrícia",
+      "tm": "Contraindicação à TH",
+      "k": "Sangramento vaginal não investigado contraindica terapia hormonal. HAS controlada não contraindica; idade não é contraindicação por si.",
+      "ia": {
+        "r": "Mulher de 56 anos, 2 anos após a menopausa, com fogachos intensos, ou seja, tem indicação de terapia hormonal e está na **janela de oportunidade** (menos de 10 anos de menopausa e menos de 60 anos). O dado-chave é o **sangramento vaginal pós-menopausa** há um mês, que precisa ser investigado (risco de câncer de endométrio) antes de qualquer hormônio. A questão testa as contraindicações reais da terapia hormonal.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Há indicação pelos sintomas vasomotores, mas **não se inicia imediatamente**: o sangramento pós-menopausa precisa ser investigado (ultrassom transvaginal e, se preciso, biópsia endometrial) antes da terapia hormonal."
+          },
+          "b": {
+            "ok": false,
+            "t": "Aos 56 anos e com 2 anos de menopausa, a paciente está dentro da janela de oportunidade. A idade não contraindica a terapia hormonal."
+          },
+          "c": {
+            "ok": false,
+            "t": "Hipertensão **controlada** não contraindica terapia hormonal; a via transdérmica pode até ser preferida nessas pacientes. Hipertensão descontrolada sim exige cautela."
+          },
+          "d": {
+            "ok": true,
+            "t": "**Sangramento vaginal de causa desconhecida** é contraindicação à terapia hormonal até ser esclarecido, porque sangramento pós-menopausa obriga a excluir hiperplasia e câncer de endométrio."
+          }
+        },
+        "p": "O detalhe do corrimento avermelhado há um mês é o que muda a resposta; idade e hipertensão controlada são distratores.",
+        "f": [
+          "Protocolos FEBRASGO (2021)",
+          "Consenso Brasileiro de Terapêutica Hormonal da Menopausa (SOBRAC)",
+          "The North American Menopause Society. Hormone Therapy Position Statement (2022)"
+        ]
+      }
+    },
+    {
+      "id": "1-18",
+      "p": 1,
+      "n": 18,
+      "s": "Paciente 22 anos, G3P1(natural)A1, com 37 semanas de gestação, chega a Emergência com quadro de cefaléia, epigastralgia, diplopia, contrações, náuseas e vômitos. Ao exame: PA 170 x 120 mmHg, contrações 1/10 min, colo dilatado 2 cm, feto cefálico, BCF 133 bpm. Realizou exames com os seguintes resultados: sumário de urina com proteinúria ++, TGO: 170 e plaquetas : 95.000. Qual a conduta adequada nesse caso?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Controle da pressão arterial com Hidralazina e cesária imediata",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Iniciar Hidralazina, sulfato de magnásio e indicar cesária após estabilização do quadro",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Iniciar sulfato de magnésio e aguardar 48h para repetir exames, sem interrupção da gestação",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Controle da pressão arterial com Metildopa e indução do parto",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "b",
+      "gt": "Iniciar Hidralazina, sulfato de magnásio e indicar cesária após estabilização do quadro",
+      "c": "Esta paciente possui critérios que preenchem o diagnóstico de Pré-eclampsia com sinais de gravidade / HELLP (nível tenciona grave, elevação de TGO, plaquetopenia). No que tange ao tratamento, os objetivos são controlar a pressão arterial, evitar ocorrência de convulsões e piora das disfunções orgânicas maternas, que podem levar ao óbito. Ministramos o Sulfato de Magnésio e iniciamos a terapêutica hipotensora venosa com Hidralazina. Após estabilização do quadro está indicada a interrupção da gestação",
+      "x": "",
+      "img": null,
+      "d": 17,
+      "a": "Ginecologia e Obstetrícia",
+      "tm": "Síndrome HELLP / pré-eclâmpsia grave a termo",
+      "k": "PA ≥ 160x110 + sintomas (cefaleia, diplopia, epigastralgia) + plaquetopenia/TGO ↑ → hidralazina + sulfato de magnésio, estabilizar e interromper a gestação.",
+      "ia": {
+        "r": "Gestante a termo com **PA 170 x 120 mmHg**, sintomas de iminência de eclâmpsia (cefaleia, diplopia, epigastralgia), proteinúria, **TGO 170** e **plaquetas 95.000**: é **pré-eclâmpsia com sinais de gravidade / síndrome HELLP** (parcial). A conduta é **sulfato de magnésio** para prevenir convulsão, **anti-hipertensivo de ação rápida** (hidralazina) e **interrupção da gestação após estabilização**. A questão testa a sequência: estabilizar primeiro, depois resolver.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Falta o **sulfato de magnésio**, essencial na prevenção da eclâmpsia com esses sintomas, e cesárea *imediata* antes de estabilizar a paciente aumenta o risco de convulsão, AVC e sangramento."
+          },
+          "b": {
+            "ok": true,
+            "t": "Hidralazina IV para PA ≥ 160 x 110 mmHg, **sulfato de magnésio** (esquema de Pritchard ou Zuspan) e interrupção da gestação depois da estabilização materna. Com 37 semanas, HELLP e PE grave, não há motivo para prolongar a gestação."
+          },
+          "c": {
+            "ok": false,
+            "t": "Conduta expectante não se aplica a HELLP e pré-eclâmpsia grave a termo: com 37 semanas a gestação deve ser interrompida. A expectação só cabe em idade gestacional precoce, longe do termo, com mãe e feto estáveis."
+          },
+          "d": {
+            "ok": false,
+            "t": "Metildopa é anti-hipertensivo oral de **manutenção**, de início lento, inadequado para a crise hipertensiva. Além disso, falta o sulfato de magnésio."
+          }
+        },
+        "p": "Escolher a cesárea imediata: em PE grave a regra é estabilizar (magnésio e controle pressórico) e só então interromper.",
+        "f": [
+          "FEBRASGO. Protocolo de Pré-eclâmpsia (2021)",
+          "Ministério da Saúde. Manual de Gestação de Alto Risco (2022)",
+          "Zugaib Obstetrícia"
+        ]
+      }
+    },
+    {
+      "id": "1-19",
+      "p": 1,
+      "n": 19,
+      "s": "Kleber, 51 anos, tem HAS há 8 anos e está tentando largar o cigarro e a bebida há alguns meses. Aos 49 anos, teve um infarto, mas não sem importou muito, porém, há alguns meses, está sentindo um aperto atrás do peito e, por isso, quer se cuidar. Seus exames mostram glicemia 101 mg/dL HbA1C 6,3% colesterol total 315 mg/dL HDL 34 mg/dL LDL 215 TG 329 mg/dL TSH 2,36 mU/L. Sobre o caso, é CORRETO afirmar:",
+      "o": [
+        {
+          "l": "a",
+          "t": "O tratamento de escolha é a associação entre Sinvastatina 40 mg e Ciprofibrato 100 mg",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Mudança do estilo de vida é o tratamento que mais reduz o LDL",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Indica-se fazer o uso, incialmente, do fibrato para avaliar, posteriormente, tratamento com estatina",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "O paciente tem risco cardiovascular muito alto, devendo usar uma estatina de alta potência com  objetivo de reduzir o LDL em mais de 50%.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "d",
+      "gt": "O paciente tem risco cardiovascular muito alto, devendo usar uma estatina de alta potência com objetivo de reduzir o LDL em mais de 50%.",
+      "c": "O paciente tem risco cardiovascular muito alto, pois já apresentou evento cardiovascular (Infarto Agudo do Miocárdio). Neste caso, deve-se reduzir LDL em mais que 50% (naqueles virgens de tratamento) ou para menor que 50 mg/dL (já em uso de estatina), sendo alcançado através das estatinas de alta potência. Atualização da Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose – 2017",
+      "x": "",
+      "img": null,
+      "d": 18,
+      "a": "Clínica Médica",
+      "tm": "Dislipidemia em prevenção secundária",
+      "k": "IAM prévio = risco cardiovascular muito alto → estatina de alta potência, meta de redução do LDL > 50% (e LDL < 50). Não começar por fibrato.",
+      "ia": {
+        "r": "Paciente com **infarto prévio** e angina atual já é de **risco cardiovascular muito alto** pela diretriz brasileira, sem precisar de escores. A meta é reduzir o LDL em **mais de 50%** e chegar a **LDL < 50 mg/dL**, com **estatina de alta potência** (atorvastatina 40-80 mg ou rosuvastatina 20-40 mg). A questão testa a estratificação em prevenção secundária e o fármaco de primeira escolha.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Sinvastatina 40 mg é estatina de **moderada** potência, insuficiente para a meta. A associação com fibrato não é primeira escolha e aumenta o risco de miopatia; fibrato fica para triglicérides acima de 500 mg/dL ou persistentemente altos apesar da estatina."
+          },
+          "b": {
+            "ok": false,
+            "t": "Mudança do estilo de vida é obrigatória, mas reduz o LDL bem menos (cerca de 10 a 20%) do que uma estatina de alta potência, que reduz cerca de 50% ou mais."
+          },
+          "c": {
+            "ok": false,
+            "t": "O alvo principal é o **LDL**, e o fármaco que reduz eventos cardiovasculares é a estatina. Fibrato isolado não é primeira linha, e os triglicérides de 329 mg/dL não justificam priorizá-lo."
+          },
+          "d": {
+            "ok": true,
+            "t": "Infarto prévio define **risco muito alto**, com meta de **redução > 50% do LDL** e LDL < 50 mg/dL, e isso só se alcança com estatina de alta potência (atorvastatina 40-80 mg ou rosuvastatina 20-40 mg), associando ezetimiba se a meta não for atingida."
+          }
+        },
+        "p": "Os triglicérides altos distraem para o fibrato, mas em prevenção secundária a prioridade é o LDL com estatina potente.",
+        "f": [
+          "Atualização da Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (SBC, 2017)",
+          "Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (SBC, 2025)"
+        ]
+      }
+    },
+    {
+      "id": "1-20",
+      "p": 1,
+      "n": 20,
+      "s": "Mulher de 60 anos de idade, hipertensa, diabética e dislipidêmica em acompanhamento ambulatorial em uso de metformina 850 mg 2x ao dia, sinvastatina 20 mg/dia, losartana 50 mg/dia, hidroclorotiazida 25 mg/dia e anlodipino 10 mg/dia. Refere que tem apresentado edema em membros inferiores. Qual medicamento pode ser responsável por essa queixa?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Sinvastatina",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Hidroclorotiazida",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Losartana",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Anlodipino",
+          "c": "Resposta correta",
+          "mk": null
+        }
+      ],
+      "g": "d",
+      "gt": "Anlodipino",
+      "c": "Resposta correta: Anlodipino Referências: Diretrizes Brasileiras de Hipertensão Arterial – 2020",
+      "x": "",
+      "img": null,
+      "d": 19,
+      "a": "Clínica Médica",
+      "tm": "Efeito adverso: edema",
+      "k": "Edema de membros inferiores é efeito clássico do bloqueador de canal de cálcio diidropiridínico (anlodipino).",
+      "ia": {
+        "r": "Entre os remédios da paciente, o que classicamente causa **edema de membros inferiores** é o **anlodipino**, bloqueador de canal de cálcio diidropiridínico. O edema é dose-dependente (10 mg é a dose máxima) e vem da vasodilatação arteriolar com aumento da pressão hidrostática capilar, não de retenção de sódio. A questão testa os efeitos adversos típicos dos anti-hipertensivos.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Os efeitos adversos típicos da sinvastatina são **mialgia**, miopatia, raramente rabdomiólise, e elevação de transaminases. Edema não é efeito esperado."
+          },
+          "b": {
+            "ok": false,
+            "t": "Hidroclorotiazida é diurético e tende a **reduzir** edema. Seus efeitos adversos são distúrbios eletrolíticos (hipocalemia, hiponatremia), hiperuricemia, hiperglicemia e dislipidemia."
+          },
+          "c": {
+            "ok": false,
+            "t": "Losartana (BRA) pode causar hipercalemia, piora de função renal e tontura. Edema não é efeito esperado, e o angioedema é muito mais raro do que com IECA."
+          },
+          "d": {
+            "ok": true,
+            "t": "O **edema maleolar** é o efeito adverso mais comum dos diidropiridínicos, pela dilatação arteriolar pré-capilar sem dilatação venosa proporcional. Por isso não melhora com diurético, e sim com redução de dose ou associação com IECA ou BRA."
+          }
+        },
+        "p": "Pensar em diurético para tratar o edema do anlodipino: ele não responde bem porque não é retenção de volume.",
+        "f": [
+          "Diretrizes Brasileiras de Hipertensão Arterial (SBC, 2020)"
+        ]
+      }
+    },
+    {
+      "id": "1-21",
+      "p": 1,
+      "n": 21,
+      "s": "Fabiana, 1 ano e 6 meses, foi avaliada na Unidade de Saúde da Família com os seguintes índices antropométricos (Z escore): Peso para altura de -2,4; Altura para idade de – 2,3 e Peso para idade de – 3,2. Ao exame mucosas hipocrômicas ++/++++, emagrecida e com exame segmentar normal. Em relação ao quadro nutricional marque a conduta mais adequada.",
+      "o": [
+        {
+          "l": "a",
+          "t": "Fabiana apresenta desnutrição, mas pela anemia e grande comprometimento do peso em relação à idade, o mais prudente é internamento.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Indicados acompanhamento e tratamento ambulatorial já que não apresenta sinais de descompensação clínica.",
+          "c": "Neste caso a criança não tem desnutrição grave (P/A > -3 Z escore), está estável, não tendo indicação de internamento e sim acompanhamento ambulatorial.",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Apesar de Fabiana ter desnutrição grave, ela pode ser acompanhada em ambulatório pois os dados do exame físico apresenta estabilidade clínica.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Internamento por tratar-se de desnutrição grave para tratamento e investigação de doenças subjacentes.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "b",
+      "gt": "Indicados acompanhamento e tratamento ambulatorial já que não apresenta sinais de descompensação clínica.",
+      "c": "Segundo a Organização Mundial de Saúde, o indicador antropométrico P/A entre -2 e -3 Z escore classifica a criança como desnutrida, não tendo, portanto, indicação de internação para o manejo dessa patologia. A internação fica restrita nos casos de desnutrição grave com instabilidade clínica. Deve ser investigado a história alimentar, buscando corrigir erros, além de formulação de cardápios com aumento da densidade calórica, consequentemente do valor energético total diário. O acompanhamento deverá ser com consultas rotineiras a intervalos curtos. Exames laboratoriais não são mandatórios, devendo ser realizados somente para esclarecimento de doenças subjacentes, no caso em questão, é aconselhada a solicitação de hemograma e reticulócitos. Se hipocromia com microcitose no hemograma, complementar com ferro sérico, ferritina, saturação de transferrina e capacidade de ligação do ferro. Referências: 1. World Health Organization. Nutrition for Health and Development. Guideline. Updates on the management of severe acute malnutrition in infants and children. 2013. 115 p. 2. Departamento Científico de Nutrologia. Manual de avaliação nutricional da criança e do adolescente. . 2a Edição atualizada. Sociedade Brasileira de Pediatria. São Paulo: SBP; 2021. 0–120 p.",
+      "x": "",
+      "img": null,
+      "d": 20,
+      "a": "Pediatria e Neonatologia",
+      "tm": "Desnutrição: quando internar",
+      "k": "P/A entre -2 e -3 Z = desnutrição moderada, sem instabilidade → tratar no ambulatório. Internar: P/A < -3 (grave) ou instabilidade/edema.",
+      "ia": {
+        "r": "O indicador que define gravidade aguda da desnutrição é o **peso para altura (P/A)**: aqui é **-2,4 escore Z**, ou seja, magreza **moderada** (entre -2 e -3), sem edema e sem instabilidade clínica. A internação é reservada à desnutrição aguda **grave** (P/A < -3 ou edema) **com complicações**. Os outros índices mostram baixa estatura e muito baixo peso para idade, o que reforça a cronicidade, mas não indica internação. A questão testa qual índice usar para decidir o local do tratamento.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O peso para idade de -3,2 mistura déficit agudo e crônico e não define gravidade. A anemia sem sinais de descompensação também não obriga internação: ela pode ser investigada e tratada no ambulatório."
+          },
+          "b": {
+            "ok": true,
+            "t": "Com P/A entre -2 e -3 escore Z e exame segmentar normal, sem sinais de instabilidade, o manejo é **ambulatorial**: correção da dieta com aumento da densidade calórica, retornos em intervalos curtos e investigação da anemia (hemograma, reticulócitos e perfil de ferro)."
+          },
+          "c": {
+            "ok": false,
+            "t": "Fabiana não tem desnutrição grave: pela OMS, a grave exige P/A abaixo de -3 escore Z ou edema bilateral. A conclusão de seguir no ambulatório está certa, mas a premissa está errada."
+          },
+          "d": {
+            "ok": false,
+            "t": "A classificação está errada, pois não é desnutrição grave. Mesmo na grave, a internação é indicada quando há complicações (instabilidade, infecção, edema, inapetência), o que a paciente não apresenta."
+          }
+        },
+        "p": "Usar o peso para idade, o índice mais baixo, para classificar a gravidade; quem define a desnutrição aguda grave é o P/A.",
+        "f": [
+          "OMS. Updates on the management of severe acute malnutrition in infants and children (2013)",
+          "Sociedade Brasileira de Pediatria. Manual de avaliação nutricional da criança e do adolescente, 2ª ed. (2021)"
+        ]
+      }
+    },
+    {
+      "id": "1-22",
+      "p": 1,
+      "n": 22,
+      "s": "Você atende uma mãe de um recém-nascido de 10 dias que relata dificuldade para amamentar devido a dores durante a sucção do bebê. Acha que o leite materno não está sustentando a criança. O recém-nascido teve um peso de nascimento de 3.250 gramas, peso de alta de 3.100 gramas, e na consulta, pesou 3.350 gramas. Neste caso, em relação à eficácia do aleitamento, marque a alternativa correta.",
+      "o": [
+        {
+          "l": "a",
+          "t": "O aleitamento deve ser complementado, pois o ganho de peso ainda não é o suficiente.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Para uma amamentação correta, a mãe deverá controlar o tempo de sucção em cada mama, assegurando que o bebê receba leite suficiente.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "O leite materno exclusivo deve ser continuado, uma vez que o ganho de peso está dentro do esperado.",
+          "c": "Esta assertiva está correta em manter o leite materno já que p ganho de peso está dentro do esperado para esta idade.",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Será preciso ordenhar o leite materno para medir a quantidade que a criança está ingerindo, já que o peso está fora do esperado.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "c",
+      "gt": "O leite materno exclusivo deve ser continuado, uma vez que o ganho de peso está dentro do esperado.",
+      "c": "Na avaliação e seguimento da perda de peso neonatal, nos primeiros dias de vida, é importante lembrar que o peso é um item que sempre deve ser considerado, mas juntamente com o mesmo, deve-se atentar ao estado geral, atividade, número de fraldas trocadas por dia, referência ao aspecto das eliminações, padrão de sono, aspecto das mamas e avaliação de uma mamada completa. Não é incomum que os recém-nascidos estejam abaixo do peso ao nascer com 10 a 14 dias após o nascimento, independentemente do tipo de parto. O bebê do caso perdeu menos de 5% do peso e já voltou a ganhar, não tendo nenhum motivo para alterar o aleitamento materno exclusivo. Referência: Sociedade Brasileira de Pediatria. Guia prático de aleitamento materno. Departamento Científico de Aleitamento Materno. SBP 2020;11.",
+      "x": "",
+      "img": null,
+      "d": 21,
+      "a": "Pediatria e Neonatologia",
+      "tm": "Ganho de peso do RN",
+      "k": "RN perde até 10% e recupera o peso de nascimento em 10–15 dias. Já acima do PN aos 10 dias = ganho adequado → manter aleitamento exclusivo e corrigir a pega.",
+      "ia": {
+        "r": "O RN nasceu com 3.250 g, teve alta com 3.100 g (perda de cerca de 4,6%, abaixo dos 10% aceitáveis) e aos 10 dias já pesa **3.350 g, acima do peso de nascimento**. O ganho está **adequado**, e o aleitamento exclusivo deve ser mantido. A dor ao sugar indica **problema de pega**, que se resolve observando e corrigindo a mamada, não com complemento. A questão testa a curva de peso esperada do RN e o manejo da percepção de *leite fraco*.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O ganho é suficiente: o esperado é recuperar o peso de nascimento entre 10 e 15 dias, e ele já passou disso aos 10 dias. Complementar sem indicação prejudica a produção de leite e o aleitamento exclusivo."
+          },
+          "b": {
+            "ok": false,
+            "t": "A mamada deve ser em **livre demanda**, sem controlar o tempo em cada mama: o bebê deve esvaziar uma mama antes de passar para a outra para receber o leite posterior, mais calórico."
+          },
+          "c": {
+            "ok": true,
+            "t": "Perda inferior a 10% e recuperação do peso de nascimento antes de 15 dias indicam **aleitamento eficaz**. Mantém-se o leite materno exclusivo e trata-se a causa da dor, ajustando posição e pega."
+          },
+          "d": {
+            "ok": false,
+            "t": "O peso está dentro do esperado, então não há motivo para ordenhar e medir o volume ingerido. A eficácia da amamentação se avalia por peso, diurese, evacuações e observação da mamada."
+          }
+        },
+        "p": "A queixa de que o leite não sustenta é comum e quase sempre infundada; os números de peso respondem a questão.",
+        "f": [
+          "Sociedade Brasileira de Pediatria. Guia prático de aleitamento materno (2020)",
+          "Ministério da Saúde. Cadernos de Atenção Básica nº 23: Saúde da Criança, aleitamento materno e alimentação complementar (2015)"
+        ]
+      }
+    },
+    {
+      "id": "1-23",
+      "p": 1,
+      "n": 23,
+      "s": "RN TERMO nascido de parto natural pesando 2.700g, apresentou ao exame do segundo dia de vida icterícia até zona IV, estando em aleitamento materno exclusivo. Na história materna, chamava atenção apenas 2 consultas de pré-natal e tipagem sanguínea da mãe O positivo. Sobre a icterícia deste recém nascido, assinale a alternativa correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "A causa dessa icterícia pode ser incompatibilidade sanguínea do tipo ABO se a tipagem sanguínea  do recém-nascido for A ou B positivo.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "O tratamento para a icterícia deste recém nascido só deverá ser iniciado após o resultado da dosagem sérica de bilirrubinas.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "A causa dessa icterícia provavelmente é fisiológica.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Para investigação de icterícia deve-se fazer apenas tipagem sanguíne da mãe e do RN, e dosagem sérica de bilirrubinas do RN.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "a",
+      "gt": "A causa dessa icterícia pode ser incompatibilidade sanguínea do tipo ABO se a tipagem sanguínea do recémnascido for A ou B positivo.",
+      "c": "A icterícia por incompatibilidade sanguínea por ABO é uma icterícia hemolítica, portanto patológica, de aparecimento precoce nas primeiras 24 horas de vida, sendo a mãe TS O e o RN A ou B, progride rapidamente de forma intensa devido à velocidade acelerada de hemólise por resultar da formação de complexos antígeno – anticorpos. MANUAL DO MINISTÉRIO DA SAÚDE - ATENÇÃO Á SAÚDE DO RECÉM NASCIDO – GUIA PARA OS PROFISSIONAIS DE SAÚDE. Intervenções comuns, icterícia e infecções. Vol. 2.",
+      "x": "",
+      "img": null,
+      "d": 22,
+      "a": "Pediatria e Neonatologia",
+      "tm": "Icterícia precoce",
+      "k": "Icterícia nas primeiras 24–36 h ou zona IV no 2º dia = patológica. Mãe O e RN A ou B → pensar em incompatibilidade ABO.",
+      "ia": {
+        "r": "Icterícia que já chega à **zona IV de Kramer no 2º dia de vida** é precoce e intensa demais para ser fisiológica. Com **mãe tipo O**, a principal suspeita de icterícia hemolítica é **incompatibilidade ABO** se o RN for A ou B. A questão testa os sinais de icterícia patológica e a investigação inicial.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Mãe O tem anticorpos anti-A e anti-B da classe IgG, que atravessam a placenta e hemolisam hemácias do RN **A ou B**, causando icterícia precoce e de progressão rápida. Confirma-se com tipagem do RN, Coombs direto, hemograma e reticulócitos."
+          },
+          "b": {
+            "ok": false,
+            "t": "Pelo gabarito está errada porque não se deve atrasar a conduta numa icterícia intensa e precoce. Na prática, a indicação de fototerapia é baseada na bilirrubina total (sérica ou transcutânea) conforme horas de vida, e por isso a dosagem deve ser colhida com urgência."
+          },
+          "c": {
+            "ok": false,
+            "t": "A icterícia fisiológica surge após 24-36 horas, progride devagar e não costuma chegar à zona IV no 2º dia. Icterícia intensa e precoce, com mãe O, sugere causa hemolítica."
+          },
+          "d": {
+            "ok": false,
+            "t": "A investigação não se limita a tipagens e bilirrubinas: inclui **Coombs direto**, **hemograma com reticulócitos** e esfregaço, e, conforme o caso, pesquisa de deficiência de G6PD."
+          }
+        },
+        "p": "A zona de Kramer só estima a bilirrubina; o que pesa é a combinação de zona alta com poucas horas de vida.",
+        "f": [
+          "Ministério da Saúde. Atenção à Saúde do Recém-Nascido: guia para os profissionais de saúde, vol. 2 (2014)",
+          "Sociedade Brasileira de Pediatria. Icterícia no recém-nascido com idade gestacional ≥ 35 semanas (2021)"
+        ]
+      }
+    },
+    {
+      "id": "1-24",
+      "p": 1,
+      "n": 24,
+      "s": "Paciente MBGS, 46 anos, tabagista, procura atendimento ginecológico desejando orientação contraceptiva. Segundo os critérios de elegibilidade da OMS qual das alternativas abaixo apresenta opções de métodos seguros para a paciente?",
+      "o": [
+        {
+          "l": "a",
+          "t": "DIU de Prgesterona e anel vaginal.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Pílula de progestágeno e Adesivo transdérmico",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Pílula oral combinada e DIU de cobre",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "DIU de cobre e mini-pílula",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "d",
+      "gt": "DIU de cobre e mini-pílula",
+      "c": "DIU de cobre e mini-pílula se constituem opções seguras de contracepção para esta paciente, sendo ambas categoria 1 segundo os critérios de elegibilidade da OMS. Ginecologia de Williams, Hoffman, B. et al, 2014",
+      "x": "",
+      "img": null,
+      "d": 23,
+      "a": "Ginecologia e Obstetrícia",
+      "tm": "Critérios de elegibilidade OMS",
+      "k": "Tabagista ≥ 35 anos não pode usar estrogênio (pílula combinada, anel, adesivo). Seguros: DIU de cobre, métodos só de progestágeno (minipílula, DIU hormonal).",
+      "ia": {
+        "r": "Mulher **tabagista com mais de 35 anos** não deve usar **métodos com estrogênio**: pílula combinada, anel vaginal e adesivo são categoria 3 ou 4 da OMS, conforme o número de cigarros, pelo risco trombótico e cardiovascular. Métodos **sem estrogênio** (DIU de cobre, DIU de levonorgestrel, minipílula) são categoria 1. A questão testa os critérios de elegibilidade da OMS para essa combinação de idade e tabagismo.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O DIU hormonal (levonorgestrel) é seguro, categoria 1, mas o **anel vaginal** contém estrogênio e é categoria 3 ou 4 em tabagista ≥ 35 anos, o que invalida a alternativa."
+          },
+          "b": {
+            "ok": false,
+            "t": "A pílula de progestágeno é segura, mas o **adesivo transdérmico** é combinado (contém estrogênio) e tem a mesma restrição da pílula combinada em tabagista ≥ 35 anos."
+          },
+          "c": {
+            "ok": false,
+            "t": "O DIU de cobre é seguro, mas a **pílula oral combinada** é categoria 3 (< 15 cigarros/dia) ou 4 (≥ 15 cigarros/dia) em tabagista ≥ 35 anos."
+          },
+          "d": {
+            "ok": true,
+            "t": "**DIU de cobre** e **minipílula** (progestágeno isolado) não têm estrogênio e são **categoria 1** da OMS para tabagista acima de 35 anos, portanto ambos são seguros."
+          }
+        },
+        "p": "Lembrar que anel e adesivo também são métodos combinados, com as mesmas restrições da pílula combinada.",
+        "f": [
+          "OMS. Critérios Médicos de Elegibilidade para Uso de Contraceptivos, 5ª ed. (2015)",
+          "Ginecologia de Williams",
+          "FEBRASGO. Manual de Anticoncepção"
+        ]
+      }
+    },
+    {
+      "id": "1-25",
+      "p": 1,
+      "n": 25,
+      "s": "Paciente, feminina, 70 anos comparece ao ambulatório para trazer exame de densitometria óssea solicitado anteriormente. Após avaliar o exame, é feito o diagnóstico de osteoporose. Considerando o caso acima, qual foi o critério densitométrico utilizado para estabelecer o diagnóstico?",
+      "o": [
+        {
+          "l": "a",
+          "t": "T escore < - 2,5",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Z escore entre - 1,5 e - 2,0",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "T escore entre - 1,0 e - 2,5",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Z escore < - 2,5",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "a",
+      "gt": "T escore < - 2,5",
+      "c": "JUSTIFICATIVA: Osteoporose corresponde a exame densitométrico com escore T igual ou inferior a - 2,5 no fêmur proximal ou coluna; REFERÊNCIAS: 1- Diretrizes brasileiras para o diagnóstico e tratamento da osteoporose em mulheres na pós-menopausa. REVISTA BRASILEIRA DE REUMATOLOGIA. 2017. 2- Protocolo Clínico e Diretrizes Terapêuticas da Osteoporose. Ministério da Saúde, 2014. 3 – Definição pela OMS (Organização Mundial da Saúde) - WHO Scientific Group on the Prevention and Management of Osteoporosis. Prevention and management of osteoporosis: report of a WHO scientific group (WHO technical report series; 921; 2003).",
+      "x": "",
+      "img": null,
+      "d": 24,
+      "a": "Clínica Médica",
+      "tm": "Osteoporose: critério",
+      "k": "Osteoporose = T-escore ≤ -2,5 (coluna, colo do fêmur ou fêmur total). Osteopenia entre -1 e -2,5. Z-escore é usado em jovens.",
+      "ia": {
+        "r": "Mulher de 70 anos com diagnóstico de osteoporose pela densitometria: a questão testa o critério densitométrico da OMS. Na pós-menopausa e no homem com 50 anos ou mais, usa-se o **T-escore** (comparação com o adulto jovem), e osteoporose é T-escore **≤ -2,5** na coluna lombar, colo do fêmur ou fêmur total.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "É o critério da OMS: T-escore igual ou inferior a -2,5 em pelo menos um sítio central (coluna lombar, colo do fêmur ou fêmur total) define osteoporose em mulher pós-menopausa."
+          },
+          "b": {
+            "ok": false,
+            "t": "O **Z-escore** compara com pessoas da mesma idade e sexo e é usado em crianças, mulheres na pré-menopausa e homens com menos de 50 anos. Nesse grupo, Z ≤ -2,0 indica massa óssea *abaixo do esperado para a idade*, não osteoporose."
+          },
+          "c": {
+            "ok": false,
+            "t": "T-escore entre -1,0 e -2,5 corresponde a **osteopenia** (baixa massa óssea), não a osteoporose."
+          },
+          "d": {
+            "ok": false,
+            "t": "Em uma mulher de 70 anos o diagnóstico usa o T-escore, não o Z-escore. Além disso, o Z-escore não tem ponto de corte de -2,5 para definir osteoporose."
+          }
+        },
+        "p": "Trocar T-escore por Z-escore: em idosas e na pós-menopausa vale sempre o T-escore.",
+        "f": [
+          "OMS - WHO Technical Report Series 921 (2003)",
+          "Diretrizes brasileiras para o diagnóstico e tratamento da osteoporose em mulheres na pós-menopausa - Revista Brasileira de Reumatologia (2017)",
+          "PCDT Osteoporose - Ministério da Saúde"
+        ]
+      }
+    },
+    {
+      "id": "1-26",
+      "p": 1,
+      "n": 26,
+      "s": "Paciente 52 anos, feminina, comparece à unidade básica de saúde assintomática, nega comorbidades prévias. Exames de laboratório evidenciam as seguintes alterações: Glicemia de jejum 145mg/dl e Hemoglobina glicada: 7,8%. Relata pai e avô materno com Diabetes Mellitus. Marque a alternativa correta de como deverá ser o rastreio de doença renal do diabetes, considerando o tipo de diabetes dessa paciente:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Solicitar relação albumina/creatinina em amostra de urina e creatinina sérica após 5 anos do diagnóstico e em seguida anualmente.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Solicitar relação albumina/creatinina em amostra de urina e creatinina sérica após um ano do diagnóstico e em seguida anualmente.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Solicitar relação albumina/creatinina em amostra de urina e a creatinina sérica logo após o diagnóstico e em seguida anualmente.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Solicitar relação albumina/creatinina em amostra de urina e a creatinina sérica logo após o diagnóstico e em seguida a cada 5 anos.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "c",
+      "gt": "Solicitar relação albumina/creatinina em amostra de urina e a creatinina sérica logo após o diagnóstico e em seguida anualmente.",
+      "c": "JUSTIFICATIVA: Rastreamento de Doença Renal do Diabetes (DRD) - É recomendado o rastreamento anual por meio da dosagem de albumina urinária ou relação albumina/creatinina em amostra de urina, junto com o cálculo da TFG estimada pela CKD-EPI a partir da creatinina sérica. - É RECOMENDADO que o primeiro rastreamento da DRD seja feito logo após o diagnóstico de DM2 e após cinco anos do diagnóstico em pessoas com DM1, a partir dos 11 anos de idade. Referência: Diretriz Oficial da Sociedade Brasileira de Diabetes (2022). Sá J, Canani L, Rangel E, Bauer A, Escott G, Zelmanovitz T, Silveiro S, Bertoluci M. Doença renal do diabetes. DOI: 10.29327/557753.2022-18, ISBN: 978-65-5941-622-6.",
+      "x": "",
+      "img": null,
+      "d": 26,
+      "a": "Clínica Médica",
+      "tm": "Rastreio de doença renal no DM2",
+      "k": "No DM2, rastrear no diagnóstico (albumina/creatinina urinária + creatinina sérica) e anualmente. No DM1, iniciar após 5 anos de doença.",
+      "ia": {
+        "r": "Mulher de 52 anos, assintomática, com glicemia de jejum de 145 mg/dL, HbA1c de 7,8% e história familiar: o perfil é de **DM2**. Como o DM2 costuma ficar anos sem diagnóstico, a lesão renal pode já existir no momento do diagnóstico. Por isso, o rastreio de doença renal do diabetes começa **logo no diagnóstico** e depois é **anual**, com relação albumina/creatinina urinária e TFG estimada pela creatinina sérica.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Esperar 5 anos é a regra do **DM1**, cujo início é bem definido. No DM2 a data de início real é desconhecida, então o rastreio não pode ser adiado."
+          },
+          "b": {
+            "ok": false,
+            "t": "Não há recomendação de esperar um ano no DM2. O primeiro rastreio deve ser feito no diagnóstico."
+          },
+          "c": {
+            "ok": true,
+            "t": "A SBD recomenda, no DM2, o rastreio logo ao diagnóstico, com relação albumina/creatinina em amostra isolada de urina e creatinina sérica para estimar a TFG (CKD-EPI), repetido anualmente."
+          },
+          "d": {
+            "ok": false,
+            "t": "O exame inicial está certo, mas a periodicidade não: o rastreio é **anual**, não a cada 5 anos."
+          }
+        },
+        "p": "Aplicar ao DM2 a regra de 5 anos que vale para o DM1.",
+        "f": [
+          "Diretriz da Sociedade Brasileira de Diabetes - Doença renal do diabetes (2022)",
+          "ADA Standards of Care in Diabetes"
+        ]
+      }
+    },
+    {
+      "id": "1-27",
+      "p": 1,
+      "n": 27,
+      "s": "Nas últimas décadas, no estado, ocorreram diversas mudanças demográficas, e concomitantemente, mudanças dos padrões de saúde e doença e nas interações entre seus determinantes. Nesse processo de transição, destacam-se o aumento da prevalência das condições crônicas não transmissíveis (DCNT) e suas complicações, muitas delas tendo como fatores de risco aqueles associados as condições de vida, como sedentarismo e a alimentação inadequada, alcoolismo e tabagismo. Desta forma, é necessário a formação de redes de atenção para cuidados à pacientes com doenças crônicas, com o objetivo de promover o desenvolvimento e a implementação de políticas públicas efetivas, integradas, sustentáveis e baseadas em evidências para a prevenção e o cuidado das DCNT e seus fatores de risco. Sobre as Redes de Atenção à Saúde, escolha a alternativa correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "O princípio mais importante que norteia as ações e serviços que fazem parte das RAS é a equidade.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Os elementos que fazem parte dessa rede são: Atenção primária, serviço especializado, sistemas de  apoio e rede de urgência e emergência, sistema logístico e governança.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "É considerado(a) o centro de comunicação/ordenador das RAS: Conselho de saúde.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "A implantação das redes de atenção à saúde (RAS) no Brasil destacou a necessidade de novos modelos de atenção à saúde, o que implica em uso de tecnologias destinadas aos momentos de agudização das condições crônicas.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "b",
+      "gt": "Os elementos que fazem parte dessa rede são: Atenção primária, serviço especializado, sistemas de apoio e rede de urgência e emergência, sistema logístico e governança.",
+      "c": "Em 2010, o Ministério da Saúde alterou a forma de organização dos serviços de saúde, visando diminuir a fragmentação do cuidado e melhorar a qualidade da assistência prestada no SUS com a criação das Redes de Atenção à Saúde. Referências: Santos, Rebecca Soares de Andrade Fonseca dos et al. Rede de Atenção à Saúde ao portador de Diabetes Mellitus: uma análise da implantação no SUS em Recife (PE). Saúde em Debate [online]. 2015, v. 39, n. sp, pp. 268-282. Disponível em: <https://doi.org/10.5935/0103-1104.2015S005368>. ISSN 2358-2898. https://doi.org/10.5935/0103-1104.2015S005368. SOUSA, Francisco Danúbio Timbó. SOUSA, Ana Lúcia Pereira Martins. Uma revisão sobre as redes de atenção à saúde no Brasil. Revista Científica Multidisciplinar Núcleo do Conhecimento. Ano 03, Ed. 11, Vol. 01, pp. 57-75 Novembro de 2018. ,ISSN:2448-0959",
+      "x": "",
+      "img": null,
+      "d": 27,
+      "a": "Saúde Coletiva e MFC",
+      "tm": "Redes de Atenção à Saúde",
+      "k": "Elementos das RAS: APS (centro de comunicação e ordenadora), pontos de atenção secundários e terciários, sistemas de apoio, sistemas logísticos e governança.",
+      "ia": {
+        "r": "O enunciado descreve a transição epidemiológica com predomínio de condições crônicas, que justificou a criação das Redes de Atenção à Saúde (Portaria 4.279/2010). A questão testa a estrutura operacional das RAS: **APS como centro de comunicação e ordenadora**, pontos de atenção secundários e terciários, sistemas de apoio, sistemas logísticos e sistema de governança.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "As RAS se apoiam em vários princípios e atributos (integralidade, continuidade do cuidado, coordenação pela APS, economia de escala, qualidade). Não há hierarquia que eleja a equidade como o princípio mais importante das RAS."
+          },
+          "b": {
+            "ok": true,
+            "t": "Lista os componentes da estrutura operacional das RAS: atenção primária, pontos de atenção especializados (incluindo urgência e emergência), sistemas de apoio, sistemas logísticos e governança."
+          },
+          "c": {
+            "ok": false,
+            "t": "O centro de comunicação e ordenador das RAS é a **Atenção Primária à Saúde**. O Conselho de Saúde é instância de controle social, não ponto de atenção."
+          },
+          "d": {
+            "ok": false,
+            "t": "Ocorre o contrário: as RAS surgiram porque o modelo centrado nas agudizações não responde às condições crônicas. O novo modelo de atenção prioriza o cuidado contínuo e proativo das condições crônicas, e não tecnologias voltadas para as crises."
+          }
+        },
+        "p": "Achar que o Conselho de Saúde ou o hospital ordena a rede: quem ordena é sempre a APS.",
+        "f": [
+          "Portaria GM/MS nº 4.279/2010",
+          "Mendes EV - As redes de atenção à saúde (OPAS, 2011)"
+        ]
+      }
+    },
+    {
+      "id": "1-28",
+      "p": 1,
+      "n": 28,
+      "s": "Paciente do sexo masculino, 60 anos, refere dor retroesternal, tosse e náuseas após as refeições há cerca de 1 ano. Nega perda de peso ou disfagia ou outros sintomas associados. Realizou uma radiografia de tórax, que mostrou Imagem oval, com nível hidroaéreo, medindo 4,6cm em localização retrocardíaca, com presença de nível hidroaéreo em mediastino posterior, sugerindo herniação gástrica. Considerando as seguintes opções, marque a alternativa verdadeira:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Uma pHmetria prolongada do esôfago normal afasta a possibilidade de Doença do Refluxo Gastroesofágico.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Devemos orientar medidas dietético-comportamentais e realizar prova terapêutica com inibidor da bomba de prótons para conduzir inicialmente o paciente do caso acima, não sendo necessária realização de Endoscopia Digestiva Alta.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Acalásia e Estenose péptica são diagnósticos diferenciais desta condição acima.",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "A fisiopatologia dessa condição clínica deve-se ao mecanismo de re-refluxo que ocorre na  presença do achado sugestivo na Radiografia de torax.",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "d",
+      "gt": "A fisiopatologia dessa condição clínica deve-se ao mecanismo de re-refluxo que ocorre na presença do achado sugestivo na Radiografia de torax.",
+      "c": "Doença do Refluxo Gastroesofágico é a condição que se desenvolve quando o refluxo do conteúdo procedente do estômago provoca sintomas desagradáveis e/ou complicações. É um dos diagnósticos mais comuns feitos em gastroenterologia e no atendimento primário ao paciente. São fatores de risco: idade avançada, sexo feminino, gestação, obesidade, hérnia hiatal, fatores genéticos. Referência: Tratado de Gastroenterologia: da graduação à pós-graduação. Atheneu, 2016",
+      "x": "",
+      "img": null,
+      "d": 28,
+      "a": "Clínica Médica",
+      "tm": "Hérnia de hiato e DRGE",
+      "k": "Hérnia de hiato facilita o refluxo e o re-refluxo do ácido retido no saco herniário. Com sinal de alarme ou hérnia confirmada → EDA. pHmetria normal não afasta DRGE por completo.",
+      "ia": {
+        "r": "Homem de 60 anos com sintomas de refluxo há 1 ano e radiografia mostrando imagem retrocardíaca com nível hidroaéreo, típica de **hérnia de hiato**. A questão testa a fisiopatologia: a hérnia desfaz a barreira antirrefluxo (EEI e pinçamento crural) e cria um saco herniário onde o ácido fica retido e **volta para o esôfago (re-refluxo)**, principalmente na deglutição.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A pHmetria tem sensibilidade limitada e há DRGE com pHmetria normal, como na esofagite já tratada, no refluxo não ácido (melhor detectado pela impedanciometria) e na variação entre dias. Um exame normal não afasta a doença."
+          },
+          "b": {
+            "ok": false,
+            "t": "A prova terapêutica com IBP sem endoscopia só vale para pacientes jovens sem sinais de alarme. Com 60 anos (acima de 40 a 45 anos no consenso brasileiro) e hérnia de hiato já sugerida na imagem, a **EDA está indicada**."
+          },
+          "c": {
+            "ok": false,
+            "t": "A **estenose péptica** é uma complicação da DRGE, não um diagnóstico diferencial. A acalasia cursa sobretudo com disfagia progressiva e regurgitação, e o paciente nega disfagia."
+          },
+          "d": {
+            "ok": true,
+            "t": "Na hérnia de hiato, o conteúdo ácido retido no saco herniário reflui de novo para o esôfago quando o EEI relaxa (re-refluxo). Isso, somado à perda do pinçamento diafragmático, explica a associação entre hérnia hiatal e DRGE."
+          }
+        },
+        "p": "Tratar empiricamente com IBP um paciente acima de 40 a 45 anos ou com achado estrutural, sem pedir endoscopia.",
+        "f": [
+          "Tratado de Gastroenterologia: da graduação à pós-graduação (Atheneu, 2016)",
+          "Consenso Brasileiro da Doença do Refluxo Gastroesofágico",
+          "Harrison - Medicina Interna"
+        ]
+      }
+    },
+    {
+      "id": "1-29",
+      "p": 1,
+      "n": 29,
+      "s": "Na Estratégia Saúde da Família (ESF), as equipes devem conhecer a realidade das famílias pelas quais são responsáveis.\nTereza, 62 anos, é acompanhada por uma equipe de saúde da família e tem os seguintes diagnósticos: Diabetes Mellitus tipo II, Obesidade grau II e Hipertensão Arterial Sistêmica.\nMário, 67 anos, alfabetizado, aposentado, é casado com Tereza há 45 anos. Ele encontra-se acamado e recebe visita domiciliar mensal da equipe de saúde.\nO casal teve dois filhos: João Evangelista, falecido aos 40 anos por causa violenta, em 2020; e José Roberto, 35 anos, solteiro, que foi morar recentemente em outra cidade.\nTomando como base essas informações, e o conceito de família na ESF, assinale abaixo o tipo de arranjo familiar e a etapa do ciclo vital dessa família:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Família monoparental com filhos adultos",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "Família recomposta com filhos saindo de casa",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "Família anaparental na fase última",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "Família matrimonial no estágio tardio da vida",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "d",
+      "gt": "Família matrimonial no estágio tardio da vida (díade conjugal, sem recasamento, filhos já saíram de casa)",
+      "c": "Casal idoso cujos filhos já saíram de casa: díade conjugal (família matrimonial), sem recasamento, no estágio tardio do ciclo vital. No Moodle esta questão veio num formato de associação, em que as \"alternativas\" eram justificativas; aqui ela foi convertida para alternativas normais.",
+      "x": "",
+      "img": null,
+      "d": 29,
+      "a": "Saúde Coletiva e MFC",
+      "tm": "Ciclo de vida familiar",
+      "k": "Casal idoso cujos filhos já saíram de casa = família matrimonial (díade conjugal) no estágio tardio da vida.",
+      "ia": {
+        "r": "Tereza e Mário são casados há 45 anos, sem recasamento, e os filhos já saíram de casa (um morreu, o outro se mudou). A família se reduz à díade conjugal idosa. A questão testa a classificação do arranjo (**família matrimonial**) e a etapa do ciclo vital (**estágio tardio da vida**, após a saída dos filhos).",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Família monoparental tem apenas um dos pais com os filhos. Aqui há o casal, e os filhos não moram mais com eles."
+          },
+          "b": {
+            "ok": false,
+            "t": "Família recomposta (reconstituída) surge de um recasamento com filhos de uniões anteriores, o que não ocorre num casamento de 45 anos. A fase de filhos saindo de casa (*ninho vazio*) já passou."
+          },
+          "c": {
+            "ok": false,
+            "t": "Família anaparental é formada sem a figura dos pais, por exemplo irmãos morando juntos. Aqui o casal está presente."
+          },
+          "d": {
+            "ok": true,
+            "t": "Casal unido pelo casamento, sem filhos em casa e já idoso, com adoecimento crônico e um cônjuge acamado: é a família matrimonial no estágio tardio do ciclo vital, quando surgem doença, dependência e luto."
+          }
+        },
+        "p": "Confundir o estágio tardio com a fase de lançamento dos filhos: quando os filhos já saíram e o casal envelhece, a família está no estágio tardio.",
+        "f": [
+          "Gusso G, Lopes JMC - Tratado de Medicina de Família e Comunidade (2019)",
+          "Carter B, McGoldrick M - As mudanças no ciclo de vida familiar"
+        ]
+      }
+    },
+    {
+      "id": "1-30",
+      "p": 1,
+      "n": 30,
+      "s": "GESTANTE SEM HISTORIA PREVIA DE DM, NA 24ª SEMANA REALIZOU TOTG 75G, COM DOSAGEM GLICEMIA EM JEJUM, 01 HORA E 2 HORAS. EM QUAL ALTERNATIVA, OS VALORES ENCONTRADOS (mg/dl) PODE SER ATRIBUÍDO O DIAGNOSTICO DE DIABETES MELLITUS TIPO 2 (PRÉ-GESTACIONAL), DIAGNOSTICADO NA GESTAÇÃO?",
+      "o": [
+        {
+          "l": "a",
+          "t": "92/180/ 210",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "b",
+          "t": "120/150/163",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "c",
+          "t": "88/160/150",
+          "c": "",
+          "mk": null
+        },
+        {
+          "l": "d",
+          "t": "90/188/190",
+          "c": "",
+          "mk": null
+        }
+      ],
+      "g": "a",
+      "gt": "92/180/ 210",
+      "c": "Organização Pan-Americana da Saúde. Ministério da Saúde. Federação Brasileira das Associações de Ginecologia e Obstetrícia. Sociedade Brasileira de Diabetes Rastreamento e diagnóstico de diabetes mellitus gestacional no Brasil. Brasília, DF: OPAS, 2016. Para o diagnostico de DMG, em condições ideais realizamos antes de 20 sem a glicemia em jejum em todas as gestantes e naquelas com glicemia em jejum menor que 92mg/dl, o TOTG 75 G entre 24 e 28 sem. Os valores para diagnóstico de DMG caso ao menos 1 dos valores esteja alterado: Jejum de 92 a 125 mg/dL, 1ª hora ≥ 180 mg/dL e 2ª hora: 153 a 199 mg/dl. Caso apresente jejum acima de 126 e ou glicemia de 2 horas acima de 200, em mulher sem diagnóstico prévio de DM, estes nineis de hiperglicemia atingem os critérios da OMS para a DM na ausência de gestação, configurando então o diabetes mellitus diagnosticado na gestação",
+      "x": "",
+      "img": null,
+      "d": 30,
+      "a": "Ginecologia e Obstetrícia",
+      "tm": "DM diagnosticado na gestação",
+      "k": "TOTG 75 g na gestação: jejum ≥ 126 ou 2 h ≥ 200 = DM prévio (overt). DMG: jejum 92–125, 1 h ≥ 180 ou 2 h 153–199.",
+      "ia": {
+        "r": "Gestante sem DM prévio faz TOTG 75 g na 24ª semana. A questão pede o resultado que caracteriza **diabetes diagnosticado na gestação** (*overt diabetes*): jejum **≥ 126 mg/dL** ou glicemia de 2 h **≥ 200 mg/dL**. Valores alterados abaixo desses limites (jejum 92 a 125, 1 h ≥ 180 ou 2 h 153 a 199) indicam diabetes mellitus gestacional.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A glicemia de 2 h de 210 mg/dL ultrapassa 200 mg/dL, critério de DM fora da gestação. Por isso o caso é de DM diagnosticado na gestação, e não de DMG."
+          },
+          "b": {
+            "ok": false,
+            "t": "Jejum de 120 mg/dL fica entre 92 e 125 e 2 h de 163 mg/dL fica entre 153 e 199: o resultado indica **DMG**, não DM prévio."
+          },
+          "c": {
+            "ok": false,
+            "t": "Os três valores (88, 160 e 150 mg/dL) estão abaixo dos pontos de corte (92, 180 e 153). O TOTG é normal."
+          },
+          "d": {
+            "ok": false,
+            "t": "A glicemia de 1 h (188 mg/dL, ≥ 180) e a de 2 h (190 mg/dL, entre 153 e 199) confirmam **DMG**. Não atingem o limiar de DM prévio."
+          }
+        },
+        "p": "Achar que qualquer valor muito alto em 1 h define DM prévio: só o jejum ≥ 126 ou a 2 h ≥ 200 fazem essa classificação.",
+        "f": [
+          "OPAS/MS/FEBRASGO/SBD - Rastreamento e diagnóstico de diabetes mellitus gestacional no Brasil (2016)"
+        ]
+      }
+    }
+  ]
+}
