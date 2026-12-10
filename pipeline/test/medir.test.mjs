@@ -75,3 +75,10 @@ test('extra duplicada nao casa duas vezes com a mesma esperada', () => {
   assert.equal(r.extras, 1);
   assert.equal(r.enunciado_exato_pct, 100);
 });
+
+test('gabarito esperado null e obtido null conta como certo', () => {
+  const [c, q] = arquivos([ext(1, S1, null)], [{ ...esp(1, S1, null), g: null }]);
+  const r = medir(c, q, 7);
+  assert.equal(r.gabarito_certo_pct, 100);
+  assert.equal(r.gabarito_null, 1);
+});

@@ -48,7 +48,7 @@ export function medir(consolidadoPath, questoesJsonPath, provaNumero) {
     if (altsIguais(e, x)) altOk++; else divergencias.push({ n, campo: 'alternativas', esperado: alts(e), obtido: alts(x) });
     const g = x.g_letra ?? null;
     if (g == null) gabNull++;
-    if (g != null && String(g).toLowerCase() === String(e.g ?? '').toLowerCase()) gabOk++;
+    if ((g ?? null) === (e.g ?? null) || (g != null && e.g != null && String(g).toLowerCase() === String(e.g).toLowerCase())) gabOk++;
     else divergencias.push({ n, campo: 'gabarito', esperado: e.g ?? null, obtido: g });
     const num = x.n ?? x.seq;
     if (num === e.n) numOk++; else divergencias.push({ n, campo: 'numeracao', esperado: e.n, obtido: num ?? null });
