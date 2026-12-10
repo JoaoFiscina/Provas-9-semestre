@@ -5,7 +5,7 @@ import { join } from 'node:path';
 
 // Detector de erro de cota. O texto real da mensagem de cota é DESCONHECIDO:
 // ajustar esta regex depois do piloto, com o que de fato aparecer.
-export const REGEX_COTA = /quota|limit|cota|429|exhausted/i;
+export const REGEX_COTA = /quota|limit|cota|\b429\b|exhausted/i;
 
 export class CotaEsgotada extends Error {
   constructor(msg) { super(msg); this.name = 'CotaEsgotada'; }
@@ -15,16 +15,46 @@ export class JsonInvalido extends Error {
   constructor(msg) { super(msg); this.name = 'JsonInvalido'; }
 }
 
+function fimBalanceado(t, ini) {
+  const abre = t[ini];
+  const pilha = [];
+  let str = false;
+  for (let i = ini; i < t.length; i++) {
+    const c = t[i];
+    if (str) {
+      if (c === '\\') i++;
+      else if (c === '"') str = false;
+      continue;
+    }
+    if (c === '"') str = true;
+    else if (c === '{' || c === '[') pilha.push(c);
+    else if (c === '}' || c === ']') {
+      const esperado = pilha.pop() === '{' ? '}' : ']';
+      if (c !== esperado) return -1;
+      if (pilha.length === 0) return abre ? i : -1;
+    }
+  }
+  return -1;
+}
+
 export function extrairJson(texto) {
   const limpo = String(texto).replace(/```[a-zA-Z]*/g, '');
   const ini = limpo.search(/[{[]/);
   const fim = Math.max(limpo.lastIndexOf('}'), limpo.lastIndexOf(']'));
   if (ini < 0 || fim < ini) throw new JsonInvalido('nenhum JSON encontrado na resposta');
+  let primeiroErro;
   try {
     return JSON.parse(limpo.slice(ini, fim + 1));
   } catch (e) {
-    throw new JsonInvalido(`JSON inválido: ${e.message}`);
+    primeiroErro = e;
   }
+  for (let i = ini; i < limpo.length; i++) {
+    if (limpo[i] !== '{' && limpo[i] !== '[') continue;
+    const f = fimBalanceado(limpo, i);
+    if (f < 0) continue;
+    try { return JSON.parse(limpo.slice(i, f + 1)); } catch { /* próximo candidato */ }
+  }
+  throw new JsonInvalido(`JSON inválido: ${primeiroErro.message}`);
 }
 
 export function ultimaLinhaJson(stdout) {
@@ -44,8 +74,11 @@ export function execPadrao({ pasta, pedidoArquivo, modelo, timeoutSeg }) {
     '-PedidoArquivo', pedidoArquivo, '-Modelo', modelo, '-TimeoutSeg', String(timeoutSeg)];
   return new Promise((resolve, reject) => {
     execFile('powershell', args, { maxBuffer: 64 * 1024 * 1024, timeout: (timeoutSeg + 30) * 1000 },
-      (err, stdout) => {
-        try { resolve(ultimaLinhaJson(stdout)); } catch (e) { reject(err ?? e); }
+      (err, stdout, stderr) => {
+        try { resolve(ultimaLinhaJson(stdout)); return; } catch { /* sem JSON: erro limpo abaixo */ }
+        // Mensagem limpa: só stderr ou código de saída, nunca a linha de comando (err.message).
+        const detalhe = String(stderr ?? '').trim() || `saída ${err?.code ?? 'sem JSON'}`;
+        resolve({ status: 'ERRO', resposta: '', segundos: 0, tokens: 0, erro: detalhe });
       });
   });
 }
@@ -53,17 +86,14 @@ export function execPadrao({ pasta, pedidoArquivo, modelo, timeoutSeg }) {
 export async function rodarGemini({ pasta, pedido, modelo = 'gemini-4-neon-high', timeoutSeg = 300 }, exec = execPadrao) {
   const dir = mkdtempSync(join(tmpdir(), 'gemini-'));
   const pedidoArquivo = join(dir, 'pedido.txt');
-  writeFileSync(pedidoArquivo, pedido, 'utf8');
   try {
+    writeFileSync(pedidoArquivo, pedido, 'utf8');
     const r = await exec({ pasta, pedidoArquivo, modelo, timeoutSeg });
     if (r.status !== 'SUCESSO') {
       const msg = String(r.erro ?? `status ${r.status}`);
       throw REGEX_COTA.test(msg) ? new CotaEsgotada(msg) : new Error(`Gemini falhou: ${msg}`);
     }
     return r;
-  } catch (e) {
-    if (!(e instanceof CotaEsgotada) && REGEX_COTA.test(e.message)) throw new CotaEsgotada(e.message);
-    throw e;
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

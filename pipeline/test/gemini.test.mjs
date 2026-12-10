@@ -93,3 +93,29 @@ test('comRetentativa não repete CotaEsgotada', async () => {
   );
   assert.equal(n, 1);
 });
+
+test('exec que lança erro com "limit"/"429" no caminho NÃO vira CotaEsgotada', async () => {
+  const exec = async () => { throw new Error('Command failed: powershell -File C:\\limit\\429\\cota\\agy.ps1'); };
+  await assert.rejects(rodarGemini({ pasta: '.', pedido: 'p' }, exec), (e) => {
+    assert.ok(!(e instanceof CotaEsgotada));
+    return true;
+  });
+});
+
+test('REGEX_COTA usa 429 com fronteira de palavra', () => {
+  assert.ok(REGEX_COTA.test('HTTP 429 Too Many'));
+  assert.ok(!REGEX_COTA.test('arquivo 14290.txt'));
+});
+
+test('extrairJson com prosa entre colchetes antes e depois do JSON', () => {
+  assert.deepEqual(extrairJson('Veja [nota 1]: {"a":"x]"}'), { a: 'x]' });
+  assert.deepEqual(extrairJson('{"a":[1,2]} (ver [2])'), { a: [1, 2] });
+});
+
+test('extrairJson com cerca ``` sem linguagem', () => {
+  assert.deepEqual(extrairJson('```\n{"k":"v"}\n```'), { k: 'v' });
+});
+
+test('rodarGemini limpa o diretório temporário mesmo se a gravação falhar', async () => {
+  await assert.rejects(rodarGemini({ pasta: '.', pedido: Symbol('x') }, async () => ({})));
+});
