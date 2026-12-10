@@ -55,5 +55,29 @@
     return 'Prova ' + numProva(q, catalogo);
   }
 
-  return { gk: gk, idValido: idValido, numProva: numProva, rotuloProva: rotuloProva };
+  // monta Q a partir do catálogo e dos arquivos já lidos (caminho -> JSON); ordem crescente, sem repetir arquivo
+  function montarQ(cat, arquivos) {
+    var arq = {}, lista = [], ss = (cat && cat.semestres) || [];
+    ss.forEach(function (s) { (s.materias || []).forEach(function (m) { (m.provas || []).forEach(function (p) {
+      if (!p.arquivo) throw new Error('catálogo: prova ' + p.id + ' sem arquivo');
+      if (typeof p.ordem !== 'number') throw new Error('catálogo: prova ' + p.id + ' sem ordem');
+      if (!(p.arquivo in arq)) { arq[p.arquivo] = 1; lista.push([p.arquivo, p.ordem]); }
+    }); }); });
+    lista.sort(function (a, b) { return a[1] - b[1]; });
+    var flat = provas(cat), out = [];
+    lista.forEach(function (e) {
+      var f = arquivos && arquivos[e[0]];
+      if (!f) throw new Error('arquivo não carregado: ' + e[0]);
+      if (!Array.isArray(f.questoes)) throw new Error('arquivo sem lista de questões: ' + e[0]);
+      for (var i = 0; i < flat.length; i++) if (flat[i].id === f.id) {
+        if (!Array.isArray(flat[i].questoes) || flat[i].questoes.length !== f.questoes.length)
+          throw new Error('contagem diferente do catálogo em ' + e[0] + ': ' + f.questoes.length + ' de ' + (flat[i].questoes || []).length);
+        break;
+      }
+      f.questoes.forEach(function (q) { out.push(q); });
+    });
+    return out;
+  }
+
+  return { gk: gk, idValido: idValido, numProva: numProva, rotuloProva: rotuloProva, montarQ: montarQ };
 });

@@ -308,7 +308,7 @@ details.dd>.ddb{padding:0 18px 16px}</style>
           <p class="msg" id="expmsg"></p>
           <label class="lbl" for="impbox" style="margin-top:12px">Importar progresso</label>
           <textarea id="impbox" placeholder="Cole aqui o código copiado do outro aparelho"></textarea>
-          <div class="row" style="margin-top:8px"><button class="btn" id="imp">Importar</button></div>
+          <div class="row" style="margin-top:8px"><button class="btn" id="imp" disabled>Importar</button></div>
           <p class="msg" id="impmsg"></p>
           <div class="row" style="margin-top:14px"><button class="btn" id="reset">Zerar histórico</button></div>
           <p class="mut" id="resetmsg"></p>
@@ -365,12 +365,12 @@ details.dd>.ddb{padding:0 18px 16px}</style>
 <script src="js/nucleo.js"></script>
 <script>
 {
-const {gk,numProva,rotuloProva,idValido}=window.BQ;
+const {gk,numProva,rotuloProva,idValido,montarQ}=window.BQ;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
 const LS={get:(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},del:k=>{try{localStorage.removeItem(k)}catch(e){}}};
-let fromRev=false,st={},prev0={},Q=[],byId={},CAT={},hist={},set=[],idx=0,session={},opts={p:'all',m:'all'},UPD=null,newVer=false;
+let fromRev=false,st={},prev0={},Q=[],byId={},CAT={},dadosProntos=false,hist={},set=[],idx=0,session={},opts={p:'all',m:'all'},UPD=null,newVer=false;
 try{hist=JSON.parse(LS.get('bq-hist','{}'))||{}}catch(e){hist={}}
 const save=()=>LS.set('bq-hist',JSON.stringify(hist));
 // versões "AAAA-MM-DD" ou "AAAA-MM-DD.N": compara a data e depois o N como número (.10 vem depois de .9)
@@ -436,7 +436,8 @@ $('exp').addEventListener('click',async()=>{const c=encode(),n=Object.keys(hist)
   const extra=a?` e ${a} anotaç${a===1?'ão':'ões'}`:'';
   try{await navigator.clipboard.writeText(c);$('expmsg').textContent=`Copiado: ${n} questões feitas${extra}. Cole no outro aparelho.`}
   catch(e){box.focus();box.select();$('expmsg').textContent=`Selecionei o código (${n} questões${extra}). Copie manualmente.`}});
-$('imp').addEventListener('click',()=>{let r;try{r=decode($('impbox').value)}catch(e){$('impmsg').textContent='Código inválido. Confira se copiou inteiro (começa com BQ1: ou BQ2:).';return}
+$('imp').addEventListener('click',()=>{if(!dadosProntos){$('impmsg').textContent='Aguarde o app terminar de carregar e tente de novo.';return}
+  let r;try{r=decode($('impbox').value)}catch(e){$('impmsg').textContent='Código inválido. Confira se copiou inteiro (começa com BQ1: ou BQ2:).';return}
   const ft=fixTimes();let add=0,old=0,na=0;
   for(const[id,h]of Object.entries(r.h)){if(ft[id]&&(h.t||0)<ft[id]){old++;continue}if(!hist[id]||(h.t||0)>(hist[id].t||0)){hist[id]=h;add++}}
   // anotação: fica a editada por último; grifos: soma os dos dois aparelhos
@@ -824,16 +825,15 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 async function carregarDados(){
   const opt={cache:'no-store'},v='?v='+APP_VERSION,get=u=>fetch(u+v,opt).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
   const cat=await get('dados/catalogo.json');
-  const arq=new Map();for(const s of cat.semestres||[])for(const m of s.materias||[])for(const p of m.provas||[])if(p.arquivo&&!arq.has(p.arquivo))arq.set(p.arquivo,p.ordem||0);
-  const lista=[...arq].sort((a,b)=>a[1]-b[1]).map(e=>e[0]);
-  const partes=await Promise.all(lista.map(get));
-  CAT=cat;const d=[];for(const p of partes)for(const q of p.questoes||[])d.push(q);
+  const arqs=[...new Set((cat.semestres||[]).flatMap(s=>(s.materias||[]).flatMap(m=>(m.provas||[]).map(p=>p.arquivo))))];
+  if(arqs.some(a=>!a))throw new Error('prova sem arquivo');
+  const partes=await Promise.all(arqs.map(get)),mapa={};arqs.forEach((a,k)=>mapa[a]=partes[k]);
+  const d=montarQ(cat,mapa);CAT=cat;dadosProntos=true;$('imp').disabled=false;
   return d}
 carregarDados().then(d=>{Q=d;d.forEach(q=>byId[q.id]=q);
   for(const b of $('segP').children)if(b.dataset.v!=='all')b.innerHTML=`Prova ${b.dataset.v}<small>${Q.filter(q=>numProva(q)==+b.dataset.v).length}</small>`;
   $('loadmsg').textContent=`${d.length} questões com gabarito e correção na hora. Seu histórico fica salvo neste aparelho.`;
   stats();showResume();loadUpdates(true)})
-
 .catch(()=>{$('loadmsg').textContent='Não consegui carregar as questões. Recarregue a página.'});
 }
 </script>
