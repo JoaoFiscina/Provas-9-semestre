@@ -38,3 +38,9 @@ export function limitarConfianca(x) {
   if (/^\s*dica verde/i.test(String(x?.g_evidencia ?? '')) && x.g_confianca === 'alta') return { ...x, g_confianca: 'media' };
   return x;
 }
+
+// Só os números (ordenados) de uma lista de "numeros_lidos": ignora unidades soltas e formatação.
+export function tokensNumericos(lista) {
+  if (!Array.isArray(lista)) return [];
+  return lista.flatMap((v) => normNumeroLido(v).match(/\d+(?:\.\d+)?/g) ?? []).sort();
+}

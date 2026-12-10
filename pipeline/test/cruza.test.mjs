@@ -239,3 +239,8 @@ test('numeros_lidos: só formatação (espaço, vírgula, mmHg) não é divergê
   assert.equal(cruzar([a], [b]).divergencias.length, 0);
   assert.equal(cruzar([q({ numeros_lidos: ['10 anos'] })], [q({ numeros_lidos: ['15 anos'] })]).divergencias.length, 1);
 });
+
+test('numeros_lidos: unidade solta de um lado só não é divergência; dígito diferente é', () => {
+  assert.equal(cruzar([q({ numeros_lidos: ['anos', 'horas', '160x100'] })], [q({ numeros_lidos: ['160', '100'] })]).divergencias.length, 0);
+  assert.equal(cruzar([q({ numeros_lidos: ['5mm'] })], [q({ numeros_lidos: ['9mm'] })]).divergencias.length, 1);
+});

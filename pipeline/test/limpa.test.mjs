@@ -52,3 +52,14 @@ test('limitarConfianca: dica verde nunca passa de media', () => {
   assert.equal(limitarConfianca({ g_evidencia: 'a: A resposta correta é', g_confianca: 'alta' }).g_confianca, 'alta');
   assert.equal(limitarConfianca({ g_evidencia: null, g_confianca: 'alta' }).g_confianca, 'alta');
 });
+
+import { tokensNumericos } from '../lib/limpa.mjs';
+
+test('tokensNumericos: só os números, sem unidades soltas nem formatação', () => {
+  assert.deepEqual(tokensNumericos(['anos', 'horas']), []);
+  assert.deepEqual(tokensNumericos(['160x100']), ['100', '160']);
+  assert.deepEqual(tokensNumericos(['160', '100']), ['100', '160']);
+  assert.deepEqual(tokensNumericos(['1,5 mg', '22,800']), ['1.5', '22.800']);
+  assert.deepEqual(tokensNumericos(['10-valente', 'pcv-10']), ['10', '10']);
+  assert.deepEqual(tokensNumericos(undefined), []);
+});
