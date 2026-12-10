@@ -1,6 +1,7 @@
 # Banco de Questões multi-semestre — design (2026-12-10)
 
 Estado: **rascunho para aprovação do Fiscina**. Nada deste documento foi construído. Base: app V. 0.9 (sw bq-v25).
+Revisado pelo conselheiro em 10/12/2026; os pontos dele foram conferidos no código e incorporados abaixo. Recomendação dele (e minha): **começar pela F0**, que não arrisca o progresso de ninguém e pode mudar o modelo.
 Origem: 4 análises paralelas do Gemini (referências de navegação, modelo de dados, pipeline, únicas/repetidas), conferidas contra o código por Claude.
 
 ## Intenção
@@ -34,18 +35,19 @@ dados/provas/<semestre>/<materia>/<prova>.json   questões da prova
 dados/flashcards/<semestre>/<materia>.json
 img/provas/<provaId>/...
 ```
-- **catalogo.json**: `{versao, semestres:[{n, nome, materias:[{id, nome, tipo:"disciplina"|"area", provas:[{id, titulo, periodo, ordem, arquivo, filtroArea?, total, unicas, repetidas, semGabarito, v}]}]}]}`. Matéria sem provas existe com `provas:[]` (aparece recolhida).
-- **Prova**: `{id, semestre, materia, titulo, periodo, questoes:[...]}`. Questão = campos atuais (`id,n,s,o,g,gt,c,x,img,a,tm,k,ia`) + `dup` (grupo de repetida, opcional).
+- **catalogo.json**: `{versao, semestres:[{n, nome, materias:[{id, nome, tipo:"disciplina"|"area", provas:[{id, titulo, periodo, ordem, arquivo, filtroArea?, total, unicas, repetidas, semGabarito, v}]}]}]}`. Matéria sem provas existe com `provas:[]` (aparece recolhida). Cada matéria leva também `grupos:{<gk>:[ids das cópias]}`: é o que permite saber que uma repetida já foi feita sem carregar as outras provas (o catálogo só com contagens não bastaria).
+- **Prova**: `{id, semestre, materia, titulo, periodo, questoes:[...]}`. Questão = campos atuais (`id,n,s,o,g,gt,c,x,img,a,tm,k,ia`) + `dup` (grupo de repetida, opcional). **`a` (área) é obrigatório na ingestão**: o relatório "O que errei" ordena por `q.a` e travaria sem ele. **`p` (nº da prova) sai do formato novo**: os rótulos ("Prova 1 · Questão 3", "Também na Prova…") passam a vir de uma função de rótulo alimentada pelo catálogo; hoje `q.p` é usado em 17 pontos do `index.html`.
 - **9º semestre (legado)**: as 3 provas integradas viram 3 arquivos, **sem mudar nenhum campo**. As 5 áreas viram 5 matérias do tipo `area`; cada matéria lista as provas 1–3 com `filtroArea` apontando para o mesmo arquivo. *(Minha escolha, conforme o Fiscina: nos últimos semestres a matéria pode ser a grande área.)*
 
 ## Identificadores
-- **Legado preservado**: ids `1-1…3-116` e grupos `d0…d56` ficam como estão. `nkey(q) = q.dup ?? (q.d!=null ? 'd'+q.d : q.id)`. **Zero migração de localStorage.** *(Minha escolha; simplifica a proposta do Gemini, que reescrevia todas as chaves.)*
+- **Legado preservado**: ids `1-1…3-116` e grupos `d0…d56` ficam como estão. **Zero migração de localStorage** (nenhuma chave salva depende da prova). Uma **única função `gk(q)`** (`q.dup ?? (q.d!=null ? 'd'+q.d : q.id)`) passa a ser a chave de grupo em todo o app. Hoje `q.d` é lido direto em 7 lugares (`grp` 389, filtro de repetidas 396/399, Revisão 503 com chave diferente, `nkey` 567, `dupTags` 707, 727); sem trocar todos, questões novas com `dup` ficariam soltas e duplicadas. Teste que falha se `q.d` aparecer fora de `gk`. *(Minha escolha; simplifica a proposta do Gemini, que reescrevia todas as chaves.)*
 - **Provas novas**: questão `<provaId>.q<seq>` (seq fixo na ingestão; o número impresso pode vir vazio). Grupo `dup` = `g_` + 8 hex do hash do enunciado normalizado da questão fundadora **+ id da matéria** (não muda depois de publicado).
 
 ## Únicas × repetidas
 - Escopo do grupo: **a matéria**. A mesma questão em matérias diferentes não se funde (cada matéria tem seu dono); pode haver "também caiu em…" informativo depois. *(Minha escolha.)*
 - **Dono derivado em execução**, não gravado: dentro da matéria, ordena as provas por `ordem` (período crescente) e o dono é a primeira ocorrência. Prova mais antiga que chega depois muda só o rótulo; progresso é por grupo, então nada se perde.
-- `ordem` vem do período informado pelo Fiscina (ex.: 2024.2); sem período, usa a ordem de cadastro.
+- `ordem` vem do período informado pelo Fiscina (ex.: 2024.2); sem período, usa a ordem de cadastro. **Caso real**: a Prova 3 (116 questões) contém todas as 30 da P1 e 29 das 30 da P2 (conferido nos dados). Com P1 < P2 < P3, a P3 vira quase só repetidas, o que é o esperado; se a P3 fosse tratada como a mais antiga, a P1 apareceria com zero únicas. Por isso o período é dado obrigatório.
+- Escopo por matéria conferido: os 57 grupos atuais ficam todos dentro de uma única área, então nenhum se divide.
 - Anulada/sem gabarito: segue a regra do dono, conta como feita para fechar 100%, fica fora do % de acerto.
 - Quase igual com alternativa/gabarito diferente: não funde.
 - **Contagem à vista**: "30 questões = 18 únicas + 12 repetidas (10 já feitas em provas anteriores)". Barra por prova: feitas/total, onde repetida conta como feita se qualquer cópia do grupo na matéria foi feita; subtítulo explica. Selo "Completa" a 100%.
@@ -55,7 +57,8 @@ img/provas/<provaId>/...
 ## Progresso e código
 - Armazenamento atual mantido (`hist` por id; notas/marcadas por `nkey`).
 - **BQ3**: `{v:3, s:{t:"all|sem|mat|prv", id}, h, n, g, c, k}`; exporta só o escopo; mescla sem apagar o que está fora do escopo ("vale a mais recente"); marcadas com marca de remoção para poder desmarcar. BQ1/BQ2 importam como `all`; export passa a ser BQ3.
-- **Correção obrigatória**: hoje `decode` descarta respostas cujo id não está carregado (`index.html:424`, `:426`). Com carga sob demanda isso apagaria progresso: passar a validar o id pelo formato/catálogo, não por `byId`.
+- **Correção obrigatória**: hoje `decode` descarta respostas, **anotações** e grifos cujo id não está carregado (`index.html:424`, `:425`, `:426`). Com carga sob demanda isso apagaria progresso: validar o id pelo catálogo nas três linhas. Outros pontos que ficam "cegos" sem as provas carregadas (retomar rodada 528/532, Caderno 635–636, O que errei 657, Revisão 503, "Ver a questão" do flashcard 491, Atualizações 696) entram no escopo da F3.
+- Correção de texto: o **histórico é gravado por id** de questão (419, 760), não por grupo. "Progresso por grupo" é leitura via `lastOf`/`gk` usando `grupos` do catálogo.
 
 ## Navegação e telas (referências: Apple Books/Podcasts, AnkiMobile, Khan Academy, Notion/Linear, AMBOSS/Osler)
 - **Pilha de 3 telas** (proposta A do Gemini): Semestres (grade 2 colunas) → Matérias do semestre (lista) → Provas da matéria (lista). Rotas em `location.hash` (`#/s9/pediatria/p1`) para o Voltar do Safari.
@@ -69,8 +72,8 @@ Ondas = lotes de provas de um semestre. Orquestrador `pipeline/onda.mjs` com est
 1. **Preparação** (script + `qpdf`): fatia em lotes de 3–5 páginas com 1 de sobreposição; `.docx` por XML. Metadados (semestre, matéria, período) vêm do Fiscina.
 2. **Dupla extração A/B** (Gemini, leitura, 3–4 em paralelo): leituras independentes, ordem de campos trocada no prompt; saída JSON com `g_letra`, `g_evidencia`, `g_confianca`.
 3. **Cruzamento** (script): alinha por página + similaridade; diverge qualquer diferença em gabarito, nº de alternativas, figura/tabela, números/negações ou > 2% de texto. Claude resolve ruído trivial; o Fiscina olha a página nos casos clínicos/gabarito.
-4. **Gabarito cego** (Gemini verificador, só vê a página): 3 votos (A, B, verificador); só passa com 3/3 e confiança alta; o resto vai para conferência humana na imagem. A correção por IA nunca altera `g`: se discordar, grava `alerta_gabarito`.
-5. **Repetidas**: normaliza, 3-gramas de palavras; ≥ 0,92 repetida (alerta se `g` diverge); 0,75–0,91 faixa cinzenta decidida pelo coordenador; < 0,75 nova. Fixa `dup`; nunca altera `dup` já publicado.
+4. **Gabarito cego** (Gemini verificador, só vê a página): 3 votos (A, B, verificador); só passa com 3/3 e confiança alta; o resto vai para conferência humana na imagem. **Ressalva do conselheiro**: os 3 votos vêm do mesmo modelo lendo a mesma imagem, então não são independentes e 3/3 não prova nada sozinho. Por isso, no piloto, o Fiscina confere 100% dos gabaritos para medir o erro real antes de confiar no 3/3. Se o gabarito vier numa folha separada, o verificador precisa recebê-la. A correção por IA nunca altera `g`: se discordar, grava `alerta_gabarito`.
+5. **Repetidas**: normaliza, 3-gramas de palavras; ≥ 0,92 repetida (alerta se `g` diverge); 0,75–0,91 faixa cinzenta decidida pelo coordenador; < 0,75 nova. **Só vale como repetida se as alternativas, os números e as negações ("não", "exceto") forem idênticos**: o corte de 0,92 olhando só o enunciado deixaria passar um caso clínico com um valor trocado. Fixa `dup`; nunca altera `dup` já publicado. **Numerar as questões e deduplicar a página de sobreposição entre lotes antes desta etapa**, senão a sobreposição gera duplicatas falsas.
 6. **Enriquecimento** (só únicas novas): `ia`, `a`, flashcards.
 7. **Codificação/publicação**: gera `catalogo.json`, provas, flashcards, `updates.json`, `sw.js` e roda `tools/checar_gabaritos.js` (estendido) e testes.
 Coordenador devolve `relatorio.json` curto: `{onda, status, provas, questoes, pendencias_humano, cota, staging_pronto}`.
@@ -78,7 +81,7 @@ Orquestração: gestor (Claude) → coordenador (subagente Claude por onda) → 
 
 ## Fases
 - **F0 Piloto**: 1 prova real do Fiscina passa pelo pipeline inteiro, sem tocar no site. Valida leitura do gabarito marcado e numeração (hoje não testados).
-- **F1 Dados**: dividir as 176 questões em arquivos, criar `catalogo.json`, `sw.js` em duas camadas (`bq-shell`, `bq-data`), testes de paridade. UI inalterada.
+- **F1 Dados (refatoração, sem mudar o que o usuário vê)**: função `gk()` única, função de rótulo no lugar de `q.p`, `decode` validando pelo catálogo, as 3 provas carregadas no início (a carga sob demanda só entra quando o índice `grupos` existir), `catalogo.json`, `sw.js` em duas camadas (`bq-shell`, `bq-data`; o `sw.js` atual apaga todo cache com outro nome), testes de paridade.
 - **F2 Navegação**: 3 telas, tela da prova, únicas/repetidas.
 - **F3 Progresso**: BQ3, escopo nas demais abas, correção do `decode`, "Baixar offline" por matéria/semestre.
 - **F4 Escala**: ondas semestre a semestre.
