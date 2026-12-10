@@ -21,7 +21,7 @@ const alts = [
   { l: 'C', t: 'Terceira alternativa distinta das demais' },
 ];
 const Q = (pag, n, s, g = 'A') => ({
-  pag, n, corte: 'completo', s, o: alts, tem_figura: n === 2,
+  pag, n, corte: 'completo', s, o: alts, numeros_lidos: [], tem_figura: n === 2,
   g_letra: g, g_evidencia: 'círculo', g_confianca: 'alta',
 });
 const POR_LOTE = {
@@ -278,4 +278,58 @@ test('resposta sem tokens/segundos (fake simples) soma zero', async () => {
   const rel = await rodarOnda(manifesto(), opts(fakeGemini(), raiz));
   assert.equal(rel.cota.tokens_total, 0);
   assert.equal(rel.cota.segundos_total, 0);
+});
+
+const comTroca = (base, de, para, soB = false) => async (a) => {
+  const r = await base(a);
+  if (soB && !a.pedido.includes('da última (')) return r;
+  return { ...r, resposta: r.resposta.split(de).join(para) };
+};
+
+test('divergência de texto entre A e B vira pendência tipo texto e bloqueia a prova', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const g = comTroca(fakeGemini(), 'febre alta', 'febre baixa', true);
+  const rel = await rodarOnda(manifesto(), opts(g, raiz));
+  const p = rel.pendencias_humano.filter((x) => x.tipo === 'texto');
+  assert.equal(p.length, 1);
+  assert.equal(p[0].prova, 'p1');
+  assert.equal(p[0].pagina, 1);
+  assert.match(p[0].motivo, /alta|baixa/);
+  assert.equal(rel.status, 'bloqueada');
+});
+
+test('divergência de numeros_lidos vira pendência tipo numeros', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const base = fakeGemini();
+  const g = async (a) => {
+    const r = await base(a);
+    const nl = a.pedido.includes('da última (') ? '["85"]' : '["95"]';
+    return { ...r, resposta: r.resposta.replace(/"numeros_lidos":\[\]/g, `"numeros_lidos":${nl}`) };
+  };
+  const rel = await rodarOnda(manifesto(), opts(g, raiz));
+  assert.ok(rel.pendencias_humano.some((x) => x.tipo === 'numeros' && /95/.test(x.motivo) && /85/.test(x.motivo)));
+});
+
+test('dica verde com confiança alta é rebaixada para media (pendência)', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const g = comTroca(fakeGemini(), '"g_evidencia":"círculo"', '"g_evidencia":"dica verde: visto"');
+  const rel = await rodarOnda(manifesto(), opts(g, raiz));
+  assert.ok(rel.pendencias_humano.some((x) => x.tipo === 'gabarito' && /confiança media/.test(x.motivo)));
+  assert.equal(rel.status, 'bloqueada');
+});
+
+test('numeros_lidos ausente em A e B de um lote => pendência campo_ausente', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const g = comTroca(fakeGemini(), ',"numeros_lidos":[]', '');
+  const rel = await rodarOnda(manifesto(), opts(g, raiz));
+  const p = rel.pendencias_humano.filter((x) => x.tipo === 'campo_ausente');
+  assert.equal(p.length, 3); // 3 lotes com questões
+  assert.match(p[0].motivo, /numeros_lidos/);
+});
+
+test('numeros_lidos presente só em A não dispara campo_ausente', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const g = comTroca(fakeGemini(), ',"numeros_lidos":[]', '', true);
+  const rel = await rodarOnda(manifesto(), opts(g, raiz));
+  assert.equal(rel.pendencias_humano.filter((x) => x.tipo === 'campo_ausente').length, 0);
 });

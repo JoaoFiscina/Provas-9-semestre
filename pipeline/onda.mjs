@@ -12,7 +12,7 @@ import { promptExtracao, promptVerificacao } from './lib/prompts.mjs';
 import { cruzar, numerar } from './lib/cruza.mjs';
 import { agrupar } from './lib/repetidas.mjs';
 import { norm } from './lib/normaliza.mjs';
-import { normLetra, limparEnunciado } from './lib/limpa.mjs';
+import { normLetra, limparEnunciado, limparAlternativas, limitarConfianca } from './lib/limpa.mjs';
 
 const ETAPAS = ['preparar', 'extrair', 'cruzar', 'verificar', 'repetidas', 'relatorio'];
 const ESPERA_COTA_MS = 5 * 60 * 60 * 1000;
@@ -109,7 +109,7 @@ async function extrair(ctx) {
       },
       (todas) => {
         const valida = (q) => Number.isInteger(q.pag) && q.pag >= l.pagIni && q.pag <= l.pagFim;
-        const questoes = todas.filter(valida).map(({ pag_original, ...q }) => ({ ...q, s: limparEnunciado(q.s), g_letra: normLetra(q.g_letra) }));
+        const questoes = todas.filter(valida).map(({ pag_original, ...q }) => limitarConfianca({ ...q, s: limparEnunciado(q.s), o: limparAlternativas(q.o), g_letra: normLetra(q.g_letra) }));
         const invalidas = todas.filter((q) => !valida(q)).map((q) => q.pag_original ?? null);
         arq.dados.lotes[l.id] = { pagIni: l.pagIni, pagFim: l.pagFim, questoes, invalidas };
         gravarJson(arq.cam, arq.dados);
@@ -140,11 +140,12 @@ function avaliarGabarito(consolidado, divergencias, verifs) {
   const pend = [];
   const add = (pagina, motivo) => { if (!pend.some((x) => x.pagina === pagina && x.motivo === motivo)) pend.push({ pagina, tipo: 'gabarito', motivo }); };
   for (const dv of divergencias) if (dv.tipo === 'gabarito') add(dv.pag, `A e B divergem: ${dv.detalhe}`);
-  for (const q of consolidado) {
+  for (const q0 of consolidado) {
+    const q = limitarConfianca(q0);
     const rot = `questão ${q.n ?? q.seq}`;
     if (normLetra(q.g_letra) == null) add(q.pag, `${rot}: sem marca de gabarito`);
     else if (q.g_confianca !== 'alta') add(q.pag, `${rot}: confiança ${q.g_confianca}`);
-    const v = verifs[q.seq];
+    const v = verifs[q.seq] ? limitarConfianca(verifs[q.seq]) : verifs[q.seq];
     if (!v) add(q.pag, `${rot}: sem retorno do verificador`);
     else if (normLetra(v.g_letra) !== normLetra(q.g_letra)) add(q.pag, `${rot}: verificador=${normLetra(v.g_letra) ?? 'null'} difere de A/B=${normLetra(q.g_letra) ?? 'null'}`);
     else if (v.g_confianca !== 'alta') add(q.pag, `${rot}: verificador com confiança ${v.g_confianca}`);
@@ -195,7 +196,7 @@ async function verificar(ctx) {
         return qs.map((q, k) => {
           const v = casadas[k];
           return v
-            ? { ...v, seq: q.seq, pag: q.pag, g_letra: normLetra(v.g_letra) }
+            ? limitarConfianca({ ...v, seq: q.seq, pag: q.pag, g_letra: normLetra(v.g_letra) })
             : { seq: q.seq, pag: q.pag, g_letra: null, g_confianca: 'baixa' };
         });
       },
@@ -230,7 +231,25 @@ function pendenciasProva(ctx, p) {
       for (const pag of v.invalidas ?? []) add(v.pagIni, 'pagina', `lote ${lote} (${variante}): página inválida "${pag}" fora do lote`);
     }
   }
+  const plano = lerPlano(ctx, p);
+  const ex = { A: lerJson(join(dirProva(ctx, p), 'extracao_A.json'), null), B: lerJson(join(dirProva(ctx, p), 'extracao_B.json'), null) };
+  if (ex.A && ex.B) {
+    const semCampo = (e, l) => { const qs = e.lotes[l.id]?.questoes ?? []; return qs.length > 0 && qs.every((q) => !Array.isArray(q.numeros_lidos)); };
+    for (const l of plano) {
+      if (semCampo(ex.A, l) && semCampo(ex.B, l)) add(l.pagIni, 'campo_ausente', `lote ${l.id}: "numeros_lidos" ausente em A e B (o prompt pode ter regredido)`);
+    }
+  }
   const cons = join(dirProva(ctx, p), 'consolidado.json');
+  if (existsSync(cons)) {
+    const vistos = new Set();
+    for (const dv of lerJson(join(dirProva(ctx, p), 'divergencias.json'), [])) {
+      if (dv.tipo === 'gabarito') continue; // gabarito é tratado em avaliarGabarito
+      const k = `${dv.pag}|${dv.tipo}|${dv.detalhe}`;
+      if (vistos.has(k)) continue;
+      vistos.add(k);
+      add(dv.pag, dv.tipo, String(dv.detalhe).slice(0, 200));
+    }
+  }
   if (existsSync(cons) && lerJson(cons, []).length === 0) add(null, 'vazia', 'nenhuma questão extraída (A e B)');
   const v = lerJson(join(dirProva(ctx, p), 'gabarito_verif.json'), null);
   if (v?.completa) for (const x of v.pendencias) add(x.pagina, x.tipo, x.motivo);
