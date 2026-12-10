@@ -100,6 +100,16 @@ F0/F4 (pipeline) é independente de F1–F3 (app) e pode andar em paralelo.
 - Repositório público: todas as provas ficam públicas (decisão do Fiscina; já é assim com as 3 atuais).
 - Cota do Gemini: ~33 mil tokens por chamada de leitura; planejar ondas e retomar.
 
+### Resultado do piloto F0 (10/12/2026)
+Provas 1 (30 q, 2025.1), 2 (30 q, 2024.2) e 3 (116 q, só imagens) do 9º, extraídas com Gemini (A/B + verificação) e medidas contra o `questoes.json` verificado.
+- **Gabarito: os PDFs são capturas de revisão de tentativa do Moodle.** A alternativa marcada com visto verde é a escolha do ALUNO, não a chave. A chave só aparece como texto "A resposta correta é: …". Regra adotada nos prompts: (a) texto de resposta correta → letra pela alternativa citada; (b) gabarito impresso; (c) null; visto verde sozinho = dica fraca (confiança no máximo "media", vai para revisão humana). Piloto v2: regra (a)/(b) 53/53 certas (alta); dica verde 82/86 certas (todas em pendencias_humano); sem marca 6/116 (null). Todo gabarito errado ou null caiu em pendencias_humano.
+- **Números v1 → v2 (P1 / P3):** enunciado exato 96,7 → 96,7 / 81,9 → 81,9; alternativas 96,7 → 96,7 / 87,9 → 86,2; gabarito certo 96,7 → 96,7 / 97,4 → 94,8 (v1 já contava null=null como certo); P2 (v1) 100/100/100. P1 só errou a Q29 (alternativas do feedback do Moodle lidas como alternativas). P3 (imagens) erra dígitos (95→85, 93cc→53cc), "corrige" erros de digitação do PDF e vaza "Escolha uma opção:"; não chega a 98% exato com dois leitores.
+- **Taxa de captura (a métrica que importa):** P3 v1: 17/35 divergências de texto/alternativa registradas (49%). P3 v2: 31/37 (84%); os 6 silenciosos são correções ortográficas iguais em A e B (e Q9). Hoje divergências de texto/números ficam só em `divergencias.json`; `pendencias_humano` só traz gabarito. Decisão pendente: promover divergências a pendências.
+- **Questões duplicadas (118 vs 116):** causa era a sobreposição de 1 página entre lotes: a mesma página lida duas vezes com dígito diferente virava duas questões. Corrigido (funde leituras de lotes diferentes e registra divergência).
+- **Status real do agy:** `agy.ps1` devolve `status: "SUCCESS"` (não "SUCESSO"); campos `resposta`, `segundos`, `tokens`, `erro`.
+- **Texto do erro de cota: ainda DESCONHECIDO.** Nenhum erro de cota ocorreu em ~110 chamadas (a regex em `lib/gemini.mjs` continua um palpite); registrar na primeira ocorrência.
+- **Custo:** v2 (P1+P3, 38 chamadas) = 864 mil tokens e ~70 min de agy acumulados (31 min de relógio, paralelo 3); ~23 mil tokens por chamada, ~42 mil nas imagens de P3. Ondas grandes precisam de planejamento de cota.
+
 ## Pendências do Fiscina
 1. Período/ordem das provas 1, 2 e 3 do 9º (updates cita 2024.2 e 2025.1, sem dizer qual é qual).
 2. Primeira prova para o piloto (F0) e, de preferência, uma de matéria simples.
