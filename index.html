@@ -785,9 +785,9 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-09.7';
+const APP_VERSION='2026-12-10.1';
 // versão que aparece na assinatura: sobe 0.1 a cada atualização publicada (0.9 → 1.0)
-const BQB_V='0.9';
+const BQB_V='1.0';
 $('sig').textContent=`BQB - V. ${BQB_V} - João Fiscina`;
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}

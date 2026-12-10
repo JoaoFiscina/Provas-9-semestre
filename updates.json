@@ -1,6 +1,15 @@
 {
- "version": "2026-12-09.7",
+ "version": "2026-12-10.1",
  "changes": [
+  {
+   "v": "2026-12-10.1",
+   "date": "10/12/2026",
+   "title": "Por dentro, preparado para todas as provas",
+   "items": [],
+   "notes": [
+    "Nada muda no que você vê nem no seu progresso. Por dentro, o app foi reorganizado para receber, nas próximas versões, as provas de todos os semestres, separadas por semestre, matéria e prova."
+   ]
+  },
   {
    "v": "2026-12-09.7",
    "date": "09/12/2026",
