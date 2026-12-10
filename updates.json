@@ -1,6 +1,15 @@
 {
- "version": "2026-12-09.6",
+ "version": "2026-12-09.7",
  "changes": [
+  {
+   "v": "2026-12-09.7",
+   "date": "09/12/2026",
+   "title": "Tela inicial mais curta",
+   "items": [],
+   "notes": [
+    "Tela inicial mais curta e arrumada para o celular: Prova e Quais questões ficaram juntas, com os números e o botão Começar logo abaixo, sem precisar rolar. Opções do treino, Aparência (tema e tamanho do texto) e Seu progresso ficaram recolhidos; toque para abrir. As cinco abas agora cabem em qualquer celular."
+   ]
+  },
   {
    "v": "2026-12-09.6",
    "date": "09/12/2026",

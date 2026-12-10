@@ -47,8 +47,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .topin #toptxt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .topin b{color:var(--ink);white-space:nowrap}
 .bar{height:4px;background:var(--line)}.bar i{display:block;height:100%;background:var(--brand);transition:width .25s}
-.home{padding:28px 0 40px}
-.lead{color:var(--mute);margin:10px 0 22px;max-width:60ch}
+.home{padding:18px 0 32px}
+.lead{color:var(--mute);margin:8px 0 16px;max-width:60ch}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--sh)}
 .grid{display:grid;gap:14px}
 .lbl{font-size:calc(14px*var(--fz));color:var(--mute);margin-bottom:8px;display:block}
@@ -58,10 +58,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:var(--onbrand)}
 .chk{display:flex;gap:10px;align-items:center;min-height:44px}
 .chk input{width:22px;height:22px;accent-color:var(--brand)}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
-.stat{background:var(--brandbg);border-radius:12px;padding:12px}
-.stat b{display:block;font-size:calc(26px*var(--fz));font-family:"Source Serif 4",serif}
-.stat span{font-size:calc(13px*var(--fz));color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(calc(84px*var(--fz)),1fr));gap:8px;margin:14px 0 12px}
+.stat{background:var(--brandbg);border-radius:12px;padding:8px}
+.stat b{display:block;font-size:calc(22px*var(--fz));line-height:1.2;font-family:"Source Serif 4",serif}
+.stat span{font-size:calc(12.5px*var(--fz));color:var(--mute)}
 .btn{min-height:48px;padding:10px 20px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:700}
 .btn.pri{background:var(--brand);border-color:var(--brand);color:var(--onbrand)}
 .btn:disabled{opacity:.45;cursor:default}
@@ -129,7 +129,7 @@ details.note .mut{margin:0 14px 12px;font-size:calc(13px*var(--fz))}
 .tabs button{flex:1;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-weight:700}
 .tabs button{min-width:0;padding:0 4px;position:relative}
 .tabs button.hasnew::after{content:"";position:absolute;top:7px;right:7px;width:8px;height:8px;border-radius:50%;background:var(--bad)}
-@media (max-width:420px){.tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.tabs button{font-size:calc(14px*var(--fz));padding:0 4px;grid-column:span 2}.tabs button[data-t=crd],.tabs button[data-t=atu]{grid-column:span 3}}
+@media (max-width:560px){.tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.tabs button{font-size:calc(14px*var(--fz));padding:0 4px;grid-column:span 2}.tabs button[data-t=crd],.tabs button[data-t=atu]{grid-column:span 3}}
 .atu{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 10px}
 .atuh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 4px}
 .atuh span{color:var(--mute)}
@@ -219,7 +219,19 @@ html{scrollbar-color:var(--line) transparent}
 .crdf{margin:0 0 10px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
 .crdf summary{min-height:44px;display:flex;align-items:center;padding:0 14px;font-weight:700;cursor:pointer}
 .crdf summary small{font-weight:400;color:var(--mute);margin-left:8px}
-.crdf>div{padding:4px 14px 10px}</style>
+.crdf>div{padding:4px 14px 10px}
+/* tela inicial compacta: filtros agrupados e opções recolhidas */
+.cfgc .lbl{margin-bottom:6px}.cfgc .seg+.lbl{margin-top:14px}
+.seg.g{display:grid;gap:6px}.seg.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.seg.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.seg.g button{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px 4px;line-height:1.2;border-radius:14px;text-align:center}
+.seg.g button small{margin:0}
+.btn.wide{display:block;width:100%}
+details.dd{padding:0}
+details.dd>summary{list-style:none;cursor:pointer;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 18px;font-weight:700}
+details.dd>summary::-webkit-details-marker{display:none}
+details.dd>summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);margin-right:4px;transition:transform .18s cubic-bezier(.16,1,.3,1)}
+details.dd[open]>summary::after{transform:rotate(-135deg)}
+details.dd>.ddb{padding:0 18px 16px}</style>
 </head>
 <body>
 <header class="top"><div class="wrap topin" id="topin"><b>Banco de Questões</b><span id="toptxt">Provas 1, 2 e 3</span><button class="upd" id="upd" title="Baixa a versão mais recente do app">Atualizar</button></div><div class="bar"><i id="barfill" style="width:0"></i></div></header>
@@ -233,71 +245,75 @@ html{scrollbar-color:var(--line) transparent}
     <div class="notice hide" id="chg"></div>
     <div class="card resume hide" id="resume"></div>
     <div class="grid" id="cfg">
-      <div class="card">
+      <div class="card cfgc">
         <span class="lbl">Prova</span>
-        <div class="seg" id="segP">
+        <div class="seg g g4" id="segP">
           <button data-v="all" aria-pressed="true">Todas</button>
           <button data-v="1" aria-pressed="false">Prova 1</button>
           <button data-v="2" aria-pressed="false">Prova 2</button>
           <button data-v="3" aria-pressed="false">Prova 3</button>
         </div>
-      </div>
-      <div class="card">
         <span class="lbl">Quais questões</span>
-        <div class="seg" id="segM">
+        <div class="seg g g2" id="segM">
           <button data-v="all" aria-pressed="true">Todas</button>
           <button data-v="new" aria-pressed="false">Não respondidas</button>
           <button data-v="wrong" aria-pressed="false">Que errei</button>
           <button data-v="mark" aria-pressed="false">Marcadas</button>
         </div>
-        <label class="chk"><input type="checkbox" id="dedup" checked> Esconder questões repetidas</label>
-        <span class="sub" id="dedupsub">Muitas questões caem em mais de uma prova. Ligado, cada uma aparece só uma vez, e o que você fez numa cópia vale para as outras.</span>
-        <label class="chk"><input type="checkbox" id="shuf"> Ordem aleatória</label>
-        <label class="chk"><input type="checkbox" id="shufo"> Embaralhar alternativas</label>
-        <label class="chk"><input type="checkbox" id="hlauto" checked> Grifar ao selecionar texto</label>
-        <span class="sub">Ligado, o trecho que você seleciona no enunciado já fica grifado e continua selecionado para copiar. Desligado, aparece o botão Grifar.</span>
-      </div>
-      <div class="card">
-        <span class="lbl">Aparência</span>
-        <div class="seg" id="segT" aria-label="Tema">
-          <button type="button" data-v="auto" aria-pressed="true">Automático</button>
-          <button type="button" data-v="light" aria-pressed="false">Claro</button>
-          <button type="button" data-v="dark" aria-pressed="false">Escuro</button>
+        <div class="stats">
+          <div class="stat"><b id="sN">–</b><span>no filtro</span></div>
+          <div class="stat"><b id="sA">–</b><span>respondidas</span></div>
+          <div class="stat"><b id="sP">–</b><span>de acerto</span></div>
         </div>
+        <button class="btn pri wide" id="start" disabled>Começar</button>
       </div>
-      <div class="card">
-        <span class="lbl">Tamanho do texto</span>
-        <div class="seg" id="segF" aria-label="Tamanho do texto">
-          <button type="button" data-v="0.9" aria-label="Pequeno" aria-pressed="false" style="font-size:14px">A</button>
-          <button type="button" data-v="1" aria-label="Normal" aria-pressed="true" style="font-size:16px">A</button>
-          <button type="button" data-v="1.1" aria-label="Grande" aria-pressed="false" style="font-size:18px">A</button>
-          <button type="button" data-v="1.2" aria-label="Maior" aria-pressed="false" style="font-size:20px">A</button>
-          <button type="button" data-v="1.35" aria-label="Máximo" aria-pressed="false" style="font-size:22px">A</button>
+      <details class="card dd">
+        <summary>Opções do treino</summary>
+        <div class="ddb">
+          <label class="chk"><input type="checkbox" id="dedup" checked> Esconder questões repetidas</label>
+          <span class="sub" id="dedupsub">Cada questão repetida aparece uma vez, e o que você fez vale para as outras provas.</span>
+          <label class="chk"><input type="checkbox" id="shuf"> Ordem aleatória</label>
+          <label class="chk"><input type="checkbox" id="shufo"> Embaralhar alternativas</label>
+          <label class="chk"><input type="checkbox" id="hlauto" checked> Grifar ao selecionar texto</label>
+          <span class="sub">Ligado, o trecho selecionado já fica grifado. Desligado, aparece o botão Grifar.</span>
         </div>
-      </div>
-      <div class="stats">
-        <div class="stat"><b id="sN">–</b><span>no filtro</span></div>
-        <div class="stat"><b id="sA">–</b><span>respondidas</span></div>
-        <div class="stat"><b id="sP">–</b><span>de acerto</span></div>
-      </div>
-      <div class="row">
-        <button class="btn pri" id="start" disabled>Começar</button>
-        <button class="btn" id="reset">Zerar histórico</button>
-      </div>
-      <p class="mut" id="resetmsg"></p>
-      <div class="card">
-        <h2>Seu progresso</h2>
-        <div class="legend"><span><i style="background:var(--ok)"></i>acertou</span><span><i style="background:var(--bad)"></i>errou</span><span><i style="background:var(--mute);opacity:.45"></i>sem gabarito</span></div>
-        <div class="pg" id="pg"></div>
-        <p class="mut">Para levar o progresso a outro aparelho: copie o código aqui e cole no outro em "Importar". As questões feitas nos dois são somadas, e vale a resposta mais recente. O código leva também seus grifos, o Caderno, as questões marcadas e o que você marcou nos Flashcards.</p>
-        <div class="row"><button class="btn" id="exp">Copiar código do progresso</button></div>
-        <textarea id="expbox" class="hide" readonly aria-label="Código do progresso"></textarea>
-        <p class="msg" id="expmsg"></p>
-        <label class="lbl" for="impbox" style="margin-top:12px">Importar progresso</label>
-        <textarea id="impbox" placeholder="Cole aqui o código copiado do outro aparelho"></textarea>
-        <div class="row" style="margin-top:8px"><button class="btn" id="imp">Importar</button></div>
-        <p class="msg" id="impmsg"></p>
-      </div>
+      </details>
+      <details class="card dd">
+        <summary>Aparência</summary>
+        <div class="ddb">
+          <span class="lbl">Tema</span>
+          <div class="seg" id="segT" aria-label="Tema">
+            <button type="button" data-v="auto" aria-pressed="true">Automático</button>
+            <button type="button" data-v="light" aria-pressed="false">Claro</button>
+            <button type="button" data-v="dark" aria-pressed="false">Escuro</button>
+          </div>
+          <span class="lbl" style="margin-top:14px">Tamanho do texto</span>
+          <div class="seg" id="segF" aria-label="Tamanho do texto">
+            <button type="button" data-v="0.9" aria-label="Pequeno" aria-pressed="false" style="font-size:14px">A</button>
+            <button type="button" data-v="1" aria-label="Normal" aria-pressed="true" style="font-size:16px">A</button>
+            <button type="button" data-v="1.1" aria-label="Grande" aria-pressed="false" style="font-size:18px">A</button>
+            <button type="button" data-v="1.2" aria-label="Maior" aria-pressed="false" style="font-size:20px">A</button>
+            <button type="button" data-v="1.35" aria-label="Máximo" aria-pressed="false" style="font-size:22px">A</button>
+          </div>
+        </div>
+      </details>
+      <details class="card dd">
+        <summary>Seu progresso</summary>
+        <div class="ddb">
+          <div class="legend"><span><i style="background:var(--ok)"></i>acertou</span><span><i style="background:var(--bad)"></i>errou</span><span><i style="background:var(--mute);opacity:.45"></i>sem gabarito</span></div>
+          <div class="pg" id="pg"></div>
+          <p class="mut">Para levar o progresso a outro aparelho, copie o código aqui e cole lá em "Importar". Vale a resposta mais recente, e o código leva também grifos, Caderno, questões marcadas e Flashcards.</p>
+          <div class="row"><button class="btn" id="exp">Copiar código do progresso</button></div>
+          <textarea id="expbox" class="hide" readonly aria-label="Código do progresso"></textarea>
+          <p class="msg" id="expmsg"></p>
+          <label class="lbl" for="impbox" style="margin-top:12px">Importar progresso</label>
+          <textarea id="impbox" placeholder="Cole aqui o código copiado do outro aparelho"></textarea>
+          <div class="row" style="margin-top:8px"><button class="btn" id="imp">Importar</button></div>
+          <p class="msg" id="impmsg"></p>
+          <div class="row" style="margin-top:14px"><button class="btn" id="reset">Zerar histórico</button></div>
+          <p class="mut" id="resetmsg"></p>
+        </div>
+      </details>
     </div>
   </section>
 
@@ -766,9 +782,9 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-09.6';
+const APP_VERSION='2026-12-09.7';
 // versão que aparece na assinatura: sobe 0.1 a cada atualização publicada (0.9 → 1.0)
-const BQB_V='0.8';
+const BQB_V='0.9';
 $('sig').textContent=`BQB - V. ${BQB_V} - João Fiscina`;
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}
@@ -805,7 +821,7 @@ try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.tes
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Q.length)loadUpdates(false)});
 fetch('questoes.json?v='+APP_VERSION,{cache:'no-store'}).then(r=>r.json()).then(d=>{Q=d;d.forEach(q=>byId[q.id]=q);
   for(const b of $('segP').children)if(b.dataset.v!=='all')b.innerHTML=`Prova ${b.dataset.v}<small>${Q.filter(q=>q.p==+b.dataset.v).length}</small>`;
-  $('loadmsg').textContent=`${d.length} questões das Provas 1, 2 e 3, com gabarito e correção. Toque numa alternativa e a resposta certa aparece na hora. Seu histórico fica salvo neste aparelho.`;
+  $('loadmsg').textContent=`${d.length} questões com gabarito e correção na hora. Seu histórico fica salvo neste aparelho.`;
   stats();showResume();loadUpdates(true)})
 .catch(()=>{$('loadmsg').textContent='Não consegui carregar as questões. Recarregue a página.'});
 }
