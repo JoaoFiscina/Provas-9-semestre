@@ -59,9 +59,14 @@ async function executarLote(ctx, provaId, etapa, lote, fazer, salvar) {
   }
 }
 
-async function chamar(ctx, pasta, arquivo, pedido) {
+async function chamar(ctx, provaId, pasta, arquivo, pedido) {
   ctx.chamadas++;
   const r = await ctx.rodarGemini({ pasta, pedido: `${pedido}\n\nArquivo a ler: ${arquivo}` });
+  const u = ctx.estado.uso?.[provaId] ?? { tokens: 0, segundos: 0 };
+  ctx.estado = { ...ctx.estado, uso: { ...ctx.estado.uso, [provaId]: {
+    tokens: u.tokens + (Number(r.tokens) || 0),
+    segundos: Math.round((u.segundos + (Number(r.segundos) || 0)) * 10) / 10,
+  } } };
   return extrairJson(r.resposta);
 }
 
@@ -98,7 +103,7 @@ async function extrair(ctx) {
     const arq = arquivos[`${p.id}|${variante}`];
     await executarLote(ctx, p.id, `extrair_${variante}`, l.id,
       async () => {
-        const j = await chamar(ctx, join(dirProva(ctx, p), 'lotes'), l.arquivo, promptExtracao({ pagIni: 1, pagFim: l.pagFim - l.pagIni + 1, variante }));
+        const j = await chamar(ctx, p.id, join(dirProva(ctx, p), 'lotes'), l.arquivo, promptExtracao({ pagIni: 1, pagFim: l.pagFim - l.pagIni + 1, variante }));
         if (!Array.isArray(j.questoes)) throw new Error('resposta sem "questoes"');
         return j.questoes.map((q) => ({ ...q, pag: l.pagIni + Number(q.pag) - 1, pag_original: q.pag, lote: l.id }));
       },
@@ -184,7 +189,7 @@ async function verificar(ctx) {
     await executarLote(ctx, c.p.id, 'verificar', l.id,
       async () => {
         const itens = qs.map((q) => ({ pag: q.pag - l.pagIni + 1, inicio_enunciado: String(q.s).slice(0, 80), qtd_alt: (q.o ?? []).length }));
-        const j = await chamar(ctx, join(c.d, 'lotes'), l.arquivo, promptVerificacao({ itens }));
+        const j = await chamar(ctx, c.p.id, join(c.d, 'lotes'), l.arquivo, promptVerificacao({ itens }));
         if (!Array.isArray(j.verif)) throw new Error('resposta sem "verif"');
         const casadas = casarVerif(itens, j.verif);
         return qs.map((q, k) => {
@@ -275,6 +280,7 @@ function relatorio(ctx) {
   const emQuota = pausada(ctx) || provas.some((p) => Object.values(ctx.estado.provas?.[p.id] ?? {}).some((et) => Object.values(et).some((l) => l.status === 'quota_wait')));
   const bloqueadas = info.filter((i) => i.bloqueada).length;
   const concluidas = info.filter((i) => i.concluida);
+  const usoProvas = provas.map((p) => ctx.estado.uso?.[p.id] ?? { tokens: 0, segundos: 0 });
   const status = emQuota ? 'pausada_cota' : bloqueadas ? 'bloqueada' : concluidas.length < provas.length ? 'incompleta' : 'concluida';
   const rel = {
     onda: ctx.manifesto.onda,
@@ -282,7 +288,7 @@ function relatorio(ctx) {
     provas: { total: provas.length, concluidas: concluidas.length, pendentes: provas.length - concluidas.length - bloqueadas, bloqueadas },
     questoes: { extraidas: cons.length, unicas_novas: cons.length - nRepetidas, repetidas: nRepetidas, com_imagem: cons.filter((q) => q.tem_figura).length },
     pendencias_humano: info.flatMap((i) => i.pendencias),
-    cota: { chamadas_gemini: ctx.chamadas, pausado_em: ctx.estado.pausado_em ?? null, retomar_apos: ctx.estado.retomar_apos ?? null },
+    cota: { chamadas_gemini: ctx.chamadas, tokens_total: usoProvas.reduce((s, u) => s + u.tokens, 0), segundos_total: Math.round(usoProvas.reduce((s, u) => s + u.segundos, 0) * 10) / 10, por_prova: Object.fromEntries(provas.map((p) => [p.id, ctx.estado.uso?.[p.id] ?? { tokens: 0, segundos: 0 }])), pausado_em: ctx.estado.pausado_em ?? null, retomar_apos: ctx.estado.retomar_apos ?? null },
     staging_pronto: concluidas.map((i) => i.p.id),
   };
   gravarJson(join(ctx.raiz, ctx.manifesto.onda, 'relatorio.json'), rel);

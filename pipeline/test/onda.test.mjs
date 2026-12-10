@@ -259,3 +259,23 @@ test('cada questão extraída guarda o lote de origem (usado na deduplicação d
   const c = lerJ(join(raiz, 'O1', 'p1', 'consolidado.json'));
   assert.deepEqual(c.map((x) => x.lote), ['1-4', '1-4', '4-7', '7-8']);
 });
+
+test('tokens e segundos do agy são somados por prova em cota.tokens_total/segundos_total e sobrevivem a nova execução', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const base = fakeGemini();
+  const g = async (a) => ({ ...(await base(a)), tokens: 10, segundos: 1.5 });
+  const rel = await rodarOnda(manifesto(), opts(g, raiz));
+  assert.equal(rel.cota.chamadas_gemini, base.chamadas);
+  assert.equal(rel.cota.tokens_total, 10 * base.chamadas);
+  assert.equal(rel.cota.segundos_total, 1.5 * base.chamadas);
+  assert.deepEqual(rel.cota.por_prova, { p1: { tokens: 10 * base.chamadas, segundos: 1.5 * base.chamadas } });
+  const rel2 = await rodarOnda(manifesto(), opts(g, raiz));
+  assert.equal(rel2.cota.tokens_total, 10 * base.chamadas);
+});
+
+test('resposta sem tokens/segundos (fake simples) soma zero', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const rel = await rodarOnda(manifesto(), opts(fakeGemini(), raiz));
+  assert.equal(rel.cota.tokens_total, 0);
+  assert.equal(rel.cota.segundos_total, 0);
+});
