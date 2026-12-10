@@ -31,9 +31,11 @@ const POR_LOTE = {
   '7-8': [[2, 4, 'Idoso com dor abdominal difusa e distensão importante há três dias sem eliminar flatos. Qual o exame inicial?']],
 };
 
-function fakeGemini({ gA = {}, gB = {}, verif = {}, falhaNaChamada = null } = {}) {
+function fakeGemini({ gA = {}, gB = {}, verif = {}, falhaNaChamada = null, falhaSe = null, vazio = false, pagRuim = false } = {}) {
   const f = async ({ pasta, pedido }) => {
     f.chamadas++;
+    f.pedidos.push(pedido);
+    if (falhaSe && falhaSe(pedido)) throw new Error('falha simulada');
     if (falhaNaChamada && f.chamadas === falhaNaChamada) throw new CotaEsgotada('quota exhausted');
     const arq = /Arquivo a ler: lote_(\d+-\d+)\.pdf/.exec(pedido)[1];
     assert.ok(pasta.endsWith('lotes'));
@@ -45,11 +47,14 @@ function fakeGemini({ gA = {}, gB = {}, verif = {}, falhaNaChamada = null } = {}
       });
       return { resposta: JSON.stringify({ verif: verifs }) };
     }
-    const g = pedido.includes('da última') ? gB : gA;
-    const qs = lista.map(([pag, n, s]) => Q(pag, n, s, g[n] ?? 'A'));
+    const g = pedido.includes('da última (') ? gB : gA;
+    let qs = lista.map(([pag, n, s]) => Q(pag, n, s, g[n] ?? 'A'));
+    if (vazio) qs = [];
+    if (pagRuim && arq === '1-4') qs = [...qs, Q(99, 9, 'Questao com pagina absurda que nao existe no lote enviado ao modelo para teste')];
     return { resposta: '```json\n' + JSON.stringify({ questoes: qs }) + '\n```' };
   };
   f.chamadas = 0;
+  f.pedidos = [];
   return f;
 }
 
@@ -57,7 +62,7 @@ const manifesto = () => ({
   onda: 'O1',
   provas: [{ id: 'p1', pdf: 'x.pdf', semestre: 's9', materia: 'pediatria', periodo: '2026.1' }],
 });
-const opts = (rodarGemini, raiz) => ({ raiz, rodarGemini, pdf, paralelo: 1, esperaMs: 0, agora: () => new Date('2026-12-10T10:00:00Z') });
+const opts = (rodarGemini, raiz, extra = {}) => ({ raiz, rodarGemini, pdf, paralelo: 1, esperaMs: 0, agora: () => new Date('2026-12-10T10:00:00Z'), ...extra });
 const lerJ = (c) => JSON.parse(readFileSync(c, 'utf8'));
 
 test('onda completa gera todos os arquivos e status concluida', async () => {
@@ -98,7 +103,7 @@ test('cota esgotada no 2o lote => pausada_cota, feitos ficam done, retomar_apos'
   assert.deepEqual(rel.staging_pronto, []);
   // retomar completa a onda
   const g2 = fakeGemini();
-  const rel2 = await rodarOnda(manifesto(), opts(g2, raiz));
+  const rel2 = await rodarOnda(manifesto(), opts(g2, raiz, { agora: () => new Date('2026-12-10T16:00:00Z') }));
   assert.equal(rel2.status, 'concluida');
   assert.equal(g2.chamadas, 8); // 9 chamadas no total (3 A + 3 B + 3 verif) menos 1 lote A ja feito
 });
@@ -126,4 +131,103 @@ test('divergência de gabarito => pendencias_humano e prova bloqueada', async ()
   assert.equal(p.tipo, 'gabarito');
   assert.equal(p.pagina, 2);
   assert.deepEqual(rel.staging_pronto, []);
+});
+
+test('lote com erro (não cota) => bloqueada; rerun refaz só esse lote', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const ruim = fakeGemini({ falhaSe: (p) => p.includes('lote_4-7.pdf') && p.includes('da primeira (') });
+  const rel = await rodarOnda(manifesto(), opts(ruim, raiz));
+  assert.notEqual(rel.status, 'concluida');
+  assert.equal(rel.status, 'bloqueada');
+  assert.ok(rel.pendencias_humano.some((x) => x.tipo === 'extracao' && x.prova === 'p1'));
+  assert.equal(lerJ(join(raiz, 'O1', 'estado.json')).provas.p1.extrair_A['4-7'].status, 'error');
+  const bom = fakeGemini();
+  const rel2 = await rodarOnda(manifesto(), opts(bom, raiz));
+  assert.equal(rel2.status, 'concluida');
+  // 1 lote A refeito + 3 verificações; nenhum lote B nem outro lote A
+  assert.equal(bom.chamadas, 4);
+  assert.equal(bom.pedidos.filter((p) => p.includes('da última (')).length, 0);
+  assert.equal(bom.pedidos.filter((p) => p.includes('da primeira (')).length, 1);
+});
+
+test('A pronto e B pendente => rerun chama o Gemini só para B (e verificação)', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const ruim = fakeGemini({ falhaSe: (p) => p.includes('da última (') });
+  const rel = await rodarOnda(manifesto(), opts(ruim, raiz));
+  assert.notEqual(rel.status, 'concluida');
+  const bom = fakeGemini();
+  const rel2 = await rodarOnda(manifesto(), opts(bom, raiz));
+  assert.equal(rel2.status, 'concluida');
+  assert.equal(bom.pedidos.filter((p) => p.includes('da primeira (')).length, 0);
+  assert.equal(bom.chamadas, 6); // 3 B + 3 verificações
+});
+
+test('paralelo 3 também completa a onda', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const g = fakeGemini();
+  const rel = await rodarOnda(manifesto(), opts(g, raiz, { paralelo: 3 }));
+  assert.equal(rel.status, 'concluida');
+  assert.equal(g.chamadas, 9);
+});
+
+test('PDF ruim em uma prova: a outra conclui e relatorio.json existe', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const m = manifesto();
+  m.provas.push({ id: 'p2', pdf: 'ruim.pdf', semestre: 's9', materia: 'cirurgia', periodo: '2026.1' });
+  const pdfRuim = { ...pdf, contarPaginas: (f) => { if (f === 'ruim.pdf') throw new Error('qpdf: arquivo corrompido'); return 8; } };
+  const rel = await rodarOnda(m, opts(fakeGemini(), raiz, { pdf: pdfRuim }));
+  assert.ok(existsSync(join(raiz, 'O1', 'relatorio.json')));
+  assert.equal(rel.status, 'bloqueada');
+  assert.deepEqual(rel.staging_pronto, ['p1']);
+  assert.deepEqual(rel.provas, { total: 2, concluidas: 1, pendentes: 0, bloqueadas: 1 });
+  assert.deepEqual(rel.pendencias_humano.map((x) => [x.prova, x.pagina, x.tipo]), [['p2', null, 'preparacao']]);
+});
+
+test('--etapa relatorio depois de pausa de cota continua pausada_cota, sem chamadas', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const rel = await rodarOnda(manifesto(), opts(fakeGemini({ falhaNaChamada: 2 }), raiz));
+  const g = fakeGemini();
+  const rel2 = await rodarOnda(manifesto(), opts(g, raiz, { etapa: 'relatorio' }));
+  assert.equal(rel2.status, 'pausada_cota');
+  assert.equal(rel2.cota.retomar_apos, rel.cota.retomar_apos);
+  assert.equal(g.chamadas, 0);
+  // rerun completo antes de retomar_apos também não chama o Gemini
+  const rel3 = await rodarOnda(manifesto(), opts(g, raiz));
+  assert.equal(rel3.status, 'pausada_cota');
+  assert.equal(g.chamadas, 0);
+});
+
+test('só algumas etapas rodadas => incompleta, não concluida', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const rel = await rodarOnda(manifesto(), opts(fakeGemini(), raiz, { etapa: 'preparar' }));
+  assert.equal(rel.status, 'incompleta');
+  assert.deepEqual(rel.provas, { total: 1, concluidas: 0, pendentes: 1, bloqueadas: 0 });
+});
+
+test('ids inválidos são rejeitados antes de tocar o disco', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  for (const id of ['a/b', '..', '.', '.oculto', 'x:y', 'a\\b', '']) {
+    const m = manifesto();
+    m.provas[0].id = id;
+    await assert.rejects(rodarOnda(m, opts(fakeGemini(), raiz)), /id de prova inválido/, id);
+  }
+  const m = manifesto();
+  m.onda = '../fora';
+  await assert.rejects(rodarOnda(m, opts(fakeGemini(), raiz)), /onda inválido/);
+  assert.equal(existsSync(join(raiz, 'O1')), false);
+});
+
+test('prova sem nenhuma questão => pendência vazia, não concluida', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const rel = await rodarOnda(manifesto(), opts(fakeGemini({ vazio: true }), raiz));
+  assert.notEqual(rel.status, 'concluida');
+  assert.ok(rel.pendencias_humano.some((x) => x.tipo === 'vazia'));
+});
+
+test('página fora do lote vira pendência de página', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  const rel = await rodarOnda(manifesto(), opts(fakeGemini({ pagRuim: true }), raiz));
+  assert.equal(rel.status, 'bloqueada');
+  assert.ok(rel.pendencias_humano.some((x) => x.tipo === 'pagina'));
+  assert.equal(lerJ(join(raiz, 'O1', 'p1', 'consolidado.json')).length, 4);
 });
