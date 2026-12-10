@@ -365,6 +365,7 @@ details.dd>.ddb{padding:0 18px 16px}</style>
 <script src="js/nucleo.js"></script>
 <script>
 {
+if(!window.BQ){document.body.insertAdjacentHTML('afterbegin','<p style="padding:16px;font:16px/1.4 sans-serif">Não foi possível carregar o app por completo. Conecte à internet e recarregue a página.</p>');throw new Error('nucleo.js ausente')}
 const {gk,numProva,rotuloProva,idValido,montarQ}=window.BQ;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
