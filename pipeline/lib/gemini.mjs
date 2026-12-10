@@ -89,7 +89,7 @@ export async function rodarGemini({ pasta, pedido, modelo = 'gemini-4-neon-high'
   try {
     writeFileSync(pedidoArquivo, pedido, 'utf8');
     const r = await exec({ pasta, pedidoArquivo, modelo, timeoutSeg });
-    if (r.status !== 'SUCESSO') {
+    if (!['SUCCESS', 'SUCESSO'].includes(r.status)) {
       const msg = String(r.erro ?? `status ${r.status}`);
       throw REGEX_COTA.test(msg) ? new CotaEsgotada(msg) : new Error(`Gemini falhou: ${msg}`);
     }

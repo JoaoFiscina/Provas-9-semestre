@@ -119,3 +119,8 @@ test('extrairJson com cerca ``` sem linguagem', () => {
 test('rodarGemini limpa o diretório temporário mesmo se a gravação falhar', async () => {
   await assert.rejects(rodarGemini({ pasta: '.', pedido: Symbol('x') }, async () => ({})));
 });
+
+test('rodarGemini aceita status SUCCESS (valor real do agy.ps1)', async () => {
+  const r = await rodarGemini({ pasta: 'C:/x', pedido: 'p' }, async () => ({ status: 'SUCCESS', resposta: 'ok', segundos: 1, tokens: 1, erro: null }));
+  assert.equal(r.resposta, 'ok');
+});
