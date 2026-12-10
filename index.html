@@ -199,7 +199,7 @@ html{scrollbar-color:var(--line) transparent}
 .upd,.btn.mini,.tag.mktog,.tag.hltog,.nb .nbh button,.kc .src button{position:relative}
 .upd::before,.btn.mini::before,.tag.mktog::before,.tag.hltog::before,.nb .nbh button::before,.kc .src button::before{content:"";position:absolute;left:0;right:0;top:50%;height:44px;transform:translateY(-50%)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
-/* cartões */
+/* flashcards */
 .crd{margin:4px 0 10px;padding:20px 18px;min-height:210px;border:1px solid var(--line);border-radius:16px;background:var(--card);display:flex;flex-direction:column;gap:14px;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .crd .ct{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:calc(12.5px*var(--fz));color:var(--mute)}
 .crd .ct .n{margin-left:auto;font-variant-numeric:tabular-nums}
@@ -223,7 +223,7 @@ html{scrollbar-color:var(--line) transparent}
 </head>
 <body>
 <header class="top"><div class="wrap topin" id="topin"><b>Banco de Questões</b><span id="toptxt">Provas 1, 2 e 3</span><button class="upd" id="upd" title="Baixa a versão mais recente do app">Atualizar</button></div><div class="bar"><i id="barfill" style="width:0"></i></div></header>
-<div class="wrap" style="padding-top:10px"><div class="tabs" role="tablist" id="tabs"><button role="tab" data-t="home" aria-selected="true">Questões</button><button role="tab" data-t="rev" aria-selected="false">Revisão</button><button role="tab" data-t="cad" aria-selected="false">Caderno</button><button role="tab" data-t="crd" aria-selected="false">Cartões</button><button role="tab" data-t="atu" aria-selected="false">Atualizações</button></div></div>
+<div class="wrap" style="padding-top:10px"><div class="tabs" role="tablist" id="tabs"><button role="tab" data-t="home" aria-selected="true">Questões</button><button role="tab" data-t="rev" aria-selected="false">Revisão</button><button role="tab" data-t="cad" aria-selected="false">Caderno</button><button role="tab" data-t="crd" aria-selected="false">Flashcards</button><button role="tab" data-t="atu" aria-selected="false">Atualizações</button></div></div>
 
 <main class="wrap">
   <section id="home" class="home">
@@ -289,7 +289,7 @@ html{scrollbar-color:var(--line) transparent}
         <h2>Seu progresso</h2>
         <div class="legend"><span><i style="background:var(--ok)"></i>acertou</span><span><i style="background:var(--bad)"></i>errou</span><span><i style="background:var(--mute);opacity:.45"></i>sem gabarito</span></div>
         <div class="pg" id="pg"></div>
-        <p class="mut">Para levar o progresso a outro aparelho: copie o código aqui e cole no outro em "Importar". As questões feitas nos dois são somadas, e vale a resposta mais recente. O código leva também seus grifos, o Caderno, as questões marcadas e o que você marcou nos Cartões.</p>
+        <p class="mut">Para levar o progresso a outro aparelho: copie o código aqui e cole no outro em "Importar". As questões feitas nos dois são somadas, e vale a resposta mais recente. O código leva também seus grifos, o Caderno, as questões marcadas e o que você marcou nos Flashcards.</p>
         <div class="row"><button class="btn" id="exp">Copiar código do progresso</button></div>
         <textarea id="expbox" class="hide" readonly aria-label="Código do progresso"></textarea>
         <p class="msg" id="expmsg"></p>
@@ -319,7 +319,7 @@ html{scrollbar-color:var(--line) transparent}
     <div id="cl"></div>
   </section>
   <section id="crd" class="home hide">
-    <h1>Cartões</h1>
+    <h1>Flashcards</h1>
     <p class="lead" style="margin-bottom:10px">Pegadinhas, tratamentos, pontos de corte e pontos-chave. Os temas que mais caíram vêm primeiro; questões fáceis ficaram de fora.</p>
     <details class="crdf" id="crdf"><summary id="crdfs">Filtrar</summary><div>
       <div class="seg" id="crdA" style="margin:0 0 8px"></div>
@@ -429,7 +429,7 @@ $('imp').addEventListener('click',()=>{let r;try{r=decode($('impbox').value)}cat
   save();saveNotes();saveHL();stats();$('impbox').value='';
   $('impmsg').textContent=`Importado: ${add} ${add===1?'questão atualizada':'questões atualizadas'}${na?`, ${na} anotaç${na===1?'ão':'ões'}`:''}. Total feito: ${Object.keys(hist).length}.`+(old?` ${old===1?'1 resposta antiga de questão que foi corrigida ficou':old+' respostas antigas de questões que foram corrigidas ficaram'} de fora.`:'')});
 
-// cartões (cartoes.json): frente/verso de revisão rápida, escritos a partir das questões mais difíceis
+// flashcards (cartoes.json): frente/verso de revisão rápida, escritos a partir das questões mais difíceis
 // bq-crd: {id:[1 sabia | 0 não sabia, quando em ms]}
 let CR=null,CRD={},crdF={a:'all',t:'all'},crdL=[],crdI=0,crdOpen=false,crdSeed=0;
 try{CRD=JSON.parse(LS.get('bq-crd','{}'))||{}}catch(e){CRD={}}
@@ -438,9 +438,9 @@ const CRT={pegadinha:'Pegadinha',tratamento:'Tratamento',corte:'Ponto de corte',
 const AREAS=[['Ginecologia e Obstetrícia','GO'],['Pediatria e Neonatologia','Pediatria'],['Clínica Médica','Clínica'],['Saúde Coletiva e MFC','Saúde Coletiva'],['Previdência e Saúde do Trabalhador','Previdência']];
 const ash=a=>(AREAS.find(x=>x[0]===a)||[a,a])[1];
 function crd(){const box=$('crdbox');
-  if(!CR){box.innerHTML='<p class="mut">Carregando os cartões…</p>';
+  if(!CR){box.innerHTML='<p class="mut">Carregando os flashcards…</p>';
     fetch('cartoes.json?v='+APP_VERSION,{cache:'no-store'}).then(r=>r.json()).then(d=>{CR=d;crdBuild(true)})
-      .catch(()=>{box.innerHTML='<p class="mut">Não consegui carregar os cartões. Confira a internet e abra a aba de novo.</p>'});return}
+      .catch(()=>{box.innerHTML='<p class="mut">Não consegui carregar os flashcards. Confira a internet e abra a aba de novo.</p>'});return}
   crdBuild(false)}
 function crdSegs(){const inA=CR.filter(c=>crdF.a==='all'||c.a===crdF.a);
   const b=(v,l,n,on)=>`<button data-v="${esc(v)}" aria-pressed="${on}">${esc(l)}<small>${n}</small></button>`;
@@ -448,20 +448,20 @@ function crdSegs(){const inA=CR.filter(c=>crdF.a==='all'||c.a===crdF.a);
   const fl=[crdF.a==='all'?'Todas as áreas':ash(crdF.a),crdF.t==='all'?'':CRT[crdF.t],$('crdNs').checked?'só não sabia':'',$('crdMix').checked?'aleatória':''].filter(Boolean).join(' · ');
   $('crdfs').innerHTML=`Filtrar<small>${esc(fl)}</small>`;
   $('crdT').innerHTML=b('all','Todos os tipos',inA.length,crdF.t==='all')+Object.entries(CRT).filter(([t])=>inA.some(c=>c.t===t)).map(([t,l])=>b(t,l,inA.filter(c=>c.t===t).length,crdF.t===t)).join('')}
-// monta a fila com os filtros; reset=true volta ao primeiro cartão
+// monta a fila com os filtros; reset=true volta ao primeiro flashcard
 function crdBuild(reset){crdSegs();const ns=$('crdNs').checked;
   let L=CR.filter(c=>(crdF.a==='all'||c.a===crdF.a)&&(crdF.t==='all'||c.t===crdF.t)&&(!ns||CRD[c.id]?.[0]===0));
   if($('crdMix').checked){let x=crdSeed||1;const r=()=>(x=(x*16807)%2147483647)/2147483647;L=L.map(c=>[r(),c]).sort((p,q)=>p[0]-q[0]).map(p=>p[1])}
   const cur=crdL[crdI]?.id;crdL=L;crdI=reset?0:Math.max(0,L.findIndex(c=>c.id===cur));crdOpen=false;crdCard()}
 function crdCard(){const box=$('crdbox'),n=crdL.length;
-  if(!n){box.innerHTML=`<p class="mut">${$('crdNs').checked?'Nenhum cartão marcado como "Não sabia" neste filtro.':'Nenhum cartão neste filtro.'}</p>`;return}
+  if(!n){box.innerHTML=`<p class="mut">${$('crdNs').checked?'Nenhum flashcard marcado como "Não sabia" neste filtro.':'Nenhum flashcard neste filtro.'}</p>`;return}
   if(crdI>=n){const ok=crdL.filter(c=>CRD[c.id]?.[0]===1).length,no=crdL.filter(c=>CRD[c.id]?.[0]===0).length;
     box.innerHTML=`<div class="crd" style="cursor:default"><div class="cf">Fim da fila</div><div>Neste filtro: <b>${ok}</b> sabia, <b>${no}</b> não sabia${n-ok-no?`, ${n-ok-no} sem marcar`:''}.</div></div>
       <div class="crdn">${no?'<button class="btn pri" id="crdns2">Rever os que não sabia</button>':''}<button class="btn" id="crdre">Recomeçar</button></div>`;
     $('crdre').onclick=()=>{crdI=0;crdOpen=false;crdCard();window.scrollTo(0,0)};
     if($('crdns2'))$('crdns2').onclick=()=>{$('crdNs').checked=true;crdBuild(true);window.scrollTo(0,0)};return}
   const c=crdL[crdI],m=CRD[c.id];
-  box.innerHTML=`<div class="crd${m?' st'+m[0]:''}" id="crdc" role="button" tabindex="0" aria-label="${crdOpen?'Cartão':'Mostrar resposta'}">
+  box.innerHTML=`<div class="crd${m?' st'+m[0]:''}" id="crdc" role="button" tabindex="0" aria-label="${crdOpen?'Flashcard':'Mostrar resposta'}">
     <div class="ct"><span class="tg ${c.t}">${CRT[c.t]}</span><span>${esc(ash(c.a))} · ${esc(c.tm)}</span>${c.p>1?`<span>caiu em ${c.p} provas</span>`:''}<span class="n">${crdI+1}/${n}</span></div>
     <div class="cf">${esc(c.f)}</div>
     ${crdOpen?`<div class="cv">${esc(c.v)}</div>`:'<div class="hint">Pense na resposta e toque para ver.</div>'}</div>
@@ -535,7 +535,7 @@ function show(v){document.querySelector(".top").classList.remove("is-hidden");$(
   if(v==='home'){$('toptxt').textContent='Provas 1, 2 e 3';$('barfill').style.width='0';stats();showResume()}
   if(v==='rev'){$('toptxt').textContent='Revisão';$('barfill').style.width='0';rev()}
   if(v==='cad'){$('toptxt').textContent='Caderno';$('barfill').style.width='0';cad()}
-  if(v==='crd'){$('toptxt').textContent='Cartões';$('barfill').style.width='0';crd()}
+  if(v==='crd'){$('toptxt').textContent='Flashcards';$('barfill').style.width='0';crd()}
   if(v==='atu'){$('toptxt').textContent='Atualizações';$('barfill').style.width='0';atu()}}
 
 // grifos (bq-hl): {id:[[início,fim],…]} em posições de caractere do enunciado daquela questão
@@ -766,9 +766,9 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-09.5';
+const APP_VERSION='2026-12-09.6';
 // versão que aparece na assinatura: sobe 0.1 a cada atualização publicada (0.9 → 1.0)
-const BQB_V='0.7';
+const BQB_V='0.8';
 $('sig').textContent=`BQB - V. ${BQB_V} - João Fiscina`;
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}

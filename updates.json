@@ -1,6 +1,15 @@
 {
- "version": "2026-12-09.5",
+ "version": "2026-12-09.6",
  "changes": [
+  {
+   "v": "2026-12-09.6",
+   "date": "09/12/2026",
+   "title": "Cartões agora se chamam Flashcards",
+   "items": [],
+   "notes": [
+    "A aba Cartões agora se chama Flashcards. Funciona igual e o seu progresso nela continua salvo."
+   ]
+  },
   {
    "v": "2026-12-09.5",
    "date": "09/12/2026",
@@ -49,10 +58,10 @@
   {
    "v": "2026-12-09",
    "date": "09/12/2026",
-   "title": "Nova aba: Cartões",
+   "title": "Nova aba: Flashcards",
    "items": [],
    "notes": [
-    "Cartões de revisão rápida na aba Cartões: 135 cartões com as pegadinhas, os tratamentos (droga, dose e tempo), os pontos de corte e os pontos-chave das questões. Os temas que caíram em mais provas vêm primeiro, e as questões fáceis ficaram de fora. Pense na resposta, toque no cartão para ver o verso e marque \"Sabia\" ou \"Não sabia\". Dá para filtrar por área e por tipo, rever só os que você não sabia e abrir a questão de origem."
+    "Flashcards de revisão rápida na aba Flashcards: 135 flashcards com as pegadinhas, os tratamentos (droga, dose e tempo), os pontos de corte e os pontos-chave das questões. Os temas que caíram em mais provas vêm primeiro, e as questões fáceis ficaram de fora. Pense na resposta, toque no flashcard para ver o verso e marque \"Sabia\" ou \"Não sabia\". Dá para filtrar por área e por tipo, rever só os que você não sabia e abrir a questão de origem."
    ]
   },
   {
