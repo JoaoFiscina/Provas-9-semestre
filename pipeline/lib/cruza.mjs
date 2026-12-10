@@ -37,53 +37,100 @@ export function juntarCortes(questoes) {
   return out;
 }
 
-export function deduplicarSobreposicao(questoes) {
+function mesmaQuestao(a, b) {
+  if (a.pag !== b.pag) return { mesma: false, ambigua: false };
+  if (razao(normTotal(a), normTotal(b)) > LIMITE_RUIDO) return { mesma: false, ambigua: false };
+  const sa = assinatura(textoTotal(a));
+  const sb = assinatura(textoTotal(b));
+  const igual = sa.numeros.join('|') === sb.numeros.join('|') &&
+    sa.negacoes.join('|') === sb.negacoes.join('|') &&
+    (a.g_letra ?? null) === (b.g_letra ?? null) &&
+    (a.n == null || b.n == null || a.n === b.n);
+  return { mesma: igual, ambigua: !igual };
+}
+
+export function deduplicarSobreposicaoComAvisos(questoes) {
   const out = [];
+  const avisos = [];
   for (const x of questoes) {
-    const ant = out[out.length - 1];
-    if (ant && ant.pag === x.pag && razao(normTotal(ant), normTotal(x)) <= LIMITE_RUIDO) {
+    let dup = -1;
+    let ambigua = false;
+    for (let k = 0; k < out.length; k++) {
+      const r = mesmaQuestao(out[k], x);
+      if (r.mesma) { dup = k; break; }
+      if (r.ambigua) ambigua = true;
+    }
+    if (dup >= 0) {
+      const ant = out[dup];
       const melhor = alts(x).length > alts(ant).length ||
         (alts(x).length === alts(ant).length && textoTotal(x).length > textoTotal(ant).length);
-      if (melhor) out[out.length - 1] = x;
+      if (melhor) out[dup] = x;
     } else {
+      if (ambigua) avisos.push({ pag: x.pag, detalhe: 'sobreposicao ambigua' });
       out.push(x);
     }
   }
-  return out;
+  return { questoes: out, avisos };
 }
 
-// seq sempre 1..N sem buracos; o número impresso (n) só é aproveitado quando já coincide com isso.
-export function numerar(questoes) {
-  const ns = questoes.map((x) => x.n);
-  const usaN = ns.every((n, i) => Number.isInteger(n) && (i === 0 ? n === 1 : n === ns[i - 1] + 1));
-  return questoes.map((x, i) => ({ ...x, seq: usaN ? x.n : i + 1 }));
+export function deduplicarSobreposicao(questoes) {
+  return deduplicarSobreposicaoComAvisos(questoes).questoes;
 }
+
+// seq sempre 1..N sem buracos (o n impresso só coincidiria com isso; fica preservado em n).
+export function numerar(questoes) {
+  return questoes.map((x, i) => ({ ...x, seq: i + 1 }));
+}
+
+const SIM_MIN_PAREAR = 0.35;
 
 function sims(a, b) {
-  return jaccard(trigramas(a.s ?? ''), trigramas(b.s ?? ''));
+  return jaccard(trigramas(textoTotal(a)), trigramas(textoTotal(b)));
 }
 
 function parear(A, B) {
-  if (A.length === B.length) return A.map((a, i) => ({ a, b: B[i] }));
-  const pares = [];
-  let j = 0;
-  for (const a of A) {
-    let melhor = -1;
-    let melhorSim = SIM_MIN;
-    for (let k = j; k < Math.min(B.length, j + JANELA + 1); k++) {
-      const s = sims(a, B[k]);
-      if (s >= melhorSim) { melhorSim = s; melhor = k; }
+  let pares;
+  if (A.length === B.length) {
+    pares = A.map((a, i) => ({ a, b: B[i] }));
+  } else {
+    pares = [];
+    let j = 0;
+    for (const a of A) {
+      let melhor = -1;
+      let melhorSim = SIM_MIN_PAREAR;
+      for (let k = j; k < Math.min(B.length, j + JANELA + 1); k++) {
+        const s = sims(a, B[k]);
+        if (s >= melhorSim) { melhorSim = s; melhor = k; }
+      }
+      if (melhor < 0) {
+        pares.push({ a, b: null });
+      } else {
+        for (let k = j; k < melhor; k++) pares.push({ a: null, b: B[k] });
+        pares.push({ a, b: B[melhor] });
+        j = melhor + 1;
+      }
     }
-    if (melhor < 0) {
-      pares.push({ a, b: null });
-    } else {
-      for (let k = j; k < melhor; k++) pares.push({ a: null, b: B[k] });
-      pares.push({ a, b: B[melhor] });
-      j = melhor + 1;
+    for (let k = j; k < B.length; k++) pares.push({ a: null, b: B[k] });
+    // pareamento forçado: sobras de A e B na mesma página
+    for (const p of pares) {
+      if (!p.a || p.b) continue;
+      const alvo = pares.find((o) => !o.a && o.b && o.b.pag === p.a.pag && !o.usado);
+      if (alvo) { p.b = alvo.b; p.forcado = true; alvo.usado = true; }
     }
+    pares = pares.filter((p) => !p.usado);
   }
-  for (let k = j; k < B.length; k++) pares.push({ a: null, b: B[k] });
   return pares;
+}
+
+function diffPalavras(x, y) {
+  const wx = norm(x).split(' ').filter(Boolean);
+  const wy = norm(y).split(' ').filter(Boolean);
+  let i = 0;
+  while (i < wx.length && i < wy.length && wx[i] === wy[i]) i++;
+  let j = 0;
+  while (j < wx.length - i && j < wy.length - i && wx[wx.length - 1 - j] === wy[wy.length - 1 - j]) j++;
+  const cut = (w) => w.slice(i, w.length - j).join(' ').slice(0, 60);
+  return `A="${cut(wx)}" B="${cut(wy)}"`;
 }
 
 function comparar(a, b) {
@@ -100,25 +147,50 @@ function comparar(a, b) {
   if (sa.numeros.join('|') !== sb.numeros.join('|')) push('numeros', `A=[${sa.numeros}] B=[${sb.numeros}]`);
   if (sa.negacoes.join('|') !== sb.negacoes.join('|')) push('negacao', `A=[${sa.negacoes}] B=[${sb.negacoes}]`);
   if (div.length === 0) {
-    const r = razao(normTotal(a), normTotal(b));
-    if (r > LIMITE_RUIDO) push('texto', `distância ${(r * 100).toFixed(1)}%`);
+    if (norm(a.s) !== norm(b.s)) push('texto', `enunciado ${diffPalavras(a.s, b.s)}`);
+    const la = alts(a).map((o) => o.l).join('');
+    const lb = alts(b).map((o) => o.l).join('');
+    if (la !== lb) push('texto', `letras A=${la} B=${lb}`);
+    else {
+      for (const oa of alts(a)) {
+        const ob = alts(b).find((o) => o.l === oa.l);
+        if (ob && norm(oa.t) !== norm(ob.t)) push('texto', `alternativa ${oa.l} ${diffPalavras(oa.t, ob.t)}`);
+      }
+    }
   }
   return div;
 }
 
-export function cruzar(A, B) {
-  const consolidado = [];
+export function cruzar(A0, B0) {
   const divergencias = [];
-  for (const { a, b } of parear(A, B)) {
+  const vistos = new Set();
+  const unico = (pag, tipo, detalhe) => {
+    const k = `${pag}|${detalhe}`;
+    if (vistos.has(k)) return;
+    vistos.add(k);
+    divergencias.push({ pag, tipo, detalhe });
+  };
+  const prep = (L) => {
+    const r = deduplicarSobreposicaoComAvisos(juntarCortes(L));
+    for (const av of r.avisos) unico(av.pag, 'texto', av.detalhe);
+    for (const x of r.questoes) {
+      if (x.corte === 'continua' || x.corte === 'anterior') unico(x.pag, 'texto', 'corte orfao');
+    }
+    return r.questoes;
+  };
+  const A = prep(A0);
+  const B = prep(B0);
+  const consolidado = [];
+  for (const p of parear(A, B)) {
+    const { a, b } = p;
     if (a && b) {
+      if (p.forcado) divergencias.push({ pag: a.pag, tipo: 'texto', detalhe: 'pareamento forçado' });
       divergencias.push(...comparar(a, b));
       consolidado.push(a);
-    } else if (a) {
-      divergencias.push({ pag: a.pag, tipo: 'texto', detalhe: 'sem par' });
-      consolidado.push(a);
     } else {
-      divergencias.push({ pag: b.pag, tipo: 'texto', detalhe: 'sem par' });
-      consolidado.push(b);
+      const x = a ?? b;
+      divergencias.push({ pag: x.pag, tipo: 'texto', detalhe: 'sem par' });
+      consolidado.push(x);
     }
   }
   return { consolidado, divergencias };
