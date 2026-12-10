@@ -7,13 +7,13 @@ const campos = ['n', 's', 'o', 'g_letra', 'g_evidencia', 'g_confianca', 'tem_fig
 test('extração A: somente JSON, intervalo, não adivinhe, campos e corte', () => {
   const p = promptExtracao({ pagIni: 3, pagFim: 7, variante: 'A' });
   assert.match(p, /somente JSON/i);
-  assert.match(p, /3/);
-  assert.match(p, /7/);
+  assert.match(p, /3 a 7/);
   assert.match(p, /não adivinhe/i);
   assert.match(p, /"questoes"/);
   assert.match(p, /completo\|continua\|anterior/);
   for (const c of campos) assert.ok(p.includes(c), c);
   assert.match(p, /null/);
+  assert.doesNotMatch(p, /\bem [A-E]\b|Gabarito:\s*[A-E]/);
 });
 
 test('A e B diferem na ordem dos campos; B manda ler da última para a primeira', () => {
@@ -44,5 +44,7 @@ test('verificação: somente JSON, itens listados, sem g_letra preenchido', () =
   assert.match(p, /g_evidencia/);
   assert.match(p, /g_confianca/);
   assert.doesNotMatch(p, /"g_letra"\s*:\s*"[A-E]"/);
+  assert.doesNotMatch(p, /\bem [A-E]\b|Gabarito:\s*[A-E]/);
+  assert.match(p, /relativo ao trecho anexado/);
   assert.match(p, /conhecimento médico/i);
 });

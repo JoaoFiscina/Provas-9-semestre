@@ -12,8 +12,8 @@ const EXEMPLO = {
   s: '"enunciado literal"',
   o: '[{"l":"A","t":"texto literal"}]',
   tem_figura: 'false',
-  g_letra: '"A|B|C|D|E|null"',
-  g_evidencia: '"círculo em B | texto Gabarito: C | nenhuma marca"',
+  g_letra: '"letra da alternativa ou null"',
+  g_evidencia: '"descrição curta da marca (círculo, destaque, texto de gabarito ou nenhuma marca)"',
   g_confianca: '"alta|media|baixa"',
 };
 
@@ -33,7 +33,7 @@ Regras:
 - Não adivinhe. Se algo estiver ilegível, ausente ou incerto, use null. Isso vale para o número da questão e para o gabarito.
 - "n": número impresso da questão, ou null se não houver.
 - "g_letra": letra marcada como resposta (A a E) SOMENTE se houver marca visual explícita ou texto de gabarito; caso contrário null. Nunca deduza o gabarito por conhecimento médico.
-- "g_evidencia": descrição curta de como a resposta está marcada (ex.: "círculo em B", "texto Gabarito: C", "nenhuma marca").
+- "g_evidencia": descrição curta de como a resposta está marcada (ex.: círculo em uma alternativa, texto de gabarito indicando a letra, nenhuma marca).
 - "g_confianca": "alta", "media" ou "baixa".
 - "tem_figura": true se a questão tem imagem, figura, gráfico ou tabela em imagem.
 - "corte": "completo" (questão inteira no trecho), "continua" (começa aqui e segue além da última página) ou "anterior" (começou antes da primeira página).
@@ -52,16 +52,17 @@ export function promptVerificacao({ itens }) {
 
 ${lista}
 
-Para cada item, olhe apenas a imagem e identifique qual alternativa está marcada visualmente como resposta (círculo, destaque, sublinhado ou texto "Gabarito:").
+Para cada item, olhe apenas a imagem e identifique qual alternativa está marcada visualmente como resposta (círculo, destaque, sublinhado ou texto de gabarito).
 
 Regras:
+- "pag" em cada item é relativo ao trecho anexado (página 1 = primeira página do PDF anexado).
 - Não adivinhe. Sem marca clara, "g_letra": null. Nunca deduza o gabarito por conhecimento médico.
-- "g_evidencia": descrição curta de como a resposta está marcada (ex.: "círculo em B", "nenhuma marca").
+- "g_evidencia": descrição curta de como a resposta está marcada (ex.: círculo em uma alternativa, nenhuma marca).
 - "g_confianca": "alta", "media" ou "baixa".
 - "qtd_alt_visiveis": quantas alternativas você vê na questão.
 - "tem_figura": true se há figura, gráfico ou tabela em imagem.
 - "alerta_ocr": texto curto se notar número, unidade ou negação suspeita; senão null.
 
 Responda com somente JSON válido, sem markdown e sem texto fora do JSON, neste formato:
-{"verif":[{"pag":1,"inicio_enunciado":"...","g_letra":"A|B|C|D|E|null","g_evidencia":"...","g_confianca":"alta|media|baixa","qtd_alt_visiveis":5,"tem_figura":false,"alerta_ocr":null}]}`;
+{"verif":[{"pag":1,"inicio_enunciado":"...","g_letra":"letra ou null","g_evidencia":"...","g_confianca":"alta|media|baixa","qtd_alt_visiveis":5,"tem_figura":false,"alerta_ocr":null}]}`;
 }
