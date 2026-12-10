@@ -1,6 +1,15 @@
 {
- "version": "2026-12-09.2",
+ "version": "2026-12-09.3",
  "changes": [
+  {
+   "v": "2026-12-09.3",
+   "date": "09/12/2026",
+   "title": "Acabamento do visual",
+   "items": [],
+   "notes": [
+    "Acabamento do visual: o enunciado não tem mais espaços irregulares entre as palavras, os botões pequenos ficaram mais fáceis de tocar e títulos e números do topo ficaram mais firmes."
+   ]
+  },
   {
    "v": "2026-12-09.2",
    "date": "09/12/2026",
