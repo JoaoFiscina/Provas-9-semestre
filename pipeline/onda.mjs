@@ -100,7 +100,7 @@ async function extrair(ctx) {
       async () => {
         const j = await chamar(ctx, join(dirProva(ctx, p), 'lotes'), l.arquivo, promptExtracao({ pagIni: 1, pagFim: l.pagFim - l.pagIni + 1, variante }));
         if (!Array.isArray(j.questoes)) throw new Error('resposta sem "questoes"');
-        return j.questoes.map((q) => ({ ...q, pag: l.pagIni + Number(q.pag) - 1, pag_original: q.pag }));
+        return j.questoes.map((q) => ({ ...q, pag: l.pagIni + Number(q.pag) - 1, pag_original: q.pag, lote: l.id }));
       },
       (todas) => {
         const valida = (q) => Number.isInteger(q.pag) && q.pag >= l.pagIni && q.pag <= l.pagFim;

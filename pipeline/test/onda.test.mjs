@@ -252,3 +252,10 @@ test('Escolha uma opção: no fim do enunciado é removido na extração', async
   assert.ok(c.every((x) => !/escolha uma op/i.test(x.s)));
   assert.ok(c.some((x) => x.s.endsWith('Qual a conduta?')));
 });
+
+test('cada questão extraída guarda o lote de origem (usado na deduplicação da sobreposição)', async () => {
+  const raiz = mkdtempSync(join(tmpdir(), 'onda-'));
+  await rodarOnda(manifesto(), opts(fakeGemini(), raiz));
+  const c = lerJ(join(raiz, 'O1', 'p1', 'consolidado.json'));
+  assert.deepEqual(c.map((x) => x.lote), ['1-4', '1-4', '4-7', '7-8']);
+});

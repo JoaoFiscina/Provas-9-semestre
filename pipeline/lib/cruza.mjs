@@ -43,10 +43,16 @@ function mesmaQuestao(a, b) {
   if (razao(normTotal(a), normTotal(b)) > LIMITE_RUIDO) return { mesma: false, ambigua: false };
   const sa = assinatura(textoTotal(a));
   const sb = assinatura(textoTotal(b));
-  const igual = sa.numeros.join('|') === sb.numeros.join('|') &&
-    sa.negacoes.join('|') === sb.negacoes.join('|') &&
-    normLetra(a.g_letra) === normLetra(b.g_letra) &&
-    (a.n == null || b.n == null || a.n === b.n);
+  const difs = [];
+  if (sa.numeros.join('|') !== sb.numeros.join('|')) difs.push({ tipo: 'numeros', detalhe: `A=[${sa.numeros}] B=[${sb.numeros}]` });
+  if (sa.negacoes.join('|') !== sb.negacoes.join('|')) difs.push({ tipo: 'negacao', detalhe: `A=[${sa.negacoes}] B=[${sb.negacoes}]` });
+  if (normLetra(a.g_letra) !== normLetra(b.g_letra)) difs.push({ tipo: 'gabarito', detalhe: `A=${normLetra(a.g_letra)} B=${normLetra(b.g_letra)}` });
+  const nDif = !(a.n == null || b.n == null || a.n === b.n);
+  const igual = difs.length === 0 && !nDif;
+  // Mesma página lida em lotes diferentes (sobreposição): é a mesma questão lida duas vezes;
+  // leituras diferentes viram divergência em vez de questão duplicada.
+  const entreLotes = a.lote != null && b.lote != null && a.lote !== b.lote;
+  if (entreLotes && !nDif) return { mesma: true, ambigua: false, difs };
   return { mesma: igual, ambigua: !igual };
 }
 
@@ -58,7 +64,11 @@ export function deduplicarSobreposicaoComAvisos(questoes) {
     let ambigua = false;
     for (let k = 0; k < out.length; k++) {
       const r = mesmaQuestao(out[k], x);
-      if (r.mesma) { dup = k; break; }
+      if (r.mesma) {
+        dup = k;
+        for (const d of r.difs ?? []) avisos.push({ pag: x.pag, tipo: d.tipo, detalhe: `leitura diferente na sobreposicao: ${d.detalhe}` });
+        break;
+      }
       if (r.ambigua) ambigua = true;
     }
     if (dup >= 0) {
@@ -146,6 +156,13 @@ function comparar(a, b) {
   const sa = assinatura(textoTotal(a));
   const sb = assinatura(textoTotal(b));
   if (sa.numeros.join('|') !== sb.numeros.join('|')) push('numeros', `A=[${sa.numeros}] B=[${sb.numeros}]`);
+  const nl = (x) => (Array.isArray(x.numeros_lidos) ? x.numeros_lidos.map((v) => String(v).trim()) : []);
+  const la0 = nl(a);
+  const lb0 = nl(b);
+  if ([...la0].sort().join('|') !== [...lb0].sort().join('|')) {
+    const tira = (xs, ys) => { const r = [...ys]; return xs.filter((v) => { const i = r.indexOf(v); if (i >= 0) { r.splice(i, 1); return false; } return true; }); };
+    push('numeros', `numeros_lidos A=[${tira(la0, lb0)}] B=[${tira(lb0, la0)}]`);
+  }
   if (sa.negacoes.join('|') !== sb.negacoes.join('|')) push('negacao', `A=[${sa.negacoes}] B=[${sb.negacoes}]`);
   if (div.length === 0) {
     if (norm(a.s) !== norm(b.s)) push('texto', `enunciado ${diffPalavras(a.s, b.s)}`);
@@ -173,7 +190,7 @@ export function cruzar(A0, B0) {
   };
   const prep = (L) => {
     const r = deduplicarSobreposicaoComAvisos(juntarCortes(L));
-    for (const av of r.avisos) unico(av.pag, 'texto', av.detalhe);
+    for (const av of r.avisos) unico(av.pag, av.tipo ?? 'texto', av.detalhe);
     for (const x of r.questoes) {
       if (x.corte === 'continua' || x.corte === 'anterior') unico(x.pag, 'texto', 'corte orfao');
     }

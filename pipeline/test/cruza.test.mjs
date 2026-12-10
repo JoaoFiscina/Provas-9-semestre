@@ -171,3 +171,42 @@ test('g_letra em caixas diferentes não diverge', () => {
   const r = cruzar([q({ g_letra: 'a' })], [q({ g_letra: 'A' })]);
   assert.equal(r.divergencias.length, 0);
 });
+
+test('numeros_lidos diferentes entre A e B => divergência numeros (mesmo com texto igual)', () => {
+  const r = cruzar([q({ numeros_lidos: ['95', 'mmHg'] })], [q({ numeros_lidos: ['85', 'mmHg'] })]);
+  assert.ok(r.divergencias.some((d) => d.tipo === 'numeros' && /numeros_lidos/.test(d.detalhe) && /95/.test(d.detalhe) && /85/.test(d.detalhe)));
+});
+
+test('numeros_lidos iguais em outra ordem, ou ausentes nos dois => sem divergência', () => {
+  assert.equal(cruzar([q({ numeros_lidos: ['95', 'mmHg'] })], [q({ numeros_lidos: [' mmHg', '95'] })]).divergencias.length, 0);
+  assert.equal(cruzar([q()], [q()]).divergencias.length, 0);
+});
+
+test('numeros_lidos presente só em um lado => divergência numeros', () => {
+  assert.ok(cruzar([q({ numeros_lidos: ['95'] })], [q()]).divergencias.some((d) => d.tipo === 'numeros'));
+});
+
+const longo = 'palavra '.repeat(80);
+test('mesma página lida em dois lotes com dígito diferente => uma questão só, divergência numeros', () => {
+  const a = q({ n: null, lote: '7-10', s: longo + 'dose de 5 mg ao dia' });
+  const b = q({ n: null, lote: '10-13', s: longo + 'dose de 6 mg ao dia' });
+  const r = deduplicarSobreposicaoComAvisos([a, b]);
+  assert.equal(r.questoes.length, 1);
+  assert.equal(r.avisos.length, 1);
+  assert.equal(r.avisos[0].tipo, 'numeros');
+  assert.ok(cruzar([a, b], [a, b]).divergencias.some((d) => d.tipo === 'numeros'));
+});
+
+test('mesma página e mesmo lote com dígito diferente continua sendo duas questões', () => {
+  const a = q({ n: null, lote: '7-10', s: longo + 'dose de 5 mg ao dia' });
+  const b = q({ n: null, lote: '7-10', s: longo + 'dose de 6 mg ao dia' });
+  assert.equal(deduplicarSobreposicaoComAvisos([a, b]).questoes.length, 2);
+});
+
+test('lotes diferentes com gabarito diferente => uma questão e aviso de gabarito', () => {
+  const a = q({ n: null, lote: '7-10', g_letra: 'B' });
+  const b = q({ n: null, lote: '10-13', g_letra: 'C' });
+  const r = deduplicarSobreposicaoComAvisos([a, b]);
+  assert.equal(r.questoes.length, 1);
+  assert.equal(r.avisos[0].tipo, 'gabarito');
+});
