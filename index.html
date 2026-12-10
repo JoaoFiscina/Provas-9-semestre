@@ -365,12 +365,12 @@ details.dd>.ddb{padding:0 18px 16px}</style>
 <script src="js/nucleo.js"></script>
 <script>
 {
-const {gk,numProva,rotuloProva}=window.BQ;
+const {gk,numProva,rotuloProva,idValido}=window.BQ;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
 const LS={get:(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},del:k=>{try{localStorage.removeItem(k)}catch(e){}}};
-let fromRev=false,st={},prev0={},Q=[],byId={},hist={},set=[],idx=0,session={},opts={p:'all',m:'all'},UPD=null,newVer=false;
+let fromRev=false,st={},prev0={},Q=[],byId={},CAT={},hist={},set=[],idx=0,session={},opts={p:'all',m:'all'},UPD=null,newVer=false;
 try{hist=JSON.parse(LS.get('bq-hist','{}'))||{}}catch(e){hist={}}
 const save=()=>LS.set('bq-hist',JSON.stringify(hist));
 // versões "AAAA-MM-DD" ou "AAAA-MM-DD.N": compara a data e depois o N como número (.10 vem depois de .9)
@@ -423,9 +423,9 @@ function encode(){const o={};for(const[id,h]of Object.entries(hist))o[id]=[h.ok?
   return 'BQ2:'+b64e({h:o,n,g:HL,c:CRD,k:MARK})}
 function decode(s){s=s.trim().replace(/\s+/g,'');let o,n={},g={},c={},k={};
   if(s.startsWith('BQ1:'))o=b64d(s.slice(4));else if(s.startsWith('BQ2:')){const x=b64d(s.slice(4));o=x.h||{};n=x.n||{};g=x.g||{};c=x.c||{};k=x.k||{}}else throw 0;
-  const r={};for(const[id,a]of Object.entries(o)){if(!byId[id]||!Array.isArray(a))continue;r[id]={ok:!!a[0],pick:String(a[1]||'').slice(0,1),t:(+a[2]||0)*1000,na:!byId[id].g}}
-  const nn={};for(const[k,a]of Object.entries(n)){if(!Array.isArray(a)||!byId[a[2]]||!String(a[0]||'').trim())continue;nn[k]={t:String(a[0]).slice(0,20000),u:(+a[1]||0)*1000,id:a[2]}}
-  const gg={};for(const[id,rs]of Object.entries(g)){if(!byId[id]||!Array.isArray(rs))continue;const m=mergeR(rs);if(m.length)gg[id]=m}
+  const r={};for(const[id,a]of Object.entries(o)){if(!idValido(id,CAT)||!Array.isArray(a))continue;r[id]={ok:!!a[0],pick:String(a[1]||'').slice(0,1),t:(+a[2]||0)*1000,na:byId[id]?!byId[id].g:false}}
+  const nn={};for(const[k,a]of Object.entries(n)){if(!Array.isArray(a)||!idValido(a[2],CAT)||!String(a[0]||'').trim())continue;nn[k]={t:String(a[0]).slice(0,20000),u:(+a[1]||0)*1000,id:a[2]}}
+  const gg={};for(const[id,rs]of Object.entries(g)){if(!idValido(id,CAT)||!Array.isArray(rs))continue;const m=mergeR(rs);if(m.length)gg[id]=m}
   const cc={};for(const[id,a]of Object.entries(c))if(Array.isArray(a)&&(a[0]===0||a[0]===1))cc[id]=[a[0],+a[1]||0];
   const kk={};for(const[key,t]of Object.entries(k))if(typeof t==='number')kk[key]=t;
   return{h:r,n:nn,g:gg,c:cc,k:kk}}
@@ -821,10 +821,19 @@ try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.tes
   navigator.serviceWorker.register('sw.js').catch(()=>{})}}catch(e){}
 // app que fica aberto em segundo plano (celular) confere se há versão nova ao voltar para a tela
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Q.length)loadUpdates(false)});
-fetch('questoes.json?v='+APP_VERSION,{cache:'no-store'}).then(r=>r.json()).then(d=>{Q=d;d.forEach(q=>byId[q.id]=q);
+async function carregarDados(){
+  const opt={cache:'no-store'},v='?v='+APP_VERSION,get=u=>fetch(u+v,opt).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
+  const cat=await get('dados/catalogo.json');
+  const arq=new Map();for(const s of cat.semestres||[])for(const m of s.materias||[])for(const p of m.provas||[])if(p.arquivo&&!arq.has(p.arquivo))arq.set(p.arquivo,p.ordem||0);
+  const lista=[...arq].sort((a,b)=>a[1]-b[1]).map(e=>e[0]);
+  const partes=await Promise.all(lista.map(get));
+  CAT=cat;const d=[];for(const p of partes)for(const q of p.questoes||[])d.push(q);
+  return d}
+carregarDados().then(d=>{Q=d;d.forEach(q=>byId[q.id]=q);
   for(const b of $('segP').children)if(b.dataset.v!=='all')b.innerHTML=`Prova ${b.dataset.v}<small>${Q.filter(q=>numProva(q)==+b.dataset.v).length}</small>`;
   $('loadmsg').textContent=`${d.length} questões com gabarito e correção na hora. Seu histórico fica salvo neste aparelho.`;
   stats();showResume();loadUpdates(true)})
+
 .catch(()=>{$('loadmsg').textContent='Não consegui carregar as questões. Recarregue a página.'});
 }
 </script>
