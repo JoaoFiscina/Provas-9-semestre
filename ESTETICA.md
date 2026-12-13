@@ -1,3 +1,5 @@
+> **Histórico.** Substituído por `DESIGN.md` (13/12/2026). Mantido só como registro das ondas 1–3; em conflito, vale o DESIGN.md.
+
 # Estética do Banco de Questões — plano e regras (2026-12-09)
 
 Base: V. 0.4 (75b159b). Referências: landonorris.com, messenger.abeto.co, igloo.inc, linear.app, stripe.com
