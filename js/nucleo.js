@@ -148,5 +148,16 @@
     return t;
   }
 
-  return { indicePid: indicePid, materiasDoEscopo: materiasDoEscopo, provasDoEscopo: provasDoEscopo, idsDoEscopo: idsDoEscopo, escopoValido: escopoValido, rotuloEscopo: rotuloEscopo, gk: gk, idValido: idValido, numProva: numProva, rotuloProva: rotuloProva, montarQ: montarQ };
+  function etapa(esc) {
+    if (!esc || !esc.s) return 0;
+    return esc.m ? 2 : 1;
+  }
+
+  function deslocamentoElastico(dedo, max, c) {
+    max = max || 110; c = c || 0.55;
+    var d = Math.abs(dedo);
+    return (dedo < 0 ? -1 : 1) * max * (1 - 1 / (d * c / max + 1)) * (d === 0 ? 0 : 1);
+  }
+
+  return { etapa: etapa, deslocamentoElastico: deslocamentoElastico, indicePid: indicePid, materiasDoEscopo: materiasDoEscopo, provasDoEscopo: provasDoEscopo, idsDoEscopo: idsDoEscopo, escopoValido: escopoValido, rotuloEscopo: rotuloEscopo, gk: gk, idValido: idValido, numProva: numProva, rotuloProva: rotuloProva, montarQ: montarQ };
 });
