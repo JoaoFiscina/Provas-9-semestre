@@ -35,3 +35,10 @@ test('aviso com Desfazer: markup e funções', () => {
   assert.match(html, /<div id="aviso"[^>]*role="status"/);
   for (const f of ['function avisar(', 'function fotografia(', 'function restaurar(']) assert.ok(html.includes(f), f);
 });
+
+test('flashcards por etapa: #crdEtapas antes do baralho e etapasHtml genérico', () => {
+  assert.ok(html.includes('function etapasHtml('));
+  const a = pos('crdEtapas'), b = pos('crdbox');
+  assert.ok(a > 0 && b > a, 'crdEtapas deve existir e vir antes de crdbox');
+  assert.ok(a > html.indexOf('<section id="crd"'), 'crdEtapas dentro da seção Flashcards');
+});

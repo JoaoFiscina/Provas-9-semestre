@@ -352,14 +352,14 @@ p.pulse{display:inline-block}
     <div id="cl"></div>
   </section>
   <section id="crd" class="home hide">
-    <h1>Flashcards</h1>
-    <p class="lead" style="margin-bottom:10px">Pegadinhas, tratamentos, pontos de corte e pontos-chave. Os temas que mais caíram vêm primeiro; questões fáceis ficaram de fora.</p>
-    <details class="crdf" id="crdf"><summary id="crdfs">Filtrar</summary><div>
+    <div id="crdEtapas"></div>
+    <p class="lead hide" id="crdLead" style="margin-bottom:10px">Pegadinhas, tratamentos, pontos de corte e pontos-chave. Os temas que mais caíram vêm primeiro; questões fáceis ficaram de fora.</p>
+    <details class="crdf hide" id="crdf"><summary id="crdfs">Filtrar</summary><div>
       <div class="seg" id="crdA" style="margin:0 0 8px"></div>
       <div class="seg" id="crdT" style="margin:0 0 4px"></div>
       <label class="chk"><input type="checkbox" id="crdNs"> Só os que marquei "Não sabia"</label>
       <label class="chk"><input type="checkbox" id="crdMix"> Ordem aleatória</label></div></details>
-    <div id="crdbox"></div>
+    <div id="crdbox" class="hide"></div>
   </section>
   <section id="atu" class="home hide">
     <h1>Atualizações</h1>
@@ -414,7 +414,7 @@ const grp=q=>Q.filter(x=>gk(x)===gk(q));
 function lastOf(q,dd){let b=null;for(const x of dd?grp(q):[q]){const h=hist[x.id];if(h&&(!b||(h.t||0)>(b.t||0)))b=h}return b}
 const emEsc=q=>!ESCSET||ESCSET.has(q.id);
 // "Onde estudar": semestre > matéria > prova; o escopo fica salvo em bq-escopo
-function setEsc(e,animar=true){ESC=escopoValido(CAT,e);LS.set('bq-escopo',JSON.stringify(ESC));ESCSET=idsDoEscopo(CAT,ESC,Q,PID);ESCMAT=ESC.p?idsDoEscopo(CAT,{s:ESC.s,m:ESC.m,p:null},Q,PID):null;escRender(animar);if($('toptxt')&&!$('home').classList.contains('hide'))$('toptxt').textContent=rotuloEscopo(CAT,ESC);stats()}
+function setEsc(e,animar=true){ESC=escopoValido(CAT,e);LS.set('bq-escopo',JSON.stringify(ESC));ESCSET=idsDoEscopo(CAT,ESC,Q,PID);ESCMAT=ESC.p?idsDoEscopo(CAT,{s:ESC.s,m:ESC.m,p:null},Q,PID):null;escRender(animar);if($('toptxt')&&!$('home').classList.contains('hide'))$('toptxt').textContent=rotuloEscopo(CAT,ESC);stats();if(CR&&!$('crd').classList.contains('hide'))crdRender(true)}
 const CK='<svg class="ck" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>';
 // pulse de confirmação: ✓ desenhado + halo uma vez; volta ao conteúdo original em 1,6s. Sem rótulo: só o halo.
 function confirmar(el,rotulo){if(!el)return;clearTimeout(el._t);
@@ -429,8 +429,10 @@ function etapaUI(animar){const et=window.BQ.etapa(ESC),e2=$('etapa2');e2.classLi
   if(animar&&et!==ETAPA_ANT){const fw=et>ETAPA_ANT;$('escopo').querySelectorAll('.back,h1,.lead,.opc').forEach((b,i)=>{b.classList.add(fw?'etapa-in':'etapa-back');b.style.animationDelay=Math.min(i,6)*30+'ms'});
     if(et===2){void e2.offsetWidth;e2.style.animationDelay='120ms';e2.classList.add('etapa-up')}}
   ETAPA_ANT=et}
-function escRender(animar=false){
-  const sems=CAT.semestres||[],n=e=>{const x=idsDoEscopo(CAT,e,Q,PID);return new Set(Q.filter(q=>!x||x.has(q.id)).map(gk)).size}; // conta questões únicas (cada grupo de repetidas vale 1)
+// cartões de passo (semestre → matéria → prova); `contar(e)` diz quanto há em cada escolha, `un` é o par singular/plural;
+// provas=false (Flashcards): no último passo fica só o título, quem desenha o baralho é a aba
+function etapasHtml(n,un,provas=true){
+  const sems=CAT.semestres||[];
   const sem=sems.find(x=>x.id===ESC.s),todas=ESC.m==='*',mat=sem?.materias.find(x=>x.id===ESC.m),
     ent=sem&&(mat||todas)?provasDoEscopo(CAT,{s:ESC.s,m:ESC.m,p:null}):[],
     pr=ent.map(x=>x.prova).find(x=>x.id===ESC.p);
@@ -440,19 +442,24 @@ function escRender(animar=false){
   let h,nota='';
   if(et===0){
     const com=sems.filter(x=>x.materias.length),vz=sems.filter(x=>!x.materias.length).map(x=>x.titulo.replace(' semestre',''));
-    h=`<h1>Qual semestre?</h1><div class="opcs">${com.map(x=>card(x.titulo,{s:x.id,m:null,p:null},`${pl(n({s:x.id,m:null,p:null}),'questão','questões')} · ${pl(x.materias.length,'matéria','matérias')}`,{nav:1})).join('')}</div>`;
+    h=`<h1>Qual semestre?</h1><div class="opcs">${com.map(x=>card(x.titulo,{s:x.id,m:null,p:null},`${pl(n({s:x.id,m:null,p:null}),...un)} · ${pl(x.materias.length,'matéria','matérias')}`,{nav:1})).join('')}</div>`;
     if(vz.length)nota=`Ainda sem provas: ${vz.join(', ')} semestre. Chegam em breve.`}
   else if(et===1){
-    h=back('Semestres',{s:null,m:null,p:null})+`<h1>Qual matéria?</h1><p class="lead">${esc(sem.titulo)}</p><div class="opcs">${sem.materias.length>1?card('Todas as matérias',{s:sem.id,m:'*',p:null},`${pl(n({s:sem.id,m:'*',p:null}),'questão','questões')} · sem separar por matéria`,{nav:1}):''}${sem.materias.map(x=>card(x.titulo,{s:sem.id,m:x.id,p:null},pl(n({s:sem.id,m:x.id,p:null}),'questão','questões'),{nav:1})).join('')}</div>`;
+    h=back('Semestres',{s:null,m:null,p:null})+`<h1>Qual matéria?</h1><p class="lead">${esc(sem.titulo)}</p><div class="opcs">${sem.materias.length>1?card('Todas as matérias',{s:sem.id,m:'*',p:null},`${pl(n({s:sem.id,m:'*',p:null}),...un)} · sem separar por matéria`,{nav:1}):''}${sem.materias.map(x=>card(x.titulo,{s:sem.id,m:x.id,p:null},pl(n({s:sem.id,m:x.id,p:null}),...un),{nav:1})).join('')}</div>`;
     if(!sem.materias.length)nota='Este semestre ainda não tem provas.'}
+  else if(!provas){
+    h=back(sem.titulo,{s:sem.id,m:null,p:null})+`<h1>${esc(todas?'Todas as matérias':mat.titulo)}</h1>`}
   else{
     const provasU=[...new Map(ent.map(x=>[x.prova.id,x.prova])).values()].sort((p,q)=>(p.ordem||0)-(q.ordem||0));
     h=back(sem.titulo,{s:sem.id,m:null,p:null})+`<h1>${esc(todas?'Todas as matérias':mat.titulo)}</h1><p class="lead">Qual prova?</p><div class="opcs">`
-      +card('Todas as provas',{s:sem.id,m:ESC.m,p:null},pl(n({s:sem.id,m:ESC.m,p:null}),'questão','questões'),{on:!pr})
-      +provasU.map(x=>card(x.titulo+(x.periodo?' · '+x.periodo:''),{s:sem.id,m:ESC.m,p:x.id},todas?pl(n({s:sem.id,m:ESC.m,p:x.id}),'questão','questões'):pl(x.unicas,'única','únicas'),{on:!!pr&&pr.id===x.id})).join('')+'</div>';
+      +card('Todas as provas',{s:sem.id,m:ESC.m,p:null},pl(n({s:sem.id,m:ESC.m,p:null}),...un),{on:!pr})
+      +provasU.map(x=>card(x.titulo+(x.periodo?' · '+x.periodo:''),{s:sem.id,m:ESC.m,p:x.id},todas?pl(n({s:sem.id,m:ESC.m,p:x.id}),...un):pl(x.unicas,'única','únicas'),{on:!!pr&&pr.id===x.id})).join('')+'</div>';
     const sel=ent.filter(x=>!pr||x.prova.id===pr.id),total=sel.reduce((t,x)=>t+x.prova.total,0),unicas=sel.reduce((t,x)=>t+x.prova.unicas,0),r=total-unicas;
-    nota=`${pl(total,'questão','questões')} = ${pl(unicas,'única','únicas')} + ${pl(r,'repetida','repetidas')}.`}
-  $("escopo").innerHTML=h+(nota?`<span class="sub">${esc(nota)}</span>`:'');$('home').dataset.et=et;etapaUI(animar)}
+    nota=`${pl(total,...un)} = ${pl(unicas,'única','únicas')} + ${pl(r,'repetida','repetidas')}.`}
+  return {h:h+(nota?`<span class="sub">${esc(nota)}</span>`:''),et}}
+function escRender(animar=false){
+  const n=e=>{const x=idsDoEscopo(CAT,e,Q,PID);return new Set(Q.filter(q=>!x||x.has(q.id)).map(gk)).size}; // conta questões únicas (cada grupo de repetidas vale 1)
+  const r=etapasHtml(n,['questão','questões']);$("escopo").innerHTML=r.h;$('home').dataset.et=r.et;etapaUI(animar)}
 $('btnAjustes').addEventListener('click',()=>show('aju'));$('ajvoltar').addEventListener('click',()=>show('home'));
 $("escopo").addEventListener('click',e=>{const x=e.target.closest('button[data-e]');if(!x)return;try{setEsc(JSON.parse(x.dataset.e))}catch(_){}});
 function filtered(m=opts.m){
@@ -538,20 +545,29 @@ const saveCRD=()=>LS.set('bq-crd',JSON.stringify(CRD));
 const CRT={pegadinha:'Pegadinha',tratamento:'Tratamento',corte:'Ponto de corte',chave:'Ponto-chave'};
 const AREAS=[['Ginecologia e Obstetrícia','GO'],['Pediatria e Neonatologia','Pediatria'],['Clínica Médica','Clínica'],['Saúde Coletiva e MFC','Saúde Coletiva'],['Previdência e Saúde do Trabalhador','Previdência']];
 const ash=a=>(AREAS.find(x=>x[0]===a)||[a,a])[1];
+// cartões dentro do escopo escolhido (cartão cuja questão não existe fica de fora quando há escopo)
+const crs=()=>CR.filter(c=>!ESCSET||ESCSET.has(c.q));
+// escolhe semestre → matéria na própria aba; o baralho só aparece com matéria (ou "Todas as matérias")
+function crdRender(reset){
+  const cc=e=>{const x=idsDoEscopo(CAT,e,Q,PID);return CR.filter(c=>!x||x.has(c.q)).length};
+  const r=etapasHtml(cc,['cartão','cartões'],false);$('crdEtapas').innerHTML=r.h;
+  for(const id of['crdLead','crdf','crdbox'])$(id).classList.toggle('hide',r.et<2);
+  if(r.et===2){if(ESC.m!=='*')crdF.a='all';$('crdA').classList.toggle('hide',ESC.m!=='*');crdBuild(reset)}}
+$('crdEtapas').addEventListener('click',e=>{const x=e.target.closest('button[data-e]');if(!x)return;try{crdF.a='all';crdF.t='all';setEsc(JSON.parse(x.dataset.e),false)}catch(_){}});
 function crd(){const box=$('crdbox');
-  if(!CR){box.innerHTML='<p class="mut">Carregando os flashcards…</p>';
-    fetch('cartoes.json?v='+APP_VERSION,{cache:'no-store'}).then(r=>r.json()).then(d=>{CR=d;crdBuild(true)})
+  if(!CR){$('crdEtapas').innerHTML='<p class="mut">Carregando os flashcards…</p>';
+    fetch('cartoes.json?v='+APP_VERSION,{cache:'no-store'}).then(r=>r.json()).then(d=>{CR=d;crdRender(true)})
       .catch(()=>{box.innerHTML='<p class="mut">Não consegui carregar os flashcards. Confira a internet e abra a aba de novo.</p>'});return}
-  crdBuild(false)}
-function crdSegs(){const inA=CR.filter(c=>crdF.a==='all'||c.a===crdF.a);
+  crdRender(false)}
+function crdSegs(){const inA=crs().filter(c=>crdF.a==='all'||c.a===crdF.a);
   const b=(v,l,n,on)=>`<button data-v="${esc(v)}" aria-pressed="${on}">${esc(l)}<small>${n}</small></button>`;
-  $('crdA').innerHTML=b('all','Todas',CR.length,crdF.a==='all')+AREAS.filter(([a])=>CR.some(c=>c.a===a)).map(([a,l])=>b(a,l,CR.filter(c=>c.a===a).length,crdF.a===a)).join('');
+  $('crdA').innerHTML=b('all','Todas',crs().length,crdF.a==='all')+AREAS.filter(([a])=>crs().some(c=>c.a===a)).map(([a,l])=>b(a,l,crs().filter(c=>c.a===a).length,crdF.a===a)).join('');
   const fl=[crdF.a==='all'?'Todas as áreas':ash(crdF.a),crdF.t==='all'?'':CRT[crdF.t],$('crdNs').checked?'só não sabia':'',$('crdMix').checked?'aleatória':''].filter(Boolean).join(' · ');
   $('crdfs').innerHTML=`Filtrar<small>${esc(fl)}</small>`;
   $('crdT').innerHTML=b('all','Todos os tipos',inA.length,crdF.t==='all')+Object.entries(CRT).filter(([t])=>inA.some(c=>c.t===t)).map(([t,l])=>b(t,l,inA.filter(c=>c.t===t).length,crdF.t===t)).join('')}
 // monta a fila com os filtros; reset=true volta ao primeiro flashcard
 function crdBuild(reset){crdSegs();const ns=$('crdNs').checked;
-  let L=CR.filter(c=>(crdF.a==='all'||c.a===crdF.a)&&(crdF.t==='all'||c.t===crdF.t)&&(!ns||CRD[c.id]?.[0]===0));
+  let L=crs().filter(c=>(crdF.a==='all'||c.a===crdF.a)&&(crdF.t==='all'||c.t===crdF.t)&&(!ns||CRD[c.id]?.[0]===0));
   if($('crdMix').checked){let x=crdSeed||1;const r=()=>(x=(x*16807)%2147483647)/2147483647;L=L.map(c=>[r(),c]).sort((p,q)=>p[0]-q[0]).map(p=>p[1])}
   const cur=crdL[crdI]?.id;crdL=L;crdI=reset?0:Math.max(0,L.findIndex(c=>c.id===cur));crdOpen=false;crdCard()}
 function crdCard(){const box=$('crdbox'),n=crdL.length;
