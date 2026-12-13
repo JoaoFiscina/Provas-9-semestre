@@ -227,6 +227,7 @@ html{scrollbar-color:var(--line) transparent}
 .seg.g button small{margin:0}
 .esc .seg{margin-bottom:8px;align-items:center}.esc .esc-c button{min-height:36px;padding:4px 12px;font-size:calc(14px*var(--fz))}.esc .chev{color:var(--mute)}.esc .sub{margin:2px 0 8px}.esc .seg.g button{align-items:flex-start;text-align:left;padding:8px 12px}
 .btn.wide{display:block;width:100%}
+html{overscroll-behavior-y:none}
 .gear{display:grid;place-items:center;flex:none;width:44px;height:44px;margin:-6px -10px -6px 0;padding:0;border:0;border-radius:999px;background:transparent;color:var(--mute);transition:transform 140ms cubic-bezier(.23,1,.32,1),color 180ms cubic-bezier(.16,1,.3,1)}
 .gear:active{transform:scale(.97)}
 @media (hover:hover) and (pointer:fine){.gear:hover{color:var(--ink)}}
@@ -677,6 +678,37 @@ $('hlno').addEventListener('click',()=>{const q=set[idx]?.q;
   getSelection().removeAllRanges();hideBar()});
 function unHL(i){const q=set[idx].q;HL[q.id]=(HL[q.id]||[]).filter((_,k)=>k!==+i);if(!HL[q.id].length)delete HL[q.id];saveHL();keepScroll(render)}
 /* barra superior some ao rolar para baixo na questão e volta ao subir; a barra de progresso fica sempre visível */
+// Rubberband próprio: atrito crescente nos limites da tela (spec 2026-12-13). Só engata no topo/fim e com um dedo.
+{const MAXP=110,rmq=matchMedia('(prefers-reduced-motion:reduce)'),els=()=>[$('tabs').parentElement,document.querySelector('main'),$('sig')],
+  setY=(v,anim)=>els().forEach(e=>{e.style.transition=anim?'transform 450ms cubic-bezier(.32,.72,0,1)':'none';e.style.transform=v===null?'':`translateY(${v}px)`}),
+  atTop=()=>scrollY<=0,atBot=()=>scrollY+innerHeight>=document.documentElement.scrollHeight-1,
+  barra=()=>!$('hlbar').classList.contains('hide'),
+  bloqueado=t=>!!(t&&t.closest&&t.closest('textarea,input,select,[contenteditable]'))||String(getSelection()).length>0||barra();
+  let y0=0,dir=0,eng=false,fim=0,tm=0;
+  const atual=()=>{const m=getComputedStyle(document.querySelector('main')).transform;return m&&m!=='none'?new DOMMatrix(m).m42:0};
+  const inv=d=>{const a=Math.min(Math.abs(d),MAXP-.01);return Math.sign(d)*(MAXP/.55)*(1/(1-a/MAXP)-1)};
+  function mover(e){
+    if(e.touches.length>1){soltar();return}
+    const f0=e.touches[0].clientY-y0;
+    if(!eng){
+      if(Math.abs(f0)<6)return;
+      const desce=f0>0;
+      if(!((desce&&atTop())||(!desce&&atBot()))||bloqueado(e.target))return;
+      eng=true;dir=desce?1:-1;y0=e.touches[0].clientY-(fim?dir*inv(atual()*dir):0);fim=0;
+    }
+    const f=(e.touches[0].clientY-y0)*dir;
+    if(e.cancelable)e.preventDefault();
+    setY(f<=0?0:dir*window.BQ.deslocamentoElastico(f,MAXP,.55),false)}
+  function soltar(){document.removeEventListener('touchmove',mover);
+    if(!eng){if(fim)setY(0,true);return}eng=false;void document.querySelector('main').offsetHeight;setY(0,true);clearTimeout(tm);fim=1;tm=setTimeout(()=>{setY(null,false);fim=0},470)}
+  document.addEventListener('touchstart',e=>{
+    if(rmq.matches||e.touches.length!==1||bloqueado(e.target))return;
+    document.removeEventListener('touchmove',mover);
+    if(fim){clearTimeout(tm);const c=atual();setY(c,false)}  // interrompe a solta onde ela está
+    if(!(atTop()||atBot()))return;
+    y0=e.touches[0].clientY;eng=false;
+    document.addEventListener('touchmove',mover,{passive:false})},{passive:true});
+  document.addEventListener('touchend',soltar,{passive:true});document.addEventListener('touchcancel',soltar,{passive:true})}
 {const top=document.querySelector(".top"),rm=matchMedia("(prefers-reduced-motion:reduce)");let lastY=scrollY,tick=false;
 addEventListener("scroll",()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;const y=scrollY,d=y-lastY;
 if(rm.matches||y<80||$("quiz").classList.contains("hide")){top.classList.remove("is-hidden");lastY=y;return}
