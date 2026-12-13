@@ -227,15 +227,16 @@ html{scrollbar-color:var(--line) transparent}
 .seg.g button small{margin:0}
 .esc .seg{margin-bottom:8px;align-items:center}.esc .esc-c button{min-height:36px;padding:4px 12px;font-size:calc(14px*var(--fz))}.esc .chev{color:var(--mute)}.esc .sub{margin:2px 0 8px}.esc .seg.g button{align-items:flex-start;text-align:left;padding:8px 12px}
 .btn.wide{display:block;width:100%}
-details.dd{padding:0}
-details.dd>summary{list-style:none;cursor:pointer;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 18px;font-weight:700}
-details.dd>summary::-webkit-details-marker{display:none}
-details.dd>summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);margin-right:4px;transition:transform .18s cubic-bezier(.16,1,.3,1)}
-details.dd[open]>summary::after{transform:rotate(-135deg)}
-details.dd>.ddb{padding:0 18px 16px}</style>
+.gear{display:grid;place-items:center;flex:none;width:44px;height:44px;margin:-6px -10px -6px 0;padding:0;border:0;border-radius:999px;background:transparent;color:var(--mute);transition:transform 140ms cubic-bezier(.23,1,.32,1),color 180ms cubic-bezier(.16,1,.3,1)}
+.gear:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.gear:hover{color:var(--ink)}}
+.etapa-in{animation:etapaIn 220ms cubic-bezier(.16,1,.3,1) both}
+@keyframes etapaIn{from{opacity:0;transform:translateY(8px)}}
+.ajb h2{font-size:calc(19px*var(--fz));margin-bottom:12px}.ajb .ddb{padding:0}
+</style>
 </head>
 <body>
-<header class="top"><div class="wrap topin" id="topin"><b>Banco de Questões</b><span id="toptxt">Provas 1, 2 e 3</span><button class="upd" id="upd" title="Baixa a versão mais recente do app">Atualizar</button></div><div class="bar"><i id="barfill" style="width:0"></i></div></header>
+<header class="top"><div class="wrap topin" id="topin"><b>Banco de Questões</b><span id="toptxt">Provas 1, 2 e 3</span><button class="upd" id="upd" title="Baixa a versão mais recente do app">Atualizar</button><button class="gear" id="btnAjustes" type="button" aria-label="Ajustes"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div><div class="bar"><i id="barfill" style="width:0"></i></div></header>
 <div class="wrap" style="padding-top:10px"><div class="tabs" role="tablist" id="tabs"><button role="tab" data-t="home" aria-selected="true">Questões</button><button role="tab" data-t="rev" aria-selected="false">Revisão</button><button role="tab" data-t="cad" aria-selected="false">Caderno</button><button role="tab" data-t="crd" aria-selected="false">Flashcards</button><button role="tab" data-t="atu" aria-selected="false">Atualizações</button></div></div>
 
 <main class="wrap">
@@ -249,7 +250,7 @@ details.dd>.ddb{padding:0 18px 16px}</style>
       <div class="card cfgc">
         <span class="lbl">Onde estudar</span>
         <div class="esc" id="escopo"></div>
-        <span class="lbl">Quais questões</span>
+        <div id="etapa2" class="hide"><span class="lbl">Quais questões</span>
         <div class="seg g g2" id="segM">
           <button data-v="all" aria-pressed="true">Todas</button>
           <button data-v="new" aria-pressed="false">Não respondidas</button>
@@ -261,22 +262,25 @@ details.dd>.ddb{padding:0 18px 16px}</style>
           <div class="stat"><b id="sA">–</b><span>respondidas</span></div>
           <div class="stat"><b id="sP">–</b><span>de acerto</span></div>
         </div>
-        <button class="btn pri wide" id="start" disabled>Começar</button>
+        <button class="btn pri wide" id="start" disabled>Começar</button></div>
       </div>
-      <details class="card dd">
-        <summary>Opções do treino</summary>
-        <div class="ddb">
+
+    </div>
+  </section>
+
+  <section id="aju" class="home hide">
+    <button class="btn" id="ajvoltar" type="button">‹ Voltar</button>
+    <h1 style="margin-top:14px">Ajustes</h1>
+    <div class="grid" style="margin-top:14px">
+<div class="card ajb"><h2>Opções do treino</h2><div class="ddb">
           <label class="chk"><input type="checkbox" id="dedup" checked> Esconder questões repetidas</label>
           <span class="sub" id="dedupsub">Cada questão repetida aparece uma vez, e o que você fez vale para as outras provas.</span>
           <label class="chk"><input type="checkbox" id="shuf"> Ordem aleatória</label>
           <label class="chk"><input type="checkbox" id="shufo"> Embaralhar alternativas</label>
           <label class="chk"><input type="checkbox" id="hlauto" checked> Grifar ao selecionar texto</label>
           <span class="sub">Ligado, o trecho selecionado já fica grifado. Desligado, aparece o botão Grifar.</span>
-        </div>
-      </details>
-      <details class="card dd">
-        <summary>Aparência</summary>
-        <div class="ddb">
+        </div></div>
+      <div class="card ajb"><h2>Aparência</h2><div class="ddb">
           <span class="lbl">Tema</span>
           <div class="seg" id="segT" aria-label="Tema">
             <button type="button" data-v="auto" aria-pressed="true">Automático</button>
@@ -291,11 +295,8 @@ details.dd>.ddb{padding:0 18px 16px}</style>
             <button type="button" data-v="1.2" aria-label="Maior" aria-pressed="false" style="font-size:20px">A</button>
             <button type="button" data-v="1.35" aria-label="Máximo" aria-pressed="false" style="font-size:22px">A</button>
           </div>
-        </div>
-      </details>
-      <details class="card dd">
-        <summary>Seu progresso</summary>
-        <div class="ddb">
+        </div></div>
+      <div class="card ajb"><h2>Seu progresso</h2><div class="ddb">
           <div class="legend"><span><i style="background:var(--ok)"></i>acertou</span><span><i style="background:var(--bad)"></i>errou</span><span><i style="background:var(--mute);opacity:.45"></i>sem gabarito</span></div>
           <div class="pg" id="pg"></div>
           <p class="mut">Para levar o progresso a outro aparelho, copie o código aqui e cole lá em "Importar". Vale a resposta mais recente, e o código leva também grifos, Caderno, questões marcadas e Flashcards.</p>
@@ -308,8 +309,7 @@ details.dd>.ddb{padding:0 18px 16px}</style>
           <p class="msg" id="impmsg"></p>
           <div class="row" style="margin-top:14px"><button class="btn" id="reset">Zerar histórico</button></div>
           <p class="mut" id="resetmsg"></p>
-        </div>
-      </details>
+        </div></div>
     </div>
   </section>
 
@@ -392,8 +392,13 @@ const grp=q=>Q.filter(x=>gk(x)===gk(q));
 function lastOf(q,dd){let b=null;for(const x of dd?grp(q):[q]){const h=hist[x.id];if(h&&(!b||(h.t||0)>(b.t||0)))b=h}return b}
 const emEsc=q=>!ESCSET||ESCSET.has(q.id);
 // "Onde estudar": semestre > matéria > prova; o escopo fica salvo em bq-escopo
-function setEsc(e){ESC=escopoValido(CAT,e);LS.set('bq-escopo',JSON.stringify(ESC));ESCSET=idsDoEscopo(CAT,ESC,Q,PID);ESCMAT=ESC.p?idsDoEscopo(CAT,{s:ESC.s,m:ESC.m,p:null},Q,PID):null;escRender();if($('toptxt')&&!$('home').classList.contains('hide'))$('toptxt').textContent=rotuloEscopo(CAT,ESC);stats()}
-function escRender(){
+function setEsc(e,animar=true){ESC=escopoValido(CAT,e);LS.set('bq-escopo',JSON.stringify(ESC));ESCSET=idsDoEscopo(CAT,ESC,Q,PID);ESCMAT=ESC.p?idsDoEscopo(CAT,{s:ESC.s,m:ESC.m,p:null},Q,PID):null;escRender(animar);if($('toptxt')&&!$('home').classList.contains('hide'))$('toptxt').textContent=rotuloEscopo(CAT,ESC);stats()}
+let ETAPA_ANT=-1;
+function etapaUI(animar){const et=window.BQ.etapa(ESC),e2=$('etapa2');e2.classList.remove('etapa-in');e2.style.animationDelay='';e2.classList.toggle('hide',et<2);
+  if(animar&&et>ETAPA_ANT){$('escopo').querySelectorAll('.seg.g>button').forEach((b,i)=>{b.classList.add('etapa-in');b.style.animationDelay=Math.min(i,5)*40+'ms'});
+    if(et===2&&ETAPA_ANT<2){void e2.offsetWidth;e2.style.animationDelay='80ms';e2.classList.add('etapa-in')}}
+  ETAPA_ANT=et}
+function escRender(animar=false){
   const sems=CAT.semestres||[],n=e=>{const x=idsDoEscopo(CAT,e,Q,PID);return new Set(Q.filter(q=>!x||x.has(q.id)).map(gk)).size}; // conta questões únicas (cada grupo de repetidas vale 1)
   const sem=sems.find(x=>x.id===ESC.s),mat=sem?.materias.find(x=>x.id===ESC.m),pr=mat?.provas.find(x=>x.id===ESC.p);
   const cr=[['Tudo',{s:null,m:null,p:null}]];
@@ -410,7 +415,8 @@ function escRender(){
   const info=pr?pr:mat?{total:mat.provas.reduce((a,x)=>a+x.total,0),unicas:mat.provas.reduce((a,x)=>a+x.unicas,0)}:null;
   if(info){const r=info.total-info.unicas,pl=(k,u,p)=>`${k} ${k===1?u:p}`;nota=`${pl(info.total,'questão','questões')} = ${pl(info.unicas,'única','únicas')} + ${pl(r,'repetida','repetidas')}.`};
   $("escopo").innerHTML=`<div class="seg esc-c">${cr.map((c,i)=>(i?'<span class="chev">›</span>':'')+b(c[0],c[1],null,i===cr.length-1)).join('')}</div>`
-    +(opc.length?`<div class="seg g g2">${opc.map(o=>b(o[0],o[1],o[2]!=null?o[2]:n(o[1]))).join('')}</div>`:'')+(nota?`<span class="sub">${esc(nota)}</span>`:'')}
+    +(opc.length?`<div class="seg g g2">${opc.map(o=>b(o[0],o[1],o[2]!=null?o[2]:n(o[1]))).join('')}</div>`:'')+(nota?`<span class="sub">${esc(nota)}</span>`:'');etapaUI(animar)}
+$('btnAjustes').addEventListener('click',()=>show('aju'));$('ajvoltar').addEventListener('click',()=>show('home'));
 $("escopo").addEventListener('click',e=>{const x=e.target.closest('button[data-e]');if(!x)return;try{setEsc(JSON.parse(x.dataset.e))}catch(_){}});
 function filtered(m=opts.m){
   const dd=$('dedup').checked;
@@ -577,8 +583,9 @@ $('reset').addEventListener('click',()=>{
   if($('reset').dataset.c){hist={};save();stats();showResume();$('resetmsg').textContent='Histórico zerado.';delete $('reset').dataset.c;$('reset').textContent='Zerar histórico'}
   else{$('reset').dataset.c=1;$('reset').textContent='Confirmar: zerar?';$('resetmsg').textContent='Toque de novo para apagar o histórico deste aparelho.'}});
 
-function show(v){document.querySelector(".top").classList.remove("is-hidden");$('tabs').parentElement.classList.toggle('hide',v==='quiz');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);hideBar();$('sig').classList.toggle('hide',v==='quiz');for(const s of['home','quiz','end','rev','cad','crd','atu'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');const el=$(v);if(el){el.classList.remove('view-in');void el.offsetWidth;el.classList.add('view-in')}window.scrollTo(0,0);
+function show(v){document.querySelector(".top").classList.remove("is-hidden");$('tabs').parentElement.classList.toggle('hide',v==='quiz'||v==='aju');$('btnAjustes').classList.toggle('hide',v!=='home');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);hideBar();$('sig').classList.toggle('hide',v==='quiz');for(const s of['home','aju','quiz','end','rev','cad','crd','atu'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');const el=$(v);if(el){el.classList.remove('view-in');void el.offsetWidth;el.classList.add('view-in')}window.scrollTo(0,0);
   if(v==='home'){$('toptxt').textContent=rotuloEscopo(CAT,ESC);$('barfill').style.width='0';stats();showResume()}
+  if(v==='aju'){$('toptxt').textContent='Ajustes';$('barfill').style.width='0';stats()}
   if(v==='rev'){$('toptxt').textContent='Revisão';$('barfill').style.width='0';rev()}
   if(v==='cad'){$('toptxt').textContent='Caderno';$('barfill').style.width='0';cad()}
   if(v==='crd'){$('toptxt').textContent='Flashcards';$('barfill').style.width='0';crd()}

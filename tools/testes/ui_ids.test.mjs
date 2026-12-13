@@ -1,0 +1,32 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+
+const html = fs.readFileSync(new URL('../../index.html', import.meta.url), 'utf8');
+const pos = id => html.indexOf('id="' + id + '"');
+
+test('ids da interface continuam existindo', () => {
+  for (const id of ['exp', 'expbox', 'imp', 'impbox', 'reset', 'dedup', 'shuf', 'shufo', 'hlauto', 'segT', 'segF', 'pg',
+    'start', 'escopo', 'segM', 'aju', 'ajvoltar', 'btnAjustes', 'etapa2']) {
+    assert.ok(pos(id) > 0, 'falta id="' + id + '"');
+  }
+});
+
+test('opções gerais ficam dentro de Ajustes', () => {
+  const ini = pos('aju'), fim = pos('rev');
+  assert.ok(ini > 0 && fim > ini);
+  for (const id of ['dedup', 'shuf', 'shufo', 'hlauto', 'segT', 'segF', 'pg', 'exp', 'imp', 'reset']) {
+    assert.ok(pos(id) > ini && pos(id) < fim, id + ' deve estar entre #aju e #rev');
+  }
+});
+
+test('Começar e filtros ficam dentro de #etapa2', () => {
+  const e2 = pos('etapa2');
+  assert.ok(e2 > 0);
+  assert.ok(pos('start') > e2 && pos('segM') > e2);
+  assert.ok(pos('escopo') < e2, '#escopo (semestre/matéria/prova) vem antes da etapa 2');
+});
+
+test('botão Ajustes é acessível', () => {
+  assert.match(html, /id="btnAjustes"[^>]*aria-label="Ajustes"|aria-label="Ajustes"[^>]*id="btnAjustes"/);
+});
