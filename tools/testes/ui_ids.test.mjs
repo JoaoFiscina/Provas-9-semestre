@@ -30,3 +30,8 @@ test('Começar e filtros ficam dentro de #etapa2', () => {
 test('botão Ajustes é acessível', () => {
   assert.match(html, /id="btnAjustes"[^>]*aria-label="Ajustes"|aria-label="Ajustes"[^>]*id="btnAjustes"/);
 });
+
+test('aviso com Desfazer: markup e funções', () => {
+  assert.match(html, /<div id="aviso"[^>]*role="status"/);
+  for (const f of ['function avisar(', 'function fotografia(', 'function restaurar(']) assert.ok(html.includes(f), f);
+});
