@@ -413,7 +413,7 @@ function confirmar(el,rotulo){if(!el)return;clearTimeout(el._t);
   if(rotulo!=null){el.innerHTML=CK+'<span class="lab"></span>';el.querySelector('.lab').textContent=rotulo}
   el._t=setTimeout(()=>confirmarFim(el),1600)}
 function confirmarFim(el){if(!el)return;clearTimeout(el._t);el.classList.remove('pulse');
-  if(el.dataset.rot!==undefined){el.innerHTML=el.dataset.rot;delete el.dataset.rot;el.style.minWidth=''}}
+  if(el.dataset.rot!==undefined){if(el.querySelector('.ck'))el.innerHTML=el.dataset.rot;delete el.dataset.rot;el.style.minWidth=''}}
 let ETAPA_ANT=-1;
 function etapaUI(animar){const et=window.BQ.etapa(ESC),e2=$('etapa2');e2.classList.remove('etapa-in');e2.style.animationDelay='';e2.classList.toggle('hide',et<2);
   if(animar&&et>ETAPA_ANT){$('escopo').querySelectorAll('.seg.g>button').forEach((b,i)=>{b.classList.add('etapa-in');b.style.animationDelay=Math.min(i,5)*40+'ms'});
@@ -697,10 +697,11 @@ function unHL(i){const q=set[idx].q;HL[q.id]=(HL[q.id]||[]).filter((_,k)=>k!==+i
       eng=true;dir=desce?1:-1;y0=e.touches[0].clientY-(fim?dir*inv(atual()*dir):0);fim=0;
     }
     const f=(e.touches[0].clientY-y0)*dir;
+    if(f<0){soltar();return}
     if(e.cancelable)e.preventDefault();
     setY(f<=0?0:dir*window.BQ.deslocamentoElastico(f,MAXP,.55),false)}
   function soltar(){document.removeEventListener('touchmove',mover);
-    if(!eng){if(fim)setY(0,true);return}eng=false;void document.querySelector('main').offsetHeight;setY(0,true);clearTimeout(tm);fim=1;tm=setTimeout(()=>{setY(null,false);fim=0},470)}
+    if(!eng){if(fim){setY(0,true);clearTimeout(tm);tm=setTimeout(()=>{setY(null,false);fim=0},470)}return}eng=false;void document.querySelector('main').offsetHeight;setY(0,true);clearTimeout(tm);fim=1;tm=setTimeout(()=>{setY(null,false);fim=0},470)}
   document.addEventListener('touchstart',e=>{
     if(rmq.matches||e.touches.length!==1||bloqueado(e.target))return;
     document.removeEventListener('touchmove',mover);
@@ -718,7 +719,7 @@ function noteUI(q){const n=NOTES[nkey(q)],t=n?.t||'';
   return `<details class="note"${t?' open':''}><summary>Anotação <small>${t?'salva no Caderno':'toque para escrever'}</small></summary><textarea id="notebox" placeholder="Escreva aqui. Fica salvo sozinho e aparece no Caderno, com link para esta questão.">${esc(t)}</textarea><p class="mut" id="notemsg">${n?'Última edição: '+new Date(n.u).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}):''}</p></details>`}
 $('quiz').addEventListener('input',e=>{if(e.target.id!=='notebox')return;const q=set[idx].q,k=nkey(q),t=e.target.value;
   if(t.trim())NOTES[k]={t,u:Date.now(),id:q.id};else delete NOTES[k];saveNotes();
-  const m=$('notemsg');if(m)m.textContent=t.trim()?'Salvo.':'Anotação apagada.';if(t.trim())confirmar(m,'Salvo')});
+  const m=$('notemsg');if(m)m.textContent=t.trim()?'Salvo.':'Anotação apagada.';if(t.trim()&&m&&!m.classList.contains('pulse'))confirmar(m,'Salvo');else if(!t.trim())confirmarFim(m)});
 // Caderno: anotações e grifos, da mais recente para a mais antiga, cada uma com link para a questão
 function cadItems(){const m=new Map();
   for(const[k,n]of Object.entries(NOTES)){const q=byId[n.id]||Q.find(x=>nkey(x)===k);if(q)m.set(k,{q,n,u:n.u||0,g:[]})}
