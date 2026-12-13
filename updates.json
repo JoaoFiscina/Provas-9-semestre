@@ -1,6 +1,15 @@
 {
- "version": "2026-12-10.2",
+ "version": "2026-12-13.1",
  "changes": [
+  {
+   "v": "2026-12-13.1",
+   "date": "13/12/2026",
+   "title": "Mais vivo e mais simples",
+   "items": [],
+   "notes": [
+    "A tela inicial agora mostra um passo por vez: primeiro o semestre, depois a matéria, e só então a prova, os filtros e o Começar. As opções gerais (treino, aparência e progresso) foram para a tela Ajustes, no botão de engrenagem no canto de cima. Os botões que confirmam algo (copiar, importar, salvar) agora mostram um ✓ na hora, e a tela ganhou um elástico ao puxar além do topo ou do fim."
+   ]
+  },
   {
    "v": "2026-12-10.2",
    "date": "10/12/2026",

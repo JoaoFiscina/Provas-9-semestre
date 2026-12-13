@@ -17,6 +17,10 @@ Rode a checagem do banco (precisa terminar com "0 erros"):
 
 A cada atualização publicada, suba `BQB_V` no `index.html` em 0.1 (0.1 → 0.2 → … → 0.9 → 1.0). Junto, como sempre: `APP_VERSION` igual ao `version` do `updates.json` e o cache do shell no `sw.js` (`bq-shell-vN`) com o N seguinte.
 
+## Design e telas
+
+Regras visuais em `DESIGN.md` (leia antes de mexer em CSS). A tela inicial segue semestre → matéria → prova (`BQ.etapa`); as opções gerais ficam em Ajustes (botão ⚙).
+
 ## Cadastrar uma prova nova (qualquer semestre)
 
 O catálogo já tem os 12 semestres; os vazios aparecem como "ainda sem provas". Para cadastrar uma prova (as questões vêm do pipeline, `pipeline/`, já conferidas):
