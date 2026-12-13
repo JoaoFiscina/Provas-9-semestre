@@ -29,3 +29,28 @@ test('deslocamentoElastico: simétrico e com a fórmula do design', () => {
   assert.ok(Math.abs(B.deslocamentoElastico(200) - esperado) < 0.001);
   assert.ok(Math.abs(B.deslocamentoElastico(100, 50, 1) - 50 * (1 - 1 / (100 / 50 + 1))) < 0.001);
 });
+
+const ok = { ok: true }, ruim = { ok: false }, na = { ok: false, na: true };
+test('sequencia: certas seguidas no fim, sem gabarito não conta nem quebra', () => {
+  assert.equal(B.sequencia([]), 0);
+  assert.equal(B.sequencia([ok, ok, ok]), 3);
+  assert.equal(B.sequencia([ok, ok, ruim, ok]), 1);
+  assert.equal(B.sequencia([ok, na, ok]), 2);
+  assert.equal(B.sequencia([ok, ok, ok, ruim]), 0);
+  assert.equal(B.sequencia([na, na]), 0);
+});
+test('maiorSequencia: maior corrida em qualquer ponto', () => {
+  assert.equal(B.maiorSequencia([]), 0);
+  assert.equal(B.maiorSequencia([ok, ok, ok]), 3);
+  assert.equal(B.maiorSequencia([ok, ok, ruim, ok]), 2);
+  assert.equal(B.maiorSequencia([ok, na, ok]), 2);
+  assert.equal(B.maiorSequencia([ok, ok, ok, ruim]), 3);
+  assert.equal(B.maiorSequencia([na]), 0);
+});
+test('passoAnterior: matéria → semestre → tudo', () => {
+  assert.deepEqual(B.passoAnterior({ s: 's09', m: 'x', p: 'y' }), { s: 's09', m: null, p: null });
+  assert.deepEqual(B.passoAnterior({ s: 's09', m: '*', p: null }), { s: 's09', m: null, p: null });
+  assert.deepEqual(B.passoAnterior({ s: 's09', m: null, p: null }), { s: null, m: null, p: null });
+  assert.deepEqual(B.passoAnterior({ s: null, m: null, p: null }), { s: null, m: null, p: null });
+  assert.deepEqual(B.passoAnterior(null), { s: null, m: null, p: null });
+});

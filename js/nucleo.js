@@ -155,6 +155,23 @@
     return t;
   }
 
+  // certas seguidas no fim da lista; questão sem gabarito (na) não conta nem quebra
+  function sequencia(rs) {
+    var n = 0;
+    for (var i = (rs || []).length - 1; i >= 0; i--) { if (rs[i].na) continue; if (rs[i].ok) n++; else break; }
+    return n;
+  }
+  function maiorSequencia(rs) {
+    var n = 0, m = 0;
+    (rs || []).forEach(function (r) { if (r.na) return; if (r.ok) { n++; if (n > m) m = n; } else n = 0; });
+    return m;
+  }
+  // um passo para trás no escopo: matéria → semestre → tudo
+  function passoAnterior(esc) {
+    if (esc && esc.m) return { s: esc.s, m: null, p: null };
+    return { s: null, m: null, p: null };
+  }
+
   function etapa(esc) {
     if (!esc || !esc.s) return 0;
     return esc.m ? 2 : 1;
@@ -166,5 +183,5 @@
     return (dedo < 0 ? -1 : 1) * max * (1 - 1 / (d * c / max + 1)) * (d === 0 ? 0 : 1);
   }
 
-  return { etapa: etapa, deslocamentoElastico: deslocamentoElastico, indicePid: indicePid, materiasDoEscopo: materiasDoEscopo, provasDoEscopo: provasDoEscopo, idsDoEscopo: idsDoEscopo, escopoValido: escopoValido, rotuloEscopo: rotuloEscopo, gk: gk, idValido: idValido, numProva: numProva, rotuloProva: rotuloProva, montarQ: montarQ };
+  return { sequencia: sequencia, maiorSequencia: maiorSequencia, passoAnterior: passoAnterior, etapa: etapa, deslocamentoElastico: deslocamentoElastico, indicePid: indicePid, materiasDoEscopo: materiasDoEscopo, provasDoEscopo: provasDoEscopo, idsDoEscopo: idsDoEscopo, escopoValido: escopoValido, rotuloEscopo: rotuloEscopo, gk: gk, idValido: idValido, numProva: numProva, rotuloProva: rotuloProva, montarQ: montarQ };
 });
