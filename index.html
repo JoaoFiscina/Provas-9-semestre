@@ -233,6 +233,17 @@ html{scrollbar-color:var(--line) transparent}
 .etapa-in{animation:etapaIn 220ms cubic-bezier(.16,1,.3,1) both}
 @keyframes etapaIn{from{opacity:0;transform:translateY(8px)}}
 .ajb h2{font-size:calc(19px*var(--fz));margin-bottom:12px}.ajb .ddb{padding:0}
+.btn,.seg button,.tag.mktog{transition:transform 140ms cubic-bezier(.23,1,.32,1)}
+.btn:active,.seg button:active,.tag.mktog:active{transform:scale(.97)}
+.pulse{position:relative}
+.pulse::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:0 0 0 3px var(--ok);opacity:0;animation:halo 450ms cubic-bezier(.16,1,.3,1) 1}
+@keyframes halo{from{opacity:.35;transform:scale(1)}to{opacity:0;transform:scale(1.2)}}
+.pulse .ck{vertical-align:-2px;margin-right:6px}
+.pulse .ck path{stroke-dasharray:24;stroke-dashoffset:0;animation:ck 280ms cubic-bezier(.16,1,.3,1) both}
+@keyframes ck{from{stroke-dashoffset:24}}
+.pulse .lab{animation:lab 180ms cubic-bezier(.16,1,.3,1) both}
+@keyframes lab{from{opacity:0;filter:blur(2px)}}
+p.pulse{display:inline-block}
 </style>
 </head>
 <body>
@@ -393,6 +404,15 @@ function lastOf(q,dd){let b=null;for(const x of dd?grp(q):[q]){const h=hist[x.id
 const emEsc=q=>!ESCSET||ESCSET.has(q.id);
 // "Onde estudar": semestre > matéria > prova; o escopo fica salvo em bq-escopo
 function setEsc(e,animar=true){ESC=escopoValido(CAT,e);LS.set('bq-escopo',JSON.stringify(ESC));ESCSET=idsDoEscopo(CAT,ESC,Q,PID);ESCMAT=ESC.p?idsDoEscopo(CAT,{s:ESC.s,m:ESC.m,p:null},Q,PID):null;escRender(animar);if($('toptxt')&&!$('home').classList.contains('hide'))$('toptxt').textContent=rotuloEscopo(CAT,ESC);stats()}
+const CK='<svg class="ck" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>';
+// pulse de confirmação: ✓ desenhado + halo uma vez; volta ao conteúdo original em 1,6s. Sem rótulo: só o halo.
+function confirmar(el,rotulo){if(!el)return;clearTimeout(el._t);
+  if(rotulo!=null&&el.dataset.rot===undefined){el.dataset.rot=el.innerHTML;el.style.minWidth=el.offsetWidth+'px'}
+  el.classList.remove('pulse');void el.offsetWidth;el.classList.add('pulse');
+  if(rotulo!=null){el.innerHTML=CK+'<span class="lab"></span>';el.querySelector('.lab').textContent=rotulo}
+  el._t=setTimeout(()=>confirmarFim(el),1600)}
+function confirmarFim(el){if(!el)return;clearTimeout(el._t);el.classList.remove('pulse');
+  if(el.dataset.rot!==undefined){el.innerHTML=el.dataset.rot;delete el.dataset.rot;el.style.minWidth=''}}
 let ETAPA_ANT=-1;
 function etapaUI(animar){const et=window.BQ.etapa(ESC),e2=$('etapa2');e2.classList.remove('etapa-in');e2.style.animationDelay='';e2.classList.toggle('hide',et<2);
   if(animar&&et>ETAPA_ANT){$('escopo').querySelectorAll('.seg.g>button').forEach((b,i)=>{b.classList.add('etapa-in');b.style.animationDelay=Math.min(i,5)*40+'ms'});
@@ -467,7 +487,7 @@ function fixTimes(){const m={};for(const c of UPD?.changes||[]){const ts=c.ts?Da
   for(const i of c.items||[])if(!(m[i.id]>=ts))m[i.id]=ts}return m}
 $('exp').addEventListener('click',async()=>{const c=encode(),n=Object.keys(hist).length,a=Object.keys(NOTES).length,box=$('expbox');box.value=c;box.classList.remove('hide');
   const extra=a?` e ${a} anotaç${a===1?'ão':'ões'}`:'';
-  try{await navigator.clipboard.writeText(c);$('expmsg').textContent=`Copiado: ${n} questões feitas${extra}. Cole no outro aparelho.`}
+  try{await navigator.clipboard.writeText(c);$('expmsg').textContent=`Copiado: ${n} questões feitas${extra}. Cole no outro aparelho.`;confirmar($('exp'),'Copiado')}
   catch(e){box.focus();box.select();$('expmsg').textContent=`Selecionei o código (${n} questões${extra}). Copie manualmente.`}});
 $('imp').addEventListener('click',()=>{if(!dadosProntos){$('impmsg').textContent='Aguarde o app terminar de carregar e tente de novo.';return}
   let r;try{r=decode($('impbox').value)}catch(e){$('impmsg').textContent='Código inválido. Confira se copiou inteiro (começa com BQ1: ou BQ2:).';return}
@@ -479,7 +499,7 @@ $('imp').addEventListener('click',()=>{if(!dadosProntos){$('impmsg').textContent
   for(const[id,a]of Object.entries(r.c))if(!CRD[id]||a[1]>CRD[id][1])CRD[id]=a;saveCRD();
   for(const[key,t]of Object.entries(r.k))if(!MARK[key])MARK[key]=t;saveMark();
   save();saveNotes();saveHL();stats();$('impbox').value='';
-  $('impmsg').textContent=`Importado: ${add} ${add===1?'questão atualizada':'questões atualizadas'}${na?`, ${na} anotaç${na===1?'ão':'ões'}`:''}. Total feito: ${Object.keys(hist).length}.`+(old?` ${old===1?'1 resposta antiga de questão que foi corrigida ficou':old+' respostas antigas de questões que foram corrigidas ficaram'} de fora.`:'')});
+  $('impmsg').textContent=`Importado: ${add} ${add===1?'questão atualizada':'questões atualizadas'}${na?`, ${na} anotaç${na===1?'ão':'ões'}`:''}. Total feito: ${Object.keys(hist).length}.`+(old?` ${old===1?'1 resposta antiga de questão que foi corrigida ficou':old+' respostas antigas de questões que foram corrigidas ficaram'} de fora.`:'');confirmar($('imp'),'Importado')});
 
 // flashcards (cartoes.json): frente/verso de revisão rápida, escritos a partir das questões mais difíceis
 // bq-crd: {id:[1 sabia | 0 não sabia, quando em ms]}
@@ -580,8 +600,8 @@ function start(list){
   fromRev=false;idx=0;session={};st={};prev0=JSON.parse(JSON.stringify(hist));LS.del(SK);show('quiz');render()}
 $('start').addEventListener('click',()=>start(filtered()));
 $('reset').addEventListener('click',()=>{
-  if($('reset').dataset.c){hist={};save();stats();showResume();$('resetmsg').textContent='Histórico zerado.';delete $('reset').dataset.c;$('reset').textContent='Zerar histórico'}
-  else{$('reset').dataset.c=1;$('reset').textContent='Confirmar: zerar?';$('resetmsg').textContent='Toque de novo para apagar o histórico deste aparelho.'}});
+  if($('reset').dataset.c){hist={};save();stats();showResume();$('resetmsg').textContent='Histórico zerado.';delete $('reset').dataset.c;$('reset').textContent='Zerar histórico';confirmar($('reset'),'Zerado')}
+  else{confirmarFim($('reset'));$('reset').dataset.c=1;$('reset').textContent='Confirmar: zerar?';$('resetmsg').textContent='Toque de novo para apagar o histórico deste aparelho.'}});
 
 function show(v){document.querySelector(".top").classList.remove("is-hidden");$('tabs').parentElement.classList.toggle('hide',v==='quiz'||v==='aju');$('btnAjustes').classList.toggle('hide',v!=='home');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);hideBar();$('sig').classList.toggle('hide',v==='quiz');for(const s of['home','aju','quiz','end','rev','cad','crd','atu'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');const el=$(v);if(el){el.classList.remove('view-in');void el.offsetWidth;el.classList.add('view-in')}window.scrollTo(0,0);
   if(v==='home'){$('toptxt').textContent=rotuloEscopo(CAT,ESC);$('barfill').style.width='0';stats();showResume()}
@@ -666,7 +686,7 @@ function noteUI(q){const n=NOTES[nkey(q)],t=n?.t||'';
   return `<details class="note"${t?' open':''}><summary>Anotação <small>${t?'salva no Caderno':'toque para escrever'}</small></summary><textarea id="notebox" placeholder="Escreva aqui. Fica salvo sozinho e aparece no Caderno, com link para esta questão.">${esc(t)}</textarea><p class="mut" id="notemsg">${n?'Última edição: '+new Date(n.u).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}):''}</p></details>`}
 $('quiz').addEventListener('input',e=>{if(e.target.id!=='notebox')return;const q=set[idx].q,k=nkey(q),t=e.target.value;
   if(t.trim())NOTES[k]={t,u:Date.now(),id:q.id};else delete NOTES[k];saveNotes();
-  const m=$('notemsg');if(m)m.textContent=t.trim()?'Salvo.':'Anotação apagada.'});
+  const m=$('notemsg');if(m)m.textContent=t.trim()?'Salvo.':'Anotação apagada.';if(t.trim())confirmar(m,'Salvo')});
 // Caderno: anotações e grifos, da mais recente para a mais antiga, cada uma com link para a questão
 function cadItems(){const m=new Map();
   for(const[k,n]of Object.entries(NOTES)){const q=byId[n.id]||Q.find(x=>nkey(x)===k);if(q)m.set(k,{q,n,u:n.u||0,g:[]})}
@@ -682,10 +702,10 @@ function cad(){$('cadseg').children[1].innerHTML='O que errei'+(Q.length?`<small
     return `<div class="nb"><div class="nbh">${grp(q).map(x=>`<button data-q="${esc(x.id)}">${rotuloProva(x)} · Q${x.n}</button>`).join('')}<small>${esc(q.tm)}${it.u?' · '+new Date(it.u).toLocaleDateString('pt-BR'):''}</small></div>${it.n?`<p class="nbt">${esc(it.n.t)}</p>`:''}${it.g.length?`<p class="nbg">Grifos: ${it.g.map(g=>`<mark>${esc(g)}</mark>`).join(' · ')}</p>`:''}</div>`}).join('')||'<p class="mut">Nada encontrado.</p>'}
 $('cq').addEventListener('input',cad);
 $('cl').addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b&&byId[b.dataset.q])openOne(byId[b.dataset.q],'cad')});
-$('cadcp').addEventListener('click',async()=>{if(cadMode==='erros'){try{await navigator.clipboard.writeText(errText());$('cadmsg').textContent='Relatório copiado. Cole onde quiser (WhatsApp, Notas, Docs).'}catch(e){$('cadmsg').textContent='Não consegui copiar automaticamente neste navegador.'}return}
+$('cadcp').addEventListener('click',async()=>{if(cadMode==='erros'){try{await navigator.clipboard.writeText(errText());$('cadmsg').textContent='Relatório copiado. Cole onde quiser (WhatsApp, Notas, Docs).';confirmar($('cadcp'),'Copiado')}catch(e){$('cadmsg').textContent='Não consegui copiar automaticamente neste navegador.'}return}
   const t=cadItems().map(it=>{const q=it.q;
     return `${grp(q).map(x=>`${rotuloProva(x)} Q${x.n}`).join(' / ')} — ${q.tm}\n${it.n?it.n.t+'\n':''}${it.g.length?'Grifos: '+it.g.map(g=>'"'+g+'"').join('; ')+'\n':''}`}).join('\n');
-  try{await navigator.clipboard.writeText(t);$('cadmsg').textContent='Caderno copiado. Cole onde quiser (WhatsApp, Notas, Docs).'}
+  try{await navigator.clipboard.writeText(t);$('cadmsg').textContent='Caderno copiado. Cole onde quiser (WhatsApp, Notas, Docs).';confirmar($('cadcp'),'Copiado')}
   catch(e){$('cadmsg').textContent='Não consegui copiar automaticamente neste navegador.'}});
 
 // Relatório "O que errei": questões cuja última tentativa (contando as cópias repetidas) foi erro; acertou depois, sai do relatório
@@ -789,7 +809,7 @@ function S(){const id=set[idx].q.id;return st[id]||(st[id]={x:[]})}
 function pick(l){const s=S();if(s.x.includes(l))s.x=s.x.filter(v=>v!==l);s.sel=s.sel===l?null:l;render()}
 function cross(l){const s=S();s.x=s.x.includes(l)?s.x.filter(v=>v!==l):[...s.x,l];if(s.sel===l)s.sel=null;render()}
 $('quiz').addEventListener('click',e=>{if(e.target.closest('.hltog')){setHlAuto(!hlAuto);return}
-  const mb=e.target.closest('.mktog');if(mb){const q=set[idx]?.q;if(!q)return;const k=nkey(q);if(MARK[k])delete MARK[k];else MARK[k]=Date.now();saveMark();const on=!!MARK[k];mb.setAttribute('aria-pressed',on);mb.textContent=mkTxt(on);return}const mk=e.target.closest('mark.hl');if(mk&&getSelection().isCollapsed){unHL(mk.dataset.r);return}
+  const mb=e.target.closest('.mktog');if(mb){const q=set[idx]?.q;if(!q)return;const k=nkey(q);if(MARK[k])delete MARK[k];else MARK[k]=Date.now();saveMark();const on=!!MARK[k];mb.setAttribute('aria-pressed',on);mb.textContent=mkTxt(on);if(on)confirmar(mb);return}const mk=e.target.closest('mark.hl');if(mk&&getSelection().isCollapsed){unHL(mk.dataset.r);return}
   const x=e.target.closest('.x');if(x){cross(x.dataset.x);return}
   const b=e.target.closest('.opt');if(!b||b.disabled)return;pick(b.dataset.l)});
 function answer(l){const {q}=set[idx];if(session[q.id])return;
