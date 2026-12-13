@@ -427,8 +427,10 @@ function etapaUI(animar){const et=window.BQ.etapa(ESC),e2=$('etapa2');e2.classLi
   ETAPA_ANT=et}
 function escRender(animar=false){
   const sems=CAT.semestres||[],n=e=>{const x=idsDoEscopo(CAT,e,Q,PID);return new Set(Q.filter(q=>!x||x.has(q.id)).map(gk)).size}; // conta questões únicas (cada grupo de repetidas vale 1)
-  const sem=sems.find(x=>x.id===ESC.s),mat=sem?.materias.find(x=>x.id===ESC.m),pr=mat?.provas.find(x=>x.id===ESC.p);
-  const et=sem?(mat?2:1):0,pl=(k,u,p)=>`${k} ${k===1?u:p}`;
+  const sem=sems.find(x=>x.id===ESC.s),todas=ESC.m==='*',mat=sem?.materias.find(x=>x.id===ESC.m),
+    ent=sem&&(mat||todas)?provasDoEscopo(CAT,{s:ESC.s,m:ESC.m,p:null}):[],
+    pr=ent.map(x=>x.prova).find(x=>x.id===ESC.p);
+  const et=sem?(mat||todas?2:1):0,pl=(k,u,p)=>`${k} ${k===1?u:p}`;
   const card=(t,e,sub,o={})=>`<button type="button" class="opc${o.nav?' nav':''}" data-e="${esc(JSON.stringify(e))}"${o.on!=null?` aria-pressed="${!!o.on}"`:''}><span class="oc-t">${esc(t)}</span>${sub?`<span class="oc-s">${esc(sub)}</span>`:''}</button>`;
   const back=(t,e)=>`<button type="button" class="back" data-e="${esc(JSON.stringify(e))}">‹ ${esc(t)}</button>`;
   let h,nota='';
@@ -437,14 +439,15 @@ function escRender(animar=false){
     h=`<h1>Qual semestre?</h1><div class="opcs">${com.map(x=>card(x.titulo,{s:x.id,m:null,p:null},`${pl(n({s:x.id,m:null,p:null}),'questão','questões')} · ${pl(x.materias.length,'matéria','matérias')}`,{nav:1})).join('')}</div>`;
     if(vz.length)nota=`Ainda sem provas: ${vz.join(', ')} semestre. Chegam em breve.`}
   else if(et===1){
-    h=back('Semestres',{s:null,m:null,p:null})+`<h1>Qual matéria?</h1><p class="lead">${esc(sem.titulo)}</p><div class="opcs">${sem.materias.map(x=>card(x.titulo,{s:sem.id,m:x.id,p:null},pl(n({s:sem.id,m:x.id,p:null}),'questão','questões'),{nav:1})).join('')}</div>`;
+    h=back('Semestres',{s:null,m:null,p:null})+`<h1>Qual matéria?</h1><p class="lead">${esc(sem.titulo)}</p><div class="opcs">${sem.materias.length>1?card('Todas as matérias',{s:sem.id,m:'*',p:null},`${pl(n({s:sem.id,m:'*',p:null}),'questão','questões')} · sem separar por matéria`,{nav:1}):''}${sem.materias.map(x=>card(x.titulo,{s:sem.id,m:x.id,p:null},pl(n({s:sem.id,m:x.id,p:null}),'questão','questões'),{nav:1})).join('')}</div>`;
     if(!sem.materias.length)nota='Este semestre ainda não tem provas.'}
   else{
-    h=back(sem.titulo,{s:sem.id,m:null,p:null})+`<h1>${esc(mat.titulo)}</h1><p class="lead">Qual prova?</p><div class="opcs">`
-      +card('Todas as provas',{s:sem.id,m:mat.id,p:null},pl(n({s:sem.id,m:mat.id,p:null}),'questão','questões'),{on:!pr})
-      +mat.provas.map(x=>card(x.titulo+(x.periodo?' · '+x.periodo:''),{s:sem.id,m:mat.id,p:x.id},pl(x.unicas,'única','únicas'),{on:!!pr&&pr.id===x.id})).join('')+'</div>';
-    const info=pr?pr:{total:mat.provas.reduce((a,x)=>a+x.total,0),unicas:mat.provas.reduce((a,x)=>a+x.unicas,0)},r=info.total-info.unicas;
-    nota=`${pl(info.total,'questão','questões')} = ${pl(info.unicas,'única','únicas')} + ${pl(r,'repetida','repetidas')}.`}
+    const provasU=[...new Map(ent.map(x=>[x.prova.id,x.prova])).values()].sort((p,q)=>(p.ordem||0)-(q.ordem||0));
+    h=back(sem.titulo,{s:sem.id,m:null,p:null})+`<h1>${esc(todas?'Todas as matérias':mat.titulo)}</h1><p class="lead">Qual prova?</p><div class="opcs">`
+      +card('Todas as provas',{s:sem.id,m:ESC.m,p:null},pl(n({s:sem.id,m:ESC.m,p:null}),'questão','questões'),{on:!pr})
+      +provasU.map(x=>card(x.titulo+(x.periodo?' · '+x.periodo:''),{s:sem.id,m:ESC.m,p:x.id},todas?pl(n({s:sem.id,m:ESC.m,p:x.id}),'questão','questões'):pl(x.unicas,'única','únicas'),{on:!!pr&&pr.id===x.id})).join('')+'</div>';
+    const sel=ent.filter(x=>!pr||x.prova.id===pr.id),total=sel.reduce((t,x)=>t+x.prova.total,0),unicas=sel.reduce((t,x)=>t+x.prova.unicas,0),r=total-unicas;
+    nota=`${pl(total,'questão','questões')} = ${pl(unicas,'única','únicas')} + ${pl(r,'repetida','repetidas')}.`}
   $("escopo").innerHTML=h+(nota?`<span class="sub">${esc(nota)}</span>`:'');$('home').dataset.et=et;etapaUI(animar)}
 $('btnAjustes').addEventListener('click',()=>show('aju'));$('ajvoltar').addEventListener('click',()=>show('home'));
 $("escopo").addEventListener('click',e=>{const x=e.target.closest('button[data-e]');if(!x)return;try{setEsc(JSON.parse(x.dataset.e))}catch(_){}});
@@ -881,9 +884,9 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-13.2';
+const APP_VERSION='2026-12-13.3';
 // versão que aparece na assinatura: sobe 0.1 a cada atualização publicada (0.9 → 1.0)
-const BQB_V='1.3';
+const BQB_V='1.4';
 $('sig').textContent=`BQB - V. ${BQB_V} - João Fiscina`;
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}

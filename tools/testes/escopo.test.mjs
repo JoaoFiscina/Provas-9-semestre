@@ -50,3 +50,20 @@ test('catálogo tem os 12 semestres, só o 9º com matérias', () => {
   assert.deepEqual(cat.semestres.map(s => s.id), Array.from({ length: 12 }, (_, i) => 's' + String(i + 1).padStart(2, '0')));
   assert.deepEqual(cat.semestres.filter(s => s.materias.length).map(s => s.id), ['s09']);
 });
+
+test('"todas as matérias" (m = "*") cobre o semestre inteiro e filtra por prova', () => {
+  const T = { s: 's09', m: '*', p: null };
+  assert.equal(ids(T).size, 176);
+  assert.deepEqual([...ids({ ...T, p: 's09-p1' })].sort(), Object.keys(pid).filter(i => pid[i] === 's09-p1').sort());
+  assert.equal(B.materiasDoEscopo(cat, T).length, 5);
+  assert.equal(B.etapa(T), 2);
+});
+test('"todas as matérias": escopoValido e rótulo', () => {
+  assert.deepEqual(B.escopoValido(cat, { s: 's09', m: '*', p: null }), { s: 's09', m: '*', p: null });
+  assert.deepEqual(B.escopoValido(cat, { s: 's09', m: '*', p: 's09-p2' }), { s: 's09', m: '*', p: 's09-p2' });
+  assert.deepEqual(B.escopoValido(cat, { s: 's09', m: '*', p: 'nao' }), { s: 's09', m: '*', p: null });
+  const um = { semestres: [{ id: 's02', titulo: '2º semestre', materias: [{ id: 'a', titulo: 'A', tipo: 'disciplina', provas: [] }] }], provas: [] };
+  assert.deepEqual(B.escopoValido(um, { s: 's02', m: '*', p: null }), { s: 's02', m: null, p: null });
+  assert.equal(B.rotuloEscopo(cat, { s: 's09', m: '*', p: null }), '9º semestre · Todas as matérias');
+  assert.equal(B.rotuloEscopo(cat, { s: 's09', m: '*', p: 's09-p2' }), '9º semestre · Todas as matérias · Prova 2');
+});

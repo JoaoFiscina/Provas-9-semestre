@@ -97,7 +97,7 @@
     if (!esc || !esc.s) return null;
     var sem = achaSemestre(cat, esc.s);
     if (!sem) return [];
-    return (sem.materias || []).filter(function (m) { return !esc.m || m.id === esc.m; });
+    return (sem.materias || []).filter(function (m) { return !esc.m || esc.m === '*' || m.id === esc.m; }); // m = '*': todas as matérias, sem separar
   }
 
   // [{materia, prova}] das provas visíveis no escopo (uma entrada por matéria e prova)
@@ -127,6 +127,12 @@
     var vazio = { s: null, m: null, p: null };
     if (!esc || !esc.s || !achaSemestre(cat, esc.s)) return vazio;
     var sem = achaSemestre(cat, esc.s), mat = null;
+    if (esc.m === '*') {
+      var ms = sem.materias || [];
+      if (ms.length < 2) return { s: esc.s, m: null, p: null };
+      var tem = esc.p && ms.some(function (m) { return (m.provas || []).some(function (p) { return p.id === esc.p; }); });
+      return { s: esc.s, m: '*', p: tem ? esc.p : null };
+    }
     if (esc.m) {
       (sem.materias || []).forEach(function (m) { if (m.id === esc.m) mat = m; });
       if (!mat) return { s: esc.s, m: null, p: null };
@@ -142,7 +148,8 @@
     var sem = achaSemestre(cat, esc.s), t = sem ? sem.titulo : esc.s;
     if (esc.m) {
       var ms = materiasDoEscopo(cat, esc);
-      if (ms[0]) t = ms[0].titulo;
+      if (esc.m === '*') t += ' · Todas as matérias';
+      else if (ms[0]) t = ms[0].titulo;
       if (esc.p) { var ps = provasDoEscopo(cat, esc); if (ps[0]) t += ' · ' + ps[0].prova.titulo; }
     }
     return t;
