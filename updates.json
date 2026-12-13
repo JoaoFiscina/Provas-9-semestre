@@ -1,6 +1,15 @@
 {
- "version": "2026-12-13.1",
+ "version": "2026-12-13.2",
  "changes": [
+  {
+   "v": "2026-12-13.2",
+   "date": "13/12/2026",
+   "title": "Início mais fluido",
+   "items": [],
+   "notes": [
+    "A tela inicial virou um passo por tela, com cartões grandes: primeiro \"Qual semestre?\", depois \"Qual matéria?\" e, por último, as provas com o filtro e o Começar. O botão \"‹\" no alto volta um passo. Menos coisa na tela de cada vez."
+   ]
+  },
   {
    "v": "2026-12-13.1",
    "date": "13/12/2026",

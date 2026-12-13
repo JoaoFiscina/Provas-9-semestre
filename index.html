@@ -58,10 +58,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:var(--onbrand)}
 .chk{display:flex;gap:10px;align-items:center;min-height:44px}
 .chk input{width:22px;height:22px;accent-color:var(--brand)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(calc(84px*var(--fz)),1fr));gap:8px;margin:14px 0 12px}
-.stat{background:var(--brandbg);border-radius:12px;padding:8px}
-.stat b{display:block;font-size:calc(22px*var(--fz));line-height:1.2;font-family:"Source Serif 4",serif}
-.stat span{font-size:calc(12.5px*var(--fz));color:var(--mute)}
 .btn{min-height:48px;padding:10px 20px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:700}
 .btn.pri{background:var(--brand);border-color:var(--brand);color:var(--onbrand)}
 .btn:disabled{opacity:.45;cursor:default}
@@ -225,14 +221,30 @@ html{scrollbar-color:var(--line) transparent}
 .seg.g{display:grid;gap:6px}.seg.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.seg.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .seg.g button{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px 4px;line-height:1.2;border-radius:14px;text-align:center}
 .seg.g button small{margin:0}
-.esc .seg{margin-bottom:8px;align-items:center}.esc .esc-c button{min-height:36px;padding:4px 12px;font-size:calc(14px*var(--fz))}.esc .chev{color:var(--mute)}.esc .sub{margin:2px 0 8px}.esc .seg.g button{align-items:flex-start;text-align:left;padding:8px 12px}
 .btn.wide{display:block;width:100%}
 html{overscroll-behavior-y:none}
 .gear{display:grid;place-items:center;flex:none;width:44px;height:44px;margin:-6px -10px -6px 0;padding:0;border:0;border-radius:999px;background:transparent;color:var(--mute);transition:transform 140ms cubic-bezier(.23,1,.32,1),color 180ms cubic-bezier(.16,1,.3,1)}
 .gear:active{transform:scale(.97)}
 @media (hover:hover) and (pointer:fine){.gear:hover{color:var(--ink)}}
 .etapa-in{animation:etapaIn 220ms cubic-bezier(.16,1,.3,1) both}
-@keyframes etapaIn{from{opacity:0;transform:translateY(8px)}}
+.etapa-back{animation:etapaBack 220ms cubic-bezier(.16,1,.3,1) both}
+.etapa-up{animation:etapaUp 220ms cubic-bezier(.16,1,.3,1) both}
+@keyframes etapaIn{from{opacity:0;transform:translateX(16px)}}
+@keyframes etapaBack{from{opacity:0;transform:translateX(-16px)}}
+@keyframes etapaUp{from{opacity:0;transform:translateY(8px)}}
+.opcs{display:grid;gap:10px;margin:18px 0 8px}
+.opc{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;min-height:68px;padding:14px 44px 14px 16px;text-align:left;border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:var(--sh);transition:transform 140ms cubic-bezier(.23,1,.32,1),border-color 180ms cubic-bezier(.16,1,.3,1),background-color 180ms cubic-bezier(.16,1,.3,1)}
+.opc:active{transform:scale(.985)}
+.opc .oc-t{font:600 calc(19px*var(--fz))/1.25 "Source Serif 4",Georgia,serif}
+.opc .oc-s{font-size:calc(14px*var(--fz));color:var(--mute);font-variant-numeric:tabular-nums}
+.opc.nav::after{content:"";position:absolute;right:20px;top:50%;width:9px;height:9px;border-right:2px solid var(--mute);border-top:2px solid var(--mute);transform:translateY(-50%) rotate(45deg)}
+.opc[aria-pressed=true]{border-color:var(--brand);background:var(--brandbg)}
+@media (hover:hover) and (pointer:fine){.opc:hover{border-color:color-mix(in srgb,var(--brand) 45%,var(--line))}}
+.back{min-height:44px;padding:0 14px 0 6px;margin:-6px 0 0 -6px;border:0;background:transparent;color:var(--brand);font-weight:700;font-size:calc(16px*var(--fz))}
+#home h1{margin-top:2px}#home .lead{margin:6px 0 0}
+.statline{margin:16px 0 12px;color:var(--mute);font-size:calc(14px*var(--fz));font-variant-numeric:tabular-nums}.statline b{color:var(--ink)}
+#etapa2{margin-top:18px}#etapa2 .btn.pri{position:sticky;bottom:12px;box-shadow:var(--sh)}
+#home:not([data-et="0"]) #resume,#home:not([data-et="0"]) #chg{display:none}
 .ajb h2{font-size:calc(19px*var(--fz));margin-bottom:12px}.ajb .ddb{padding:0}
 .btn,.seg button,.tag.mktog{transition:transform 140ms cubic-bezier(.23,1,.32,1)}
 .btn:active,.seg button:active,.tag.mktog:active{transform:scale(.97)}
@@ -252,16 +264,12 @@ p.pulse{display:inline-block}
 <div class="wrap" style="padding-top:10px"><div class="tabs" role="tablist" id="tabs"><button role="tab" data-t="home" aria-selected="true">Questões</button><button role="tab" data-t="rev" aria-selected="false">Revisão</button><button role="tab" data-t="cad" aria-selected="false">Caderno</button><button role="tab" data-t="crd" aria-selected="false">Flashcards</button><button role="tab" data-t="atu" aria-selected="false">Atualizações</button></div></div>
 
 <main class="wrap">
-  <section id="home" class="home">
-    <h1>Treino de questões</h1>
-    <p class="lead" id="loadmsg">Carregando questões…</p>
+  <section id="home" class="home" data-et="0">
     <div class="notice newv hide" id="newv"><h2>Nova versão disponível</h2><p>O app foi atualizado. Toque em Atualizar para carregar a versão nova.</p><div class="row"><button class="btn pri" id="newvbtn">Atualizar agora</button></div></div>
-    <div class="notice hide" id="chg"></div>
     <div class="card resume hide" id="resume"></div>
     <div class="grid" id="cfg">
-      <div class="card cfgc">
-        <span class="lbl">Onde estudar</span>
-        <div class="esc" id="escopo"></div>
+      <div class="cfgc">
+        <div id="escopo"></div>
         <div id="etapa2" class="hide"><span class="lbl">Quais questões</span>
         <div class="seg g g2" id="segM">
           <button data-v="all" aria-pressed="true">Todas</button>
@@ -269,15 +277,13 @@ p.pulse{display:inline-block}
           <button data-v="wrong" aria-pressed="false">Que errei</button>
           <button data-v="mark" aria-pressed="false">Marcadas</button>
         </div>
-        <div class="stats">
-          <div class="stat"><b id="sN">–</b><span>no filtro</span></div>
-          <div class="stat"><b id="sA">–</b><span>respondidas</span></div>
-          <div class="stat"><b id="sP">–</b><span>de acerto</span></div>
-        </div>
+        <p class="statline"><b id="sN">–</b> no filtro · <b id="sA">–</b> respondidas · <b id="sP">–</b> de acerto</p>
         <button class="btn pri wide" id="start" disabled>Começar</button></div>
       </div>
 
     </div>
+    <div class="notice hide" id="chg"></div>
+    <p class="mut" id="loadmsg" style="margin-top:18px">Carregando questões…</p>
   </section>
 
   <section id="aju" class="home hide">
@@ -415,28 +421,31 @@ function confirmar(el,rotulo){if(!el)return;clearTimeout(el._t);
 function confirmarFim(el){if(!el)return;clearTimeout(el._t);el.classList.remove('pulse');
   if(el.dataset.rot!==undefined){if(el.querySelector('.ck'))el.innerHTML=el.dataset.rot;delete el.dataset.rot;el.style.minWidth=''}}
 let ETAPA_ANT=-1;
-function etapaUI(animar){const et=window.BQ.etapa(ESC),e2=$('etapa2');e2.classList.remove('etapa-in');e2.style.animationDelay='';e2.classList.toggle('hide',et<2);
-  if(animar&&et>ETAPA_ANT){$('escopo').querySelectorAll('.seg.g>button').forEach((b,i)=>{b.classList.add('etapa-in');b.style.animationDelay=Math.min(i,5)*40+'ms'});
-    if(et===2&&ETAPA_ANT<2){void e2.offsetWidth;e2.style.animationDelay='80ms';e2.classList.add('etapa-in')}}
+function etapaUI(animar){const et=window.BQ.etapa(ESC),e2=$('etapa2');e2.classList.remove('etapa-up');e2.style.animationDelay='';e2.classList.toggle('hide',et<2);
+  if(animar&&et!==ETAPA_ANT){const fw=et>ETAPA_ANT;$('escopo').querySelectorAll('.back,h1,.lead,.opc').forEach((b,i)=>{b.classList.add(fw?'etapa-in':'etapa-back');b.style.animationDelay=Math.min(i,6)*30+'ms'});
+    if(et===2){void e2.offsetWidth;e2.style.animationDelay='120ms';e2.classList.add('etapa-up')}}
   ETAPA_ANT=et}
 function escRender(animar=false){
   const sems=CAT.semestres||[],n=e=>{const x=idsDoEscopo(CAT,e,Q,PID);return new Set(Q.filter(q=>!x||x.has(q.id)).map(gk)).size}; // conta questões únicas (cada grupo de repetidas vale 1)
   const sem=sems.find(x=>x.id===ESC.s),mat=sem?.materias.find(x=>x.id===ESC.m),pr=mat?.provas.find(x=>x.id===ESC.p);
-  const cr=[['Tudo',{s:null,m:null,p:null}]];
-  if(sem)cr.push([sem.titulo,{s:sem.id,m:null,p:null}]);
-  if(mat)cr.push([mat.titulo,{s:sem.id,m:mat.id,p:null}]);
-  if(pr)cr.push([pr.titulo,{s:sem.id,m:mat.id,p:pr.id}]);
-  const b=(t,e,sm,on)=>`<button type="button" data-e="${esc(JSON.stringify(e))}" aria-pressed="${!!on}">${esc(t)}${sm==null?'':`<small>${sm}</small>`}</button>`;
-  let opc=[],nota='';
-  if(!sem){opc=sems.filter(x=>x.materias.length).map(x=>[x.titulo,{s:x.id,m:null,p:null}]);
-    const vz=sems.filter(x=>!x.materias.length).map(x=>x.titulo.replace(' semestre',''));
+  const et=sem?(mat?2:1):0,pl=(k,u,p)=>`${k} ${k===1?u:p}`;
+  const card=(t,e,sub,o={})=>`<button type="button" class="opc${o.nav?' nav':''}" data-e="${esc(JSON.stringify(e))}"${o.on!=null?` aria-pressed="${!!o.on}"`:''}><span class="oc-t">${esc(t)}</span>${sub?`<span class="oc-s">${esc(sub)}</span>`:''}</button>`;
+  const back=(t,e)=>`<button type="button" class="back" data-e="${esc(JSON.stringify(e))}">‹ ${esc(t)}</button>`;
+  let h,nota='';
+  if(et===0){
+    const com=sems.filter(x=>x.materias.length),vz=sems.filter(x=>!x.materias.length).map(x=>x.titulo.replace(' semestre',''));
+    h=`<h1>Qual semestre?</h1><div class="opcs">${com.map(x=>card(x.titulo,{s:x.id,m:null,p:null},`${pl(n({s:x.id,m:null,p:null}),'questão','questões')} · ${pl(x.materias.length,'matéria','matérias')}`,{nav:1})).join('')}</div>`;
     if(vz.length)nota=`Ainda sem provas: ${vz.join(', ')} semestre. Chegam em breve.`}
-  else if(!mat){opc=sem.materias.map(x=>[x.titulo,{s:sem.id,m:x.id,p:null}]);if(!opc.length)nota='Este semestre ainda não tem provas.'}
-  else if(!pr)opc=mat.provas.map(x=>[x.titulo+(x.periodo?' · '+x.periodo:''),{s:sem.id,m:mat.id,p:x.id},x.unicas]);
-  const info=pr?pr:mat?{total:mat.provas.reduce((a,x)=>a+x.total,0),unicas:mat.provas.reduce((a,x)=>a+x.unicas,0)}:null;
-  if(info){const r=info.total-info.unicas,pl=(k,u,p)=>`${k} ${k===1?u:p}`;nota=`${pl(info.total,'questão','questões')} = ${pl(info.unicas,'única','únicas')} + ${pl(r,'repetida','repetidas')}.`};
-  $("escopo").innerHTML=`<div class="seg esc-c">${cr.map((c,i)=>(i?'<span class="chev">›</span>':'')+b(c[0],c[1],null,i===cr.length-1)).join('')}</div>`
-    +(opc.length?`<div class="seg g g2">${opc.map(o=>b(o[0],o[1],o[2]!=null?o[2]:n(o[1]))).join('')}</div>`:'')+(nota?`<span class="sub">${esc(nota)}</span>`:'');etapaUI(animar)}
+  else if(et===1){
+    h=back('Semestres',{s:null,m:null,p:null})+`<h1>Qual matéria?</h1><p class="lead">${esc(sem.titulo)}</p><div class="opcs">${sem.materias.map(x=>card(x.titulo,{s:sem.id,m:x.id,p:null},pl(n({s:sem.id,m:x.id,p:null}),'questão','questões'),{nav:1})).join('')}</div>`;
+    if(!sem.materias.length)nota='Este semestre ainda não tem provas.'}
+  else{
+    h=back(sem.titulo,{s:sem.id,m:null,p:null})+`<h1>${esc(mat.titulo)}</h1><p class="lead">Qual prova?</p><div class="opcs">`
+      +card('Todas as provas',{s:sem.id,m:mat.id,p:null},pl(n({s:sem.id,m:mat.id,p:null}),'questão','questões'),{on:!pr})
+      +mat.provas.map(x=>card(x.titulo+(x.periodo?' · '+x.periodo:''),{s:sem.id,m:mat.id,p:x.id},pl(x.unicas,'única','únicas'),{on:!!pr&&pr.id===x.id})).join('')+'</div>';
+    const info=pr?pr:{total:mat.provas.reduce((a,x)=>a+x.total,0),unicas:mat.provas.reduce((a,x)=>a+x.unicas,0)},r=info.total-info.unicas;
+    nota=`${pl(info.total,'questão','questões')} = ${pl(info.unicas,'única','únicas')} + ${pl(r,'repetida','repetidas')}.`}
+  $("escopo").innerHTML=h+(nota?`<span class="sub">${esc(nota)}</span>`:'');$('home').dataset.et=et;etapaUI(animar)}
 $('btnAjustes').addEventListener('click',()=>show('aju'));$('ajvoltar').addEventListener('click',()=>show('home'));
 $("escopo").addEventListener('click',e=>{const x=e.target.closest('button[data-e]');if(!x)return;try{setEsc(JSON.parse(x.dataset.e))}catch(_){}});
 function filtered(m=opts.m){
@@ -872,9 +881,9 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-13.1';
+const APP_VERSION='2026-12-13.2';
 // versão que aparece na assinatura: sobe 0.1 a cada atualização publicada (0.9 → 1.0)
-const BQB_V='1.2';
+const BQB_V='1.3';
 $('sig').textContent=`BQB - V. ${BQB_V} - João Fiscina`;
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}

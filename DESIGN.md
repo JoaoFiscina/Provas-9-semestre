@@ -54,7 +54,7 @@ Curvas: `--ease-out` = `cubic-bezier(.16,1,.3,1)` (padrão) · `(.23,1,.32,1)` n
 |---|---|---|---|
 | Toque em botão/chip | 140ms | `.23,1,.32,1` | `transform` |
 | Mudança de estado (cor, selecionado) | 180ms | `.16,1,.3,1` | cor, borda, `box-shadow` |
-| Entrada de etapa do menu | 220ms, escalonada 40ms | `.16,1,.3,1` | `opacity`, `translateY(8px→0)`; sem animar ao restaurar sessão |
+| Entrada de etapa do menu | 220ms, escalonada 30ms | `.16,1,.3,1` | `opacity` + `translateX(16px→0)` ao avançar, `-16px→0` ao voltar; blocos de baixo (filtro, Começar) `translateY(8px→0)`; sem animar ao restaurar sessão |
 | Pulse de confirmação | ✓ 280ms + halo 450ms (uma vez); volta ao rótulo em 1,6s | `.16,1,.3,1` | `stroke-dashoffset`, `transform` 1→1.2, `opacity` .35→0 |
 | Solta do elástico | 450ms | `.32,.72,0,1` | `translateY` |
 | Barra superior recolhe | 180ms | `.16,1,.3,1` | `transform` |
@@ -64,7 +64,7 @@ Curvas: `--ease-out` = `cubic-bezier(.16,1,.3,1)` (padrão) · `(.23,1,.32,1)` n
 ## 7. Componentes (estados: repouso · toque · selecionado · desativado · foco)
 - **Chip/segmento**: pílula (raio 999), `min-height:44px`, `--card` + `--line`; selecionado `--brand`/`--onbrand`.
 - **Botão primário**: `.btn.pri`, `--brand`; secundário `--card` + `--line`; confirma com o pulse; rótulo nunca muda de largura (reserve espaço).
-- **Cartão de etapa do menu** (semestre/matéria/prova): título Source Serif, contagem em `--mute` com `tabular-nums`, chevron; toque `scale(.985)`; etapa atual com borda `--brand` e fundo `--brandbg`.
+- **Cartão de etapa do menu** (`.opc`, uma tela por passo: semestre → matéria → provas): largura total, `min-height:68px`, raio 16, título Source Serif 19px/600, subtítulo `--mute` 14px com `tabular-nums`, chevron nos que avançam; toque `scale(.985)`; selecionado (provas) borda `--brand` + fundo `--brandbg`. Cada tela tem título grande ("Qual semestre?") e botão "‹ voltar" ≥ 44px; nada além do passo atual na tela.
 - **Selo/tag**: raio 8, 12,5px, fundo suave da cor semântica, texto na cor forte (`--warnink` para alerta).
 - **Nota/apoio** (`.sub`, `.msg`): `--mute`, 14px, sempre acompanha o pulse, nunca o substitui.
 - Futuro, **não aprovado**: toast com "Desfazer", skeleton atrasado (250ms), paleta de comandos.
