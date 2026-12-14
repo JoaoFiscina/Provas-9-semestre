@@ -232,6 +232,8 @@ html{overscroll-behavior-y:none}
 @keyframes etapaIn{from{opacity:0;transform:translateX(16px)}}
 @keyframes etapaBack{from{opacity:0;transform:translateX(-16px)}}
 @keyframes etapaUp{from{opacity:0;transform:translateY(8px)}}
+.faixa{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 6px;color:var(--mute);font-size:calc(14px*var(--fz))}
+.faixa:empty{display:none}.faixa button{min-height:44px;padding:0 4px 0 14px;border:0;background:transparent;color:var(--brand);font-weight:700;font-size:calc(14px*var(--fz))}
 .aviso{position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom) + 84px);z-index:60;max-width:520px;margin:0 auto;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 16px;border:1px solid var(--line);border-radius:14px;background:var(--elev);color:var(--ink);box-shadow:var(--sh);font-size:calc(15px*var(--fz));transition:opacity 220ms cubic-bezier(.16,1,.3,1),transform 220ms cubic-bezier(.16,1,.3,1)}
 .aviso:not(.on){opacity:0;transform:translateY(12px);pointer-events:none;visibility:hidden;transition:opacity 160ms ease-out,transform 160ms ease-out,visibility 0s linear 160ms}
 .aviso .av-t{flex:1}.aviso .av-b{min-height:44px;padding:0 14px;border:0;background:transparent;color:var(--brand);font-weight:700;font-size:calc(15px*var(--fz))}
@@ -337,6 +339,7 @@ p.pulse{display:inline-block}
   <section id="rev" class="home hide">
     <h1>Revisão geral</h1>
     <p class="lead">O ponto-chave de cada questão, sem repetir as que caem em mais de uma prova. Toque em "Prova X · Qn" para treinar a questão.</p>
+    <div class="faixa" id="faixaR"></div>
     <input class="srch" id="rq" type="search" placeholder="Buscar tema: DPP, ITU, vacina, osteoporose…" aria-label="Buscar na revisão">
     <div class="seg" id="ra"></div>
     <p class="cnt" id="rc"></p>
@@ -345,6 +348,7 @@ p.pulse{display:inline-block}
   <section id="cad" class="home hide">
     <h1>Caderno</h1>
     <div class="seg" id="cadseg" style="margin:0 0 6px"><button data-v="notas" aria-pressed="true">Anotações</button><button data-v="erros" aria-pressed="false">O que errei</button></div>
+    <div class="faixa" id="faixaC"></div>
     <p class="lead" id="cadlead">Suas anotações e grifos, com link para cada questão. Para anotar, abra uma questão e toque em "Anotação".</p>
     <input class="srch" id="cq" type="search" placeholder="Buscar nas anotações…" aria-label="Buscar no caderno">
     <div class="row" style="margin:0 0 10px"><button class="btn" id="cadcp">Copiar caderno como texto</button></div>
@@ -596,12 +600,16 @@ $('crdNs').addEventListener('change',()=>crdBuild(true));
 $('crdMix').addEventListener('change',()=>{crdSeed=Date.now()%2147483646+1;crdBuild(true)});
 
 let ra='all';
+// faixa "9º semestre · Clínica Médica — Mudar" nas abas que seguem o escopo; sem escopo não aparece
+function faixaEscopo(){return ESC.s?`<span>${esc(rotuloEscopo(CAT,ESC))}</span><button type="button" data-faixa="1">Mudar</button>`:''}
+document.addEventListener('click',e=>{if(!e.target.closest('[data-faixa]'))return;setEsc({s:ESC.s,m:null,p:null},false);show('home')});
 function rev(){
-  const areas=[...new Set(Q.map(q=>q.a))];
+  $('faixaR').innerHTML=faixaEscopo();
+  const areas=[...new Set(Q.filter(emEsc).map(q=>q.a))];
   $('ra').innerHTML=['all',...areas].map(a=>`<button data-v="${esc(a)}" aria-pressed="${ra===a}">${a==='all'?'Todas':esc(a)}</button>`).join('');
   const s=$('rq').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
   const seen=new Set(),items=[];
-  for(const q of Q){const key=gk(q);if(seen.has(key))continue;seen.add(key);
+  for(const q of Q){if(!emEsc(q))continue;const key=gk(q);if(seen.has(key))continue;seen.add(key);
     if(ra!=='all'&&q.a!==ra)continue;
     const txt=(q.tm+' '+q.k+' '+q.s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
     if(s&&!txt.includes(s))continue;items.push(q)}
@@ -770,9 +778,9 @@ function cadItems(){const m=new Map();
   for(const[k,n]of Object.entries(NOTES)){const q=byId[n.id]||Q.find(x=>nkey(x)===k);if(q)m.set(k,{q,n,u:n.u||0,g:[]})}
   for(const[id,rs]of Object.entries(HL)){const q=byId[id];if(!q||!rs?.length)continue;const k=nkey(q),it=m.get(k)||{q,n:null,u:0,g:[]};
     const tx=plain(q);for(const r of rs)it.g.push(tx.slice(r[0],r[1]));m.set(k,it)}
-  return[...m.values()].sort((a,b)=>b.u-a.u||numProva(a.q)-numProva(b.q)||a.q.n-b.q.n)}
+  return[...m.values()].filter(it=>emEsc(it.q)).sort((a,b)=>b.u-a.u||numProva(a.q)-numProva(b.q)||a.q.n-b.q.n)}
 const fold=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
-function cad(){$('cadseg').children[1].innerHTML='O que errei'+(Q.length?`<small>${errItems().length}</small>`:'');if(cadMode==='erros')return cadErr();const s=fold($('cq').value.trim()),all=cadItems();
+function cad(){$('faixaC').innerHTML=faixaEscopo();$('cadseg').children[1].innerHTML='O que errei'+(Q.length?`<small>${errItems().length}</small>`:'');if(cadMode==='erros')return cadErr();const s=fold($('cq').value.trim()),all=cadItems();
   const items=all.filter(it=>!s||fold(it.q.tm+' '+(it.n?.t||'')+' '+it.g.join(' ')).includes(s));
   $('cadcp').disabled=!all.length;
   if(!all.length){$('cl').innerHTML='<p class="mut">Seu caderno está vazio. Abra uma questão, toque em "Anotação" e escreva; ou selecione um trecho do enunciado e toque em "Grifar".</p>';return}
@@ -789,7 +797,7 @@ $('cadcp').addEventListener('click',async()=>{if(cadMode==='erros'){try{await na
 // Relatório "O que errei": questões cuja última tentativa (contando as cópias repetidas) foi erro; acertou depois, sai do relatório
 let cadMode='notas';
 function errItems(){const seen=new Set(),out=[];
-  for(const q of Q){const k=nkey(q);if(seen.has(k))continue;seen.add(k);
+  for(const q of Q){if(!emEsc(q))continue;const k=nkey(q);if(seen.has(k))continue;seen.add(k);
     const last=lastOf(q,true);if(!last||last.na||last.ok)continue;
     out.push({q:grp(q).find(x=>hist[x.id]===last)||q,h:last})}
   return out.sort((a,b)=>a.q.a.localeCompare(b.q.a)||a.q.tm.localeCompare(b.q.tm)||(b.h.t||0)-(a.h.t||0))}

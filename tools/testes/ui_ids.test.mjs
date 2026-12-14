@@ -42,3 +42,10 @@ test('flashcards por etapa: #crdEtapas antes do baralho e etapasHtml genérico',
   assert.ok(a > 0 && b > a, 'crdEtapas deve existir e vir antes de crdbox');
   assert.ok(a > html.indexOf('<section id="crd"'), 'crdEtapas dentro da seção Flashcards');
 });
+
+test('revisão e caderno respeitam o escopo: faixas e função', () => {
+  assert.ok(html.includes('function faixaEscopo('));
+  const r = pos('faixaR'), c = pos('faixaC');
+  assert.ok(r > html.indexOf('<section id="rev"') && r < html.indexOf('<section id="cad"'), 'faixaR em Revisão');
+  assert.ok(c > html.indexOf('<section id="cad"') && c < html.indexOf('<section id="crd"'), 'faixaC em Caderno');
+});
