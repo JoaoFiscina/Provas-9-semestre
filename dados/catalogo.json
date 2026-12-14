@@ -814,6 +814,100 @@
               "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q12"
             ]
           }
+        },
+        {
+          "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe",
+          "titulo": "Raciocínio Clínico Baseado em Evidências (RCBE)",
+          "tipo": "disciplina",
+          "provas": [
+            {
+              "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1",
+              "arquivo": "dados/provas/s06/raciocinio-clinico-baseado-em-evidencias-rcbe/avaliacao-2025-1.json",
+              "ordem": 16,
+              "titulo": "Avaliação 2025.1",
+              "periodo": "2025.1",
+              "total": 13,
+              "unicas": 13,
+              "repetidas": 0,
+              "semGabarito": 0
+            }
+          ],
+          "grupos": {
+            "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q1": [
+              "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q1"
+            ],
+            "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q2": [
+              "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q2"
+            ],
+            "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q3": [
+              "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q3"
+            ],
+            "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q4": [
+              "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q4"
+            ],
+            "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q5": [
+              "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q5"
+            ],
+            "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q6": [
+              "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q6"
+            ],
+            "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q7": [
+              "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q7"
+            ],
+            "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q8": [
+              "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q8"
+            ],
+            "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q9": [
+              "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q9"
+            ],
+            "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q10": [
+              "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q10"
+            ],
+            "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q11": [
+              "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q11"
+            ],
+            "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q12": [
+              "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q12"
+            ],
+            "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q13": [
+              "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q13"
+            ]
+          }
+        },
+        {
+          "id": "s06-sistemas-de-informacao-em-saude",
+          "titulo": "Sistemas de Informação em Saúde",
+          "tipo": "disciplina",
+          "provas": [
+            {
+              "id": "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025",
+              "arquivo": "dados/provas/s06/sistemas-de-informacao-em-saude/mini-teste-19-05-2025.json",
+              "ordem": 17,
+              "titulo": "Mini-teste 19/05/2025",
+              "periodo": "2025.1",
+              "total": 5,
+              "unicas": 5,
+              "repetidas": 0,
+              "semGabarito": 0
+            }
+          ],
+          "grupos": {
+            "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q1": [
+              "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q1"
+            ],
+            "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q2": [
+              "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q2"
+            ],
+            "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q3": [
+              "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q3"
+            ],
+            "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q4": [
+              "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q4"
+            ],
+            "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q5": [
+              "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q5"
+            ]
+          }
         }
       ]
     },
@@ -2446,6 +2540,38 @@
         "s07-clinica-integrada-iii-avaliacao-2026-2.q18",
         "s07-clinica-integrada-iii-avaliacao-2026-2.q19",
         "s07-clinica-integrada-iii-avaliacao-2026-2.q20"
+      ]
+    },
+    {
+      "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1",
+      "ordem": 16,
+      "titulo": "Avaliação 2025.1",
+      "questoes": [
+        "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q1",
+        "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q2",
+        "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q3",
+        "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q4",
+        "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q5",
+        "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q6",
+        "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q7",
+        "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q8",
+        "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q9",
+        "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q10",
+        "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q11",
+        "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q12",
+        "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q13"
+      ]
+    },
+    {
+      "id": "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025",
+      "ordem": 17,
+      "titulo": "Mini-teste 19/05/2025",
+      "questoes": [
+        "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q1",
+        "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q2",
+        "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q3",
+        "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q4",
+        "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q5"
       ]
     }
   ]

@@ -1,6 +1,15 @@
 {
- "version": "2026-12-15.2",
+ "version": "2026-12-15.3",
  "changes": [
+  {
+   "v": "2026-12-15.3",
+   "date": "15/12/2026",
+   "title": "RCBE e Sistemas de Informação em Saúde",
+   "items": [],
+   "notes": [
+    "Entraram 13 questões de Raciocínio Clínico Baseado em Evidências (RCBE) e 5 de Sistemas de Informação em Saúde (6º semestre). Na RCBE o gabarito foi deduzido do comentário dos professores, e o comentário aparece como correção."
+   ]
+  },
   {
    "v": "2026-12-15.2",
    "date": "15/12/2026",
