@@ -49,3 +49,9 @@ test('revisão e caderno respeitam o escopo: faixas e função', () => {
   assert.ok(r > html.indexOf('<section id="rev"') && r < html.indexOf('<section id="cad"'), 'faixaR em Revisão');
   assert.ok(c > html.indexOf('<section id="cad"') && c < html.indexOf('<section id="crd"'), 'faixaC em Caderno');
 });
+
+test('botão Voltar acompanha as etapas: pushState em setEsc e popstate com passoAnterior', () => {
+  assert.match(html, /history\.pushState\(/);
+  assert.match(html, /addEventListener\('popstate'/);
+  assert.ok(html.includes('BQ.passoAnterior'));
+});

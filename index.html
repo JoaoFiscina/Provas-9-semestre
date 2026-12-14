@@ -418,7 +418,11 @@ const grp=q=>Q.filter(x=>gk(x)===gk(q));
 function lastOf(q,dd){let b=null;for(const x of dd?grp(q):[q]){const h=hist[x.id];if(h&&(!b||(h.t||0)>(b.t||0)))b=h}return b}
 const emEsc=q=>!ESCSET||ESCSET.has(q.id);
 // "Onde estudar": semestre > matéria > prova; o escopo fica salvo em bq-escopo
-function setEsc(e,animar=true){ESC=escopoValido(CAT,e);LS.set('bq-escopo',JSON.stringify(ESC));ESCSET=idsDoEscopo(CAT,ESC,Q,PID);ESCMAT=ESC.p?idsDoEscopo(CAT,{s:ESC.s,m:ESC.m,p:null},Q,PID):null;escRender(animar);if($('toptxt')&&!$('home').classList.contains('hide'))$('toptxt').textContent=rotuloEscopo(CAT,ESC);stats();if(CR&&!$('crd').classList.contains('hide'))crdRender(true)}
+function setEsc(e,animar=true){const antes=window.BQ.etapa(ESC);ESC=escopoValido(CAT,e);LS.set('bq-escopo',JSON.stringify(ESC));ESCSET=idsDoEscopo(CAT,ESC,Q,PID);ESCMAT=ESC.p?idsDoEscopo(CAT,{s:ESC.s,m:ESC.m,p:null},Q,PID):null;escRender(animar);if($('toptxt')&&!$('home').classList.contains('hide'))$('toptxt').textContent=rotuloEscopo(CAT,ESC);stats();if(CR&&!$('crd').classList.contains('hide'))crdRender(true);
+  const depois=window.BQ.etapa(ESC);if(depois>antes){try{history.pushState({bqet:depois},'')}catch(_){}}} // cada passo para a frente vira uma entrada do histórico
+// Voltar do iPhone (gesto/botão do Safari) volta um passo na tela inicial ou nos Flashcards; com etapa 0 ou em outras telas não mexe no escopo
+window.addEventListener('popstate',()=>{const aberta=!$('home').classList.contains('hide')||!$('crd').classList.contains('hide');
+  if(aberta&&window.BQ.etapa(ESC)>0)setEsc(window.BQ.passoAnterior(ESC),true)});
 const CK='<svg class="ck" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>';
 // pulse de confirmação: ✓ desenhado + halo uma vez; volta ao conteúdo original em 1,6s. Sem rótulo: só o halo.
 function confirmar(el,rotulo){if(!el)return;clearTimeout(el._t);
