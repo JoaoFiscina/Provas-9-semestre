@@ -149,6 +149,7 @@ details.note .mut{margin:0 14px 12px;font-size:calc(13px*var(--fz))}
 .pgb i{display:block;height:100%}.pgb .k{background:var(--ok)}.pgb .w{background:var(--bad)}
 textarea{width:100%;min-height:96px;font:calc(14px*var(--fz))/1.4 ui-monospace,monospace;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
 .msg{font-size:calc(14px*var(--fz));min-height:1.4em;margin:6px 0 0}
+.ctin{display:block;width:100%;min-height:44px;font:inherit;font-size:calc(16px*var(--fz));padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .tag.hltog{border:1px dashed var(--brand);cursor:pointer;font:inherit;font-size:calc(13px*var(--fz))}
 .tag.mktog{border:1px dashed var(--line);background:transparent;color:var(--mute);cursor:pointer;font:inherit;font-size:calc(13px*var(--fz))}
 .tag.mktog[aria-pressed=true]{border:1px solid var(--warn);background:var(--warnbg);color:var(--warnink);font-weight:700}
@@ -322,7 +323,14 @@ p.pulse{display:inline-block}
       <div class="card ajb"><h2>Seu progresso</h2><div class="ddb">
           <div class="legend"><span><i style="background:var(--ok)"></i>acertou</span><span><i style="background:var(--bad)"></i>errou</span><span><i style="background:var(--mute);opacity:.45"></i>sem gabarito</span></div>
           <div class="pg" id="pg"></div>
-          <p class="mut">Para levar o progresso a outro aparelho, copie o código aqui e cole lá em "Importar". Vale a resposta mais recente, e o código leva também grifos, Caderno, questões marcadas e Flashcards.</p>
+          <div id="ctOff"><p class="mut">Entre com e-mail e senha para o progresso acompanhar você nos seus aparelhos. Crie a conta uma vez e entre com a mesma nos outros.</p>
+            <label class="lbl" for="ctEmail">E-mail</label><input class="ctin" id="ctEmail" type="email" autocomplete="username" inputmode="email" autocapitalize="off">
+            <label class="lbl" for="ctSenha" style="margin-top:10px">Senha (mínimo 6 caracteres)</label><input class="ctin" id="ctSenha" type="password" autocomplete="current-password">
+            <div class="row" style="margin-top:10px"><button class="btn" id="ctEntrar">Entrar</button><button class="btn" id="ctCriar">Criar conta</button></div></div>
+          <div id="ctOn" class="hide"><p class="mut" id="ctQuem"></p>
+            <div class="row"><button class="btn" id="ctSync">Sincronizar agora</button><button class="btn" id="ctSair">Sair</button></div></div>
+          <p class="msg" id="ctmsg" role="status"></p>
+          <p class="mut" style="margin-top:14px">Sem conta, dá para levar o progresso a outro aparelho copiando o código aqui e cole lá em "Importar". Vale a resposta mais recente, e o código leva também grifos, Caderno, questões marcadas e Flashcards.</p>
           <div class="row"><button class="btn" id="exp">Copiar código do progresso</button></div>
           <textarea id="expbox" class="hide" readonly aria-label="Código do progresso"></textarea>
           <p class="msg" id="expmsg"></p>
@@ -397,7 +405,7 @@ const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<
 const LS={get:(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},del:k=>{try{localStorage.removeItem(k)}catch(e){}}};
 let fromRev=false,st={},prev0={},Q=[],byId={},CAT={},dadosProntos=false,hist={},set=[],idx=0,session={},opts={m:'all'},ESC={s:null,m:null,p:null},ESCSET=null,ESCMAT=null,PID={},UPD=null,newVer=false;
 try{hist=JSON.parse(LS.get('bq-hist','{}'))||{}}catch(e){hist={}}
-const save=()=>LS.set('bq-hist',JSON.stringify(hist));
+const save=()=>{LS.set('bq-hist',JSON.stringify(hist));agendarSync()};
 // versões "AAAA-MM-DD" ou "AAAA-MM-DD.N": compara a data e depois o N como número (.10 vem depois de .9)
 function cmpV(a,b){const x=String(a||'').split('.'),y=String(b||'').split('.');if(x[0]!==y[0])return x[0]<y[0]?-1:1;return(+x[1]||0)-(+y[1]||0)}
 
@@ -532,16 +540,64 @@ $('aviso').addEventListener('click',e=>{if(!e.target.closest('.av-b')||!AV)retur
 // instantâneo do progresso para os Desfazer grandes (zerar, importar)
 function fotografia(){return JSON.stringify({hist,NOTES,HL,MARK,CRD})}
 function restaurar(f){const o=JSON.parse(f);hist=o.hist;NOTES=o.NOTES;HL=o.HL;MARK=o.MARK;CRD=o.CRD;save();saveNotes();saveHL();saveMark();saveCRD();stats();showResume();progress()}
-$('imp').addEventListener('click',()=>{if(!dadosProntos){$('impmsg').textContent='Aguarde o app terminar de carregar e tente de novo.';return}
-  let r;try{r=decode($('impbox').value)}catch(e){$('impmsg').textContent='Código inválido. Confira se copiou inteiro (começa com BQ1: ou BQ2:).';return}
-  const foto=(AV&&AV.foto)||fotografia(),ft=fixTimes();let add=0,old=0,na=0;
+// conta e sincronização (Supabase): o código BQ2 vai e volta numa linha por usuário (tabela progresso, só o dono lê e grava)
+const SB={url:'https://ujoabkdobmnxneynzojc.supabase.co',key:'sb_publishable_ahXczEqc0MVl9NWAS3jxXw_v4fFu1BV'};
+let CONTA=null,SYNC={busy:false,again:false,t:0,aplicando:false};
+try{CONTA=JSON.parse(LS.get('bq-conta','null'))}catch(e){CONTA=null}
+const saveConta=()=>CONTA?LS.set('bq-conta',JSON.stringify(CONTA)):LS.del('bq-conta');
+async function sbAuth(path,body){const r=await fetch(SB.url+'/auth/v1/'+path,{method:'POST',headers:{apikey:SB.key,'Content-Type':'application/json'},body:JSON.stringify(body)});
+  const j=await r.json().catch(()=>({}));if(!r.ok){const e=new Error(j.error_description||j.msg||j.message||('erro '+r.status));e.status=r.status;e.code=j.error_code||j.code;throw e}return j}
+function guardar(j){CONTA={email:j.user?.email||CONTA?.email,access:j.access_token,refresh:j.refresh_token,exp:Date.now()+(j.expires_in||3600)*1000-60000};saveConta()}
+async function token(){if(!CONTA)throw new Error('sem conta');if(Date.now()<CONTA.exp)return CONTA.access;
+  try{guardar(await sbAuth('token?grant_type=refresh_token',{refresh_token:CONTA.refresh}))}
+  catch(e){if(e.status===400||e.status===401){CONTA=null;saveConta();contaUI()}throw e}return CONTA.access}
+async function sbRows(method,qs,body){const t=await token();const r=await fetch(SB.url+'/rest/v1/progresso'+qs,{method,headers:{apikey:SB.key,Authorization:'Bearer '+t,'Content-Type':'application/json',Prefer:'return=representation'},body:body?JSON.stringify(body):undefined});
+  if(!r.ok){const e=new Error('erro '+r.status);e.status=r.status;throw e}return r.json()}
+// puxa o que está no servidor, junta ao deste aparelho e devolve o resultado; se outro aparelho gravou no meio, repete
+async function sincronizar(o={}){if(!CONTA||!dadosProntos)return;if(SYNC.busy){SYNC.again=true;return}SYNC.busy=true;clearTimeout(SYNC.t);
+  const msg=t=>{if(o.manual||o.entrou||t.startsWith('Não'))$('ctmsg').textContent=t};
+  try{let feito=false,add=0;
+    for(let k=0;k<3&&!feito;k++){
+      const row=(await sbRows('GET','?select=dados,atualizado_em'))[0];
+      if(row&&row.dados&&row.dados.codigo&&!o.substituir){SYNC.aplicando=true;try{add+=aplicar(decode(row.dados.codigo)).add}finally{SYNC.aplicando=false}}
+      const dados={codigo:encode()};
+      if(row){feito=(await sbRows('PATCH','?atualizado_em=eq.'+encodeURIComponent(row.atualizado_em),{dados,atualizado_em:new Date().toISOString()})).length>0}
+      else{try{await sbRows('POST','',{dados});feito=true}catch(e){if(e.status!==409)throw e}}}
+    if(!feito)throw new Error('conflito');
+    LS.set('bq-sync-em',String(Date.now()));const hh=new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+    msg(`Sincronizado às ${hh}`+(add?`: ${add} ${add===1?'questão veio':'questões vieram'} de outro aparelho.`:'.'));
+    if(o.entrou&&add)avisar('Progresso trazido da conta.',{foto:o.foto,desfazer:()=>{restaurar(o.foto);$('ctmsg').textContent='Desfeito neste aparelho.'},ms:8000})}
+  catch(e){msg(!navigator.onLine||e instanceof TypeError?'Não deu para sincronizar agora (sem internet). Tento de novo depois.':'Não consegui sincronizar. Tento de novo depois.')}
+  finally{SYNC.busy=false;if(SYNC.again){SYNC.again=false;agendarSync()}}}
+function agendarSync(){if(!CONTA||SYNC.aplicando)return;clearTimeout(SYNC.t);SYNC.t=setTimeout(()=>sincronizar(),4000)}
+function contaUI(){$('ctOff').classList.toggle('hide',!!CONTA);$('ctOn').classList.toggle('hide',!CONTA);if(CONTA)$('ctQuem').textContent='Conectado como '+CONTA.email+'.'}
+async function entrarConta(criar){const email=$('ctEmail').value.trim(),senha=$('ctSenha').value;
+  if(!dadosProntos){$('ctmsg').textContent='Aguarde o app terminar de carregar e tente de novo.';return}
+  if(!/^\S+@\S+\.\S+$/.test(email)||senha.length<6){$('ctmsg').textContent='Informe um e-mail válido e uma senha de pelo menos 6 caracteres.';return}
+  $('ctmsg').textContent=criar?'Criando a conta…':'Entrando…';const foto=fotografia();
+  try{const j=await sbAuth(criar?'signup':'token?grant_type=password',{email,password:senha});
+    if(!j.access_token){$('ctmsg').textContent='Conta criada, mas o servidor pede confirmação por e-mail. Avise o Fizzi.';return}
+    guardar(j);$('ctSenha').value='';contaUI();await sincronizar({entrou:true,manual:true,foto})}
+  catch(e){const m=String(e.message||'');$('ctmsg').textContent=e instanceof TypeError?'Sem internet. Tente de novo.':/invalid login/i.test(m)?'E-mail ou senha incorretos. Se ainda não tem conta, use Criar conta.':/already|registered/i.test(m)?'Esse e-mail já tem conta. Use Entrar.':/password/i.test(m)?'Senha fraca ou curta demais. Use pelo menos 6 caracteres.':'Não deu certo: '+m}}
+$('ctEntrar').addEventListener('click',()=>entrarConta(false));$('ctCriar').addEventListener('click',()=>entrarConta(true));
+$('ctSync').addEventListener('click',()=>sincronizar({manual:true}));
+$('ctSair').addEventListener('click',()=>{CONTA=null;saveConta();contaUI();$('ctmsg').textContent='Saiu da conta. O progresso continua neste aparelho.'});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)sincronizar()});addEventListener('online',()=>sincronizar());
+contaUI();
+// junta um progresso decodificado ao deste aparelho: resposta mais recente vence, anotação editada por último, grifos somados
+function aplicar(r){
+  const ft=fixTimes();let add=0,old=0,na=0;
   for(const[id,h]of Object.entries(r.h)){if(ft[id]&&(h.t||0)<ft[id]){old++;continue}if(!hist[id]||(h.t||0)>(hist[id].t||0)){hist[id]=h;add++}}
   // anotação: fica a editada por último; grifos: soma os dos dois aparelhos
   for(const[k,v]of Object.entries(r.n))if(!NOTES[k]||v.u>(NOTES[k].u||0)){NOTES[k]=v;na++}
   for(const[id,rs]of Object.entries(r.g))HL[id]=mergeR([...(HL[id]||[]),...rs]);
   for(const[id,a]of Object.entries(r.c))if(!CRD[id]||a[1]>CRD[id][1])CRD[id]=a;saveCRD();
   for(const[key,t]of Object.entries(r.k))if(!MARK[key])MARK[key]=t;saveMark();
-  save();saveNotes();saveHL();stats();$('impbox').value='';
+  save();saveNotes();saveHL();stats();showResume();
+  return{add,old,na}}
+$('imp').addEventListener('click',()=>{if(!dadosProntos){$('impmsg').textContent='Aguarde o app terminar de carregar e tente de novo.';return}
+  let r;try{r=decode($('impbox').value)}catch(e){$('impmsg').textContent='Código inválido. Confira se copiou inteiro (começa com BQ1: ou BQ2:).';return}
+  const foto=(AV&&AV.foto)||fotografia(),{add,old,na}=aplicar(r);$('impbox').value='';
   $('impmsg').textContent=`Importado: ${add} ${add===1?'questão atualizada':'questões atualizadas'}${na?`, ${na} anotaç${na===1?'ão':'ões'}`:''}. Total feito: ${Object.keys(hist).length}.`+(old?` ${old===1?'1 resposta antiga de questão que foi corrigida ficou':old+' respostas antigas de questões que foram corrigidas ficaram'} de fora.`:'');confirmar($('imp'),'Importado');
   avisar('Progresso importado.',{foto,desfazer:()=>{restaurar(foto);$('impmsg').textContent='Importação desfeita.'},ms:8000})});
 
@@ -549,7 +605,7 @@ $('imp').addEventListener('click',()=>{if(!dadosProntos){$('impmsg').textContent
 // bq-crd: {id:[1 sabia | 0 não sabia, quando em ms]}
 let CR=null,CRD={},crdF={a:'all',t:'all'},crdL=[],crdI=0,crdOpen=false,crdSeed=0;
 try{CRD=JSON.parse(LS.get('bq-crd','{}'))||{}}catch(e){CRD={}}
-const saveCRD=()=>LS.set('bq-crd',JSON.stringify(CRD));
+const saveCRD=()=>{LS.set('bq-crd',JSON.stringify(CRD));agendarSync()};
 const CRT={pegadinha:'Pegadinha',tratamento:'Tratamento',corte:'Ponto de corte',chave:'Ponto-chave'};
 const AREAS=[['Ginecologia e Obstetrícia','GO'],['Pediatria e Neonatologia','Pediatria'],['Clínica Médica','Clínica'],['Saúde Coletiva e MFC','Saúde Coletiva'],['Previdência e Saúde do Trabalhador','Previdência']];
 const ash=a=>(AREAS.find(x=>x[0]===a)||[a,a])[1];
@@ -656,7 +712,7 @@ function start(list){
   if($('shuf').checked)set=shuffle(set);
   fromRev=false;idx=0;session={};st={};prev0=JSON.parse(JSON.stringify(hist));LS.del(SK);show('quiz');render()}
 $('start').addEventListener('click',()=>start(filtered()));
-$('reset').addEventListener('click',()=>{const foto=(AV&&AV.foto)||fotografia();hist={};save();stats();showResume();$('resetmsg').textContent='Histórico zerado.';confirmar($('reset'),'Zerado');
+$('reset').addEventListener('click',()=>{const foto=(AV&&AV.foto)||fotografia();hist={};save();stats();showResume();$('resetmsg').textContent='Histórico zerado.'+(CONTA?' Na conta também. Em outro aparelho com dados antigos, zere lá também.':'');if(CONTA)sincronizar({substituir:true});confirmar($('reset'),'Zerado');
   avisar('Histórico zerado.',{foto,desfazer:()=>{restaurar(foto);$('resetmsg').textContent='Histórico restaurado.'},ms:8000})});
 
 function show(v){document.querySelector(".top").classList.remove("is-hidden");$('tabs').parentElement.classList.toggle('hide',v==='quiz'||v==='aju');$('btnAjustes').classList.toggle('hide',v!=='home');for(const t of $('tabs').children)t.setAttribute('aria-selected',t.dataset.t===v);hideBar();$('sig').classList.toggle('hide',v==='quiz');for(const s of['home','aju','quiz','end','rev','cad','crd','atu'])$(s).classList.toggle('hide',s!==v);$('foot').classList.toggle('hide',v!=='quiz');const el=$(v);if(el){el.classList.remove('view-in');void el.offsetWidth;el.classList.add('view-in')}window.scrollTo(0,0);
@@ -674,9 +730,9 @@ try{HL=JSON.parse(LS.get('bq-hl','{}'))||{}}catch(e){HL={}}
 try{NOTES=JSON.parse(LS.get('bq-notes','{}'))||{}}catch(e){NOTES={}}
 // marcadas para ver depois (bq-mark): {chave do grupo: quando}; a marca vale para todas as cópias repetidas
 let MARK={};try{MARK=JSON.parse(LS.get('bq-mark','{}'))||{}}catch(e){MARK={}}
-const saveMark=()=>LS.set('bq-mark',JSON.stringify(MARK));
+const saveMark=()=>{LS.set('bq-mark',JSON.stringify(MARK));agendarSync()};
 const mkTxt=on=>on?'★ Marcada para ver depois':'☆ Ver depois';
-const saveHL=()=>LS.set('bq-hl',JSON.stringify(HL)),saveNotes=()=>LS.set('bq-notes',JSON.stringify(NOTES));
+const saveHL=()=>{LS.set('bq-hl',JSON.stringify(HL));agendarSync()},saveNotes=()=>{LS.set('bq-notes',JSON.stringify(NOTES));agendarSync()};
 const nkey=gk;
 function mergeR(rs){rs=(rs||[]).filter(r=>Array.isArray(r)&&+r[1]>+r[0]).map(r=>[+r[0],+r[1]]).sort((a,b)=>a[0]-b[0]);const o=[];
   for(const r of rs){const l=o[o.length-1];if(l&&r[0]<=l[1])l[1]=Math.max(l[1],r[1]);else o.push(r)}return o}
@@ -933,9 +989,9 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-13.4';
+const APP_VERSION='2026-12-14.1';
 // versão que aparece na assinatura: sobe 0.1 a cada atualização publicada (0.9 → 1.0)
-const BQB_V='1.5';
+const BQB_V='1.6';
 $('sig').textContent=`BQB - V. ${BQB_V} - João Fiscina`;
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}
@@ -982,7 +1038,7 @@ carregarDados().then(d=>{Q=d;d.forEach(q=>byId[q.id]=q);PID=indicePid(CAT);
   let sv=null;try{sv=JSON.parse(LS.get('bq-escopo','null'))}catch(e){}
   ESC=escopoValido(CAT,sv);ESCSET=idsDoEscopo(CAT,ESC,Q,PID);ESCMAT=ESC.p?idsDoEscopo(CAT,{s:ESC.s,m:ESC.m,p:null},Q,PID):null;escRender();$('toptxt').textContent=rotuloEscopo(CAT,ESC);
   $('loadmsg').textContent=`${d.length} questões com gabarito e correção na hora. Seu histórico fica salvo neste aparelho.`;
-  stats();showResume();loadUpdates(true)})
+  stats();showResume();loadUpdates(true);sincronizar()})
 .catch(()=>{$('loadmsg').textContent='Não consegui carregar as questões. Recarregue a página.'});
 }
 </script>

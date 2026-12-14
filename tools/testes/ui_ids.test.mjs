@@ -68,3 +68,15 @@ test('correções da revisão: foto reaproveitada, erro dos flashcards, prova ig
   assert.ok(html.includes('ESC.p?ESCMAT:ESCSET'), 'cartões ignoram a prova escolhida');
   assert.ok(html.includes('.filter(([id])=>hist[id])'), 'sequência ignora respostas sem histórico');
 });
+
+test('conta e sincronização: campos, projeto Supabase e merge compartilhado', () => {
+  const html = fs.readFileSync(new URL('../../index.html', import.meta.url), 'utf8');
+  for (const id of ['ctOff', 'ctOn', 'ctEmail', 'ctSenha', 'ctEntrar', 'ctCriar', 'ctSync', 'ctSair', 'ctmsg'])
+    assert.ok(html.includes(`id="${id}"`), `falta #${id}`);
+  assert.ok(html.includes("https://ujoabkdobmnxneynzojc.supabase.co"), 'URL do projeto');
+  assert.ok(html.includes('sb_publishable_'), 'chave publishable (pública)');
+  assert.ok(!/sb_secret_|service_role/.test(html), 'nenhuma chave secreta no app');
+  assert.ok(html.includes('function aplicar(r)'), 'merge único usado por Importar e sincronização');
+  assert.ok(/\$\('imp'\)\.addEventListener\('click',\(\)=>\{[\s\S]*?aplicar\(r\)/.test(html), 'Importar usa aplicar');
+  assert.ok(!/localStorage\.setItem\([^)]*senha/i.test(html), 'senha nunca guardada');
+});

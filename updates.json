@@ -1,6 +1,15 @@
 {
- "version": "2026-12-13.4",
+ "version": "2026-12-14.1",
  "changes": [
+  {
+   "v": "2026-12-14.1",
+   "date": "14/12/2026",
+   "title": "Conta para sincronizar os aparelhos",
+   "items": [],
+   "notes": [
+    "Em Ajustes > Seu progresso agora dá para criar uma conta (e-mail e senha) e entrar com ela nos seus aparelhos. O progresso, os grifos, as anotações, as questões marcadas e os Flashcards se juntam sozinhos: vale a resposta mais recente e nada some. O código de copiar e colar continua funcionando para quem não quiser conta."
+   ]
+  },
   {
    "v": "2026-12-13.4",
    "date": "13/12/2026",
