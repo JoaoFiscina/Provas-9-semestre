@@ -1,7 +1,7 @@
-const S='bq-shell-v33',D='bq-data-v1';
-const FS=['./','./index.html','./cartoes.json','./updates.json','./manifest.json','./js/nucleo.js','./dados/catalogo.json','./img/q92.jpg','./img/q113.jpg','./img/icon-180.png','./img/icon-512.png'];
+const S='bq-shell-v34',D='bq-data-v1';
+const FS=['./','./index.html','./cartoes.json','./updates.json','./manifest.json','./js/nucleo.js','./dados/catalogo.json','./img/q92.jpg','./img/q113.jpg','./img/s10-2023-q11.jpg','./img/s10-2023-q16.jpg','./img/s10-2020-p2-rx.jpg','./img/icon-180.png','./img/icon-512.png'];
 // provas: caminhos fixos (tools/testes/sw.test.mjs confere que batem com dados/catalogo.json)
-const FD=['./dados/provas/s09/p1.json','./dados/provas/s09/p2.json','./dados/provas/s09/p3.json'];
+const FD=['./dados/provas/s09/p1.json','./dados/provas/s09/p2.json','./dados/provas/s09/p3.json','./dados/provas/s10/internato/avaliacao-semestral-2023-2.json','./dados/provas/s10/internato/avaliacao-integrada-2020-2.json'];
 // guarda no cache sem a query (?t=…, ?v=…), para não criar uma cópia nova a cada abertura
 const key=u=>{const x=new URL(u);x.search='';return x.href};
 self.addEventListener('install',e=>{e.waitUntil(Promise.all([caches.open(S).then(c=>c.addAll(FS)),caches.open(D).then(c=>c.addAll(FD))]));self.skipWaiting()});

@@ -68,10 +68,11 @@ test('soma de unicas das 5 materias = 117', () => {
 test('catalogo coerente com os dados', () => {
   assert.equal(cat.versao, 1);
   const total = materias.flatMap((m) => m.provas).reduce((s, p) => s + p.total, 0);
-  assert.equal(total, 176);
-  assert.equal(cat.provas.length, 3);
+  assert.equal(total, 176); // as matérias do 9º (o 10º tem testes próprios em escopo/montar)
+  const do9 = cat.provas.filter((p) => p.id.startsWith('s09-'));
+  assert.equal(do9.length, 3);
   const ids = new Set(legado.map((q) => q.id));
-  for (const p of cat.provas) for (const id of p.questoes) assert.ok(ids.has(id));
+  for (const p of do9) for (const id of p.questoes) assert.ok(ids.has(id));
   for (const m of materias) for (const g of Object.values(m.grupos)) for (const id of g) assert.ok(ids.has(id));
 });
 

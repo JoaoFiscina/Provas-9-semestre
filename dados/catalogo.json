@@ -675,7 +675,219 @@
     {
       "id": "s10",
       "titulo": "10º semestre",
-      "materias": []
+      "materias": [
+        {
+          "id": "s10-internato",
+          "titulo": "Internato",
+          "tipo": "disciplina",
+          "provas": [
+            {
+              "id": "s10-internato-avaliacao-semestral-2023-2",
+              "arquivo": "dados/provas/s10/internato/avaliacao-semestral-2023-2.json",
+              "ordem": 4,
+              "titulo": "Avaliação Semestral 2023.2",
+              "periodo": "2023.2",
+              "total": 30,
+              "unicas": 30,
+              "repetidas": 0,
+              "semGabarito": 0
+            },
+            {
+              "id": "s10-internato-avaliacao-integrada-2020-2",
+              "arquivo": "dados/provas/s10/internato/avaliacao-integrada-2020-2.json",
+              "ordem": 5,
+              "titulo": "Avaliação Integrada 2020.2",
+              "periodo": "2020.2",
+              "total": 30,
+              "unicas": 30,
+              "repetidas": 0,
+              "semGabarito": 0
+            }
+          ],
+          "grupos": {
+            "s10-internato-avaliacao-semestral-2023-2.q1": [
+              "s10-internato-avaliacao-semestral-2023-2.q1"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q2": [
+              "s10-internato-avaliacao-semestral-2023-2.q2"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q3": [
+              "s10-internato-avaliacao-semestral-2023-2.q3"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q4": [
+              "s10-internato-avaliacao-semestral-2023-2.q4"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q5": [
+              "s10-internato-avaliacao-semestral-2023-2.q5"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q6": [
+              "s10-internato-avaliacao-semestral-2023-2.q6"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q7": [
+              "s10-internato-avaliacao-semestral-2023-2.q7"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q8": [
+              "s10-internato-avaliacao-semestral-2023-2.q8"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q9": [
+              "s10-internato-avaliacao-semestral-2023-2.q9"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q10": [
+              "s10-internato-avaliacao-semestral-2023-2.q10"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q11": [
+              "s10-internato-avaliacao-semestral-2023-2.q11"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q12": [
+              "s10-internato-avaliacao-semestral-2023-2.q12"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q13": [
+              "s10-internato-avaliacao-semestral-2023-2.q13"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q14": [
+              "s10-internato-avaliacao-semestral-2023-2.q14"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q15": [
+              "s10-internato-avaliacao-semestral-2023-2.q15"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q16": [
+              "s10-internato-avaliacao-semestral-2023-2.q16"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q17": [
+              "s10-internato-avaliacao-semestral-2023-2.q17"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q18": [
+              "s10-internato-avaliacao-semestral-2023-2.q18"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q19": [
+              "s10-internato-avaliacao-semestral-2023-2.q19"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q20": [
+              "s10-internato-avaliacao-semestral-2023-2.q20"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q21": [
+              "s10-internato-avaliacao-semestral-2023-2.q21"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q22": [
+              "s10-internato-avaliacao-semestral-2023-2.q22"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q23": [
+              "s10-internato-avaliacao-semestral-2023-2.q23"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q24": [
+              "s10-internato-avaliacao-semestral-2023-2.q24"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q25": [
+              "s10-internato-avaliacao-semestral-2023-2.q25"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q26": [
+              "s10-internato-avaliacao-semestral-2023-2.q26"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q27": [
+              "s10-internato-avaliacao-semestral-2023-2.q27"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q28": [
+              "s10-internato-avaliacao-semestral-2023-2.q28"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q29": [
+              "s10-internato-avaliacao-semestral-2023-2.q29"
+            ],
+            "s10-internato-avaliacao-semestral-2023-2.q30": [
+              "s10-internato-avaliacao-semestral-2023-2.q30"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q1": [
+              "s10-internato-avaliacao-integrada-2020-2.q1"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q2": [
+              "s10-internato-avaliacao-integrada-2020-2.q2"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q3": [
+              "s10-internato-avaliacao-integrada-2020-2.q3"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q4": [
+              "s10-internato-avaliacao-integrada-2020-2.q4"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q5": [
+              "s10-internato-avaliacao-integrada-2020-2.q5"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q6": [
+              "s10-internato-avaliacao-integrada-2020-2.q6"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q7": [
+              "s10-internato-avaliacao-integrada-2020-2.q7"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q8": [
+              "s10-internato-avaliacao-integrada-2020-2.q8"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q9": [
+              "s10-internato-avaliacao-integrada-2020-2.q9"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q10": [
+              "s10-internato-avaliacao-integrada-2020-2.q10"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q11": [
+              "s10-internato-avaliacao-integrada-2020-2.q11"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q12": [
+              "s10-internato-avaliacao-integrada-2020-2.q12"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q13": [
+              "s10-internato-avaliacao-integrada-2020-2.q13"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q14": [
+              "s10-internato-avaliacao-integrada-2020-2.q14"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q15": [
+              "s10-internato-avaliacao-integrada-2020-2.q15"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q16": [
+              "s10-internato-avaliacao-integrada-2020-2.q16"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q17": [
+              "s10-internato-avaliacao-integrada-2020-2.q17"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q18": [
+              "s10-internato-avaliacao-integrada-2020-2.q18"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q19": [
+              "s10-internato-avaliacao-integrada-2020-2.q19"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q20": [
+              "s10-internato-avaliacao-integrada-2020-2.q20"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q21": [
+              "s10-internato-avaliacao-integrada-2020-2.q21"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q22": [
+              "s10-internato-avaliacao-integrada-2020-2.q22"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q23": [
+              "s10-internato-avaliacao-integrada-2020-2.q23"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q24": [
+              "s10-internato-avaliacao-integrada-2020-2.q24"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q25": [
+              "s10-internato-avaliacao-integrada-2020-2.q25"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q26": [
+              "s10-internato-avaliacao-integrada-2020-2.q26"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q27": [
+              "s10-internato-avaliacao-integrada-2020-2.q27"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q28": [
+              "s10-internato-avaliacao-integrada-2020-2.q28"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q29": [
+              "s10-internato-avaliacao-integrada-2020-2.q29"
+            ],
+            "s10-internato-avaliacao-integrada-2020-2.q30": [
+              "s10-internato-avaliacao-integrada-2020-2.q30"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "s11",
@@ -884,6 +1096,80 @@
         "3-114",
         "3-115",
         "3-116"
+      ]
+    },
+    {
+      "id": "s10-internato-avaliacao-semestral-2023-2",
+      "ordem": 4,
+      "titulo": "Avaliação Semestral 2023.2",
+      "questoes": [
+        "s10-internato-avaliacao-semestral-2023-2.q1",
+        "s10-internato-avaliacao-semestral-2023-2.q2",
+        "s10-internato-avaliacao-semestral-2023-2.q3",
+        "s10-internato-avaliacao-semestral-2023-2.q4",
+        "s10-internato-avaliacao-semestral-2023-2.q5",
+        "s10-internato-avaliacao-semestral-2023-2.q6",
+        "s10-internato-avaliacao-semestral-2023-2.q7",
+        "s10-internato-avaliacao-semestral-2023-2.q8",
+        "s10-internato-avaliacao-semestral-2023-2.q9",
+        "s10-internato-avaliacao-semestral-2023-2.q10",
+        "s10-internato-avaliacao-semestral-2023-2.q11",
+        "s10-internato-avaliacao-semestral-2023-2.q12",
+        "s10-internato-avaliacao-semestral-2023-2.q13",
+        "s10-internato-avaliacao-semestral-2023-2.q14",
+        "s10-internato-avaliacao-semestral-2023-2.q15",
+        "s10-internato-avaliacao-semestral-2023-2.q16",
+        "s10-internato-avaliacao-semestral-2023-2.q17",
+        "s10-internato-avaliacao-semestral-2023-2.q18",
+        "s10-internato-avaliacao-semestral-2023-2.q19",
+        "s10-internato-avaliacao-semestral-2023-2.q20",
+        "s10-internato-avaliacao-semestral-2023-2.q21",
+        "s10-internato-avaliacao-semestral-2023-2.q22",
+        "s10-internato-avaliacao-semestral-2023-2.q23",
+        "s10-internato-avaliacao-semestral-2023-2.q24",
+        "s10-internato-avaliacao-semestral-2023-2.q25",
+        "s10-internato-avaliacao-semestral-2023-2.q26",
+        "s10-internato-avaliacao-semestral-2023-2.q27",
+        "s10-internato-avaliacao-semestral-2023-2.q28",
+        "s10-internato-avaliacao-semestral-2023-2.q29",
+        "s10-internato-avaliacao-semestral-2023-2.q30"
+      ]
+    },
+    {
+      "id": "s10-internato-avaliacao-integrada-2020-2",
+      "ordem": 5,
+      "titulo": "Avaliação Integrada 2020.2",
+      "questoes": [
+        "s10-internato-avaliacao-integrada-2020-2.q1",
+        "s10-internato-avaliacao-integrada-2020-2.q2",
+        "s10-internato-avaliacao-integrada-2020-2.q3",
+        "s10-internato-avaliacao-integrada-2020-2.q4",
+        "s10-internato-avaliacao-integrada-2020-2.q5",
+        "s10-internato-avaliacao-integrada-2020-2.q6",
+        "s10-internato-avaliacao-integrada-2020-2.q7",
+        "s10-internato-avaliacao-integrada-2020-2.q8",
+        "s10-internato-avaliacao-integrada-2020-2.q9",
+        "s10-internato-avaliacao-integrada-2020-2.q10",
+        "s10-internato-avaliacao-integrada-2020-2.q11",
+        "s10-internato-avaliacao-integrada-2020-2.q12",
+        "s10-internato-avaliacao-integrada-2020-2.q13",
+        "s10-internato-avaliacao-integrada-2020-2.q14",
+        "s10-internato-avaliacao-integrada-2020-2.q15",
+        "s10-internato-avaliacao-integrada-2020-2.q16",
+        "s10-internato-avaliacao-integrada-2020-2.q17",
+        "s10-internato-avaliacao-integrada-2020-2.q18",
+        "s10-internato-avaliacao-integrada-2020-2.q19",
+        "s10-internato-avaliacao-integrada-2020-2.q20",
+        "s10-internato-avaliacao-integrada-2020-2.q21",
+        "s10-internato-avaliacao-integrada-2020-2.q22",
+        "s10-internato-avaliacao-integrada-2020-2.q23",
+        "s10-internato-avaliacao-integrada-2020-2.q24",
+        "s10-internato-avaliacao-integrada-2020-2.q25",
+        "s10-internato-avaliacao-integrada-2020-2.q26",
+        "s10-internato-avaliacao-integrada-2020-2.q27",
+        "s10-internato-avaliacao-integrada-2020-2.q28",
+        "s10-internato-avaliacao-integrada-2020-2.q29",
+        "s10-internato-avaliacao-integrada-2020-2.q30"
       ]
     }
   ]

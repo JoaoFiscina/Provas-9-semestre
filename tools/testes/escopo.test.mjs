@@ -10,8 +10,8 @@ const pid = B.indicePid(cat);
 const ids = esc => B.idsDoEscopo(cat, esc, Q, pid);
 const N = { s: null, m: null, p: null };
 
-test('indicePid cobre as 176 questões', () => {
-  assert.equal(Object.keys(pid).length, 176);
+test('indicePid cobre as 176 do 9º e as do 10º', () => {
+  assert.equal(Object.keys(pid).length, 236);
   assert.equal(pid['1-1'], 's09-p1'); assert.equal(pid['3-116'], 's09-p3');
 });
 test('escopo vazio = tudo (null)', () => assert.equal(ids(N), null));
@@ -46,9 +46,9 @@ test('rótulos', () => {
   assert.equal(B.rotuloEscopo(cat, { s: 's09', m: null, p: null }), '9º semestre');
   assert.equal(B.rotuloEscopo(cat, { s: 's09', m: 's09-clinica-medica', p: 's09-p2' }), 'Clínica Médica · Prova 2');
 });
-test('catálogo tem os 12 semestres, só o 9º com matérias', () => {
+test('catálogo tem os 12 semestres, só o 9º e o 10º com matérias', () => {
   assert.deepEqual(cat.semestres.map(s => s.id), Array.from({ length: 12 }, (_, i) => 's' + String(i + 1).padStart(2, '0')));
-  assert.deepEqual(cat.semestres.filter(s => s.materias.length).map(s => s.id), ['s09']);
+  assert.deepEqual(cat.semestres.filter(s => s.materias.length).map(s => s.id), ['s09', 's10']);
 });
 
 test('"todas as matérias" (m = "*") cobre o semestre inteiro e filtra por prova', () => {

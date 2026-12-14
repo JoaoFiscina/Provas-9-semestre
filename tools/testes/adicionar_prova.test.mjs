@@ -24,6 +24,7 @@ function monta(d) {
   for (const s of cat.semestres) for (const ma of s.materias) for (const p of ma.provas) m[p.arquivo] = rd(d, p.arquivo);
   return { cat, Q: B.montarQ(cat, m) };
 }
+const N0 = monta(raizRepo).Q.length; // questões já no catálogo antes do teste
 const base = (d, f, extra = {}) => adicionar({ raiz: d, arquivo: f, semestre: 's05', materia: 'Pediatria', titulo: 'Prova 1', periodo: '2025.1', ...extra });
 
 test('cadastra prova nova: arquivo, catálogo, ids e montagem do app', () => {
@@ -32,8 +33,8 @@ test('cadastra prova nova: arquivo, catálogo, ids e montagem do app', () => {
   assert.equal(r.total, 3); assert.equal(r.semGabarito, 1);
   assert.equal(r.arquivo, 'dados/provas/s05/pediatria/prova-1.json');
   const { cat, Q } = monta(d);
-  assert.equal(Q.length, 176 + 3);
-  const novas = Q.slice(176);
+  assert.equal(Q.length, N0 + 3);
+  const novas = Q.slice(N0);
   assert.deepEqual(novas.map(x => x.id), ['s05-pediatria-prova-1.q1', 's05-pediatria-prova-1.q2', 's05-pediatria-prova-1.q3']);
   assert.ok(novas.every(x => B.idValido(x.id, cat)));
   assert.equal(B.rotuloProva(novas[0], cat), 'Prova 1');
@@ -101,7 +102,7 @@ test('prova repetida (mesmo id) é recusada e --simular não grava', () => {
 test('sem área o app recebe o nome da matéria e há aviso', () => {
   const d = tmp(); const r = base(d, prova(d, 'a.json', [{ s: 'x', o: [{ l: 'a', t: 'u' }, { l: 'b', t: 'v' }], g: 'a' }]));
   assert.equal(r.avisos.length, 1);
-  assert.equal(monta(d).Q[176].a, 'Pediatria');
+  assert.equal(monta(d).Q[N0].a, 'Pediatria');
 });
 
 test('rodar catalogar.js depois não apaga o que foi cadastrado', () => {
@@ -109,7 +110,7 @@ test('rodar catalogar.js depois não apaga o que foi cadastrado', () => {
   base(d, prova(d, 'a.json', [q('A'), q('B')]));
   execFileSync(process.execPath, [path.join(d, 'tools/catalogar.js')], { stdio: 'pipe' });
   const { cat, Q } = monta(d);
-  assert.equal(Q.length, 178);
+  assert.equal(Q.length, N0 + 2);
   assert.equal(cat.semestres.find(s => s.id === 's05').materias.length, 1);
-  assert.equal(cat.provas.length, 4);
+  assert.equal(cat.provas.length, rd(raizRepo, 'dados/catalogo.json').provas.length + 1);
 });

@@ -1,0 +1,762 @@
+{
+ "id": "s10-internato-avaliacao-integrada-2020-2",
+ "semestre": "s10",
+ "materia": "s10-internato",
+ "titulo": "Avaliação Integrada 2020.2",
+ "periodo": "2020.2",
+ "ordem": 5,
+ "questoes": [
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q1",
+   "n": 1,
+   "s": "Paciente sexo masculino, 27 anos, sem comorbidades, trazido ao hospital do Subúrbio após relato de colisão moto x poste há 30 minutos, com uso de capacete porém relata perda de consciência. Nega uso de bebida alcoólica.\nAo exame:\nA: Via aérea pérvia, sem cervicalgia.\nB: Eupneico em ar ambiente, sem deformidade toracica ou enfisema\nC: FC 125bpm // PA 90x60mmHg. Abdome flácido, doloroso à palpação de hemiabdome esquerdo, sem IP. Pelve estável porém doloroso à palpação associado a hematoma local.\nD: Glasgow 15, pupilas isofotorreagentes.\nE: Escoriações em região abdominal e em face.\nCom base no quadro clinico acima, escolha a melhor conduta a ser tomada, neste momento :",
+   "o": [
+    {
+     "l": "a",
+     "t": "Encaminhar para tomografia de abdome com contraste."
+    },
+    {
+     "l": "b",
+     "t": "Realização de FAST em sala de trauma."
+    },
+    {
+     "l": "c",
+     "t": "Indicar laparotomia exploradora."
+    },
+    {
+     "l": "d",
+     "t": "Analgesia, hidratação venosa, exames laboratoriais e vigilância hemodinâmica, observação."
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q2",
+   "n": 2,
+   "s": "Em visita à enfermaria, o cirurgião explica aos seus internos e residentes que submeter um paciente portador de megaesôfago chagásico grau II apenas à esofagocardiomiotomia ocasiona uma complicação pós-operatória. Que complicação é esta e como evitá-la?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Doença do refluxo gastroesofágico - confeccionar válvula antirrefluxo"
+    },
+    {
+     "l": "b",
+     "t": "Doença do refluxo gastroesofágico - associar bloqueador de bomba de prótons"
+    },
+    {
+     "l": "c",
+     "t": "Recidiva precoce do megaesôfago - associar valvuloplastia de Nissen"
+    },
+    {
+     "l": "d",
+     "t": "Recidiva precoce do megaesôfago - associar aplicação endoscópica de toxina botulínica"
+    }
+   ],
+   "g": "a",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q3",
+   "n": 3,
+   "s": "Paciente masculino, 55 anos, negro, pedreiro, portador de DM tipo 2 se apresenta na UBS solicitando renovação de receita. Faz uso de Gliclazida 60mg e Metformina 500mg de forma regular, porém não faz acompanhamento médico com frequência. É sedentário, faz dieta apenas com restrição de açúcar, ingere bebida alcoólica nos fins de semana e é fumante. Nega outros sintomas.\nAo exame apresenta peso=86kg, altura=1,68m, PA=140x95mmHg, FC=78bpm. Não apresenta alterações ao exame segmentar.\nAssinale a resposta certa:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Deve-se orientar mudanças no estilo de vida e solicitar retorno após 6 meses"
+    },
+    {
+     "l": "b",
+     "t": "O paciente possui muito poucos fatores de risco para desenvolvimento de hipertensão arterial sistêmica"
+    },
+    {
+     "l": "c",
+     "t": "Deve-se solicitar MRPA/MAPA"
+    },
+    {
+     "l": "d",
+     "t": "Podemos, nesse momento, acrescentar o diagnóstico de hipertensão arterial sistêmica para esse paciente"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q4",
+   "n": 4,
+   "s": "Paciente sexo feminino, 29 anos, referindo que há 02 dias passou a cursar com quadro de dor em face, adinamia, mialgia difusa, febre (maior valor TAx: 39,2 °C) e tosse seca com piora a deitar.\nAM: nega comorbidades. Nega alergia medicamentosa.\nAo exame: BEG e N, acianótica, eupneica, febril (38,8 °C), corada, hidratada, PA: 120x70mmHg, FC: 92bpm / Seg.cef.: observado gotejamento pós-nasal com aspecto de exsudato / AR: MVBD sem RA / ACV: BRNF, sem sopros / SN: LOTE, sem déficits focais; sem rigidez de nuca.\nAssinale a escolha terapêutica antibacteriana adequada para esse quadro:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Cefalexina 500 mg, VO, de 06/06 horas"
+    },
+    {
+     "l": "b",
+     "t": "Amoxicilina 500 mg, VO, de 08/08 horas"
+    },
+    {
+     "l": "c",
+     "t": "Amoxicilina / Clavulanato 500 / 125 mg, VO, de 08/08 horas"
+    },
+    {
+     "l": "d",
+     "t": "Levofloxacino 500 mg, VO, dia"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q5",
+   "n": 5,
+   "s": "Para escolha antimicrobiana ideal algumas características são importantes como:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Ação bactericida, Espectro o mais amplo possível, Melhor comodidade posológica"
+    },
+    {
+     "l": "b",
+     "t": "Ação bactericida, Espectro o mais específico possível, Melhor comodidade posológica"
+    },
+    {
+     "l": "c",
+     "t": "Ação bacteriostática, Espectro o mais amplo possível, Melhor comodidade posológica"
+    },
+    {
+     "l": "d",
+     "t": "Ação bacteriostática, Espectro o mais específico possível, Melhor comodidade posológica"
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q6",
+   "n": 6,
+   "s": "Paciente masculino de 18 anos, sem comorbidades, desenvolveu cefaleia e febre de 41ºC há 18h. Nas duas horas seguintes, ele apresentou rigidez de nuca e vômitos. Foi levado ao Pronto Socorro, quando passou a apresentar um estado mental alterado. Ao exame, apresentava frequência cardíaca de 140 bpm, a pressão arterial é de 120/80 mmHg, a frequência respiratória é de 26 ipm e a temperatura é de 40ºC; sinal de Kernig e Brudzinski positivos. Hemograma com 28 mil leucócitos e 16% de bastonetes.",
+   "o": [
+    {
+     "l": "a",
+     "t": "O Sinal de Brudzinski positivo é um achado físico consistente em um paciente com meningite. Para realizá-lo, deixamos o paciente em decúbito dorsal, as pernas são flexionadas na altura da articulação coxofemoral e do joelho a 90°, resultando em dor com a extensão da perna."
+    },
+    {
+     "l": "b",
+     "t": "A Ceftriaxona é antibiótico de escolha para pacientes nesta idade com suspeita de meningite bacteriana."
+    },
+    {
+     "l": "c",
+     "t": "O sinal de Kernig positivo é um achado físico consistente em um paciente com meningite. Para realizá-lo, deixamos o paciente em decúbito dorsal, o pescoço é passivamente flexionado, resultando em flexão involuntária do joelho e da articulação coxofemoral."
+    },
+    {
+     "l": "d",
+     "t": "Caso não haja a possibilidade de realizar estudo do líquor no Pronto Socorro, devemos adiar a antibioticoterapia até o paciente seja transferido para unidade hospitalar."
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q7",
+   "n": 7,
+   "s": "Paciente do sexo feminino, 66 anos, portadora de Hipertensão Arterial Sistêmica há 10 anos. Na avaliação cardiovascular recente, o médico assistente introduziu um fibrato para controle de hipertrigliceridemia. Foi identificado também alteração do metabolismo dos carboidratos, caracterizada por glicemia de jejum= 129 mg/dl e hemoglobina glicada= 6,4%. A ultrassonografia revelou esteatose hepática e há aumento de enzimas hepáticas. Ao exame físico, Índice de Massa Corpórea = 29 e circunferência abdominal= 90 cm. Não há história pessoal de ingesta alcoólica importante ou transfusão sanguínea.\nQual a fisiopatologia da patologia de base e qual as alterações laboratoriais abaixo são esperadas nessa situação?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Deficiência Relativa de Insulina, TGO (AST) > TGP (ALT), além de LDL colesterol alto."
+    },
+    {
+     "l": "b",
+     "t": "Resistência periférica à ação da insulina, TGO (AST) > TGP (ALT), além de peptídeo C baixo."
+    },
+    {
+     "l": "c",
+     "t": "Resistência hepática e periférica à ação da insulina, TGP (ALT) > TGO (AST), além de ácido úrico alto."
+    },
+    {
+     "l": "d",
+     "t": "Deficiência de insulina, TGP (ALT) > TGO (AST), além HDL baixo."
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q8",
+   "n": 8,
+   "s": "As crises e pseudo crises hipertensivas podem ser diferenciadas em 3 grandes grupos que possuem características não tão fáceis de serem diferenciadas na prática, porém, devemos ficar atentos as suas definições para realizar o tratamento adequado, sem prejuízo ao paciente. Levando em consideração o enunciado, responda:",
+   "o": [
+    {
+     "l": "a",
+     "t": "A urgência hipertensiva é caracterizada por níveis tensionais elevados, levando risco iminente de morbimortalidade do paciente, provocando lesão de órgão alvo;"
+    },
+    {
+     "l": "b",
+     "t": "Toda crise hipertensiva deve ser manejada com drogas antihipertensivas venosas, pois levam risco importante de prejuízo à vida do paciente;"
+    },
+    {
+     "l": "c",
+     "t": "A emergencia hipertensiva é caracterizada por níveis tensionais elevados, devendo ser manejada inicialmente com anti-hipertensivas;"
+    },
+    {
+     "l": "d",
+     "t": "A pseudocrise hipertensiva é definida por níveis tensionais elevados provocados pelos sintomas e não o contrário, sendo apropriado utilizar apenas sintomáticos e medidas não farmacológicas;"
+    }
+   ],
+   "g": "d",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q9",
+   "n": 9,
+   "s": "Paciente de 56 anos com queixa de dor epigástrica persistente há cerca de 4 meses sem fatores de piora ou melhora, associada a perda ponderal de 5Kg. Ao exame físico abdominal não apresenta nada digno de nota. Qual a melhor conduta a ser adotada para o paciente?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Solicitar endoscopia digestiva alta para descartar neoplasia"
+    },
+    {
+     "l": "b",
+     "t": "Introduzir inibidor de bomba dose plena por 6 semanas e reavaliar"
+    },
+    {
+     "l": "c",
+     "t": "Solicitar ultrassonografia de abdome total uma vez que a colelitíase pode apresentar sintomas semelhantes"
+    },
+    {
+     "l": "d",
+     "t": "Iniciar com bloqueador H2 e medidas comportamentais e reavaliar em 8 semanas"
+    }
+   ],
+   "g": "a",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q10",
+   "n": 10,
+   "s": "o câncer colorretal é uma das principais causas de óbito entre as neoplasias. Programas de rastreamento primário são um grande desafio mostrando melhora significativa na sobrevida . São fatores de risco para o câncer colorretal:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Pessoas do sexo masculino, idade acima de 60 anos e antecedente de câncer de próstata"
+    },
+    {
+     "l": "b",
+     "t": "Dieta rica em gordura animal, idade acima de 50 anos e historia familiar de câncer ou adenoma colorretal"
+    },
+    {
+     "l": "c",
+     "t": "Pessoas do sexo feminino, historia de câncer ovariano após 60 anos , antecedente de pólipo inflamatório"
+    },
+    {
+     "l": "d",
+     "t": "Populações de áreas menos desenvolvidas , tabagismo e dieta rica em fibras"
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q11",
+   "n": 11,
+   "s": "J.R.S., 35 anos, sexo masculino, sem comorbidades, compareceu no ambulatório de pequenas cirurgias com tumoração em dorso (região escapular esquerda). A médica que o avaliou suspeitou tratar-se de lipoma por ser uma tumoração bem delimitada de crescimento lento, consistência fibroelástica, não aderida a planos profundos e sem sinais de flogose local, medindo 3cm em seu maior diâmetro, sendo indicada remoção cirúrgica da lesão. Com relação a conduta mais apropriada neste caso, assinale a alternativa correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Os pequenos tumores de partes moles devem ser retirados em 2 tempos – no primeiro momento, remoção parcial apenas para diagnóstico histopatológico."
+    },
+    {
+     "l": "b",
+     "t": "Em virtude das características clínicas da tumoração, não é necessário o envio do material para diagnóstico histopatológico."
+    },
+    {
+     "l": "c",
+     "t": "Considerando a idade, tipo de lesão e ausência de comorbidades, não se faz necessária a realização de exames médicos pré-operatórios."
+    },
+    {
+     "l": "d",
+     "t": "A antibioticoterapia pós-operatória está indicada para se evitar formação de abscesso no local anteriormente ocupado pelo lipoma."
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q12",
+   "n": 12,
+   "s": "Correlacione os sinais e sintomas clínicos com o possível agente da intoxicação exógena. E indique a proposição verdadeira",
+   "o": [
+    {
+     "l": "a",
+     "t": "Midríase, taquicardia, hipertensão e sudorese excessiva = Intoxicações por carbamato e organofosforados;"
+    },
+    {
+     "l": "b",
+     "t": "Sonolência, bradicardia, bradipneia e hipotensão = Intoxicação por acetaminofeno;"
+    },
+    {
+     "l": "c",
+     "t": "Miose, bradipneia, vômitos, obstipação e hipotensão = Intoxicação por opioides;"
+    },
+    {
+     "l": "d",
+     "t": "Taquipneia, bradicardia, miose e sialorreia = Intoxicação por simpaticomiméticos;"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q13",
+   "n": 13,
+   "s": "Paciente do sexo masculino, 65 anos, auxiliar de escritório.\nTabagista por 30 anos, fuma 10 cigarros por dia durante este período. Vem ao seu médico com queixas de dispneia a esforços do dia a dia, como caminhar no plano por 200 m. Refere tosse e secreção branca por 10 anos, pela manhã.\nNão possui outras doenças, seu exame físico é normal.\n01) Qual o melhor exame para ser diagnosticada mais precocemente a Doença Pulmonar Obstrutiva Crônica (DPOC) no ambiente de atenção básica?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Espirometria com broncodilatador"
+    },
+    {
+     "l": "b",
+     "t": "Gasometria arterial"
+    },
+    {
+     "l": "c",
+     "t": "Espirometria simples ( sem broncodilatador)"
+    },
+    {
+     "l": "d",
+     "t": "Radiografia de tórax"
+    }
+   ],
+   "g": "a",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q14",
+   "n": 14,
+   "s": "Paciente do sexo feminino, 43 anos, obesa, sedentária, com quadro de úlcera em região de maléolo medial de perna esquerda há 6 meses. Não refere dor na úlcera e ao exame físico identificamos presença de tecido de granulação e algumas áreas com esfacelos, sem hiperemia ou outros sinais flogísticos. Considerando a etiologia mais provável da úlcera, quais os pilares no tratamento do caso?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Terapia compressiva e cuidados de higiene da ferida"
+    },
+    {
+     "l": "b",
+     "t": "Cilostazol e cuidados de higiene da ferida"
+    },
+    {
+     "l": "c",
+     "t": "Cuidados de higiene da ferida e antibioticoterapia oral"
+    },
+    {
+     "l": "d",
+     "t": "Revascularização e cuidados de higiene da ferida"
+    }
+   ],
+   "g": "a",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q15",
+   "n": 15,
+   "s": "Você é médico plantonista de um Hospital de emergência que também é referência em trauma. Os cirurgiões da porta estão no centro cirúrgico, e você irá responder pelo atendimento inicial de um homem de 22 anos que caiu de moto, e estava sem capacete. Ele é levado pela população sem qualquer suporte pré-hospitalar. Na sala de emergência você observa uma deformidade craniana em região parietal à direita e uma ventilação irregular. O paciente está comatoso, com a avaliação da Escala de Coma de Glasgow de 6 (AO1RV1RM4), e pupilas assimétricas e sem fotorreação.\nVocê levará 15 minutos de deslocamento até a chegada no hospital de destino.\nQual seria a conduta mais adequada?",
+   "o": [
+    {
+     "l": "a",
+     "t": "A hipertensão tem um efeito protetor, e por isso, devem ser mantidos valores acima de PAS acima de 180 mmHg."
+    },
+    {
+     "l": "b",
+     "t": "As condições prioritárias neste atendimento incluem evitar a hipotensão e a hipoventilação."
+    },
+    {
+     "l": "c",
+     "t": "Os achados clínicos são compatíveis com aumento da pressão intracraniana, sem herniação encefálica."
+    },
+    {
+     "l": "d",
+     "t": "A realização de uma tomografia de crânio sem contraste deve ser obtida antes de outros procedimentos mais invasivos"
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q16",
+   "n": 16,
+   "s": "No ambulatório de Clínica Médica do ADAB foi atendido um indivíduo do sexo masculino, 25 anos, não tabagista, com história de febre vespertina, sudorese noturna, perda ponderal de 7 kg ( não estava fazendo dieta) e dispneia a grandes esforços associado com tosse com escassa produção hialina ( mucoide) há 1 mês de evolução. O exame clínico revelou redução do murmúrio vesicular à direita, na base, e o mesmo trazia um radiograma de tórax, visualizado na questão. Para o diagnóstico de tuberculose neste caso, estaria indicado:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Na apresentação clínica em questão, faz-se necessário, além da análise do líquido pleural com a dosagem da enzima Adenosina Deaminase, a identificação de Bacilos Alcool Acido Resistentes no líquido para que se firme o diagnóstico de Tuberculose Pleural."
+    },
+    {
+     "l": "b",
+     "t": "Para este caso em questão, a história clínica presente , por ser típica, torna-se suficiente para se firmar o diagnóstico e iniciar o tratamento, após a notificação do caso."
+    },
+    {
+     "l": "c",
+     "t": "Encontrar um nível alto de Adenosina Deaminase no líquido pleural, em conjunto com um granuloma com células gigantes e necrose caseosa, mesmo sem a presença de Bacilos Alcool Acido Resistentes (BAAR) é suficiente para o diagnóstico de Tuberculose neste caso."
+    },
+    {
+     "l": "d",
+     "t": "Faz-se necessário a pesquisa de Bacilos Alcool Acido Resistente (BAAR) no escarro deste paciente, sendo necessário encontrá-los para firmar o diagnóstico de Tuberculose."
+    }
+   ],
+   "g": "c",
+   "img": "img/s10-2020-p2-rx.jpg",
+   "a": "Internato",
+   "imgd": "Radiografia de tórax do paciente, com redução do murmúrio vesicular à direita na base."
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q17",
+   "n": 17,
+   "s": "Você é médico plantonista de uma unidade de resgate de rodovias. O cenário é de uma colisão frontal, onde o motorista é um homem de 25 anos que está preso às ferragens. Após 10 minutos de atendimento em cena, ainda dentro do veículo (enquanto era feito o procedimento de desencarceramento da vítima), você observa uma piora no estado neurológico da vítima, que apresentava um evidente TCE. A avaliação da Escala de Coma de Glasgow na abordagem inicial era de 12, evoluiu para 10, e neste momento está em 07. Você considera uma intervenção avançadas nas vias aéreas. O resgate aéreo já está chegando na cena, e por helicóptero, você levaria 6 minutos até a chegada no hospital de destino.\nQual seria a conduta mais adequada?",
+   "o": [
+    {
+     "l": "a",
+     "t": "A drenagem torácica deverá ser executada antes da intubação orotraqueal, caso seja identificado um pneumotórax hipertensivo."
+    },
+    {
+     "l": "b",
+     "t": "Uma intervenção avançada nas vias aéreas pode ser feita ainda dentro do carro, com técnica adaptada (\"face a face\"). Uma intervenção avançada nas vias aéreas pode ser feita ainda dentro do carro, com técnica adaptada (\"face a face\")."
+    },
+    {
+     "l": "c",
+     "t": "Caso a vítima seja retirada do carro antes da chegada do helicóptero de resgate, seria preferível realizar uma via aérea extra-glótica"
+    },
+    {
+     "l": "d",
+     "t": "Como não é possível afastar outras lesões graves associadas, como choque circulatório, a intubação neste paciente, se instabilidade hemodinâmica, está contraindicada no cenário de APH."
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q18",
+   "n": 18,
+   "s": "Homem, 57 anos, é atendido no ambulatório com quadro de disfagia progressiva há 6 meses acompanhada por emagrecimento de 20% do peso habitual. Refere conseguir ingerir apenas líquidos, com bastante dificuldade e regurgitação. Traz EDA que evidencia carcinoma de esôfago que se inicia a 32cm da arcada dentária superior, não permitindo a passagem do aparelho. Qual a conduta inicial para este paciente?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Quimiorradioterapia exclusiva sem tratamento cirúrgico definitivo."
+    },
+    {
+     "l": "b",
+     "t": "Esofagectomia subtotal com linfadenectomia torácica e abdominal."
+    },
+    {
+     "l": "c",
+     "t": "Quimiorradioterapia neoadjuvante seguida de cirurgia."
+    },
+    {
+     "l": "d",
+     "t": "Providenciar uma via de alimentação (sonda nasoenteral ou gastrostomia)."
+    }
+   ],
+   "g": "d",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q19",
+   "n": 19,
+   "s": "L.R.L, sexo feminino, 20 anos, parda, estudante, natural de Feira de Santana e procedente de Salvador. Paciente com história de pirose retroesternal há 5 anos. Anteriormente o sintoma se apresentava de forma esporádica, mas nos últimos 6 meses, a frequência e a intensidade dos episódios aumentaram. Atualmente apresenta episódios todos os dias da semana com piora após refeições volumosas e após deitar-se, além de ser acompanhada de regurgitação; sem fator de melhora. Refere que associado a esses sintomas, apresenta tosse seca e rouquidão. Nega uso de medicamentos contínuos e alergias. Nega tabagismo e etilismo.\nNo diagnóstico da DRGE, assinale a opção correta.",
+   "o": [
+    {
+     "l": "a",
+     "t": "A endoscopia digestiva alta é o exame de escolha no diagnóstico de lesões teciduais causadas pela DRGE, pois avalia a gravidade da esofagite e permite biópsias dirigidas."
+    },
+    {
+     "l": "b",
+     "t": "A realização de biópsias esofágicas deve ser rotineira quando a EDA for normal, visando detectar esofagite microscópica."
+    },
+    {
+     "l": "c",
+     "t": "A maioria dos pacientes com sintomas típicos de DRGE apresentam esofagite macroscópica evidenciada em exame de endoscopia digestiva alta (EDA)."
+    },
+    {
+     "l": "d",
+     "t": "A manometria esofágica é excelente método diagnóstico em casos suspeitos da DRGE com EDA normal."
+    }
+   ],
+   "g": "a",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q20",
+   "n": 20,
+   "s": "Sobre as manifestações clínicas da infecção pelo HIV, é CORRETO afirmar:",
+   "o": [
+    {
+     "l": "a",
+     "t": "a fase latente é caracterizada por um período assintomático que dura poucos meses até evolução para estágio AIDS."
+    },
+    {
+     "l": "b",
+     "t": "o HIV pode causar dano direto a alguns órgãos e tecidos, como coração, rins e sistema nervoso central."
+    },
+    {
+     "l": "c",
+     "t": "AIDS é o estágio final da infecção pelo HIV, sendo caracterizada pela presença de doenças oportunistas de origem exclusivamente infecciosa."
+    },
+    {
+     "l": "d",
+     "t": "a síndrome retroviral aguda ocorre na minoria dos indivíduos que se infectam pelo HIV."
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q21",
+   "n": 21,
+   "s": "Um homem de 38 anos de idade é admitido com dor abdominal e parada de evacuação há 3 dias, além de parada de eliminação de flatos há 1 dia. Nega uso de medicamentos ou doenças conhecidas. História de apendicectomia aos 18 anos. Exame físico direcionado: regular estado geral, PA 120x 80 mmHg, FC 88 bpm, abdome distendido, doloroso difusamente, hipertimpânico. Toque retal com fezes em ampola retal, palpação inguinal sem particularidades. Caso a principal hipótese diagnóstica se confirme em exames subsidiários, o manejo do paciente neste momento será, além da passagem de sonda nasogástrica e hidratação:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Observação clínica"
+    },
+    {
+     "l": "b",
+     "t": "Colonoscopia"
+    },
+    {
+     "l": "c",
+     "t": "Videolaparoscopia exploradora"
+    },
+    {
+     "l": "d",
+     "t": "Laparotomia exploradora"
+    }
+   ],
+   "g": "a",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q22",
+   "n": 22,
+   "s": "Paciente sexo feminino, 69 anos, levada para emergência com quadro de tremores generalizados, voz trêmula e chorosa após ter presenciado atropelamento de familiar. Ao ser questionada sobre o que estava sentindo, queixou-se de \"nervosismo\".\nAM: nega comorbidades. Nega alergias.\nAo exame físico: BEG e N, acianótica, eupneica, corada, hidratada, chorosa, voz trêmula / PA: 190 x 100 mmHg; FC: 96 bpm / AR: MVBD sem RA / ACV: BRNF / SN: LOTE; sem déficits focais; sem rigidez de nuca; pupilas fotorreagentes, isocóricas.\nAssinale a alternativa correta diante do quadro:",
+   "o": [
+    {
+     "l": "a",
+     "t": "A medicação recomendada para essa situação seria Clonazepam via oral"
+    },
+    {
+     "l": "b",
+     "t": "A medicação recomendada para essa situação seria Diazepam, intravenoso"
+    },
+    {
+     "l": "c",
+     "t": "Devemos também prescrever Captopril ou Atensina para controle da pressão arterial"
+    },
+    {
+     "l": "d",
+     "t": "A medicação recomendada para essa situação seria Diazepam, intramuscular"
+    }
+   ],
+   "g": "a",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q23",
+   "n": 23,
+   "s": "A.P.B, sexo feminino, 45 anos é internada com quadro de dor em abdome superior, irradiando para dorso, associada a náuseas e vômitos. Exame físico: FC 90bpm, PA 110 x 80 mmHg, abdome doloroso a palpação em abdome superior, sem irritação peritoneal. Exames de laboratório revelam presença de leucocitose e elevação dos níveis de amilase e lipase. Ultrassonografia de abdome demostra presença de litíase biliar, sem sinais de colecistite. Qual a conduta indicada?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Hidratação, dieta zero, analgesia e realização de imediato de tomografia computadorizada para definir melhor momento para colecistectomia videolaparoscópica"
+    },
+    {
+     "l": "b",
+     "t": "Hidratação, dieta zero, analgesia e realização de colecistectomia videolaparoscópica após normalização dos níveis de amilase."
+    },
+    {
+     "l": "c",
+     "t": "Hidratação, dieta zero, analgesia e realização de colecistectomia videolaparoscópica após melhora do quadro de pancreatite aguda"
+    },
+    {
+     "l": "d",
+     "t": "Hidratação, dieta zero, analgesia e realização de colecistectomia videolaparoscópica após 4 a 6 semanas"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q24",
+   "n": 24,
+   "s": "Paciente do sexo masculino, hipertenso, diabético, dislipidêmico, tabagista e sedentário, dá entrada na unidade de emergência com quadro de hemiparesia direita, acompanhada de paralisia facial esquerda e incapacidade de olhar para esquerda. Realizou tomografia de crânio que mostrou um infarto encefálico. Diante dos achados do exame físico, podemos afirmar que o quadro clínico deveu-se a uma oclusão no seguinte território vascular:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Artéria cerebral média."
+    },
+    {
+     "l": "b",
+     "t": "Artéria basilar."
+    },
+    {
+     "l": "c",
+     "t": "Artéria cerebral posterior."
+    },
+    {
+     "l": "d",
+     "t": "Artéria cerebral anterior."
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q25",
+   "n": 25,
+   "s": "A senhora Maria Souza, comparece à UPA do Bomfim referindo \"caroço na virilha\" esquerda há +/- 3 meses, doloroso, que aumenta com os esforços e diminui ao repouso. O médico que a examina observa tumoração de 2 cm, redutível, abaixo do ligamento inguinal esquerdo. Face ao exposto, assinale a assertiva verdadeira:",
+   "o": [
+    {
+     "l": "a",
+     "t": "A técnica de McVay deve ser indicada para o tratamento."
+    },
+    {
+     "l": "b",
+     "t": "A técnica de Nyhus deve ser indicada para o tratamento."
+    },
+    {
+     "l": "c",
+     "t": "A técnica de Bassini deve ser indicada para o tratamento."
+    },
+    {
+     "l": "d",
+     "t": "A técnica de Lichtenstein deve ser indicada para o tratamento."
+    }
+   ],
+   "g": "a",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q26",
+   "n": 26,
+   "s": "Diagnosticada como portadora da doença do refluxo gastroesofágico há 5 anos e após falha no tratamento clínico, o cirurgião explica à senhora Cláudia Lacerda, 30 anos, que ela deverá ser submetida a tratamento cirúrgico. Assinale a opção correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Cirurgia de Billroth"
+    },
+    {
+     "l": "b",
+     "t": "Cirurgia de Heller"
+    },
+    {
+     "l": "c",
+     "t": "Cirurgia de Nissen"
+    },
+    {
+     "l": "d",
+     "t": "Cirurgia de Pinotti"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q27",
+   "n": 27,
+   "s": "Joana, 51 anos, deu entrada em unidade de pronto atendimento com quadro de confusão mental, levada por filha que a encontrou em casa. Filha refere queixa de febre, tosse com expectoração amarelada há 5 dias, antes do quadro neurológico. Nas últimas 24 horas começou a apresentar queixa de falta de ar. É diabética, em uso de metformina regularmente.\nAo exame físico apresenta-se em regular estado geral, bom estado nutricional, desorientada no tempo e espaço, febril ao toque, corada, anictérica, mucosas normocoradas.\nFC: 105 bpm, FR: 34 ipm, TA: 100x60 mmHg\nAp resp: creptos em 1/3 médio hemitórax direito\nDemais segmentos sem alterações.\nDiante do quadro clínico exposto, qual regime de tratamento (ambulatorial ou internamento hospitalar), etiologia mais provável e tratamento recomendado para este paciente, dentre as assertivas abaixo?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Hospitalar, Neisseria meningitidis e penicilina cristalina"
+    },
+    {
+     "l": "b",
+     "t": "Ambulatorial, Staphylococcus aureus e cefalexina"
+    },
+    {
+     "l": "c",
+     "t": "Hospitalar, Escherichia coli e ceftriaxone"
+    },
+    {
+     "l": "d",
+     "t": "Hospitalar, Streptococcus pneumoniae e amoxicilina+ clavulanato"
+    }
+   ],
+   "g": "d",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q28",
+   "n": 28,
+   "s": "Paciente idosa, portadora de ICC, usuária de diversas medicações que não sabe especificar, admitida na UTI, no pós operatório imediato de herniorrafia umbilical, com leve desconforto respiratório, sem outros comemorativos, seguindo vigil, lucida e sem deficits, FR 22ipm, TA: 170x90mmHg, FC 88bpm. Foram solicitados exames laboratoriais com evidencia de hiponatremia, Na 129.\nEm relação ao distúrbio eletrolítico, qual melhor conduta?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Marcar revisão com cardiologista, para controle posterior das medicações que faz uso"
+    },
+    {
+     "l": "b",
+     "t": "Suspender medicações causadoras de hiponatremia caso faça uso, controle do balanço hídrico, repor sodio a 3% e vigilância neurológica"
+    },
+    {
+     "l": "c",
+     "t": "Suspender medicações causadoras de hiponatremia caso faça uso, controle do balanço hídrico, seriar sódio sérico e vigilância neurológica"
+    },
+    {
+     "l": "d",
+     "t": "Suspender medicações causadoras de hiponatremia caso faça uso, associar furosemida e ater a variação abrupta de sódio tolerando delta de até 20mEq dia"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q29",
+   "n": 29,
+   "s": "Um homem de 53 anos é admitido na emergência com sangramento do trato gastrointestinal superior. Ele tem um histórico de hepatite C crônica e cirrose, mas se sentiu bem até esta manhã, quando teve hematêmese. A esofagogastroduodenoscopia no pronto-socorro mostrou grandes varizes esofágicas, as quais foram ligadas. Não apresenta outras queixas. Os achados do exame físico incluem: pressão arterial 120/60 mm Hg, frequência cardíaca 62 batimentos por minuto, alerta e orientado, esplenomegalia e ausência de ascite ou edema. Os resultados dos estudos de laboratório são os seguintes: hemoglobina 9,2 g / L, contagem de plaquetas 55 × 109 / L, aspartato aminotransferase 84 U / L, alanina aminotransferase 75 U / L, bilirrubina total 1,2 mg / dL, albumina 2,0 g / dL e TP 50%. A ultrassonografia abdominal não mostra massa hepática, redução volumétrica do fígado com sinais de fibrose hepática, sinais de hipertensão portal, esplenomegalia e ascite.\nQual das seguintes opções você recomendaria agora como melhor opção terapêutica ?",
+   "o": [
+    {
+     "l": "a",
+     "t": "A ligadura é a única medida necessária no momento."
+    },
+    {
+     "l": "b",
+     "t": "Antibioticoterapia (Norfloxacina ou ceftriaxona) e Uso de droga vasoativa( octreotide, somatostatina ou terlipressina)"
+    },
+    {
+     "l": "c",
+     "t": "Transfusão de 2 unidades de concentrado de glóbulos vermelhos associado ao Uso de droga vasoativa( octreotide, somatostatina ou terlipressina)"
+    },
+    {
+     "l": "d",
+     "t": "Realização de Transjugular-intrahepatic-portosystemic-shunt (TIPS)"
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-integrada-2020-2.q30",
+   "n": 30,
+   "s": "Homem, 76 anos internado em UTI devido a pneumonia bacteriana. Evoluiu há 1 dia com dor abdominal inespecífica, mais acentuada no abdome superior. Ao exame físico confuso, FC 90bpm, PA 90 x 60 mmHg em uso de noradrenalina, Sat 92% em uso de máscara de O2. Abdome com dor a palpação em hipocôndrio direito. Exames complementares: Leuco 19500, Bilirrubinas totais 3,8, PCR 170, APACHE2 19. USG de abdome: vesícula biliar distendida com borramento de planos adiposos adjacentes, cálculo de 1,0 cm em infundíbulo, sem dilatação de vias biliares. Qual a conduta mais adequada neste momento?",
+   "o": [
+    {
+     "l": "a",
+     "t": "CPRE (Colangiografia endoscópica retrógrada com papilotomia)"
+    },
+    {
+     "l": "b",
+     "t": "Drenagem percutânea da vesícula biliar"
+    },
+    {
+     "l": "c",
+     "t": "Colecistectomia por laparotomia com colangiografia"
+    },
+    {
+     "l": "d",
+     "t": "Colecistectomia laparoscópica com colangiografia"
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  }
+ ]
+}

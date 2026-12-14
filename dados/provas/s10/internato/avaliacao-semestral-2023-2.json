@@ -1,0 +1,764 @@
+{
+ "id": "s10-internato-avaliacao-semestral-2023-2",
+ "semestre": "s10",
+ "materia": "s10-internato",
+ "titulo": "Avaliação Semestral 2023.2",
+ "periodo": "2023.2",
+ "ordem": 4,
+ "questoes": [
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q1",
+   "n": 1,
+   "s": "Paciente sexo feminino, 25 anos, referindo que há 48 horas passou a cursar com dor abdominal difusa, de média intensidade, tipo cólica associada a náuseas, vômitos (08 episódios), diarreia (04 dejeções, sem muco ou sangue) e febre (maior valor de TAx. Foi 38,1 °C). Há 02 horas passou a apresentar piora de intensidade da dor abdominal (9 – 10), o que motivou ida à emergência. Sem outras queixas.\nAM: nega comorbidades.Refere alergia medicamentosa ao Plamet (Bromoprida).\nExame físico sem alterações significativas.\nDiante do quadro descrito acima, para controle álgico, assinale a prescrição mais apropriada para essa paciente:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Dipirona 1 grama, IV + Cetoprofeno 100 mg, IV"
+    },
+    {
+     "l": "b",
+     "t": "Dipirona 1 grama,VO + Cetoprofeno 100 mg,VO."
+    },
+    {
+     "l": "c",
+     "t": "Dipirona 1 grama, IV e Escopolamina 20 mg, IV"
+    },
+    {
+     "l": "d",
+     "t": "Paracetamol 750 mg, VO + Dipirona 1 grama, IV"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q2",
+   "n": 2,
+   "s": "Paciente sexo feminino, 19 anos, com diagnóstico de faringoamigdalite viral há 02 dias. Há 24 horas passou a fazer uso de corticoide (Predsinolona) e “pastilhas para garganta”. Procura emergência queixando-se de febre (37,9 °C) e manutenção da odinofagia, porém com menor intensidade.\nAM: nega comorbidades. Refere alergia a Novalgina / Anador.\nAssinale a alternativa correta diante do quadro:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Importante associar a prescrição do analgésico / antitérmico um antibiótico."
+    },
+    {
+     "l": "b",
+     "t": "Podemos prescrever para casa Dipirona 500 mg, VO, de 06/06 horas"
+    },
+    {
+     "l": "c",
+     "t": "Podemos prescrever para uso ambulatorial Dipirona 1 grama, VO, de 06/06 horas"
+    },
+    {
+     "l": "d",
+     "t": "Podemos prescrever para uso ambulatorial Paracetamol 750 mg, VO, de 06/06 horas"
+    }
+   ],
+   "g": "d",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q3",
+   "n": 3,
+   "s": "Homem, 23 anos, encaminhado ao serviço de referência de Aids, pelo HEMOBA por uma sorologia positiva para vírus de imunodeficiência humana. Ele não apresenta queixas. Exame físico: sem alterações. A Terapia Antirretroviral (TARV) deverá ser prescrita:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Quando houver contagem de linfócitos T-CD4+ menor que 500 céls/ml"
+    },
+    {
+     "l": "b",
+     "t": "Quando apresentar carga viral detectável em qualquer nível"
+    },
+    {
+     "l": "c",
+     "t": "Independentemente da carga viral e da contagem de linfócitos T-CD4+"
+    },
+    {
+     "l": "d",
+     "t": "Quando apresentar uma doença oportunista"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q4",
+   "n": 4,
+   "s": "Paciente de 63 anos de idade, portador de insuficiência Cardíaca, vinha em uso irregular das medicações, cursando com dispneia franca há 2 horas. Ao exame, paciente encontrava-se taquipneico, estase de jugular, creptos difusos em pulmões bilateralmente. Sinais vitais: PA: 180 x 120 mmHg; FC: 108bpm; SPO2: 88% em AA; FR: 28ipm; Temp. Axilar: 35,6 ºC. ECG negativo para isquemia.\nAlém da suplementação de oxigênio qual a MELHOR medida para o paciente em questão dentre às abaixo:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Furosemida venosa 1mg por kilo de peso (dose de ataque) e morfina venosa"
+    },
+    {
+     "l": "b",
+     "t": "Intubação orotraqueal e dobutamina"
+    },
+    {
+     "l": "c",
+     "t": "Iniciar nitroglicerina venosa (Tridil) e Ventilação por pressão não invasiva (VNI)"
+    },
+    {
+     "l": "d",
+     "t": "Betabloqueador venoso e nitroprussiato de sódio (Nipride)"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q5",
+   "n": 5,
+   "s": "Você é médico plantonista do SAMU 192. O cenário é de um capotamento veicular, onde o passageiro é um homem de 32 anos que foi ejetado do veículo. Ao chegar na cena, você observa o paciente sentado no chão e apoiado pelos próprios membros superiores, com desconforto respiratório visível. Você observa também uma assimetria torácica, e um movimento torácico paradoxal, e ausculta um murmúrio vesicular bastante diminuído unilateralmente. O paciente está agitado, pálido e cianótico, e o oxímetro de pulso não tem uma marcação precisa. Neste momento, o paciente tosse com rajas de sangue, e não consegue completar frases. Você levará 15minutos de deslocamento até a chegada no hospital de destino.\nQual seria a conduta mais adequada?",
+   "o": [
+    {
+     "l": "a",
+     "t": "A intubação orotraqueal seria a melhor opção de tratamento, devendo ser feita de imediato, ainda no APH."
+    },
+    {
+     "l": "b",
+     "t": "Ao colocar este paciente na ambulância, o mesmo deverá ser imobilizado em prancha rígida em decúbito dorsal, e ser transportado rapidamente. Caso a vítima seja retirada do carro antes da chegada do helicóptero de resgate, seria preferível realizar uma via aérea extra-glótica"
+    },
+    {
+     "l": "c",
+     "t": "A drenagem torácica é um procedimento bem indicado neste ambiente."
+    },
+    {
+     "l": "d",
+     "t": "As intervenções menos complexas e mais rápidas (como descompressão torácica, oxigênio suplementar, elevação da cabeceira) podem ser eficientes em melhorar a ventilação do paciente durante o transporte"
+    }
+   ],
+   "g": "d",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q6",
+   "n": 6,
+   "s": "Um paciente de 26 anos, sexo feminino, vem para uma consulta de emergência na unidade de saúde referindo forte dor de cabeça, tonturas, dor no corpo e febre alta de início súbito há 2 dias. Ao realizar o exame físico, o médico verifica manchas avermelhadas na pele, principalmente na região de tórax. O paciente relata dor nas articulações ao realizar o movimento de abdução e adução dos braços. Ao final do exame, relata dor intensa atrás dos olhos, que piora com o movimento deles. Tendo em vista o relato, o possível diagnóstico é:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Influenza A"
+    },
+    {
+     "l": "b",
+     "t": "Dengue"
+    },
+    {
+     "l": "c",
+     "t": "COVID-19"
+    },
+    {
+     "l": "d",
+     "t": "Sarampo"
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q7",
+   "n": 7,
+   "s": "Paciente masculino, 70 anos, chega ao pronto socorro com tonturas há dois dias, e relata ser diabético há 15 anos com retinopatia diabética proliferativa, hipertensão arterial sistêmica e dislipidemia, em uso de insulinoterapia, Losartana, hidroclorotiazida e atorvastatina. Não sabe informar sobre doença renal prévia. Os achados laboratoriais ou de imagem que seriam mais compatíveis com doença renal crônica seriam:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Presença de sumário de urina com densidade elevada sem hematúria ou proteinúria;"
+    },
+    {
+     "l": "b",
+     "t": "Presença de anemia normocítica normocrômica no hemograma;"
+    },
+    {
+     "l": "c",
+     "t": "Rins reduzidos de tamanho e hiperecogênicos ao estudo ultrassonográfico"
+    },
+    {
+     "l": "d",
+     "t": "Presença de hipocalcemia e hiperfosfatemia."
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q8",
+   "n": 8,
+   "s": "O senhor Mário Menezes, 35 anos, com suspeita clínica de ser portador da doença do refluxo gastroesofágico, foi submetido a teste terapêutico com mudanças nos hábitos alimentares e bloqueador de bomba de prótons, porém sem obter resposta satisfatória quanto aos sintomas do refluxo. Assinale a opção correta a ser adotada pelo médico assistente:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Solicitar manometria esofágica"
+    },
+    {
+     "l": "b",
+     "t": "Solicitar estudo radiológico do esôfago, estômago e duodeno"
+    },
+    {
+     "l": "c",
+     "t": "Solicitar endoscopia digestiva alta"
+    },
+    {
+     "l": "d",
+     "t": "Solicitar phmetria esofágica"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q9",
+   "n": 9,
+   "s": "Homem de 60 anos com diagnóstico de hipertensão arterial há 10 anos. Em avaliação recente, apresentou glicemia de jejum= 109mg/dl e Hemoglobina glicada= 5,8%. Ao exame físico, Índice de Massa Corpórea = 31,5 e circunferência abdominal= 106 cm. Não há história pessoal de ingesta alcoolica importante ou transfusão sanguínea . Há história familiar de cirrose e hepatocarcinoma. Está sendo investigado por persistência dos níveis elevados de TGO, TGP e GGT; mantem albumina sérica e Tempo de Protrombina normais e Ferritina = 352 (vn=09 – 200).\nQual a alternativa abaixo reúne fatores fisiopatológicos, laboratoriais e etiológicos compatíveis com esse paciente acima descrito?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Deficiência de Insulina / TGP (ALT) > TGO (AST) / Ácido úrico elevado / Hemocromatose"
+    },
+    {
+     "l": "b",
+     "t": "Deficiência Relativa de Insulina / TGO (AST) > TGP (ALT) / LDL alto / Cirrose Criptogênica."
+    },
+    {
+     "l": "c",
+     "t": "Resistência hepática e periférica à ação da Insulina / TGP (ALT) > TGO (AST) / Microalbuminúria / Esteato Hepatite Não Alcoolica"
+    },
+    {
+     "l": "d",
+     "t": "Resistência periférica à ação da insulina / TGO (AST) > TGP (ALT) / HDL baixo / Hepatite Auto-Imune"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q10",
+   "n": 10,
+   "s": "Homem, 60 anos de idade, da entrada na UPA com queixa de febre, dor lombar, disúria e hematúria. Devido à hipotensão arterial, taquicardia e rebaixamento do nível de consciência é transferido à UTI, após avaliação inicial. Ao exame apresenta-se sonolento, com PA: 80x55mmhg, FR 28 ipm e temperatura axilar de 38°C. Além de coleta de hemoculturas, a conduta imediata mais adequada é:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Ressuscitação volêmica com cristaloide, prescrição de amoxicilina e início de dopamina."
+    },
+    {
+     "l": "b",
+     "t": "Ressuscitação volêmica com cristaloide, prescrição de ceftriaxone e dosagem de lactado."
+    },
+    {
+     "l": "c",
+     "t": "Ressuscitação volêmica com coloide, prescrição de amoxicilina e dosagem de lactato."
+    },
+    {
+     "l": "d",
+     "t": "Ressuscitação volêmica com coloide, prescrição de ceftriaxone e início de noradrenalina."
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q11",
+   "n": 11,
+   "s": "Homem, 57 anos, deu entrada na unidade básica de saúde com quadro de dor precordial opressiva com início há 4 horas. A dor era de forte intensidade, constrictiva, com irradiação para membro superior esquerdo e região interescapular, que durou 30 minutos. Apresenta diagnóstico de HAS e DM2 em uso de Losartana, Anlodipino e Metformina. Ao exame físico da chegada já apresentava melhora parcial da dor, referia apenas um leve desconforto torácico. PA: 170x90 em ambos os braços. FC: 75 bpm. ACV: RCR em 2T sem sopros. Pulsos Amplos e Simétricos AR: Pulmões Limpos. Realizou ECG (abaixo) e Exames laboratorias.\nLAB: Hb: 12,5; Na: 140; K: 4,0; Creat: 1,4; Ureia: 42; Troponina I: 0,08 (VN < 0,04)\nDiante do Exposto, qual seria a melhor conduta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Síndrome coronariana aguda com elevação do segmento ST. Fazer dose de ataque de AAS e Clopidogrel. Fazer Enoxeparina dose plena, controle pressórico com nitroglicerina e iniciar fibrinólise com Tenecteplase."
+    },
+    {
+     "l": "b",
+     "t": "Síndrome coronariana aguda sem elevação do segmento ST. Fazer dose de ataque de AAS e Clopidogrel. Fazer Enoxeparina dose plena, controle pressórico com nitroglicerina. Solicitar regulação para realizar cateterismo cardíaco, idealmente nas próximas 24h."
+    },
+    {
+     "l": "c",
+     "t": "Dor torácica. Manter em unidade de emergência, seriar troponina e ECG nas próximas 6 horas."
+    },
+    {
+     "l": "d",
+     "t": "Dor torácica. Manter em unidade de emergência, seriar troponina e ECG nas próximas 6 horas. Solicitar raio-x de tórax para avaliar alargamento mediastinal por suspeita de dissecção aguda de aorta."
+    }
+   ],
+   "g": "b",
+   "img": "img/s10-2023-q11.jpg",
+   "a": "Internato",
+   "imgd": "Eletrocardiograma de 12 derivações do paciente."
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q12",
+   "n": 12,
+   "s": "Paciente diabético, em uso de hipoglicemiantes orais, tabagista, de 71 anos, vem à emergência no período da tarde, com queixa de tosse produtiva e febre há 3 semanas. Ao exame físico está emagrecido, hipocorado +/4 e febril de 38° C. Tem os dedos manchados de nicotina. Ao exame: BRNF em 2T, PA de 140 x 85 mmHg, FC: 88 bpm, a ausculta apresenta MV rude em ápice direito, roncos esparsos bilaterais, FR: 24 irpm, abdome mostra fígado a 3 dedos da RCD, hepatimetria normal, Traube timpânico, sem massas palpáveis; MMII com edema +/4 perimaleolar bilateralmente. HGT de 155mg/dL. Qual a melhor conduta diante deste cenário?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Início de esquema RIPE empírico."
+    },
+    {
+     "l": "b",
+     "t": "Investigação com radiografia simples de tórax e TRM-TB (teste rápido molecular para Mycobacterium tuberculosis)"
+    },
+    {
+     "l": "c",
+     "t": "Prescrição de azitromicina por 3 dias"
+    },
+    {
+     "l": "d",
+     "t": "Prescrição de amoxicilina-clavulanato por 10 dias"
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q13",
+   "n": 13,
+   "s": "Homem, 58 anos, com antecedente de refluxo gastroesofágico há 30 anos, em tratamento com Omeprazol 20mg uma vez ao dia. Realizou endoscopia digestiva alta que mostrou lesão ulcerada a 33 cm da arcada dentária superior que se estende até a transição esofagogástrica. A biópsia da lesão revelou adenocarcinoma moderadamente diferenciado. O estadiamento clínico mostrou que o tumor está restrito ao esôfago e há linfonodos periesofágicos com sinais de acometimento tumoral. Restante do estadiamento sem evidência de doença. Qual a conduta recomendada para o caso neste momento?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Esofagectomia trans-hiatal."
+    },
+    {
+     "l": "b",
+     "t": "Quimio e radioterapia definitiva."
+    },
+    {
+     "l": "c",
+     "t": "Esofagectomia em 3 campos."
+    },
+    {
+     "l": "d",
+     "t": "Neoadjuvância."
+    }
+   ],
+   "g": "d",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q14",
+   "n": 14,
+   "s": "Paciente masculino, 63 anos, portador de diabetes mellitus tipo 2 há 12 anos, em uso de terapia medicamentosa com insulina, admitido na emergência com relato de ferimento em pé direito que não cicatriza ha 3 semanas. Nega dor no ferimento. Ao exame físico apresenta presença de pulsos tibial posterior e pedioso palpáveis, ausência de sensibilidade ao teste do monofilamento e úlcera em face plantar de pé direito com saída de secreção purulenta e hiperemia em bordas. Qual a melhor conduta?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Antibioticoterapia oral e cuidados de higiene da ferida"
+    },
+    {
+     "l": "b",
+     "t": "Antibioticoterapia venosa, cuidados de higiene da ferida e realização de abordagem cirúrgica para drenagem com desbridamento e possível fasciotomia"
+    },
+    {
+     "l": "c",
+     "t": "Antibioticoterapia venosa, cuidados de higiene da ferida e terapia compressiva"
+    },
+    {
+     "l": "d",
+     "t": "Antibioticoterapia venosa e cuidados de higiene da ferida"
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q15",
+   "n": 15,
+   "s": "Paciente sexo feminino 40 anos, apresenta há 3 dias, quadro de dor abdominal tipo cólica, em mesogastro, progressiva, com vômitos. Sem dejeções há 3 dias, sem flatos há 12 horas. História de colecistectomia há 3 anos. DUM: há 20 dias. Exame físico: FC= 88 bpm, PA: 125x65 mmHg; FR= 18 rpm. Bom estado geral, anictérica, afebril. Abdome: pouco distendido, flácido, doloroso a palpação profunda em mesogastro, sem sinais de irritação peritoneal, RHA aumentados. Qual a conduta inicial adequada?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Realizar hidratação venosa e iniciar antibioticoterapia"
+    },
+    {
+     "l": "b",
+     "t": "Passar sonda nasogástrica e iniciar hidratação venosa"
+    },
+    {
+     "l": "c",
+     "t": "Realizar laparotomia exploradora"
+    },
+    {
+     "l": "d",
+     "t": "Passar sonda nasogástrica e iniciar antibioticoterapia"
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q16",
+   "n": 16,
+   "s": "Paciente sexo feminino, 63 anos, hipertensa, vítima de queda de escada, aproximadamente 4 metros, levada ao Hospital do Subúrbio pelo SAMU, em protocolo de politrauma. Nega perda de consciência, mas relata vômitos e dispnéia.\nAo exame:\nA: Via aérea pérvia, em uso de colar cervical referindo cervicalgia.\nB: Taquipneia, enfisema em hemitórax esquerdo, hipertimpânico à percussão e com murmúrio vesicular diminuído também à esquerda. Saturação 90%\nC: FC 100bpm // PA 110x60mmHg. Abdome flácido porém doloroso à palpação de transição toracoabdominal esquerda, sem IP. Pelve estável.\nD: Glasgow 15, pupilas isocóricas e fotorreagentes.\nE: Escoriações em MMII.\nRealizou Rx de tórax na sala de trauma, imagem abaixo:\nDiante do quadro clínico acima, qual melhor conduta a ser tomada nesse momento?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Drenagem de tórax à esquerda."
+    },
+    {
+     "l": "b",
+     "t": "E-FAST"
+    },
+    {
+     "l": "c",
+     "t": "Tomografia de tórax."
+    },
+    {
+     "l": "d",
+     "t": "Instalar máscara não reinalante."
+    }
+   ],
+   "g": "a",
+   "img": "img/s10-2023-q16.jpg",
+   "a": "Internato",
+   "imgd": "Radiografia de tórax feita na sala de trauma."
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q17",
+   "n": 17,
+   "s": "Morador do interior do estado da Bahia, o senhor José Silva, 31 anos, comparece ao pronto atendimento relatando disfagia progressiva há 5 anos, sialorreia e regurgitação alimentar, com perda ponderal de 2 kg no período, sem outras queixas. Qual a principal suspeita diagnóstica e conduta?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Neoplasia de esôfago - solicitar endoscopia digestiva alta com biópsia"
+    },
+    {
+     "l": "b",
+     "t": "Doença do refluxo gastroesofágico - solicitar endoscopia digestiva alta, phmetria e manometria esofágica"
+    },
+    {
+     "l": "c",
+     "t": "Megaesôfago chagásico - solicitar estudo radiológico do esôfago, estômago e duodeno e endoscopia digestiva alta"
+    },
+    {
+     "l": "d",
+     "t": "Doença do refluxo gastroesofágico - solicitar endoscopia digestiva alta e phmetria"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q18",
+   "n": 18,
+   "s": "Você é médico plantonista de uma UPA. É chamado na sala vermelha para atender uma mulher de 18 anos que foi esfaqueada pelo namorado. Você observa um sangramento ativo oriundo de uma lesão proximal em coxa esquerda. Você observa também um orifício na região mesogástrica, com sangramento mínimo na borda da ferida. A paciente está sonolenta e taquipneica, bastante pálida, e com uma taquicardia de aproximadamente 140 bpm à monitorização. O exame abdominal não apresenta outras alterações. Você acionou o SAMU, que levará 20 minutos de deslocamento até a UPA, mais 10 minutos até a chegada no hospital de destino.\nQual seria a conduta mais adequada?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Pode ser feita a aplicação de um torniquete improvisado, sendo tão eficiente quanto um dispositivo específico."
+    },
+    {
+     "l": "b",
+     "t": "A reanimação volêmica hipotensiva (PAS entre 80 e 90 mmhg) é preferível nesta paciente, pela suspeita de hemorragia interna."
+    },
+    {
+     "l": "c",
+     "t": "Não deverá ser passada sonda vesical de demora, por tratar-se de ambiente pré-hospitalar."
+    },
+    {
+     "l": "d",
+     "t": "O uso de transamin deve ser evitado nesta paciente, pois o mesmo não é indicado em pacientes com sangramento externo isolado e que pode ser controlado."
+    }
+   ],
+   "g": "b",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q19",
+   "n": 19,
+   "s": "Paciente do sexo masculino, 63 anos, dispneia progressiva há alguns meses, recentemente surgindo a mínimos esforços. Nega dor torácica, palpitações ou febre. Percebeu edema de MMII discreto há 2 semanas. Resolveu procurar a UBS pois apresentou tosse frequente à noite. AM- Hipertensão e uso irregular de medicamentos. Ao exame: PA 142x88mmHg PR 116 bpm FR 26ipm. IMC 32. Discreta estase de jugulares AR-crépitos em base direita ACV-BRNF em 2 T Abd-NDN Ext-edema +/4\nCom a suspeita de insuficiência cardíaca o médico o encaminhou à UPA. Qual a proposta ideal para tratamento inicial?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Betabloqueador (carvedilol, metoprolol, etc.) e hidralazina com nitrato"
+    },
+    {
+     "l": "b",
+     "t": "Inibidor da ECA (enalapril, captopril, etc,) e digoxina"
+    },
+    {
+     "l": "c",
+     "t": "Antagonista da aldosterona (espironolactona) e betabloqueador"
+    },
+    {
+     "l": "d",
+     "t": "Diurético de alça e inibidor de ECA"
+    }
+   ],
+   "g": "d",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q20",
+   "n": 20,
+   "s": "Paciente sexo feminino, etilista de grande monta, 74 anos, atendida na emergência referindo que há 04 dias passou a cursar com quadro de febre (38,6 °C), calafrios, tosse e dor torácica ventilatória-dependente. Sem outras queixas.\nAM: HAS e DM tipo 2 – controladas com medicações. Nega alergias.\nAo exame: BEG e N, acianótica, taquipneica (FR 34 ipm), corada, hidratada, PA: 140X90mmhg, FC: 96 bpm / AR: MVBD com presença de creptos em base de HTX E / ACV: BRNF, sem sopros / SN: LOTE; sem déficits focais.\nAssinale a escolha terapêutica antibacteriana adequada para esse quadro:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Moxifloxacino 400 mg, IV, dia"
+    },
+    {
+     "l": "b",
+     "t": "Ciprofloxacino 400 mg, IV, de 12/12 horas"
+    },
+    {
+     "l": "c",
+     "t": "Ceftriaxona 2 g, IV, dia + Claritromicina 500 mg, IV, de 12/12 horas"
+    },
+    {
+     "l": "d",
+     "t": "Piperacilina / Tazobactam 4,5 g, IV, de 06/06 horas"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q21",
+   "n": 21,
+   "s": "Paciente de 33 anos de idade, encontrado desacordado em domicílio, com frasco de Morfina 10mg ao lado vazio. Ultima vez que foi visto bem foi há 2 horas. No momento encontra-se inconsciente Glasgow3, bradipneico (FR 6 ipm), Saturando 82%, bradicárdico (FC: 48) e hipotenso ( PA: 90 x 60 mmHg).\nQual o principal antidoto/antagonista para a intoxicação acima",
+   "o": [
+    {
+     "l": "a",
+     "t": "Administrar Naloxone"
+    },
+    {
+     "l": "b",
+     "t": "Adiministrar Atropina"
+    },
+    {
+     "l": "c",
+     "t": "Administrar Flumazenil"
+    },
+    {
+     "l": "d",
+     "t": "Administrar N-acetilcisteína"
+    }
+   ],
+   "g": "a",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q22",
+   "n": 22,
+   "s": "Paciente de 50 anos, masculino, refere coriza, anosmia há 2 dias.\nFamiliar com sintomas semelhantes há 4 dias.\nTemperatura 37,2 graus celsius\nPA: 130 x 75\nFC: 82 bpm\nExame clínico sem achado adicional\nCom relação ao quadro suspeito assinale a assertiva correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Não há indicação de realizar exames adicionais"
+    },
+    {
+     "l": "b",
+     "t": "Um exame de antígeno para SARSCov-2 nesta data afasta a possibilidade de COVID-19"
+    },
+    {
+     "l": "c",
+     "t": "Um exame de rt-PCR para COVID-19 se negativo deve ser repetido com ao menos 72 horas do início dos sintomas"
+    },
+    {
+     "l": "d",
+     "t": "Um exame de rt-PCR para SARS Cov-2 nesta data negativo afasta a possibilidade de COVID-19"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q23",
+   "n": 23,
+   "s": "Paciente 22 anos, foi submetida a apendicectomia convencional secundário a apendicite complicada, retorna no terceiro dia após alta com distensão abdominal e vômitos. Realizou TC de abdômen que não evidenciou obstruções, coleções, contudo evidenciou distensão difusa de alças.\n\nQual distúrbio eletrolítico mais associado ao quadro supra citado?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Hipocalemia"
+    },
+    {
+     "l": "b",
+     "t": "Hiponatremia"
+    },
+    {
+     "l": "c",
+     "t": "Hipernatremia"
+    },
+    {
+     "l": "d",
+     "t": "Hipermagnesemia"
+    }
+   ],
+   "g": "a",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q24",
+   "n": 24,
+   "s": "Paciente sexo masculino, 64 anos, procurando atendimento médico referindo que há 24 horas passou a apresentar dor em região lombar, tipo pontada e latejante, de forte intensidade (9 – 10), com irradiação para MMII e com piora a movimentação. Nega outros sinais e sintomas.\n\nFez uso de Dipirona 1 grama\n\nApós 60 minutos da alta hospitalar, retorna para o pronto atendimento referindo que passou a cursar com placas eritematosas disseminadas, edema em lábios e bipalpebral seguidode dificuldade para respirar.\n\nAssinale a alternativa correta para condução desse caso:",
+   "o": [
+    {
+     "l": "a",
+     "t": "As drogas de escolha para essa situação são anti-histamínico parenteral (Prometazina – Fenergam) e corticoide parenteral."
+    },
+    {
+     "l": "b",
+     "t": "A droga de escolha par condução inicial é Adrenalina 0,5 mg, SC."
+    },
+    {
+     "l": "c",
+     "t": "A droga de escolha para condução inicial é Adrenalina 1,0 mg, IM, em vasto lateral."
+    },
+    {
+     "l": "d",
+     "t": "A droga de escolha para condução inicial é Adrenalina 0,5 mg, IM, em vasto lateral"
+    }
+   ],
+   "g": "d",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q25",
+   "n": 25,
+   "s": "Homem, 76 anos internado em UTI com quadro de dor abdominal inespecífica há 1 dia, mais acentuada no abdome superior. Ao exame físico confuso, FC 90bpm, PA 90 x 60 mmHg em uso de noradrenalina, Sat 92% em uso de máscara de O2. Abdome com dor a palpação em hipocôndrio direito. Exames complementares: Leuco 19500, Bilirrubina stotais 3,8, PCR 170, APACHE2: 19. USG de abdome: vesícula biliar distendida com borramento de planos adiposos adjacentes, cálculo de 1,0cm em infundíbulo, sem dilatação de vias biliares. Segundo o protocolo de Tóquio, qual o provável diagnóstico e conduta adequada?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Colangite aguda grave - CPRE (Colangiografia endoscópica retrógrada com papilotomia)"
+    },
+    {
+     "l": "b",
+     "t": "Colecistite aguda grave – Colecistectomia laparoscópica"
+    },
+    {
+     "l": "c",
+     "t": "Colangite aguda grave – Antibioticoterapia"
+    },
+    {
+     "l": "d",
+     "t": "Colecistite aguda grave – Drenagem percutânea da vesícula biliar"
+    }
+   ],
+   "g": "d",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q26",
+   "n": 26,
+   "s": "A.P.B., sexo feminino, de 53 anos, com colelitíase é diagnosticada com pancreatite aguda biliar leve. O momento adequado para ser realizada a colecistectomia é:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Após resolução do quadro de pancreatite aguda, desde que respeitado intervalo de 6 semanas"
+    },
+    {
+     "l": "b",
+     "t": "Após normalização dos níveis séricos de amilase"
+    },
+    {
+     "l": "c",
+     "t": "Após resolução do quadro de pancreatite aguda na mesma internação"
+    },
+    {
+     "l": "d",
+     "t": "Após 48h do início da antibioticoterapia"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q27",
+   "n": 27,
+   "s": "JSD, 28 anos, chega ao ambulatório para atendimento, com história de hipertensão arterial (HA) e os seguintes dados: PA= 180 / 110 mm Hg, U= 30 mg/dL, Cr=0,8 mg/dL, K+ =2,8 mEq/ L, pulsos pediosos palpáveis, B4. Sem outras alterações ao exame físico. Com os dados acima é possível afirmar:",
+   "o": [
+    {
+     "l": "a",
+     "t": "A etiologia da hipertensão arterial deve ser hiperaldosteronismo primário"
+    },
+    {
+     "l": "b",
+     "t": "Não há dados para se sugerir a etiologia da Hipertensão arterial"
+    },
+    {
+     "l": "c",
+     "t": "A etiologia da hipertensão arterial deve ser coarctação da aorta."
+    },
+    {
+     "l": "d",
+     "t": "O paciente deve ser portador de HA do jaleco branco."
+    }
+   ],
+   "g": "a",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q28",
+   "n": 28,
+   "s": "Paciente de 48 anos de idade, previamente hipertenso, tabagista, evoluiu subitamente com dor torácica lacerante irradiando para tórax posterior há 30 min. Ao exame apresentava-se com pulso radial direito nitidamente mais amplo que o pulso esquerdo, presença de sopro em foco aórtico, sinais vitais: PA: 200 x 124 mmHg; FC: 122; FR: 22; Spo2: 98% em AA e Temp. Axilar: 36,7 ºC.\nEm relação ao caso acima, assinale a alternativa correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Caso o paciente acima tenha um ECG com Supra de ST em parede inferior, devemos trombolisar o paciente rapidamente."
+    },
+    {
+     "l": "b",
+     "t": "Este paciente deve ser encaminhado para o tratamento percutâneo em centro de Hemodinamica, para a resolução e diagnóstico"
+    },
+    {
+     "l": "c",
+     "t": "Caso confirmado principal suspeita, primeira medicação a qual devemos iniciar é o betabloqueador oral, pela sua rápida absorção gástrica e com ação na frequência cardíaca"
+    },
+    {
+     "l": "d",
+     "t": "Caso confirmado principal suspeita, devemos ser rápidos no pressórico deste paciente, reduzindo sua pressão sistólica para níveis abaixo de 120 se tolerável."
+    }
+   ],
+   "g": "d",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q29",
+   "n": 29,
+   "s": "Paciente de 32 anos de idade, trazido à emergência com história de disrupção emocional recente por término de relacionamento longo. Paciente encontrava-se desacordado no momento da admissão, vias aéreas com roncos, restos de vômitos, respiração bradipneica, com ausculta reduzida em base de HTD, pulso rítmico, regular, Glasgow 10 (O3, V2, M5), pupilas puntiformes. Encontrado em bolsos comprimidos não identificados em grande quantidade.\nQual medida isoladamente NÃO seria recomendada no caso:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Lavagem gástrica"
+    },
+    {
+     "l": "b",
+     "t": "Suposto antídoto"
+    },
+    {
+     "l": "c",
+     "t": "Hidratação conforme tolerância"
+    },
+    {
+     "l": "d",
+     "t": "Intubação orotraqueal"
+    }
+   ],
+   "g": "a",
+   "a": "Internato"
+  },
+  {
+   "id": "s10-internato-avaliacao-semestral-2023-2.q30",
+   "n": 30,
+   "s": "O senhor João Santana., 47 anos, foi atendido no ambulatório do Hospital Ana Néri e diagnosticado como portador de hérnia inguinal direita. Por tal razão, após avaliação pré-operatória, será submetido à inguinoplastia direita pela técnica de Lichtenstein. Isto posto, assinale a assertiva verdadeira:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Em caso de recidiva da hérnia inguinal, a reoperação deve ser realizada pela técnica de Bassini"
+    },
+    {
+     "l": "b",
+     "t": "A tela de polipropileno deve ser suturada ao tubérculo púbico, ao ligamento inguinal e à linha alba"
+    },
+    {
+     "l": "c",
+     "t": "Na técnica proposta é colocada uma tela de polipropileno no assoalho da região inguinal, com o intuito de reforçá-la"
+    },
+    {
+     "l": "d",
+     "t": "Por se tratar de técnica que mantêm os tecidos sob tensão, dificulta a recidiva da herniação"
+    }
+   ],
+   "g": "c",
+   "a": "Internato"
+  }
+ ]
+}
