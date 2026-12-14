@@ -61,3 +61,10 @@ test('sequência de acertos aparece no HUD e no resultado', () => {
   assert.ok(html.includes('BQ.sequencia') && html.includes('BQ.maiorSequencia'));
   assert.ok(html.includes('seguidas'));
 });
+
+test('correções da revisão: foto reaproveitada, erro dos flashcards, prova ignorada nos cartões', () => {
+  assert.ok(html.includes('(AV&&AV.foto)||fotografia()'), 'zerar/importar reaproveitam a foto do aviso ativo');
+  assert.ok(html.includes("$('crdEtapas').innerHTML='<p class=\"mut\">Não consegui carregar"), 'erro dos flashcards aparece em #crdEtapas');
+  assert.ok(html.includes('ESC.p?ESCMAT:ESCSET'), 'cartões ignoram a prova escolhida');
+  assert.ok(html.includes('.filter(([id])=>hist[id])'), 'sequência ignora respostas sem histórico');
+});
