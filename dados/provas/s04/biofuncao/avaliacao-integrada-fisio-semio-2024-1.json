@@ -1,0 +1,626 @@
+{
+ "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1",
+ "semestre": "s04",
+ "materia": "s04-biofuncao",
+ "titulo": "Avaliação Integrada Fisio/Semio 2024.1",
+ "periodo": "2024.1",
+ "ordem": 7,
+ "questoes": [
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q1",
+   "n": 2,
+   "s": "Você está realizando anamnese de Sr. Manuel, 62 anos, natural de Cachoeira, Bahia, que se queixa de dor torácica. Qual das características da dor pode estar associada a suspeita de pericardite aguda?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Melhora ao inspirar profundamente"
+    },
+    {
+     "l": "b",
+     "t": "Dor em queimação"
+    },
+    {
+     "l": "c",
+     "t": "Desencadeada pelo esforço físico e que melhora com repouso"
+    },
+    {
+     "l": "d",
+     "t": "Melhora ao inclinar o tórax para a frente"
+    }
+   ],
+   "g": "d",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q2",
+   "n": 3,
+   "s": "Seu Jorge, chega a emergência com quadro súbito de fraqueza no hemicorpo esquerdo. Ao exame apresenta hemiparesia esquerda, completa, de predomínio bráquio-facial e desvio do olhar conjugado para direita. Qual local mais provável da lesão?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Capsula interna direita"
+    },
+    {
+     "l": "b",
+     "t": "Lobo frontal direito"
+    },
+    {
+     "l": "c",
+     "t": "Mesencéfalo direito"
+    },
+    {
+     "l": "d",
+     "t": "Ponte direita"
+    }
+   ],
+   "g": "b",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q3",
+   "n": 4,
+   "s": "Um paciente apresenta-se com dismetria, disdiadocinesia e decomposição do movimento no membro superior e inferior esquerdo. A força e os reflexos estão normais. Qual diagnóstico topográfico, ou seja, onde você espera encontrar a lesão responsável por esses sinais?",
+   "o": [
+    {
+     "l": "a",
+     "t": "No lobo parietal direito"
+    },
+    {
+     "l": "b",
+     "t": "No hemisfério cerebelar direito"
+    },
+    {
+     "l": "c",
+     "t": "No hemisfério cerebelar esquerdo"
+    },
+    {
+     "l": "d",
+     "t": "No lobo frontal direito"
+    }
+   ],
+   "g": "c",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q4",
+   "n": 5,
+   "s": "Você examina uma menina de 12 anos e nota à ausculta cardiovascular do quinto espaço intercostal na linha médio clavicular esquerda um som logo após a segunda bulha, melhor auscultado com a campânula do estetoscópio e que não varia com a respiração. O que poderia ser esse som?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Quarta bulha"
+    },
+    {
+     "l": "b",
+     "t": "Desdobramento da primeira bulha"
+    },
+    {
+     "l": "c",
+     "t": "Terceira bulha fisiológica"
+    },
+    {
+     "l": "d",
+     "t": "Desdobramento fisiológico da segunda bulha"
+    }
+   ],
+   "g": "c",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q5",
+   "n": 6,
+   "s": "MLB, 25 anos, feminina, tendo há 3 dias praticado voo de asa delta, evoluindo com quadro de dor torácica ventilatória dependente no heme tórax direito e dispneia, obtendo o diagnóstico de pneumotórax. Quais os achados que seriam encontrados na radiografia de tórax?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Imagem de hipertransparência à direita com desvio do mediastino para o lado direito do tórax."
+    },
+    {
+     "l": "b",
+     "t": "Imagem de hipertransparencia à direita com desvio do mediastino para o lado esquerdo do tórax."
+    },
+    {
+     "l": "c",
+     "t": "Imagem de hipotransparência à direita com desvio do mediastino para o lado direito do tórax."
+    },
+    {
+     "l": "d",
+     "t": "Imagem de hipotransparencia a direita com desvio do mediastino para o lado esquerdo do tórax."
+    },
+    {
+     "l": "e",
+     "t": "Imagem de hipertransparencia à direita com mediastino fixo."
+    }
+   ],
+   "g": "b",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q6",
+   "n": 7,
+   "s": "Um paciente foi vítima de projétil de arma de fogo que, caprichosamente, lesou exclusivamente a metade esquerda da medula espinhal ao nível do oitavo segmento cervical. Quais achados no exame neurológico são mais prováveis de serem encontrados neste caso?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Anestesia térmica e dolorosa no membro inferior esquerdo"
+    },
+    {
+     "l": "b",
+     "t": "Tetraplegia"
+    },
+    {
+     "l": "c",
+     "t": "Sinal de Babinski à direita"
+    },
+    {
+     "l": "d",
+     "t": "Apalestesia e anartrestesia no membro inferior esquerdo"
+    }
+   ],
+   "g": "d",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q7",
+   "n": 9,
+   "s": "Seu João tem 70 anos e vem queixando se de cefaleia há alguns meses. Também notou que progressivamente o braço direito vem ficando mais fraco. A esposa percebeu que nos últimos dias ele ficou com a “boca torta” e que começou a “arrastar” a perna direita. Ao exame apresenta hemiparesia completa desproporcionada, de predomínio bráquio-facial a direita, com reflexos ostéo-tendíneos exaltados a direita e sinal de Babinski a direita. Qual diagnóstico síndrômico?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Síndrome Vascular"
+    },
+    {
+     "l": "b",
+     "t": "Síndrome do neurônio motor inferior no hemicorpo esquerdo"
+    },
+    {
+     "l": "c",
+     "t": "Síndrome do neurônio motor superior no hemicorpo direito"
+    },
+    {
+     "l": "d",
+     "t": "Síndrome Neoplásica"
+    }
+   ],
+   "g": "c",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q8",
+   "n": 10,
+   "s": "Paciente apresenta subitamente dificuldade para falar, com redução da fluência, dificuldade de nomeação e repetição. Contudo, parece compreender bem, sendo capaz de entender e realizar comandos como: “toque com sua mão esquerda na orelha direita”. Onde você espera encontrar uma lesão?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Lobo frontal esquerdo"
+    },
+    {
+     "l": "b",
+     "t": "Lobo temporal esquerdo"
+    },
+    {
+     "l": "c",
+     "t": "Hemiponte esquerda"
+    },
+    {
+     "l": "d",
+     "t": "Lobo parietal esquerdo"
+    }
+   ],
+   "g": "a",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q9",
+   "n": 11,
+   "s": "A cirurgia para tratamento da Doença de Parkinson consiste em implantar um estimulador cerebral profundo para provocar modulação dos circuitos motores dos núcleos da base. Qual das situações abaixo pode trazer benefício para um paciente com essa doença?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Inibição do Tálamo"
+    },
+    {
+     "l": "b",
+     "t": "Inibição do Núcleo Subtalâmico"
+    },
+    {
+     "l": "c",
+     "t": "Inibição do Globo Pálido Externo"
+    },
+    {
+     "l": "d",
+     "t": "Estimulação do Globo Pálido Interno"
+    }
+   ],
+   "g": "b",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q10",
+   "n": 12,
+   "s": "Sr. Ivo, 70 anos, iniciou quadro súbito de confusão mental, enquanto estava no shopping com seu filho. A todo momento perguntava “onde estamos?”, “O que estou fazendo aqui?”. Mesmo após várias explicações do filho, as perguntas se repetiam após alguns minutos. O filho, preocupado, levou-o para o pronto socorro, onde foi examinado por Dr Daniel.\nAo exame seu Ivo conseguia repetir 7 dígitos na ordem direta e 5 dígitos na ordem inversa. Depois disso Dr Daniel pediu que ele gravasse três palavras: “vaso, carro e tijolo” e quando, depois de pouco mais de três minutos, pediu que o paciente evocasse as três palavras, seu Ivo foi incapaz até mesmo de lembrar que Dr Daniel tinha pedido para ele essa tarefa.\nFoi dado o diagnóstico de amnésia global transitória. Sabendo disso, qual o tipo de memória e qual estrutura cerebral deve ter sido afetada em Sr. Ivo?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Memória de trabalho - Área de Broca"
+    },
+    {
+     "l": "b",
+     "t": "Memória de curto prazo - Lobo Préfrontal"
+    },
+    {
+     "l": "c",
+     "t": "Memória de procedimento - Striatum"
+    },
+    {
+     "l": "d",
+     "t": "Memória de longo prazo - Hipocampo"
+    }
+   ],
+   "g": "d",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q11",
+   "n": 14,
+   "s": "Para testar os reflexos ostéo-tendíneos percutimos com um martelo de reflexo sobre os tendões. No caso do reflexo patelar, ao percutir sobre o tendão da patela a resposta esperada é a contração do quadríceps. Por que obtemos essa reposta?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Devido ao estiramento do fuso neuromuscular."
+    },
+    {
+     "l": "b",
+     "t": "Devido ao aumento da tensão órgão tendinoso de golgi"
+    },
+    {
+     "l": "c",
+     "t": "Ativação do reflexo miotático inverso"
+    },
+    {
+     "l": "d",
+     "t": "Devido à estimulação de fibras sensitivas finas e pouco mielinizadas"
+    }
+   ],
+   "g": "a",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q12",
+   "n": 15,
+   "s": "Alguns indivíduos, durante situações de estresse intenso como em condições de luta ou fuga, relatam não sentirem dor mesmo que apresentem lesões teciduais significativas. Qual dos mecanismo neurofisiológicos ajuda a explicar esse comportamento?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Efeito analgésico pelo aumento da temperatura corporal"
+    },
+    {
+     "l": "b",
+     "t": "Estimulação da substância cinzenta periaquedutal"
+    },
+    {
+     "l": "c",
+     "t": "Teoria da comporta, ou portão, da dor"
+    },
+    {
+     "l": "d",
+     "t": "Aumento da quantidade de adrenalina na circulação sanguínea"
+    }
+   ],
+   "g": "b",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q13",
+   "n": 16,
+   "s": "A DPOC é uma doença inflamatória, limitadora de fluxo aéreo, progressiva, associada principalmente à exposição ao fumo, poluição, poeira e produtos químicos.\n\nQue tipo de distúrbio ventilatório é então esperado nessa doença?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Restritivo"
+    },
+    {
+     "l": "b",
+     "t": "Misto"
+    },
+    {
+     "l": "c",
+     "t": "Obstrutivo"
+    },
+    {
+     "l": "d",
+     "t": "NDA"
+    },
+    {
+     "l": "e",
+     "t": "Obstrutivo e restritivo"
+    }
+   ],
+   "g": "c",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q14",
+   "n": 17,
+   "s": "Qual íon é responsável pela despolarização da membrana celular cardíaca (Potencial de Ação Rápido) ?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Sódio (Na+)"
+    },
+    {
+     "l": "b",
+     "t": "Cálcio (Ca2+)"
+    },
+    {
+     "l": "c",
+     "t": "Potássio (K+)"
+    },
+    {
+     "l": "d",
+     "t": "Cloreto (Cl-)"
+    }
+   ],
+   "g": "a",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q15",
+   "n": 18,
+   "s": "A determinação da via energética predominante de uma atividade física contribui para o planejamento do treinamento físico. Ao considerar as vias energéticas predominantes e o tempo (duração) de uma atividade, seguindo a classificação: Sistema a longo prazo (oxidativo) > 3 min; Sistema a curto prazo (ATP - CP + ácido lático) 1,5 min; Sistema imediato (ATP - CP) 10 seg; Sistema imediato (ATP) 4 seg, (McARDLE, W.D; KATCH, F. I.;KATCH, V. L. Fisiologia do exercício: energia, nutrição e desempenho humano. 3. ed. Rio de Janeiro, Guanabara Koogan, 1992.),\nAssinale a opção que apresenta CORRETAMENTE a via energética predominante em cada uma das modalidades esportivas indicadas, considerando a duração e a intensidade dos gestos técnicos respectivos.",
+   "o": [
+    {
+     "l": "a",
+     "t": "Na corrida de 800 metros é o ATP, pois apresenta baixa intensidade e longa duração."
+    },
+    {
+     "l": "b",
+     "t": "No salto em altura é o sistema aeróbio, pois apresenta alta intensidade e curta duração."
+    },
+    {
+     "l": "c",
+     "t": "No arremesso de peso é o ATP + ácido lático, pois apresenta alta intensidade e longa duração."
+    },
+    {
+     "l": "d",
+     "t": "Na corrida de maratona é o ATP-CP, pois apresenta baixa intensidade e curta duração."
+    },
+    {
+     "l": "e",
+     "t": "No saque do tênis é o ATP, pois apresenta alta intensidade e curta duração."
+    }
+   ],
+   "g": "e",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q16",
+   "n": 20,
+   "s": "Qual é o marcapasso primário do coração?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Nó sinoatrial (SA)"
+    },
+    {
+     "l": "b",
+     "t": "Fibras de Purkinje"
+    },
+    {
+     "l": "c",
+     "t": "Feixe de His"
+    },
+    {
+     "l": "d",
+     "t": "Nó atrioventricular (AV)"
+    }
+   ],
+   "g": "a",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q17",
+   "n": 21,
+   "s": "Um homem chega ao pronto socorro relatando que há cerca de 2 horas teve eliminação de sangue vermelho vivo, em grande quantidade, pelo ânus, sem fezes. Refere que logo após o episódio chegou a apresentar lipotímia e sudorese, mas agora está melhor. O termo que define o sangramento apresentado por este paciente é:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Melena"
+    },
+    {
+     "l": "b",
+     "t": "Hematêmese"
+    },
+    {
+     "l": "c",
+     "t": "Hematoquezia"
+    },
+    {
+     "l": "d",
+     "t": "Enterorragia"
+    }
+   ],
+   "g": "d",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q18",
+   "n": 22,
+   "s": "Qual é o papel do nó AV na condução cardíaca?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Acelera o sinal dos átrios para os ventrículos"
+    },
+    {
+     "l": "b",
+     "t": "Inicia o sinal para a contração atrial"
+    },
+    {
+     "l": "c",
+     "t": "Atrasa o sinal dos átrios para os ventrículos"
+    },
+    {
+     "l": "d",
+     "t": "Inicia o sinal para a contração ventricular"
+    }
+   ],
+   "g": "c",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q19",
+   "n": 24,
+   "s": "Um jovem de 16 anos encontra-se com odinofagia e febre há 2 dias. Nega dispneia, tosse ou dor torácica. O exame da orofaringe revelou amígdalas aumentadas de volume e hiperemiadas. O diagnóstico mais provável neste caso é:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Laringite aguda"
+    },
+    {
+     "l": "b",
+     "t": "Amigdalite aguda"
+    },
+    {
+     "l": "c",
+     "t": "Amigdalite crônica"
+    },
+    {
+     "l": "d",
+     "t": "Faringite aguda"
+    }
+   ],
+   "g": "b",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q20",
+   "n": 25,
+   "s": "Qual fase do potencial de ação cardíaco é caracterizada por repolarização rápida?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Fase 3"
+    },
+    {
+     "l": "b",
+     "t": "Fase 1"
+    },
+    {
+     "l": "c",
+     "t": "Fase 0"
+    },
+    {
+     "l": "d",
+     "t": "Fase 2"
+    }
+   ],
+   "g": "a",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q21",
+   "n": 26,
+   "s": "Sobre os sistemas energéticos e sua relação com a atividade física, assinale a alternativa correta.",
+   "o": [
+    {
+     "l": "a",
+     "t": "Os carboidratos não são a principal fonte de energia durante o exercício."
+    },
+    {
+     "l": "b",
+     "t": "No sistema ATP-CP, a energia e produzida na quebra da creatina-fosfato em exercícios de alta intensidade e curta duração."
+    },
+    {
+     "l": "c",
+     "t": "No sistema aeróbio o ATP é formado na mitocôndria na ausência de oxigênio a partir da oxidação de carboidratos, lipídios e proteínas provenientes do próprio músculo."
+    },
+    {
+     "l": "d",
+     "t": "O sistema ATP-CP pode suprir as necessidades energéticas dos músculos em atividade de longa duração."
+    }
+   ],
+   "g": "b",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q22",
+   "n": 27,
+   "s": "O que o complexo QRS em um ECG representa?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Repolarização ventricular"
+    },
+    {
+     "l": "b",
+     "t": "Despolarização atrial"
+    },
+    {
+     "l": "c",
+     "t": "Despolarização ventricular"
+    },
+    {
+     "l": "d",
+     "t": "Repolarização atrial"
+    }
+   ],
+   "g": "c",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q23",
+   "n": 29,
+   "s": "COP, 30 anos, não tabagista, tem diagnóstico de enfisema genético por deficiência de uma proteína do sangue a alfa-1-antitripsina que tem a função de inibir a elastase. Tem radiografia de tórax denotando bolhas enfisematosas nos terços inferiores dos pulmões. Tendo por base a relação V/Q,(onde V= ventilação e Q= perfusão) qual a explicação para o predomínio nesse local?",
+   "o": [
+    {
+     "l": "a",
+     "t": "V é maior nos terços inferiores."
+    },
+    {
+     "l": "b",
+     "t": "NDA"
+    },
+    {
+     "l": "c",
+     "t": "Q é maior nos terços inferiores."
+    },
+    {
+     "l": "d",
+     "t": "Q é menor nos terços inferiores."
+    },
+    {
+     "l": "e",
+     "t": "V e Q são iguais nos terços inferiores."
+    }
+   ],
+   "g": "c",
+   "a": "Biofunção"
+  },
+  {
+   "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q24",
+   "n": 30,
+   "s": "A respiração é uma atividade vital e envolve as demandas de oxigênio do corpo. Quimiorreceptores localizados nos músculos, articulações, arco aórtico, artérias carótidas e reguladores neurais são responsáveis pelo controle da frequência e da profundidade da respiração. Sobre as atividades coordenadas que resultam da troca de gases respiratórios que ocorre entre o ambiente e o sangue, assinalar a alternativa CORRETA:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Na difusão, o ar da atmosfera chega aos alvéolos."
+    },
+    {
+     "l": "b",
+     "t": "Na perfusão, o oxigênio dos alvéolos passa para o sangue, e o gás carbônico passa para os alvéolos."
+    },
+    {
+     "l": "c",
+     "t": "Na ventilação, o sangue venoso procedente do coração chega aos capilares alveolares."
+    },
+    {
+     "l": "d",
+     "t": "A inspiração é considerada um processo ativo da respiração por envolver a contração do diafragma para a movimentação dos pulmões e da parede torácica."
+    }
+   ],
+   "g": "d",
+   "a": "Biofunção"
+  }
+ ]
+}

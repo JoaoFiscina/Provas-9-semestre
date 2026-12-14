@@ -14,9 +14,9 @@ const clone = o => JSON.parse(JSON.stringify(o));
 
 test('montarQ reproduz questoes.json nas 176 do 9º (mesma ordem) e acrescenta as do 10º', () => {
   const q = montarQ(cat, carrega());
-  assert.equal(q.length, 236);
+  assert.equal(q.length, cat.semestres.reduce((a, s) => a + s.materias.reduce((b, m) => b + m.provas.reduce((c, p) => c + p.total, 0), 0), 0));
   assert.deepEqual(q.slice(0, 176), rd('questoes.json'));
-  assert.ok(q.slice(176).every(x => x.id.startsWith('s10-')));
+  assert.ok(q.slice(176).every(x => !/^\d/.test(x.id)));
 });
 test('arquivo ausente no catálogo', () => {
   const c = clone(cat); delete c.semestres.find(s => s.id === 's09').materias[0].provas[0].arquivo;

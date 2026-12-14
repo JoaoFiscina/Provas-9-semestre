@@ -1,0 +1,460 @@
+{
+ "id": "s07-clinica-integrada-iii-avaliacao-2026-2",
+ "semestre": "s07",
+ "materia": "s07-clinica-integrada-iii",
+ "titulo": "Avaliação 2026.2",
+ "periodo": "2026.2",
+ "ordem": 15,
+ "questoes": [
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q1",
+   "n": 1,
+   "s": "Mulher de 61 anos, com diabetes mellitus tipo 2 e hipertensão arterial, utiliza metformina, losartana e anlodipino. Apresenta pressão arterial de 128/78 mmHg, HbA1c de 7,1%, filtração glomerular estimada de 46 mL/min/1,73 m² e albuminúria persistente de 480 mg/g.\nQual medicamento deve ser acrescentado prioritariamente para reduzir a progressão da doença renal?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Acarbose."
+    },
+    {
+     "l": "b",
+     "t": "Empagliflozina."
+    },
+    {
+     "l": "c",
+     "t": "Sitagliptina."
+    },
+    {
+     "l": "d",
+     "t": "Glimepirida."
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q2",
+   "n": 2,
+   "s": "Mulher de 40 anos apresenta ganho ponderal progressivo, dificuldade para subir escadas e equimoses espontâneas. Ao exame físico, apresenta adiposidade central e estrias violáceas largas no abdome. Recentemente, recebeu diagnóstico de hipertensão arterial e diabetes mellitus. Nega uso de glicocorticoides.\nConsiderando os achados clínicos, qual é a estratégia de investigação diagnóstica inicial mais adequada?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Dosar IGF-1 sérico para investigação de hipersecreção do hormônio do crescimento."
+    },
+    {
+     "l": "b",
+     "t": "Determinar a relação aldosterona/renina plasmática."
+    },
+    {
+     "l": "c",
+     "t": "Dosar TSH e T4 livre para investigação de disfunção tireoidiana."
+    },
+    {
+     "l": "d",
+     "t": "Realizar teste de supressão noturna com 1 mg de dexametasona."
+    }
+   ],
+   "g": "d",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q3",
+   "n": 3,
+   "s": "Mulher de 64 anos apresenta icterícia progressiva, colúria, acolia fecal e prurido. Os exames mostram predomínio de bilirrubina direta e elevação acentuada de fosfatase alcalina e GGT. A ultrassonografia revela dilatação das vias biliares, sem identificar a causa da obstrução. Não há sinais de colangite.\nQual exame é mais apropriado para prosseguir a investigação?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Biópsia hepática."
+    },
+    {
+     "l": "b",
+     "t": "Elastografia hepática."
+    },
+    {
+     "l": "c",
+     "t": "Colangiorressonância magnética."
+    },
+    {
+     "l": "d",
+     "t": "Cintilografia hepatobiliar."
+    }
+   ],
+   "g": "c",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q4",
+   "n": 4,
+   "s": "Homem de 74 anos apresenta vômitos e diarreia há quatro dias, hipotensão postural e oligúria. A creatinina aumentou de 1,0 para 2,4 mg/dL. Não utiliza diuréticos. A fração de excreção de sódio é de 0,3%, e o sedimento urinário não apresenta cilindros granulosos.\nQual mecanismo explica melhor a lesão renal aguda?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Necrose tubular aguda estabelecida."
+    },
+    {
+     "l": "b",
+     "t": "Inflamação glomerular aguda."
+    },
+    {
+     "l": "c",
+     "t": "Obstrução bilateral das vias urinárias."
+    },
+    {
+     "l": "d",
+     "t": "Hipoperfusão renal por depleção volêmica."
+    }
+   ],
+   "g": "d",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q5",
+   "n": 5,
+   "s": "Mulher de 27 anos apresenta artrite de pequenas articulações, fotossensibilidade e úlceras orais recorrentes. Os exames mostram leucopenia, proteinúria de 850 mg/24 horas, FAN 1:640 e redução de C3 e C4.\nQual hipótese diagnóstica melhor integra os achados?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Doença mista do tecido conjuntivo com acometimento renal."
+    },
+    {
+     "l": "b",
+     "t": "Lúpus eritematoso sistêmico com possível acometimento renal."
+    },
+    {
+     "l": "c",
+     "t": "Artrite reumatoide com nefropatia concomitante."
+    },
+    {
+     "l": "d",
+     "t": "Síndrome de Sjögren primária com manifestações sistêmicas."
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q6",
+   "n": 6,
+   "s": "Homem de 23 anos, com doença falciforme HbSS, está internado por crise dolorosa. No segundo dia, desenvolve febre, dor torácica, tosse e dispneia. A saturação de oxigênio é de 87% em ar ambiente, e a radiografia mostra infiltrado pulmonar novo.\nQual síndrome clínica deve ser reconhecida?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Tromboembolismo pulmonar agudo."
+    },
+    {
+     "l": "b",
+     "t": "Crise aplástica transitória."
+    },
+    {
+     "l": "c",
+     "t": "Síndrome torácica aguda"
+    },
+    {
+     "l": "d",
+     "t": "Sequestro esplênico agudo."
+    }
+   ],
+   "g": "c",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q7",
+   "n": 7,
+   "s": "Homem de 41 anos apresenta pressão arterial de 168/104 mmHg, apesar do uso regular de losartana, anlodipino e clortalidona em doses adequadas. Refere câimbras frequentes e apresenta potássio sérico de 2,9 mEq/L.\nApós correção da hipocalemia e avaliação das interferências medicamentosas, qual investigação deve ser priorizada?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Teste de supressão com dexametasona."
+    },
+    {
+     "l": "b",
+     "t": "Angiotomografia das artérias renais."
+    },
+    {
+     "l": "c",
+     "t": "Dosagem de metanefrinas plasmáticas."
+    },
+    {
+     "l": "d",
+     "t": "Dosagem de aldosterona e renina plasmáticas."
+    }
+   ],
+   "g": "d",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q8",
+   "n": 8,
+   "s": "Mulher CIS de 59 anos, com diabetes mellitus tipo 2, apresenta pressão arterial de 156/96 mmHg em consultas sucessivas. Não utiliza anti-hipertensivos. A relação albumina/creatinina urinária é de 280 mg/g, confirmada em duas amostras, com função renal e potássio normais.\nQual classe deve integrar prioritariamente o tratamento anti-hipertensivo?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Bloqueador do receptor de angiotensina II."
+    },
+    {
+     "l": "b",
+     "t": "Diurético tiazídico."
+    },
+    {
+     "l": "c",
+     "t": "Bloqueador dos canais de cálcio diidropiridínico."
+    },
+    {
+     "l": "d",
+     "t": "Betabloqueador cardiosseletivo."
+    }
+   ],
+   "g": "a",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q9",
+   "n": 9,
+   "s": "Homem de 52 anos, sem comorbidades, apresenta pressão arterial média de 152/94 mmHg em três consultas. A MAPA revela médias de 126/78 mmHg em 24 horas, 130/82 mmHg na vigília e 110/66 mmHg durante o sono. Não há evidências de lesão de órgão-alvo.\nQual é a conduta mais apropriada?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Iniciar anti-hipertensivo devido à persistência da elevação pressórica no consultório."
+    },
+    {
+     "l": "b",
+     "t": "Investigar hipertensão secundária antes de estabelecer medidas de acompanhamento."
+    },
+    {
+     "l": "c",
+     "t": "Orientar mudanças no estilo de vida e acompanhar periodicamente a pressão fora do consultório."
+    },
+    {
+     "l": "d",
+     "t": "Iniciar anti-hipertensivo para prevenir progressão da elevação pressórica noturna."
+    }
+   ],
+   "g": "c",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q10",
+   "n": 10,
+   "s": "Homem de 30 anos apresenta linfonodomegalias cervicais indolores há quatro meses, associadas a febre, sudorese noturna e perda ponderal. A tomografia revela linfonodos mediastinais aumentados. Há um linfonodo cervical acessível à retirada cirúrgica.\nQual procedimento é mais adequado para confirmar e classificar a doença?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Dosagem sérica de desidrogenase láctica."
+    },
+    {
+     "l": "b",
+     "t": "Biópsia excisional do linfonodo."
+    },
+    {
+     "l": "c",
+     "t": "Aspirado de medula óssea isolado."
+    },
+    {
+     "l": "d",
+     "t": "Punção aspirativa por agulha fina."
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q11",
+   "n": 11,
+   "s": "Mulher CIS de 47 anos, com obesidade, apresenta fadiga e poliúria há três meses. A glicemia de jejum é de 132 mg/dL e a HbA1c de 6,8%, realizadas em laboratório certificado. Não apresenta condições que interfiram nesses exames.\nQual é a interpretação mais apropriada?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Diagnosticar pré-diabetes e repetir os exames em seis meses."
+    },
+    {
+     "l": "b",
+     "t": "Estabelecer o diagnóstico de diabetes mellitus com os resultados disponíveis."
+    },
+    {
+     "l": "c",
+     "t": "Solicitar teste oral de tolerância à glicose para confirmar o diagnóstico."
+    },
+    {
+     "l": "d",
+     "t": "Atribuir os resultados à hiperglicemia transitória e observar."
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q12",
+   "n": 12,
+   "s": "Homem de 42 anos apresenta dor e queimação epigástrica há três meses, sem perda ponderal, disfagia, vômitos persistentes ou sangramento digestivo. Não utiliza anti-inflamatórios e nunca foi investigado para Helicobacter pylori. Qual é a melhor estratégia inicial de investigação?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Endoscopia digestiva alta."
+    },
+    {
+     "l": "b",
+     "t": "Teste não invasivo para Helicobacter pylori."
+    },
+    {
+     "l": "c",
+     "t": "Ultrassonografia de abdome superior."
+    },
+    {
+     "l": "d",
+     "t": "Tomografia computadorizada abdominal."
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q13",
+   "n": 13,
+   "s": "Homem de 58 anos, tabagista e hipertenso, apresenta LDL-colesterol de 162 mg/dL. Não tem doença cardiovascular conhecida. A avaliação global por escore validado o classifica como de alto risco cardiovascular.\nAlém das mudanças no estilo de vida, qual tratamento farmacológico deve ser priorizado?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Ácido acetilsalicílico em prevenção primária."
+    },
+    {
+     "l": "b",
+     "t": "Fibrato para redução dos triglicerídeos."
+    },
+    {
+     "l": "c",
+     "t": "Ezetimiba como monoterapia inicial."
+    },
+    {
+     "l": "d",
+     "t": "Estatina de alta intensidade."
+    }
+   ],
+   "g": "d",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q14",
+   "n": 14,
+   "s": "Mulher de 24 anos, com diabetes mellitus tipo 1, apresenta vômitos e desidratação após interromper a insulina. Os exames revelam glicemia de 480 mg/dL, pH de 7,12, bicarbonato de 8 mEq/L, cetonemia elevada e potássio de 2,8 mEq/L.\nA reposição de cristaloide já foi iniciada.\nQual é a próxima prioridade terapêutica?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Iniciar infusão intravenosa de insulina regular"
+    },
+    {
+     "l": "b",
+     "t": "Administrar bicarbonato de sódio intravenoso."
+    },
+    {
+     "l": "c",
+     "t": "Administrar insulina subcutânea de ação rápida."
+    },
+    {
+     "l": "d",
+     "t": "Repor potássio antes de iniciar a insulina."
+    }
+   ],
+   "g": "d",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q15",
+   "n": 15,
+   "s": "Mulher de 72 anos, hipertensa, apresenta dispneia progressiva, ortopneia e edema de membros inferiores. O NT-proBNP está elevado. O ecocardiograma transtorácico revela fração de ejeção de 62%, hipertrofia ventricular esquerda, aumento do átrio esquerdo e elevação das pressões de enchimento.\nQual diagnóstico melhor explica o quadro?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Insuficiência cardíaca com fração de ejeção melhorada."
+    },
+    {
+     "l": "b",
+     "t": "Insuficiência cardíaca com fração de ejeção preservada."
+    },
+    {
+     "l": "c",
+     "t": "Insuficiência cardíaca com fração de ejeção levemente reduzida."
+    },
+    {
+     "l": "d",
+     "t": "Insuficiência cardíaca com fração de ejeção reduzida."
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q16",
+   "n": 16,
+   "s": "Homem de 63 anos, com diabetes mellitus tipo 2, apresenta HbA1c de 7,9% apesar do uso de metformina. Tem antecedente de infarto do miocárdio, IMC de 32 kg/m² e deseja perder peso.\nQual mecanismo farmacológico deve ser priorizado para intensificar o tratamento, considerando também o benefício cardiovascular?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Inibição da DPP-4, prolongando a ação das incretinas endógenas."
+    },
+    {
+     "l": "b",
+     "t": "Ativação dos receptores de GLP-1, aumentando a secreção de insulina dependente da glicose e a saciedade."
+    },
+    {
+     "l": "c",
+     "t": "Bloqueio dos canais de potássio ATP-dependentes nas células beta pancreáticas."
+    },
+    {
+     "l": "d",
+     "t": "Ativação dos receptores PPAR-γ, aumentando a sensibilidade à insulina."
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q17",
+   "n": 17,
+   "s": "Homem de 68 anos, hipertenso, apresenta hemiparesia esquerda de início súbito há uma hora. A pressão arterial é de 210/114 mmHg. A tomografia revela hematoma intraparenquimatoso de 24 mL nos núcleos da base, sem hidrocefalia. Está consciente e não utiliza anticoagulantes.\nQual conduta pressórica é mais apropriada?\nA. Iniciar anti-hipertensivo intravenoso titulável, visando pressão sistólica próxima de 140 mmHg, com controle sustentado e sem quedas excessivas.",
+   "o": [
+    {
+     "l": "a",
+     "t": "Iniciar anti-hipertensivo oral e reavaliar em 24 horas."
+    },
+    {
+     "l": "b",
+     "t": "Manter a pressão sistólica acima de 180 mmHg para preservar a perfusão cerebral."
+    },
+    {
+     "l": "c",
+     "t": "Reduzir rapidamente a pressão sistólica para valores inferiores a 120 mmHg."
+    },
+    {
+     "l": "d",
+     "t": "Iniciar anti-hipertensivo intravenoso titulável, visando pressão sistólica próxima de 140 mmHg, com controle sustentado e sem quedas excessivas."
+    }
+   ],
+   "g": "d",
+   "a": "Clínica Integrada III"
+  },
+  {
+   "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q18",
+   "n": 19,
+   "s": "Homem de 62 anos apresenta dor torácica opressiva há 70 minutos, acompanhada de sudorese. O eletrocardiograma mostra supradesnivelamento do segmento ST em DII, DIII e aVF. Está hemodinamicamente estável e o hospital dispõe de hemodinâmica, com possibilidade de angioplastia primária em tempo adequado.\nQual é a melhor estratégia de reperfusão?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Administrar fibrinolítico imediatamente."
+    },
+    {
+     "l": "b",
+     "t": "Aguardar a dosagem seriada de troponina."
+    },
+    {
+     "l": "c",
+     "t": "Realizar intervenção coronariana percutânea primária."
+    },
+    {
+     "l": "d",
+     "t": "Solicitar angiotomografia de coronárias."
+    }
+   ],
+   "g": "c",
+   "a": "Clínica Integrada III"
+  }
+ ]
+}

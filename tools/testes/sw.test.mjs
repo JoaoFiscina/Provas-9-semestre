@@ -6,7 +6,7 @@ import vm from 'node:vm';
 const raiz = new URL('../../', import.meta.url);
 const src = fs.readFileSync(new URL('sw.js', raiz), 'utf8');
 const cat = JSON.parse(fs.readFileSync(new URL('dados/catalogo.json', raiz), 'utf8'));
-const SHELL = 'bq-shell-v34', DATA = 'bq-data-v1';
+const SHELL = 'bq-shell-v35', DATA = 'bq-data-v1';
 
 function carregar({ existentes = [], falhaRede = false, cacheado = null } = {}) {
   const ls = {}, abertos = [], addAll = {}, puts = {}, apagados = [];

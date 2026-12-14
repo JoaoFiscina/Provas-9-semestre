@@ -1,0 +1,460 @@
+{
+ "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2",
+ "semestre": "s03",
+ "materia": "s03-semiologia",
+ "titulo": "Avaliação 3º semestre (MP 20.2)",
+ "periodo": "2020.2",
+ "ordem": 6,
+ "questoes": [
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q1",
+   "n": 1,
+   "s": "Um dos elementos da Anamnese é a História da Moléstia Atual (HMA). Assinale a alternativa correta sobre HMA:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Na HMA os sintomas devem ser descritos detalhadamente e relatados nas palavras do paciente, evitando terminologia médica."
+    },
+    {
+     "l": "b",
+     "t": "Na HMA deve-se explorar detalhadamente apenas os sintomas relatados na Queixa Principal, informando a cronologia deles."
+    },
+    {
+     "l": "c",
+     "t": "A cronologia dos sintomas não deve ser relatada na HMA, pois essa informação já está contida na Queixa Principal."
+    },
+    {
+     "l": "d",
+     "t": "Na HMA os sintomas devem ser investigados separadamente, mas interrelacionados fazendo parte de uma só história e devem ser vistos como um todo"
+    }
+   ],
+   "g": "d",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q2",
+   "n": 2,
+   "s": "Você realizou o exame do pulso de um paciente e anotou no prontuário os seguintes dados: \"Exame de pulso arterial: Pulso radial com frequência de 110 batimentos/minuto, fraco e ritmo irregular.\" Com base nesses dados, você pode afirmar que:",
+   "o": [
+    {
+     "l": "a",
+     "t": "O paciente apresenta taquicardia, amplitude de pulso reduzida, sem poder avaliar presença de arritmia."
+    },
+    {
+     "l": "b",
+     "t": "O paciente apresenta taquicardia, amplitude de pulso reduzida e com arritmia."
+    },
+    {
+     "l": "c",
+     "t": "O pulso do paciente tem frequência normal, mas é arrítmico e com amplitude reduzida."
+    },
+    {
+     "l": "d",
+     "t": "O paciente apresenta taquicardia, amplitude de pulso normal e sem arritmia"
+    }
+   ],
+   "g": "b",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q3",
+   "n": 3,
+   "s": "Se o paciente que você está examinando apresenta uma frequência respiratória de 28 incursões por minuto, o que esse dado pode representar:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Nada pode ser afirmado sobre frequência respiratória apenas com esse dado"
+    },
+    {
+     "l": "b",
+     "t": "Bradipnéia"
+    },
+    {
+     "l": "c",
+     "t": "Frequência respiratória normal"
+    },
+    {
+     "l": "d",
+     "t": "Taquipnéia"
+    }
+   ],
+   "g": "d",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q4",
+   "n": 4,
+   "s": "As lesões elementares de pele com relevo podem ter conteúdo sólido ou líquido. Assinale exemplos de lesões de conteúdo líquido:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Hematoma, pústula, placa e vesícula"
+    },
+    {
+     "l": "b",
+     "t": "Pústula, bolhas, pápula e eritema"
+    },
+    {
+     "l": "c",
+     "t": "Pústula, vesícula, hematoma e bolha"
+    },
+    {
+     "l": "d",
+     "t": "Bolha, hematoma, teleangiectasia e púrpura"
+    }
+   ],
+   "g": "c",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q5",
+   "n": 5,
+   "s": "Em relação ao exame das características de elasticidade e turgor da pele, assinale a alternativa correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Para avaliar o turgor, deve-se pinçar uma prega da pele e observar a velocidade com que ela retorna ao normal."
+    },
+    {
+     "l": "b",
+     "t": "Para avaliar o turgor, deve-se pinçar uma prega na pele e observar a facilidade com que ela é deslocada."
+    },
+    {
+     "l": "c",
+     "t": "Para avaliar a elasticidade, deve-se pinçar uma prega da pele e observar a velocidade com que ela retorna ao normal"
+    },
+    {
+     "l": "d",
+     "t": "Elasticidade e turgor da pele são sinônimos"
+    }
+   ],
+   "g": "a",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q6",
+   "n": 6,
+   "s": "Assinale a alternativa que mais adequadamente representa os dados vitais que devem ser aferidos no exame físico de seu paciente:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Pressão arterial, pulso arterial, temperatura e altura"
+    },
+    {
+     "l": "b",
+     "t": "Pressão arterial, pulso arterial, temperatura, frequência respiratória e peso"
+    },
+    {
+     "l": "c",
+     "t": "Pressão arterial, pulso arterial, temperatura e peso"
+    },
+    {
+     "l": "d",
+     "t": "Pressão arterial, pulso arterial, frequência respiratória e temperatura"
+    }
+   ],
+   "g": "d",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q7",
+   "n": 7,
+   "s": "Para que a medida da pressão arterial (PA) seja confiável, alguns aspectos devem ser lembrados. Assinale a alternativa correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "A borda inferior do manguito do esfigmomanômetro deve ficar na altura justa da prega antecubital."
+    },
+    {
+     "l": "b",
+     "t": "O braço deve ser posicionado de forma que a artéria braquial, na prega antecubital, fique na altura do coração."
+    },
+    {
+     "l": "c",
+     "t": "A seta indicadora de \"artéria\" no manguito do esfigmomanômetro deve estar na altura da artéria radial."
+    },
+    {
+     "l": "d",
+     "t": "A medida da PA deve ser realizada com o braço despido, apoiado sobre uma superfície firme, posicionado na altura do abdômen."
+    }
+   ],
+   "g": "b",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q8",
+   "n": 8,
+   "s": "As lesões elementares de pele com alteração de coloração e sem alteração de relevo são denominadas de:",
+   "o": [
+    {
+     "l": "a",
+     "t": "hematoma"
+    },
+    {
+     "l": "b",
+     "t": "Pápula"
+    },
+    {
+     "l": "c",
+     "t": "Manchas e máculas"
+    },
+    {
+     "l": "d",
+     "t": "Placa"
+    }
+   ],
+   "g": "c",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q9",
+   "n": 9,
+   "s": "Em relação à técnica de aferição da pressão arterial (PA), assinale a alternativa correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Na técnica palpatória deve-se estimar também a PA diastólica"
+    },
+    {
+     "l": "b",
+     "t": "A PA sistólica estimada na técnica palpatória deve ser considerada quando houver redução do pulso radial."
+    },
+    {
+     "l": "c",
+     "t": "Na técnica palpatória, para estimativa da pressão sistólica, deve-se palpar o pulso radial e inflar o manguito até não sentir o pulso radial."
+    },
+    {
+     "l": "d",
+     "t": "A aferição da PA deve ser iniciada pela técnica auscultatória e complementada pela palpatória."
+    }
+   ],
+   "g": "c",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q10",
+   "n": 10,
+   "s": "O aspecto geral compreende o início do exame físico, no qual o médico tem a sua primeira impressão do paciente. Analise se as afirmações abaixo são verdadeiras (V) ou falsas (F). Assinale a alternativa correta que representa a sequência de V ou F:\na) Estado geral e nutricional são classificados como: bom, regular ou mau (também descrito como péssimo ou precário). ( )\nb) O tipo de fácies é avaliado em aspecto geral, assim como atitude do paciente. ( )\nc) No exame físico do paciente, o biotipo é geralmente descrito no tópico de dados antropométricos. ( )\nd) O nível de consciência é avaliado somente no exame físico neurológico. ( )\ne) A fácies caraterística de uma doença é descrita como atípica. ( )",
+   "o": [
+    {
+     "l": "a",
+     "t": "VVVFF"
+    },
+    {
+     "l": "b",
+     "t": "VVFVV"
+    },
+    {
+     "l": "c",
+     "t": "VFVFV"
+    },
+    {
+     "l": "d",
+     "t": "VVFFF"
+    }
+   ],
+   "g": "d",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q11",
+   "n": 11,
+   "s": "Em relação à Queixa Principal (QP), assinale a alternativa mais correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "A QP deve ser relatada de forma sucinta, com cronologia e utilizando expressões utilizadas pelo paciente"
+    },
+    {
+     "l": "b",
+     "t": "A QP deve ser sucinta, expressa preferencialmente em terminologia médica, incluindo sempre a cronologia da queixa."
+    },
+    {
+     "l": "c",
+     "t": "É o elemento mais importante da anamnese, pois representa o motivo que motivou a procura por atendimento médico."
+    },
+    {
+     "l": "d",
+     "t": "A QP representa o motivo que levou o paciente ao médico e deve ser relatada de forma mais extensa e detalhada."
+    }
+   ],
+   "g": "a",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q12",
+   "n": 12,
+   "s": "Você avaliou os dados antropométricos de seu paciente e anotou no prontuário: “Peso: 94,6 Kg; Altura: 1,58m”. Agora, calcule o IMC (expresse o número com uma casa decimal) e responda a alternativa correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "IMC=37,9 Kg/m² representando indicativo de IMC normal"
+    },
+    {
+     "l": "b",
+     "t": "IMC= 31,6 Kg/m², representando indicativo de sobrepeso"
+    },
+    {
+     "l": "c",
+     "t": "IMC= 37,9 Kg/m², representando indicativo de obesidade"
+    },
+    {
+     "l": "d",
+     "t": "IMC=37,9 Kg/m², representando indicativo de sobrepeso"
+    }
+   ],
+   "g": "c",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q13",
+   "n": 13,
+   "s": "Assinale a alternativa que representa exemplos de lesões elementares de pele com conteúdo sólido:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Placa, nódulo, vegetação e pápula"
+    },
+    {
+     "l": "b",
+     "t": "Pústula, mácula, hematoma e telangiectasia"
+    },
+    {
+     "l": "c",
+     "t": "Pápula, placa, púrpura e hematoma"
+    },
+    {
+     "l": "d",
+     "t": "Nódulo, vegetação, pápula e púrpura"
+    }
+   ],
+   "g": "a",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q14",
+   "n": 14,
+   "s": "Uma paciente do sexo feminino, 68 anos, apresenta no exame físico os seguintes dados antropométricos: Peso: 74,7 Kg; Altura: 1,65 m; IMC: 27,4  Kg/m²; Circunferência abdominal (ou medida da cintura): 118 cm; Medida do quadril: 124 cm; Relação cintura quadril: 0,95. Em relação a esses dados, assinale a alternativa correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "A paciente apresenta obesidade, mas sem indicadores de aumento de gordura visceral, pois a circunferência abdominal e a relação cintura/quadril estão nas faixas de normalidade."
+    },
+    {
+     "l": "b",
+     "t": "A paciente apresenta sobrepeso, mas sem indicadores de aumento de gordura visceral, pois a circunferência abdominal e a relação cintura/quadril estão nas faixas de normalidade."
+    },
+    {
+     "l": "c",
+     "t": "A paciente apresenta IMC normal, mas com indicadores de aumento de gordura visceral, pois a circunferência abdominal e a relação cintura/quadril estão aumentadas para o sexo feminino."
+    },
+    {
+     "l": "d",
+     "t": "A paciente apresenta sobrepeso, mas com indicadores de aumento de gordura visceral, pois a circunferência abdominal e a relação cintura/quadril estão aumentadas para o sexo feminino."
+    }
+   ],
+   "g": "d",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q15",
+   "n": 15,
+   "s": "Ao iniciar o exame físico, você registrou a primeira impressão que teve do seu paciente no prontuário: “Regular estado geral, precário estado nutricional, normolíneo, passivo no leito”. Quais os tópicos do item Aspecto Geral você não descreveu no prontuário? Assinale a alternativa mais correta.",
+   "o": [
+    {
+     "l": "a",
+     "t": "Nível de consciência, biotipo, fácies e conjuntiva e escleróticas"
+    },
+    {
+     "l": "b",
+     "t": "Fácies, nível de consciência, conjuntivas e escleróticas"
+    },
+    {
+     "l": "c",
+     "t": "Fácies, nível de consciência, atitude e biotipo"
+    },
+    {
+     "l": "d",
+     "t": "Nível de consciência, fácies, atitude e conjuntivas e escleróticas"
+    }
+   ],
+   "g": "b",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q16",
+   "n": 16,
+   "s": "Em relação à pressão arterial (PA), podemos afirmar que:",
+   "o": [
+    {
+     "l": "a",
+     "t": "A PA sistólica é marcada no momento do desaparecimento do som audível."
+    },
+    {
+     "l": "b",
+     "t": "A PA sistólica é marcada no momento do primeiro som audível (fase I dos sons de Korotkoff), sendo esse um som fraco e seguido de batidas regulares que vão aumentando de intensidade."
+    },
+    {
+     "l": "c",
+     "t": "Na técnica auscultatória, deve-se inicialmente inflar o manguito do esfigmomanômetro até o nível da PA sistólica estimada na técnica palpatória"
+    },
+    {
+     "l": "d",
+     "t": "Após desaparecimento do som (fase V dos sons de Korotkoff), deve-se desinflar rapidamente o manguito, não havendo necessidade de permanecer auscultando para confirmar esse desaparecimento."
+    }
+   ],
+   "g": "b",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q17",
+   "n": 17,
+   "s": "Em relação ao exame físico de pele, assinale a alternativa que corresponde à série de verdadeiro (V) ou falso (F) mais correta na ordem das seguintes afirmativas:\nI. Púrpura é uma lesão secundária de pele, caracterizada por coloração vermelho-violácea que desaparece à digito ou vitro pressão. ( )\nII. As lesões elementares de pele com conteúdo sólido são pústulas e hematomas ( )\nIII. As manchas ou máculas são lesões elementares de pele com alteração de coloração e sem relevo. ( )\nIV. A liquenificação é uma lesão secundária de pele caracterizada por espessamento da mesma e acentuação dos sulcos e do quadriculado normal da pele. ( )\nV. Vesícula é uma lesão elementar de pele com conteúdo purulento. ( )",
+   "o": [
+    {
+     "l": "a",
+     "t": "FFVVF"
+    },
+    {
+     "l": "b",
+     "t": "VVFFF"
+    },
+    {
+     "l": "c",
+     "t": "FFVFF"
+    },
+    {
+     "l": "d",
+     "t": "VVVFF"
+    }
+   ],
+   "g": "a",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q18",
+   "n": 18,
+   "s": "Em relação ao pulso arterial, assinale a alternativa correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "A frequência normal de pulso no adulto varia de 80 a 100 batimentos por minuto."
+    },
+    {
+     "l": "b",
+     "t": "A fibrilação atrial não pode ser detectada pelo exame do pulso radial, necessitando a ausculta cardíaca."
+    },
+    {
+     "l": "c",
+     "t": "Se no exame do ritmo do pulso arterial detecta-se pulsações irregulares, sem ritmo de base, podemos afirmar que é fibrilação atrial."
+    },
+    {
+     "l": "d",
+     "t": "A identificação do pulso radial deve ser realizada com a polpa digital dos dedos indicador e polegar."
+    }
+   ],
+   "g": "c",
+   "a": "Semiologia"
+  }
+ ]
+}

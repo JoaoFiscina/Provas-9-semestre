@@ -1,0 +1,536 @@
+{
+ "id": "s05-clinica-integrada-i-av3",
+ "semestre": "s05",
+ "materia": "s05-clinica-integrada-i",
+ "titulo": "AV3",
+ "periodo": "2024.1",
+ "ordem": 10,
+ "questoes": [
+  {
+   "id": "s05-clinica-integrada-i-av3.q1",
+   "n": 1,
+   "s": "Sobre a síndrome nefrítica, leia as afirmações a seguir e assinale a alternativa correta:\nI) O quadro clínico da síndrome nefrítica é caracterizado por oligúria, hematúria, hipertensão e edema.\nII) O evento fisiopatológico mais importante da síndrome nefrítica é a lesão da membrana basal glomerular que perde sua ação seletiva, deixando de repelir a albumina, que passa pela fenda de filtração, sendo eliminada na urina.\nIII) Entre os achados laboratoriais da síndrome nefrítica podemos encontrar elevação de ureia e creatinina, hiperpotassemia, além de sumário de urina com hematúria e cilindros hemáticos.\nIV) A urina com aspecto espumoso é uma característica importante da síndrome nefrítica.\nV) O edema na síndrome nefrítica é secundário à sobrecarga volêmica.",
+   "o": [
+    {
+     "l": "a",
+     "t": "I, III, IV e V apenas"
+    },
+    {
+     "l": "b",
+     "t": "I, III e V apenas"
+    },
+    {
+     "l": "c",
+     "t": "I, II e III apenas"
+    },
+    {
+     "l": "d",
+     "t": "I, II, IV e V apenas"
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q2",
+   "n": 2,
+   "s": "Homem 52 anos, comparece ao consultório com queixas de fadiga progressiva nos últimos 4 meses. Nega dispneia, ortopneia ou dispneia paroxística noturna. Nega sintomas digestivos ou febre. Ao exame: Palidez de mucosas e palma das mãos. AR- sem alterações. ACV- SS plurifocal grau III/VI. Extremidades sem edemas.\nFeito SD de anemia ferropriva. Marque a alternativa correta em relação aos exames diagnósticos:",
+   "o": [
+    {
+     "l": "a",
+     "t": "VCM baixo, HCM alto, Ferro baixo e Ferritina alta, reticulócitos alto"
+    },
+    {
+     "l": "b",
+     "t": "VCM baixo, HCM baixo, Ferro baixo e Ferritina alta, reticulócitos N"
+    },
+    {
+     "l": "c",
+     "t": "VCM baixo, HCM normal, Ferro baixo e Ferritina alta, reticulócitos alto"
+    },
+    {
+     "l": "d",
+     "t": "VCM baixo, HCM baixo, Ferro baixo e Ferritina baixa, reticulócitos N ou baixo"
+    }
+   ],
+   "g": "d",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q3",
+   "n": 3,
+   "s": "Mulher de 58 anos, portadora de diabetes há mais de 10 anos, comparece ao ambulatório com queixas de edema bipalpebral que evoluiu para anasarca. Tem retinopatia e neuropatia diabéticas. Ficou preocupada com o edema e achou que também já estava com complicações renais. Exame físico dos demais aparelhos sem alterações. Níveis pressóricos normais. Levou resultado de ureia e creatinina normais.\nMarque a alternativa correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "A paciente pode estar apresentando síndrome nefrótica e deverá ser solicitado proteinúria de 24h e albumina sérica"
+    },
+    {
+     "l": "b",
+     "t": "A paciente deve ter insuficiência renal crônica, mesmo com níveis normais de ureia e creatinina"
+    },
+    {
+     "l": "c",
+     "t": "Para a suspeita se Síndrome nefrótica a paciente deveria ter hipertensão arterial"
+    },
+    {
+     "l": "d",
+     "t": "Deverá ser feito dosagem de microalbuminúria, que pode ser a causa dos edemas"
+    }
+   ],
+   "g": "a",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q4",
+   "n": 4,
+   "s": "Homem de 35 anos fez dieta por conta própria durante 3 meses. Previamente sadio mas agora queixa-se de fadiga. Realizou Hb: 10g/dL e VCM: 105 fL (VN: 80-95fL)\nQual das seguintes etiologias é mais provável para esta anemia?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Talassemia"
+    },
+    {
+     "l": "b",
+     "t": "Hemoglobinopatia"
+    },
+    {
+     "l": "c",
+     "t": "Deficiência de ferro"
+    },
+    {
+     "l": "d",
+     "t": "Deficiência de folato"
+    }
+   ],
+   "g": "d",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q5",
+   "n": 5,
+   "s": "Mulher 20 anos, com menstruação em grande quantidade. Foi diagnosticada com anemia. O provável resultado do laboratório deve ser:",
+   "o": [
+    {
+     "l": "a",
+     "t": "VCM baixo, Ferritina normal, RDW alto"
+    },
+    {
+     "l": "b",
+     "t": "VCM baixo, Ferritina baixa, RDW baixo"
+    },
+    {
+     "l": "c",
+     "t": "VCM normal, Ferritina baixa, RDW normal"
+    },
+    {
+     "l": "d",
+     "t": "VCM baixo, Ferritina baixa, RDW alto"
+    }
+   ],
+   "g": "d",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q6",
+   "n": 6,
+   "s": "Criança de 8 anos, sexo masculino, dá entrada na emergência pediátrica, com quadro edema bipalpebral e de redução de volume urinário há 2 dias. Adicionalmente, a mãe também notou que a criança estava com urina avermelhada. Em antecedentes pessoais, a genitora referia episódio de faringoamigdalite há cerca de 3 semanas. Ao exame físico: Bom estado geral e nutricional, alerta, anictérico. PR: 82 bpm, FR: 24 ipm; PA: 140 X 90 mm Hg. Mucosas: hipocrômicas (+ em IV); O exame segmentar estava sem alterações, exceto por edema em membros inferiores até joelhos (++ e IV).\nAssinale a alternativa correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "O diagnóstico provável é de síndrome nefrítica e o edema apresentado pela criança é provavelmente decorrente da hipoalbuminemia."
+    },
+    {
+     "l": "b",
+     "t": "Nesse caso, os achados laboratoriais esperados são hematúria, albuminúria superior a 3,5 g por dia, hipercolesterolemia e hipoalbuminemia"
+    },
+    {
+     "l": "c",
+     "t": "O diagnóstico mais provável é de síndrome nefrótica e o edema apresentado é devido à sobrecarga volêmica."
+    },
+    {
+     "l": "d",
+     "t": "Nesse caso, o edema e a hipertensão são resultantes da sobrecarga volêmica."
+    }
+   ],
+   "g": "d",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q7",
+   "n": 7,
+   "s": "Paciente masculino, 27 anos, comparece ao ambulatório com queixas de edema em face e mãos há 2 dias. Simultaneamente notou urina mais avermelhada e com diminuição do volume (não enchia 1 copo nas 24 horas). Sempre teve saúde. Há 3 semanas teve dor em garganta e febre. Fez uso de ibuprofeno com melhora. Ao exame: Afebril, PA: 160X100mmHg FC- 88bpm, mucosas coradas, anictéricas. Edema bipalpebral. AR e ACV- sem alterações. Abdome- sem visceromegalias.\nTrouxe sumário de urina com densidade de 1025; hemácias: 3+; proteínas: 2+; leucócitos: 7/campo, sem cilindros.\nMarque a alternativa correta com relação à suspeita diagnóstica e exame complementar a ser solicitado.",
+   "o": [
+    {
+     "l": "a",
+     "t": "Trata-se de insuficiência renal aguda por nefrotoxicidade pelo ibuprofeno. Deve-se hidratar o paciente"
+    },
+    {
+     "l": "b",
+     "t": "Trata-se de glomerulonefrite pós-estreptocócica e é importante pesquisar eritrócitos dismórficos ou cilindros hemáticos"
+    },
+    {
+     "l": "c",
+     "t": "Trata-se de insuficiência renal aguda secundária a septicemia. Deve-se realizar Hemograma e hemocultura"
+    },
+    {
+     "l": "d",
+     "t": "Trata-se de glomerulonefrite membranosa crônica devido a hipertensão arterial"
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q8",
+   "n": 8,
+   "s": "Paciente masculino, 54 anos, diabético, em uso de medicações para hipertensão e doença coronariana. Apresenta com frequencia dor em coluna e fez uso recente de nimesulida (AINE) por 15 dias. Tinha exames laboratoriais com ureia e creatinina normais há 1 mes. Foi admitido na emergência com diminuição do volume urinário. Realizou creatinina: 2,9mg/dL (VN até 1,2mg/dL) e diurese de 300ml/24h. Marque a alternativa correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "O paciente está com anúria, devido a AINE"
+    },
+    {
+     "l": "b",
+     "t": "O paciente está com oligúria por lesão aguda renal"
+    },
+    {
+     "l": "c",
+     "t": "O paciente tem anúria por doença renal crônica"
+    },
+    {
+     "l": "d",
+     "t": "O paciente tem oligúra por doença renal crônica"
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q9",
+   "n": 9,
+   "s": "Paciente masculino, 54 anos, diabético, em uso de medicações para hipertensão e doença coronariana. Apresenta com frequencia dor em coluna e fez uso recente de nimesulida (AINE) por 15 dias. Tinha exames laboratoriais com ureia e creatinina normais há 1 mes. Foi admitido na emergência com diminuição do volume urinário. Realizou creatinina: 2,9mg/dL (VN até 1,2mg/dL) e diurese de 300ml/24h. O provável diagnóstico é:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Lesão renal crônica por AINE"
+    },
+    {
+     "l": "b",
+     "t": "Lesão renal aguda por nefropatia diabética"
+    },
+    {
+     "l": "c",
+     "t": "Lesão renal crônica por nefropatia diabética"
+    },
+    {
+     "l": "d",
+     "t": "Lesão renal aguda por AINE"
+    }
+   ],
+   "g": "d",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q10",
+   "n": 10,
+   "s": "Mateus, 7 anos apresentou aumento de volume de face, MMII e evoluiu com edema de membros inferiores, e apresentou hematuria. No exame fisico foi visto lesões cicatriciais em pele. O médico após colher anamnese detalhada e exame fisico suspeitou de lesão renal e ficou na dúvida do diagnóstico.\nQual a suspeita que se encaixa mais nesse caso?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Síndrome nefrótica"
+    },
+    {
+     "l": "b",
+     "t": "Síndrome nefrítica"
+    },
+    {
+     "l": "c",
+     "t": "Doença auto imune"
+    },
+    {
+     "l": "d",
+     "t": "Pielonefrite"
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q11",
+   "n": 11,
+   "s": "Com relação às formas de apresentação das lesões renais causadas por anti-inflamatórios não hormonais (AINH), assinale a opção correta.",
+   "o": [
+    {
+     "l": "a",
+     "t": "A hipopotassemia é um sintoma da injúria renal aguda causado pelo uso de AINH."
+    },
+    {
+     "l": "b",
+     "t": "Síndrome nefrótica sem injúria renal aguda é uma das formas de apresentação das lesões renais pelo uso de AINH."
+    },
+    {
+     "l": "c",
+     "t": "É associada à redução da síntese das prostaglandinas - principalmente prostaciclina, PGE2, PGD2 - que atuam como vasodilatadoras na arteríola aferente, aumentando a perfusão renal, com distribuição do fluxo do córtex para os néfrons na região medular renal."
+    },
+    {
+     "l": "d",
+     "t": "Aumento da taxa de filtração glomerular e hipotensão arterial são comumente observadas após o uso de AINH."
+    }
+   ],
+   "g": "c",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q12",
+   "n": 12,
+   "s": "Paciente feminina, 62 anos, hipertensa, comparece a consulta com queixas de fraqueza , confusão mental e queda da propria altura. Ao exame apresentava mucosas descoradas ++/4+. Feito suspeita diagnóstica de anemia megaloblastica pois a paciente é vegana. Para confirmar essa suspeita o que esperamos nos exames?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Deficiência de fator intrínseco e deficiência de ferro"
+    },
+    {
+     "l": "b",
+     "t": "Macroovalócitos e ferritina alta"
+    },
+    {
+     "l": "c",
+     "t": "Baixa de Vit B12, ferritina e neutrófilos hipersegmentados"
+    },
+    {
+     "l": "d",
+     "t": "Baixa de folato, Vit B12 e neutrófilos hipersegmentados"
+    }
+   ],
+   "g": "d",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q13",
+   "n": 13,
+   "s": "Homem 25 anos, comparece a emergência com hematêmese e melena. Tem diagnóstico de úlcera duodenal. Qual dos seguintes resultados podem ser vistos nos exames laboratoriais?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Reticulócitos elevados"
+    },
+    {
+     "l": "b",
+     "t": "Ferritina baixa"
+    },
+    {
+     "l": "c",
+     "t": "HCM elevado"
+    },
+    {
+     "l": "d",
+     "t": "VCM elevado"
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q14",
+   "n": 14,
+   "s": "A respeito da Injúria Renal Aguda, assinale a alternativa CORRETA.",
+   "o": [
+    {
+     "l": "a",
+     "t": "A IRA tem sido definida, tradicionalmente, como perda abrupta da função renal, que resulta na retenção de escórias nitrogenadas e na desregulação do volume extracelular e dos eletrólitos."
+    },
+    {
+     "l": "b",
+     "t": "Os distúrbios hidroeletrolíticos mais comuns na injúria renal aguda são a Hipofosfatemia e a Hipocalcemia."
+    },
+    {
+     "l": "c",
+     "t": "A análise do sedimento urinário possui alta especificidade para definição etiológica da Injuria Renal Aguda."
+    },
+    {
+     "l": "d",
+     "t": "Dentre todas as etiologias de injuria renal aguda, a que cursa com pior prognóstico é a pré renal."
+    }
+   ],
+   "g": "a",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q15",
+   "n": 15,
+   "s": "A respeito da Injúria Renal Aguda, assinale a alternativa CORRETA.",
+   "o": [
+    {
+     "l": "a",
+     "t": "A análise do sedimento urinário possui alta especificidade para definição etiológica da Injuria Renal Aguda."
+    },
+    {
+     "l": "b",
+     "t": "A IRA tem sido definida, tradicionalmente, como perda abrupta da função renal, que resulta na retenção de escórias nitrogenadas e na desregulação do volume extracelular e dos eletrólitos. De acordo com o critério RIFLE, há três níveis de IRA: risco, injúria e insuficiência (failure)."
+    },
+    {
+     "l": "c",
+     "t": "Os distúrbios hidroeletrolíticos mais comuns na injuria renal aguda são a Hipofosfatemia e a Hipocalcemia."
+    },
+    {
+     "l": "d",
+     "t": "A definição da IRA é dependente dos níveis séricos de ureia"
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada I",
+   "dup": "s05-clinica-integrada-i-av3.q14"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q16",
+   "n": 16,
+   "s": "Mulher de 22 anos está na 14a. semana de gestação. Ela pergunta se pode ter anemia por deficiência de ferro já que não está mais menstruando. Qual a sua explicação?",
+   "o": [
+    {
+     "l": "a",
+     "t": "Perda de sangue oculto no trato gastrintestinal"
+    },
+    {
+     "l": "b",
+     "t": "Perda de ferro resultante de alcalose"
+    },
+    {
+     "l": "c",
+     "t": "Hemólise"
+    },
+    {
+     "l": "d",
+     "t": "Expansão do volume sanguíneo e transporte para o feto"
+    }
+   ],
+   "g": "d",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q17",
+   "n": 17,
+   "s": "Homem 49 anos tem diagnóstica há 5 anos de doença renal crônica por nefropatia diabética. É levaod à emergência com quadro de náuseas, letargia e confusão mental. A situação apresentada é sugestiva de:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Hipoglicemia"
+    },
+    {
+     "l": "b",
+     "t": "Uremia"
+    },
+    {
+     "l": "c",
+     "t": "Distúrbio eletrolítico"
+    },
+    {
+     "l": "d",
+     "t": "Hiperglicemia"
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q18",
+   "n": 18,
+   "s": "Paciente feminina, 56 anos, portadora de Diabetes Mellitus tipo II há 10 anos, em uso de metformina. Há 15 dias vem notando edema em face e em membros inferiores. Ao exame: PA- 120x80mmHg; FC- 88bpm. AR e ACV sem alterações. Abdome levemente globoso com edema em parede abdominal e edema em membros inferiores até raiz de coxa. Em relação ao diagnóstico provável e exame complementar a ser solicitado, marque a alternativa correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "Trata-se de síndrome nefrótica, secundária a nefropatia diabética- solicitar Sumário de urina para avaliar proteinúria."
+    },
+    {
+     "l": "b",
+     "t": "Trata-se de síndrome nefrótica e precisa realizar ultrassonografia renal para avaliar relação cortico medular"
+    },
+    {
+     "l": "c",
+     "t": "Trata-se de síndrome nefrítica e precisa realizar clearance de creatinina para avaliar doença renal crônica"
+    },
+    {
+     "l": "d",
+     "t": "Trata-se de síndrome nefrítica secundário a nefropatia diabética e precisa realizar ultrassonografia para avaliar tamanho renal"
+    }
+   ],
+   "g": "a",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q19",
+   "n": 19,
+   "s": "Paciente feminina, 12 anos, com quadro de dor epigástrica há 1 semana, edema periorbitário que evoluiu para anasarca, acompanhada de astenia. Nega febre. Realizou Hemograma - normal e Sumário de urina com proteinúria 4+. Feito SD de Síndrome nefrótica. Marque as alternativas verdadeiras:\nI- O diagnóstico desta paciente já está confirmado apenas com o resultado do Sumário de urina\nII- Para confirmação do diagnóstico deverá ser solicitada a proteinúria de 24h e a dosagem sérica de albumina\nIII- A paciente deverá ter hipertensão arterial para confirmação do diagnóstico\nIV- Para o diagnóstico basta evidências de alteração da permeabilidade glomerular: edema, proteinúria > 3,5g/24h e hipoalbuminemia < 3,0g/dL",
+   "o": [
+    {
+     "l": "a",
+     "t": "Todas são corretas"
+    },
+    {
+     "l": "b",
+     "t": "Apenas II e IV são corretas"
+    },
+    {
+     "l": "c",
+     "t": "Apenas I, II e III são corretas"
+    },
+    {
+     "l": "d",
+     "t": "Apenas IV é correta"
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q20",
+   "n": 20,
+   "s": "M.N. 7 anos, vinha bem, há 2 semanas iniciou edema de MMII progressivo, agora atingindo até coxa. Nega dispneia. Refere apresentar urina com bastante espuma, sem alteração da coloração. Ao exame: PA 120/80mmHg, eupneico, afebril, sinal do cacifo até coxa bilateralmente (+++/4), edema frio, indolor. Uréia = 40 (normal) Creatinina=1,0 (normal) Albumina=1,9g/dl (baixa) Colesterol=450mg/dl (alto). Proteinúria de 24hs=12g (bastante elevado). Marque a alternativa correta:",
+   "o": [
+    {
+     "l": "a",
+     "t": "A presença de espuma na urina se deve a presença de leucócitos, bem característica da síndrome nefrítica"
+    },
+    {
+     "l": "b",
+     "t": "O edema se deve principalmente a hipoalbuminemia por síndrome nefrótica"
+    },
+    {
+     "l": "c",
+     "t": "O edema até coxa indica insuficiência renal"
+    },
+    {
+     "l": "d",
+     "t": "O edema se deve principalmente por retenção de sódio devido a síndrome nefritica"
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada I"
+  },
+  {
+   "id": "s05-clinica-integrada-i-av3.q21",
+   "n": 21,
+   "s": "Entre as manifestações da uremia no paciente com doença renal crônica, as alterações do metabolismo do cálcio e fósforo são uma das de maior importância. Os pacientes apresentam alterações associadas à Doença de Alto Turnover Ósseo, outras alterações características são:",
+   "o": [
+    {
+     "l": "a",
+     "t": "PTH alto, Hipofosfatemia e hipocalcemia"
+    },
+    {
+     "l": "b",
+     "t": "PTH elevado, Hiperfosfatemia e Hipocalcemia"
+    },
+    {
+     "l": "c",
+     "t": "PTH baixo, Hipofosfatemia e hipercalcemia"
+    },
+    {
+     "l": "d",
+     "t": "PTH baixo, Hiperfosfatemia e hipocalcemia"
+    }
+   ],
+   "g": "b",
+   "a": "Clínica Integrada I"
+  }
+ ]
+}

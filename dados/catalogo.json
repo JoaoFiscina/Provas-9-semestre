@@ -14,27 +14,890 @@
     {
       "id": "s03",
       "titulo": "3º semestre",
-      "materias": []
+      "materias": [
+        {
+          "id": "s03-semiologia",
+          "titulo": "Semiologia",
+          "tipo": "disciplina",
+          "provas": [
+            {
+              "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2",
+              "arquivo": "dados/provas/s03/semiologia/avaliacao-3-semestre-mp-20-2.json",
+              "ordem": 6,
+              "titulo": "Avaliação 3º semestre (MP 20.2)",
+              "periodo": "2020.2",
+              "total": 18,
+              "unicas": 18,
+              "repetidas": 0,
+              "semGabarito": 0
+            }
+          ],
+          "grupos": {
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q1": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q1"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q2": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q2"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q3": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q3"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q4": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q4"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q5": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q5"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q6": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q6"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q7": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q7"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q8": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q8"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q9": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q9"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q10": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q10"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q11": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q11"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q12": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q12"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q13": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q13"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q14": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q14"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q15": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q15"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q16": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q16"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q17": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q17"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q18": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q18"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "s04",
       "titulo": "4º semestre",
-      "materias": []
+      "materias": [
+        {
+          "id": "s04-biofuncao",
+          "titulo": "Biofunção",
+          "tipo": "disciplina",
+          "provas": [
+            {
+              "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1",
+              "arquivo": "dados/provas/s04/biofuncao/avaliacao-integrada-fisio-semio-2024-1.json",
+              "ordem": 7,
+              "titulo": "Avaliação Integrada Fisio/Semio 2024.1",
+              "periodo": "2024.1",
+              "total": 24,
+              "unicas": 24,
+              "repetidas": 0,
+              "semGabarito": 0
+            }
+          ],
+          "grupos": {
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q1": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q1"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q2": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q2"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q3": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q3"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q4": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q4"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q5": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q5"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q6": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q6"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q7": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q7"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q8": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q8"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q9": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q9"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q10": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q10"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q11": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q11"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q12": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q12"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q13": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q13"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q14": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q14"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q15": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q15"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q16": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q16"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q17": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q17"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q18": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q18"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q19": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q19"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q20": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q20"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q21": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q21"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q22": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q22"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q23": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q23"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q24": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q24"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "s05",
       "titulo": "5º semestre",
-      "materias": []
+      "materias": [
+        {
+          "id": "s05-clinica-integrada-i",
+          "titulo": "Clínica Integrada I",
+          "tipo": "disciplina",
+          "provas": [
+            {
+              "id": "s05-clinica-integrada-i-av1",
+              "arquivo": "dados/provas/s05/clinica-integrada-i/av1.json",
+              "ordem": 8,
+              "titulo": "AV1",
+              "periodo": "2023.2",
+              "total": 35,
+              "unicas": 35,
+              "repetidas": 0,
+              "semGabarito": 0
+            },
+            {
+              "id": "s05-clinica-integrada-i-av2",
+              "arquivo": "dados/provas/s05/clinica-integrada-i/av2.json",
+              "ordem": 9,
+              "titulo": "AV2",
+              "periodo": "2023.2",
+              "total": 30,
+              "unicas": 30,
+              "repetidas": 0,
+              "semGabarito": 0
+            },
+            {
+              "id": "s05-clinica-integrada-i-av3",
+              "arquivo": "dados/provas/s05/clinica-integrada-i/av3.json",
+              "ordem": 10,
+              "titulo": "AV3",
+              "periodo": "2024.1",
+              "total": 21,
+              "unicas": 20,
+              "repetidas": 1,
+              "semGabarito": 0
+            },
+            {
+              "id": "s05-clinica-integrada-i-av4",
+              "arquivo": "dados/provas/s05/clinica-integrada-i/av4.json",
+              "ordem": 11,
+              "titulo": "AV4",
+              "periodo": "2024.1",
+              "total": 37,
+              "unicas": 37,
+              "repetidas": 0,
+              "semGabarito": 0
+            }
+          ],
+          "grupos": {
+            "s05-clinica-integrada-i-av1.q1": [
+              "s05-clinica-integrada-i-av1.q1"
+            ],
+            "s05-clinica-integrada-i-av1.q2": [
+              "s05-clinica-integrada-i-av1.q2"
+            ],
+            "s05-clinica-integrada-i-av1.q3": [
+              "s05-clinica-integrada-i-av1.q3"
+            ],
+            "s05-clinica-integrada-i-av1.q4": [
+              "s05-clinica-integrada-i-av1.q4"
+            ],
+            "s05-clinica-integrada-i-av1.q5": [
+              "s05-clinica-integrada-i-av1.q5"
+            ],
+            "s05-clinica-integrada-i-av1.q6": [
+              "s05-clinica-integrada-i-av1.q6"
+            ],
+            "s05-clinica-integrada-i-av1.q7": [
+              "s05-clinica-integrada-i-av1.q7"
+            ],
+            "s05-clinica-integrada-i-av1.q8": [
+              "s05-clinica-integrada-i-av1.q8"
+            ],
+            "s05-clinica-integrada-i-av1.q9": [
+              "s05-clinica-integrada-i-av1.q9"
+            ],
+            "s05-clinica-integrada-i-av1.q10": [
+              "s05-clinica-integrada-i-av1.q10"
+            ],
+            "s05-clinica-integrada-i-av1.q11": [
+              "s05-clinica-integrada-i-av1.q11"
+            ],
+            "s05-clinica-integrada-i-av1.q12": [
+              "s05-clinica-integrada-i-av1.q12"
+            ],
+            "s05-clinica-integrada-i-av1.q13": [
+              "s05-clinica-integrada-i-av1.q13"
+            ],
+            "s05-clinica-integrada-i-av1.q14": [
+              "s05-clinica-integrada-i-av1.q14"
+            ],
+            "s05-clinica-integrada-i-av1.q15": [
+              "s05-clinica-integrada-i-av1.q15"
+            ],
+            "s05-clinica-integrada-i-av1.q16": [
+              "s05-clinica-integrada-i-av1.q16"
+            ],
+            "s05-clinica-integrada-i-av1.q17": [
+              "s05-clinica-integrada-i-av1.q17"
+            ],
+            "s05-clinica-integrada-i-av1.q18": [
+              "s05-clinica-integrada-i-av1.q18"
+            ],
+            "s05-clinica-integrada-i-av1.q19": [
+              "s05-clinica-integrada-i-av1.q19"
+            ],
+            "s05-clinica-integrada-i-av1.q20": [
+              "s05-clinica-integrada-i-av1.q20"
+            ],
+            "s05-clinica-integrada-i-av1.q21": [
+              "s05-clinica-integrada-i-av1.q21"
+            ],
+            "s05-clinica-integrada-i-av1.q22": [
+              "s05-clinica-integrada-i-av1.q22"
+            ],
+            "s05-clinica-integrada-i-av1.q23": [
+              "s05-clinica-integrada-i-av1.q23"
+            ],
+            "s05-clinica-integrada-i-av1.q24": [
+              "s05-clinica-integrada-i-av1.q24"
+            ],
+            "s05-clinica-integrada-i-av1.q25": [
+              "s05-clinica-integrada-i-av1.q25"
+            ],
+            "s05-clinica-integrada-i-av1.q26": [
+              "s05-clinica-integrada-i-av1.q26"
+            ],
+            "s05-clinica-integrada-i-av1.q27": [
+              "s05-clinica-integrada-i-av1.q27"
+            ],
+            "s05-clinica-integrada-i-av1.q28": [
+              "s05-clinica-integrada-i-av1.q28"
+            ],
+            "s05-clinica-integrada-i-av1.q29": [
+              "s05-clinica-integrada-i-av1.q29"
+            ],
+            "s05-clinica-integrada-i-av1.q30": [
+              "s05-clinica-integrada-i-av1.q30"
+            ],
+            "s05-clinica-integrada-i-av1.q31": [
+              "s05-clinica-integrada-i-av1.q31"
+            ],
+            "s05-clinica-integrada-i-av1.q32": [
+              "s05-clinica-integrada-i-av1.q32"
+            ],
+            "s05-clinica-integrada-i-av1.q33": [
+              "s05-clinica-integrada-i-av1.q33"
+            ],
+            "s05-clinica-integrada-i-av1.q34": [
+              "s05-clinica-integrada-i-av1.q34"
+            ],
+            "s05-clinica-integrada-i-av1.q35": [
+              "s05-clinica-integrada-i-av1.q35"
+            ],
+            "s05-clinica-integrada-i-av2.q1": [
+              "s05-clinica-integrada-i-av2.q1"
+            ],
+            "s05-clinica-integrada-i-av2.q2": [
+              "s05-clinica-integrada-i-av2.q2"
+            ],
+            "s05-clinica-integrada-i-av2.q3": [
+              "s05-clinica-integrada-i-av2.q3"
+            ],
+            "s05-clinica-integrada-i-av2.q4": [
+              "s05-clinica-integrada-i-av2.q4"
+            ],
+            "s05-clinica-integrada-i-av2.q5": [
+              "s05-clinica-integrada-i-av2.q5"
+            ],
+            "s05-clinica-integrada-i-av2.q6": [
+              "s05-clinica-integrada-i-av2.q6"
+            ],
+            "s05-clinica-integrada-i-av2.q7": [
+              "s05-clinica-integrada-i-av2.q7"
+            ],
+            "s05-clinica-integrada-i-av2.q8": [
+              "s05-clinica-integrada-i-av2.q8"
+            ],
+            "s05-clinica-integrada-i-av2.q9": [
+              "s05-clinica-integrada-i-av2.q9"
+            ],
+            "s05-clinica-integrada-i-av2.q10": [
+              "s05-clinica-integrada-i-av2.q10"
+            ],
+            "s05-clinica-integrada-i-av2.q11": [
+              "s05-clinica-integrada-i-av2.q11"
+            ],
+            "s05-clinica-integrada-i-av2.q12": [
+              "s05-clinica-integrada-i-av2.q12"
+            ],
+            "s05-clinica-integrada-i-av2.q13": [
+              "s05-clinica-integrada-i-av2.q13"
+            ],
+            "s05-clinica-integrada-i-av2.q14": [
+              "s05-clinica-integrada-i-av2.q14"
+            ],
+            "s05-clinica-integrada-i-av2.q15": [
+              "s05-clinica-integrada-i-av2.q15"
+            ],
+            "s05-clinica-integrada-i-av2.q16": [
+              "s05-clinica-integrada-i-av2.q16"
+            ],
+            "s05-clinica-integrada-i-av2.q17": [
+              "s05-clinica-integrada-i-av2.q17"
+            ],
+            "s05-clinica-integrada-i-av2.q18": [
+              "s05-clinica-integrada-i-av2.q18"
+            ],
+            "s05-clinica-integrada-i-av2.q19": [
+              "s05-clinica-integrada-i-av2.q19"
+            ],
+            "s05-clinica-integrada-i-av2.q20": [
+              "s05-clinica-integrada-i-av2.q20"
+            ],
+            "s05-clinica-integrada-i-av2.q21": [
+              "s05-clinica-integrada-i-av2.q21"
+            ],
+            "s05-clinica-integrada-i-av2.q22": [
+              "s05-clinica-integrada-i-av2.q22"
+            ],
+            "s05-clinica-integrada-i-av2.q23": [
+              "s05-clinica-integrada-i-av2.q23"
+            ],
+            "s05-clinica-integrada-i-av2.q24": [
+              "s05-clinica-integrada-i-av2.q24"
+            ],
+            "s05-clinica-integrada-i-av2.q25": [
+              "s05-clinica-integrada-i-av2.q25"
+            ],
+            "s05-clinica-integrada-i-av2.q26": [
+              "s05-clinica-integrada-i-av2.q26"
+            ],
+            "s05-clinica-integrada-i-av2.q27": [
+              "s05-clinica-integrada-i-av2.q27"
+            ],
+            "s05-clinica-integrada-i-av2.q28": [
+              "s05-clinica-integrada-i-av2.q28"
+            ],
+            "s05-clinica-integrada-i-av2.q29": [
+              "s05-clinica-integrada-i-av2.q29"
+            ],
+            "s05-clinica-integrada-i-av2.q30": [
+              "s05-clinica-integrada-i-av2.q30"
+            ],
+            "s05-clinica-integrada-i-av3.q1": [
+              "s05-clinica-integrada-i-av3.q1"
+            ],
+            "s05-clinica-integrada-i-av3.q2": [
+              "s05-clinica-integrada-i-av3.q2"
+            ],
+            "s05-clinica-integrada-i-av3.q3": [
+              "s05-clinica-integrada-i-av3.q3"
+            ],
+            "s05-clinica-integrada-i-av3.q4": [
+              "s05-clinica-integrada-i-av3.q4"
+            ],
+            "s05-clinica-integrada-i-av3.q5": [
+              "s05-clinica-integrada-i-av3.q5"
+            ],
+            "s05-clinica-integrada-i-av3.q6": [
+              "s05-clinica-integrada-i-av3.q6"
+            ],
+            "s05-clinica-integrada-i-av3.q7": [
+              "s05-clinica-integrada-i-av3.q7"
+            ],
+            "s05-clinica-integrada-i-av3.q8": [
+              "s05-clinica-integrada-i-av3.q8"
+            ],
+            "s05-clinica-integrada-i-av3.q9": [
+              "s05-clinica-integrada-i-av3.q9"
+            ],
+            "s05-clinica-integrada-i-av3.q10": [
+              "s05-clinica-integrada-i-av3.q10"
+            ],
+            "s05-clinica-integrada-i-av3.q11": [
+              "s05-clinica-integrada-i-av3.q11"
+            ],
+            "s05-clinica-integrada-i-av3.q12": [
+              "s05-clinica-integrada-i-av3.q12"
+            ],
+            "s05-clinica-integrada-i-av3.q13": [
+              "s05-clinica-integrada-i-av3.q13"
+            ],
+            "s05-clinica-integrada-i-av3.q14": [
+              "s05-clinica-integrada-i-av3.q14",
+              "s05-clinica-integrada-i-av3.q15"
+            ],
+            "s05-clinica-integrada-i-av3.q16": [
+              "s05-clinica-integrada-i-av3.q16"
+            ],
+            "s05-clinica-integrada-i-av3.q17": [
+              "s05-clinica-integrada-i-av3.q17"
+            ],
+            "s05-clinica-integrada-i-av3.q18": [
+              "s05-clinica-integrada-i-av3.q18"
+            ],
+            "s05-clinica-integrada-i-av3.q19": [
+              "s05-clinica-integrada-i-av3.q19"
+            ],
+            "s05-clinica-integrada-i-av3.q20": [
+              "s05-clinica-integrada-i-av3.q20"
+            ],
+            "s05-clinica-integrada-i-av3.q21": [
+              "s05-clinica-integrada-i-av3.q21"
+            ],
+            "s05-clinica-integrada-i-av4.q1": [
+              "s05-clinica-integrada-i-av4.q1"
+            ],
+            "s05-clinica-integrada-i-av4.q2": [
+              "s05-clinica-integrada-i-av4.q2"
+            ],
+            "s05-clinica-integrada-i-av4.q3": [
+              "s05-clinica-integrada-i-av4.q3"
+            ],
+            "s05-clinica-integrada-i-av4.q4": [
+              "s05-clinica-integrada-i-av4.q4"
+            ],
+            "s05-clinica-integrada-i-av4.q5": [
+              "s05-clinica-integrada-i-av4.q5"
+            ],
+            "s05-clinica-integrada-i-av4.q6": [
+              "s05-clinica-integrada-i-av4.q6"
+            ],
+            "s05-clinica-integrada-i-av4.q7": [
+              "s05-clinica-integrada-i-av4.q7"
+            ],
+            "s05-clinica-integrada-i-av4.q8": [
+              "s05-clinica-integrada-i-av4.q8"
+            ],
+            "s05-clinica-integrada-i-av4.q9": [
+              "s05-clinica-integrada-i-av4.q9"
+            ],
+            "s05-clinica-integrada-i-av4.q10": [
+              "s05-clinica-integrada-i-av4.q10"
+            ],
+            "s05-clinica-integrada-i-av4.q11": [
+              "s05-clinica-integrada-i-av4.q11"
+            ],
+            "s05-clinica-integrada-i-av4.q12": [
+              "s05-clinica-integrada-i-av4.q12"
+            ],
+            "s05-clinica-integrada-i-av4.q13": [
+              "s05-clinica-integrada-i-av4.q13"
+            ],
+            "s05-clinica-integrada-i-av4.q14": [
+              "s05-clinica-integrada-i-av4.q14"
+            ],
+            "s05-clinica-integrada-i-av4.q15": [
+              "s05-clinica-integrada-i-av4.q15"
+            ],
+            "s05-clinica-integrada-i-av4.q16": [
+              "s05-clinica-integrada-i-av4.q16"
+            ],
+            "s05-clinica-integrada-i-av4.q17": [
+              "s05-clinica-integrada-i-av4.q17"
+            ],
+            "s05-clinica-integrada-i-av4.q18": [
+              "s05-clinica-integrada-i-av4.q18"
+            ],
+            "s05-clinica-integrada-i-av4.q19": [
+              "s05-clinica-integrada-i-av4.q19"
+            ],
+            "s05-clinica-integrada-i-av4.q20": [
+              "s05-clinica-integrada-i-av4.q20"
+            ],
+            "s05-clinica-integrada-i-av4.q21": [
+              "s05-clinica-integrada-i-av4.q21"
+            ],
+            "s05-clinica-integrada-i-av4.q22": [
+              "s05-clinica-integrada-i-av4.q22"
+            ],
+            "s05-clinica-integrada-i-av4.q23": [
+              "s05-clinica-integrada-i-av4.q23"
+            ],
+            "s05-clinica-integrada-i-av4.q24": [
+              "s05-clinica-integrada-i-av4.q24"
+            ],
+            "s05-clinica-integrada-i-av4.q25": [
+              "s05-clinica-integrada-i-av4.q25"
+            ],
+            "s05-clinica-integrada-i-av4.q26": [
+              "s05-clinica-integrada-i-av4.q26"
+            ],
+            "s05-clinica-integrada-i-av4.q27": [
+              "s05-clinica-integrada-i-av4.q27"
+            ],
+            "s05-clinica-integrada-i-av4.q28": [
+              "s05-clinica-integrada-i-av4.q28"
+            ],
+            "s05-clinica-integrada-i-av4.q29": [
+              "s05-clinica-integrada-i-av4.q29"
+            ],
+            "s05-clinica-integrada-i-av4.q30": [
+              "s05-clinica-integrada-i-av4.q30"
+            ],
+            "s05-clinica-integrada-i-av4.q31": [
+              "s05-clinica-integrada-i-av4.q31"
+            ],
+            "s05-clinica-integrada-i-av4.q32": [
+              "s05-clinica-integrada-i-av4.q32"
+            ],
+            "s05-clinica-integrada-i-av4.q33": [
+              "s05-clinica-integrada-i-av4.q33"
+            ],
+            "s05-clinica-integrada-i-av4.q34": [
+              "s05-clinica-integrada-i-av4.q34"
+            ],
+            "s05-clinica-integrada-i-av4.q35": [
+              "s05-clinica-integrada-i-av4.q35"
+            ],
+            "s05-clinica-integrada-i-av4.q36": [
+              "s05-clinica-integrada-i-av4.q36"
+            ],
+            "s05-clinica-integrada-i-av4.q37": [
+              "s05-clinica-integrada-i-av4.q37"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "s06",
       "titulo": "6º semestre",
-      "materias": []
+      "materias": [
+        {
+          "id": "s06-clinica-integrada-ii",
+          "titulo": "Clínica Integrada II",
+          "tipo": "disciplina",
+          "provas": [
+            {
+              "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1",
+              "arquivo": "dados/provas/s06/clinica-integrada-ii/2-avaliacao-teorica-2025-1.json",
+              "ordem": 12,
+              "titulo": "2ª Avaliação Teórica 2025.1",
+              "periodo": "2025.1",
+              "total": 19,
+              "unicas": 19,
+              "repetidas": 0,
+              "semGabarito": 0
+            },
+            {
+              "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2",
+              "arquivo": "dados/provas/s06/clinica-integrada-ii/avaliacao-integrada-2-grupo-c1-2024-2.json",
+              "ordem": 13,
+              "titulo": "Avaliação Integrada 2ª (Grupo C1) 2024.2",
+              "periodo": "2024.2",
+              "total": 11,
+              "unicas": 11,
+              "repetidas": 0,
+              "semGabarito": 0
+            }
+          ],
+          "grupos": {
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q1": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q1"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q2": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q2"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q3": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q3"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q4": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q4"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q5": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q5"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q6": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q6"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q7": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q7"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q8": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q8"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q9": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q9"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q10": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q10"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q11": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q11"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q12": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q12"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q13": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q13"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q14": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q14"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q15": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q15"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q16": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q16"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q17": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q17"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q18": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q18"
+            ],
+            "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q19": [
+              "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q19"
+            ],
+            "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q1": [
+              "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q1"
+            ],
+            "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q2": [
+              "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q2"
+            ],
+            "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q3": [
+              "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q3"
+            ],
+            "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q4": [
+              "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q4"
+            ],
+            "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q5": [
+              "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q5"
+            ],
+            "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q6": [
+              "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q6"
+            ],
+            "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q7": [
+              "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q7"
+            ],
+            "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q8": [
+              "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q8"
+            ],
+            "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q9": [
+              "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q9"
+            ],
+            "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q10": [
+              "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q10"
+            ],
+            "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q11": [
+              "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q11"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "s07",
       "titulo": "7º semestre",
-      "materias": []
+      "materias": [
+        {
+          "id": "s07-clinica-integrada-iii",
+          "titulo": "Clínica Integrada III",
+          "tipo": "disciplina",
+          "provas": [
+            {
+              "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1",
+              "arquivo": "dados/provas/s07/clinica-integrada-iii/avaliacao-t1-2026-1.json",
+              "ordem": 14,
+              "titulo": "Avaliação T1 2026.1",
+              "periodo": "2026.1",
+              "total": 22,
+              "unicas": 22,
+              "repetidas": 0,
+              "semGabarito": 0
+            },
+            {
+              "id": "s07-clinica-integrada-iii-avaliacao-2026-2",
+              "arquivo": "dados/provas/s07/clinica-integrada-iii/avaliacao-2026-2.json",
+              "ordem": 15,
+              "titulo": "Avaliação 2026.2",
+              "periodo": "2026.2",
+              "total": 18,
+              "unicas": 18,
+              "repetidas": 0,
+              "semGabarito": 0
+            }
+          ],
+          "grupos": {
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q1": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q1"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q2": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q2"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q3": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q3"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q4": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q4"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q5": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q5"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q6": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q6"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q7": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q7"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q8": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q8"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q9": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q9"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q10": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q10"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q11": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q11"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q12": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q12"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q13": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q13"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q14": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q14"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q15": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q15"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q16": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q16"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q17": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q17"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q18": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q18"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q19": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q19"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q20": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q20"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q21": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q21"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q22": [
+              "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q22"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q1": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q1"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q2": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q2"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q3": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q3"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q4": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q4"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q5": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q5"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q6": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q6"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q7": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q7"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q8": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q8"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q9": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q9"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q10": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q10"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q11": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q11"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q12": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q12"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q13": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q13"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q14": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q14"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q15": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q15"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q16": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q16"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q17": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q17"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q18": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q18"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "s08",
@@ -1170,6 +2033,311 @@
         "s10-internato-avaliacao-integrada-2020-2.q28",
         "s10-internato-avaliacao-integrada-2020-2.q29",
         "s10-internato-avaliacao-integrada-2020-2.q30"
+      ]
+    },
+    {
+      "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2",
+      "ordem": 6,
+      "titulo": "Avaliação 3º semestre (MP 20.2)",
+      "questoes": [
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q1",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q2",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q3",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q4",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q5",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q6",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q7",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q8",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q9",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q10",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q11",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q12",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q13",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q14",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q15",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q16",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q17",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q18"
+      ]
+    },
+    {
+      "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1",
+      "ordem": 7,
+      "titulo": "Avaliação Integrada Fisio/Semio 2024.1",
+      "questoes": [
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q1",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q2",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q3",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q4",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q5",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q6",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q7",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q8",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q9",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q10",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q11",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q12",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q13",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q14",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q15",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q16",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q17",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q18",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q19",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q20",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q21",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q22",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q23",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q24"
+      ]
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1",
+      "ordem": 8,
+      "titulo": "AV1",
+      "questoes": [
+        "s05-clinica-integrada-i-av1.q1",
+        "s05-clinica-integrada-i-av1.q2",
+        "s05-clinica-integrada-i-av1.q3",
+        "s05-clinica-integrada-i-av1.q4",
+        "s05-clinica-integrada-i-av1.q5",
+        "s05-clinica-integrada-i-av1.q6",
+        "s05-clinica-integrada-i-av1.q7",
+        "s05-clinica-integrada-i-av1.q8",
+        "s05-clinica-integrada-i-av1.q9",
+        "s05-clinica-integrada-i-av1.q10",
+        "s05-clinica-integrada-i-av1.q11",
+        "s05-clinica-integrada-i-av1.q12",
+        "s05-clinica-integrada-i-av1.q13",
+        "s05-clinica-integrada-i-av1.q14",
+        "s05-clinica-integrada-i-av1.q15",
+        "s05-clinica-integrada-i-av1.q16",
+        "s05-clinica-integrada-i-av1.q17",
+        "s05-clinica-integrada-i-av1.q18",
+        "s05-clinica-integrada-i-av1.q19",
+        "s05-clinica-integrada-i-av1.q20",
+        "s05-clinica-integrada-i-av1.q21",
+        "s05-clinica-integrada-i-av1.q22",
+        "s05-clinica-integrada-i-av1.q23",
+        "s05-clinica-integrada-i-av1.q24",
+        "s05-clinica-integrada-i-av1.q25",
+        "s05-clinica-integrada-i-av1.q26",
+        "s05-clinica-integrada-i-av1.q27",
+        "s05-clinica-integrada-i-av1.q28",
+        "s05-clinica-integrada-i-av1.q29",
+        "s05-clinica-integrada-i-av1.q30",
+        "s05-clinica-integrada-i-av1.q31",
+        "s05-clinica-integrada-i-av1.q32",
+        "s05-clinica-integrada-i-av1.q33",
+        "s05-clinica-integrada-i-av1.q34",
+        "s05-clinica-integrada-i-av1.q35"
+      ]
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2",
+      "ordem": 9,
+      "titulo": "AV2",
+      "questoes": [
+        "s05-clinica-integrada-i-av2.q1",
+        "s05-clinica-integrada-i-av2.q2",
+        "s05-clinica-integrada-i-av2.q3",
+        "s05-clinica-integrada-i-av2.q4",
+        "s05-clinica-integrada-i-av2.q5",
+        "s05-clinica-integrada-i-av2.q6",
+        "s05-clinica-integrada-i-av2.q7",
+        "s05-clinica-integrada-i-av2.q8",
+        "s05-clinica-integrada-i-av2.q9",
+        "s05-clinica-integrada-i-av2.q10",
+        "s05-clinica-integrada-i-av2.q11",
+        "s05-clinica-integrada-i-av2.q12",
+        "s05-clinica-integrada-i-av2.q13",
+        "s05-clinica-integrada-i-av2.q14",
+        "s05-clinica-integrada-i-av2.q15",
+        "s05-clinica-integrada-i-av2.q16",
+        "s05-clinica-integrada-i-av2.q17",
+        "s05-clinica-integrada-i-av2.q18",
+        "s05-clinica-integrada-i-av2.q19",
+        "s05-clinica-integrada-i-av2.q20",
+        "s05-clinica-integrada-i-av2.q21",
+        "s05-clinica-integrada-i-av2.q22",
+        "s05-clinica-integrada-i-av2.q23",
+        "s05-clinica-integrada-i-av2.q24",
+        "s05-clinica-integrada-i-av2.q25",
+        "s05-clinica-integrada-i-av2.q26",
+        "s05-clinica-integrada-i-av2.q27",
+        "s05-clinica-integrada-i-av2.q28",
+        "s05-clinica-integrada-i-av2.q29",
+        "s05-clinica-integrada-i-av2.q30"
+      ]
+    },
+    {
+      "id": "s05-clinica-integrada-i-av3",
+      "ordem": 10,
+      "titulo": "AV3",
+      "questoes": [
+        "s05-clinica-integrada-i-av3.q1",
+        "s05-clinica-integrada-i-av3.q2",
+        "s05-clinica-integrada-i-av3.q3",
+        "s05-clinica-integrada-i-av3.q4",
+        "s05-clinica-integrada-i-av3.q5",
+        "s05-clinica-integrada-i-av3.q6",
+        "s05-clinica-integrada-i-av3.q7",
+        "s05-clinica-integrada-i-av3.q8",
+        "s05-clinica-integrada-i-av3.q9",
+        "s05-clinica-integrada-i-av3.q10",
+        "s05-clinica-integrada-i-av3.q11",
+        "s05-clinica-integrada-i-av3.q12",
+        "s05-clinica-integrada-i-av3.q13",
+        "s05-clinica-integrada-i-av3.q14",
+        "s05-clinica-integrada-i-av3.q15",
+        "s05-clinica-integrada-i-av3.q16",
+        "s05-clinica-integrada-i-av3.q17",
+        "s05-clinica-integrada-i-av3.q18",
+        "s05-clinica-integrada-i-av3.q19",
+        "s05-clinica-integrada-i-av3.q20",
+        "s05-clinica-integrada-i-av3.q21"
+      ]
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4",
+      "ordem": 11,
+      "titulo": "AV4",
+      "questoes": [
+        "s05-clinica-integrada-i-av4.q1",
+        "s05-clinica-integrada-i-av4.q2",
+        "s05-clinica-integrada-i-av4.q3",
+        "s05-clinica-integrada-i-av4.q4",
+        "s05-clinica-integrada-i-av4.q5",
+        "s05-clinica-integrada-i-av4.q6",
+        "s05-clinica-integrada-i-av4.q7",
+        "s05-clinica-integrada-i-av4.q8",
+        "s05-clinica-integrada-i-av4.q9",
+        "s05-clinica-integrada-i-av4.q10",
+        "s05-clinica-integrada-i-av4.q11",
+        "s05-clinica-integrada-i-av4.q12",
+        "s05-clinica-integrada-i-av4.q13",
+        "s05-clinica-integrada-i-av4.q14",
+        "s05-clinica-integrada-i-av4.q15",
+        "s05-clinica-integrada-i-av4.q16",
+        "s05-clinica-integrada-i-av4.q17",
+        "s05-clinica-integrada-i-av4.q18",
+        "s05-clinica-integrada-i-av4.q19",
+        "s05-clinica-integrada-i-av4.q20",
+        "s05-clinica-integrada-i-av4.q21",
+        "s05-clinica-integrada-i-av4.q22",
+        "s05-clinica-integrada-i-av4.q23",
+        "s05-clinica-integrada-i-av4.q24",
+        "s05-clinica-integrada-i-av4.q25",
+        "s05-clinica-integrada-i-av4.q26",
+        "s05-clinica-integrada-i-av4.q27",
+        "s05-clinica-integrada-i-av4.q28",
+        "s05-clinica-integrada-i-av4.q29",
+        "s05-clinica-integrada-i-av4.q30",
+        "s05-clinica-integrada-i-av4.q31",
+        "s05-clinica-integrada-i-av4.q32",
+        "s05-clinica-integrada-i-av4.q33",
+        "s05-clinica-integrada-i-av4.q34",
+        "s05-clinica-integrada-i-av4.q35",
+        "s05-clinica-integrada-i-av4.q36",
+        "s05-clinica-integrada-i-av4.q37"
+      ]
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1",
+      "ordem": 12,
+      "titulo": "2ª Avaliação Teórica 2025.1",
+      "questoes": [
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q1",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q2",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q3",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q4",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q5",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q6",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q7",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q8",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q9",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q10",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q11",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q12",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q13",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q14",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q15",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q16",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q17",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q18",
+        "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q19"
+      ]
+    },
+    {
+      "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2",
+      "ordem": 13,
+      "titulo": "Avaliação Integrada 2ª (Grupo C1) 2024.2",
+      "questoes": [
+        "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q1",
+        "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q2",
+        "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q3",
+        "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q4",
+        "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q5",
+        "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q6",
+        "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q7",
+        "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q8",
+        "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q9",
+        "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q10",
+        "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q11"
+      ]
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1",
+      "ordem": 14,
+      "titulo": "Avaliação T1 2026.1",
+      "questoes": [
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q1",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q2",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q3",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q4",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q5",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q6",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q7",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q8",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q9",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q10",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q11",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q12",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q13",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q14",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q15",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q16",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q17",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q18",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q19",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q20",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q21",
+        "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q22"
+      ]
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-2026-2",
+      "ordem": 15,
+      "titulo": "Avaliação 2026.2",
+      "questoes": [
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q1",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q2",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q3",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q4",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q5",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q6",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q7",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q8",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q9",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q10",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q11",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q12",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q13",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q14",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q15",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q16",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q17",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q18"
       ]
     }
   ]
