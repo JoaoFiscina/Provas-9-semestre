@@ -54,7 +54,34 @@
         }
       ],
       "g": "d",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Trata-se de faringoamigdalite viral, que é tratada com sintomáticos e dispensa antibiótico. O ponto central é a **alergia a Novalgina e Anador, nomes comerciais de dipirona**, o que exclui qualquer prescrição de dipirona. O sintomático seguro é o **paracetamol**, na dose de 750 mg de 6 em 6 horas (3 g/dia, abaixo do máximo diário de 4 g).",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A etiologia é viral, de modo que antibiótico não está indicado, e a febre baixa com melhora da odinofagia não sugere complicação bacteriana. Prescrevê-lo seria uso inadequado e favoreceria resistência."
+          },
+          "b": {
+            "ok": false,
+            "t": "Novalgina é dipirona, e a paciente é alérgica a ela. Mudar a dose não resolve, pois o problema é a droga."
+          },
+          "c": {
+            "ok": false,
+            "t": "Também prescreve dipirona, o fármaco contraindicado pela alergia relatada, apenas em outra dose."
+          },
+          "d": {
+            "ok": true,
+            "t": "Paracetamol é antitérmico e analgésico com baixo risco de reação cruzada com a dipirona, adequado para uma paciente alérgica a ela. A dose de 750 mg de 6/6 h é aceitável em adulto, ficando abaixo do limite diário."
+          }
+        },
+        "p": "Anador também é dipirona (assim como a Novalgina), então o enunciado cita duas marcas da mesma droga; quem não sabe isso cai nas alternativas com dipirona.",
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "6efcd37166"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q3",
@@ -186,7 +213,34 @@
         }
       ],
       "g": "d",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "O paciente tem trauma torácico grave, com tórax instável (movimento paradoxal), provável pneumotórax ou hemotórax, e insuficiência respiratória. No pré-hospitalar, com 15 minutos até o hospital, o ideal é fazer **intervenções simples e rápidas** (descompressão torácica quando houver sinais de tensão, oxigênio, posição que o paciente tolere, como cabeceira elevada, mantendo o alinhamento e a proteção cervical/da coluna pelo mecanismo do trauma) e transportar rapidamente, evitando procedimentos complexos que atrasam e podem piorar o quadro.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A intubação com ventilação por pressão positiva em paciente com possível pneumotórax não drenado pode convertê-lo em hipertensivo e precipitar colapso. Também é um procedimento de risco e demorado em cena com transporte curto."
+          },
+          "b": {
+            "ok": false,
+            "t": "Deitar o paciente em decúbito dorsal na prancha piora a dispneia de quem só consegue respirar sentado. Além disso, o enunciado não menciona helicóptero de resgate."
+          },
+          "c": {
+            "ok": false,
+            "t": "A drenagem torácica em tubo é procedimento hospitalar; no APH ela atrasa o transporte. A medida pré-hospitalar usual é a descompressão por agulha."
+          },
+          "d": {
+            "ok": true,
+            "t": "Condutas rápidas e de baixa complexidade melhoram a ventilação sem retardar o transporte, o que é o princípio do atendimento pré-hospitalar ao trauma torácico grave com deslocamento curto."
+          }
+        },
+        "p": "Alternativas que citam helicóptero ou intubação imediata parecem técnicas, mas contrariam o contexto (sem helicóptero no caso, transporte curto, risco de pneumotórax hipertensivo).",
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "17ef3ef8fb"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q6",
@@ -492,7 +546,38 @@
       "g": "b",
       "img": "img/s10-2023-q11.jpg",
       "a": "Internato",
-      "imgd": "Eletrocardiograma de 12 derivações do paciente."
+      "imgd": "Eletrocardiograma de 12 derivações do paciente.",
+      "ia": {
+        "r": "Homem diabético e hipertenso com dor torácica anginosa típica, troponina elevada e ECG **sem supradesnivelamento do segmento ST** (há inversão de onda T em derivações precordiais e laterais): trata-se de **IAM sem supra de ST**. A conduta é antiagregação dupla, anticoagulação plena, controle da pressão e estratificação invasiva, aqui com cateterismo precoce, idealmente nas próximas 24 h, conforme a alternativa correta, em paciente de risco elevado para eventos (diabetes, disfunção renal e troponina positiva).",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O ECG não mostra supradesnivelamento de ST nem BRE novo, portanto não há indicação de fibrinólise. A fibrinólise em SCA sem supra de ST não traz benefício e aumenta o risco de sangramento."
+          },
+          "b": {
+            "ok": true,
+            "t": "Descreve corretamente o diagnóstico (SCA sem supra de ST com troponina positiva), a terapia antitrombótica e a estratificação invasiva precoce, idealmente nas próximas 24 h, adequada a este paciente com diabetes, disfunção renal e troponina elevada."
+          },
+          "c": {
+            "ok": false,
+            "t": "A troponina já está acima do valor de referência com dor típica, o que confirma lesão miocárdica. Tratar como simples dor torácica atrasa o tratamento antitrombótico e a estratificação."
+          },
+          "d": {
+            "ok": false,
+            "t": "Além de ignorar o diagnóstico de SCA, levanta dissecção de aorta sem apoio clínico: pulsos amplos e simétricos, PA igual nos dois braços e dor típica de isquemia coronariana."
+          }
+        },
+        "p": "A PA elevada e a irradiação interescapular tentam levar à dissecção, mas pulsos simétricos e PA igual nos dois braços afastam essa hipótese.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz sobre Síndromes Coronarianas Agudas sem supradesnivelamento do segmento ST",
+          "ESC. Guidelines for the management of acute coronary syndromes"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "077a1053ea"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q12",
@@ -517,7 +602,37 @@
         }
       ],
       "g": "b",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Tosse produtiva e febre há 3 semanas, emagrecimento e tabagismo em idoso diabético configuram **sintomático respiratório** (tosse por 3 semanas ou mais), com suspeita de **tuberculose pulmonar**. A conduta é investigar com **radiografia de tórax e TRM-TB** (e baciloscopia/cultura conforme o fluxo), antes de iniciar esquema RIPE. O tabagismo e o emagrecimento também exigem pensar em neoplasia pulmonar.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Iniciar RIPE empírico sem confirmação não é a regra: a investigação bacteriológica vem primeiro, e o tratamento empírico fica para situações selecionadas, como gravidade ou impossibilidade de confirmar."
+          },
+          "b": {
+            "ok": true,
+            "t": "É a abordagem correta do sintomático respiratório: imagem para avaliar o parênquima e teste rápido molecular para confirmar a tuberculose e detectar resistência à rifampicina."
+          },
+          "c": {
+            "ok": false,
+            "t": "Azitromicina por 3 dias trata pneumonia atípica aguda. O quadro de 3 semanas, com emagrecimento, não é típico de pneumonia comunitária aguda."
+          },
+          "d": {
+            "ok": false,
+            "t": "Amoxicilina-clavulanato trata pneumonia bacteriana comum, mas o curso arrastado e as demais características sugerem tuberculose. Dar antibiótico empírico sem investigar atrasa o diagnóstico."
+          }
+        },
+        "p": "O diabetes e o tabagismo sugerem pneumonia ou neoplasia, mas a duração de 3 semanas faz da tuberculose o diagnóstico a ser confirmado primeiro.",
+        "f": [
+          "Ministério da Saúde. Manual de Recomendações para o Controle da Tuberculose no Brasil"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "28533fd2e1"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q13",
@@ -623,7 +738,38 @@
         }
       ],
       "g": "b",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Quadro de **obstrução intestinal** (cólica, vômitos, parada de eliminação de fezes e flatos, ruídos aumentados) em paciente com cirurgia abdominal prévia, o que sugere **bridas/aderências**. Sem sinais de peritonite, instabilidade ou febre, a conduta inicial é **conservadora**: jejum, **sonda nasogástrica** para descompressão e **hidratação venosa** com correção eletrolítica, com reavaliação seriada.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Hidratação é adequada, mas antibiótico não tem indicação inicial em obstrução simples, sem febre, sem sinais de isquemia ou perfuração."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. Descompressão com SNG e reposição volêmica compõem o tratamento inicial da obstrução por bridas sem sinais de complicação."
+          },
+          "c": {
+            "ok": false,
+            "t": "Laparotomia é reservada a sinais de peritonite, estrangulamento/isquemia, instabilidade ou falha do tratamento conservador. Não é o primeiro passo aqui."
+          },
+          "d": {
+            "ok": false,
+            "t": "A sonda está correta, mas o antibiótico não é indicado e falta a hidratação venosa, essencial pelas perdas por vômitos e sequestro de líquido. O erro decisivo é o antibiótico sem indicação."
+          }
+        },
+        "p": "A DUM de 20 dias não muda a conduta da questão (na prática, o beta-hCG faz parte da avaliação da dor abdominal em mulher em idade fértil). O dado decisivo é a ausência de irritação peritoneal e de instabilidade, que mantém o manejo conservador.",
+        "f": [
+          "Colégio Brasileiro de Cirurgiões. Tratado/Programa de Atualização sobre abdome agudo obstrutivo",
+          "World Society of Emergency Surgery. Guidelines on adhesive small bowel obstruction"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "da62d93a00"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q16",
@@ -650,7 +796,38 @@
       "g": "a",
       "img": "img/s10-2023-q16.jpg",
       "a": "Internato",
-      "imgd": "Radiografia de tórax feita na sala de trauma."
+      "imgd": "Radiografia de tórax feita na sala de trauma.",
+      "ia": {
+        "r": "Politraumatizada com **trauma torácico fechado** e, na avaliação primária (B), enfisema subcutâneo, hipertimpanismo, murmúrio vesicular diminuído à esquerda, taquipneia e saturação de 90%: quadro de **pneumotórax à esquerda** com repercussão ventilatória. O diagnóstico é clínico, pelo exame físico. No ATLS, problemas da ventilação são tratados **na avaliação primária, antes de exames adicionais**, e o tratamento é a **drenagem torácica à esquerda** (que também trata um eventual hemotórax associado e permite quantificar o débito).",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Correta. Pneumotórax sintomático com hipoxemia no trauma é tratado com drenagem torácica em selo d'água, sem esperar exames complementares; se houver hemotórax associado, a drenagem também o resolve."
+          },
+          "b": {
+            "ok": false,
+            "t": "O E-FAST é útil e rápido, mas a lesão que ameaça a vida agora está em B e deve ser resolvida primeiro. Não se adia a drenagem para investigar."
+          },
+          "c": {
+            "ok": false,
+            "t": "A tomografia só é feita em paciente estabilizado, depois de tratar a ameaça imediata à ventilação."
+          },
+          "d": {
+            "ok": false,
+            "t": "Oxigênio em máscara é parte do manejo, mas não corrige o pneumotórax, que pode piorar, sobretudo com ventilação com pressão positiva."
+          }
+        },
+        "p": "Escolher exame de imagem adicional (E-FAST ou tomografia) quando a avaliação primária já mostra problema em B que pede intervenção.",
+        "f": [
+          "American College of Surgeons. ATLS: Advanced Trauma Life Support",
+          "PHTLS: Atendimento Pré-Hospitalar ao Traumatizado"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "5e830bcec0"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q17",
@@ -675,7 +852,38 @@
         }
       ],
       "g": "c",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Homem jovem, de área endêmica na Bahia, com **disfagia progressiva de longa data, regurgitação e sialorreia**, com pouca perda de peso: o quadro é de **acalasia secundária à doença de Chagas (megaesôfago chagásico)**. A evolução de 5 anos com pouca perda de peso e a idade tornam o câncer menos provável (sem dispensar a endoscopia), e a doença do refluxo não é a melhor explicação para o conjunto. A investigação inclui **esofagograma (EED)** e **endoscopia** para afastar neoplasia e complicações. A confirmação etiológica se faz com sorologia para Chagas e, para acalasia, a manometria é o padrão-ouro, mas a conduta pedida aqui é a investigação inicial por imagem e endoscopia.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Neoplasia costuma ter evolução mais curta e perda ponderal mais intensa. Em 31 anos, com 5 anos de sintomas e área endêmica, a hipótese principal é outra; a endoscopia também é feita, mas o diagnóstico principal da alternativa está errado."
+          },
+          "b": {
+            "ok": false,
+            "t": "A DRGE não é a melhor explicação para disfagia progressiva de longa data com regurgitação e sialorreia em área endêmica; o diagnóstico principal está errado, mesmo com endoscopia e manometria sendo exames possíveis."
+          },
+          "c": {
+            "ok": true,
+            "t": "Correta. Disfagia, regurgitação e sialorreia em paciente de área endêmica sugerem megaesôfago chagásico; esofagograma mostra o afilamento distal e a dilatação, e a endoscopia exclui outras causas."
+          },
+          "d": {
+            "ok": false,
+            "t": "Repete o erro diagnóstico de DRGE, e a pHmetria não esclarece o quadro."
+          }
+        },
+        "p": "Procedência (interior da Bahia, área endêmica de Chagas) e a duração longa dos sintomas direcionam para megaesôfago, não para neoplasia.",
+        "f": [
+          "Ministério da Saúde. Consenso Brasileiro em Doença de Chagas",
+          "Colégio Brasileiro de Cirurgiões / Sociedade Brasileira de Endoscopia Digestiva. Diretrizes sobre acalasia"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "2e48656a37"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q18",
@@ -700,7 +908,38 @@
         }
       ],
       "g": "b",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Paciente com **ferimento penetrante abdominal e hemorragia externa em coxa**, com sinais de choque (palidez, taquicardia de 140 bpm, sonolência) e transporte demorado. Primeiro, a hemorragia externa compressível da coxa deve ser controlada (compressão direta ou torniquete, o 'C' do XABCDE). Em trauma penetrante com suspeita de hemorragia interna não controlada e sem sinal de TCE no enunciado (a sonolência é atribuída ao choque), a estratégia é a **reanimação hipotensiva (hipotensão permissiva)**, com PAS em torno de 80 a 90 mmHg, até o controle cirúrgico do sangramento, evitando diluição e deslocamento de coágulo. Ela é contraindicada se houver TCE. Esta é a única afirmação correta.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Torniquete improvisado é menos eficaz e mais falho do que dispositivo comercial padronizado; não se deve afirmar que são equivalentes."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. Com suspeita de hemorragia interna em trauma penetrante, sem TCE no enunciado e após controle da hemorragia externa, aceita-se pressão arterial mais baixa até o controle definitivo."
+          },
+          "c": {
+            "ok": false,
+            "t": "O cateterismo vesical não é prioridade e não deve atrasar o transporte, mas a afirmação é absoluta demais: o ambiente pré-hospitalar por si só não o proíbe."
+          },
+          "d": {
+            "ok": false,
+            "t": "O ácido tranexâmico é indicado em trauma com hemorragia significativa ou risco de sangramento, idealmente nas primeiras 3 horas, o que inclui esta paciente com lesão abdominal penetrante e choque."
+          }
+        },
+        "p": "Alternativas absolutas ('tão eficiente', 'não deverá', 'deve ser evitado') costumam ser falsas; a correta é a conduta com base em evidência, a hipotensão permissiva.",
+        "f": [
+          "American College of Surgeons. ATLS: Advanced Trauma Life Support",
+          "PHTLS: Atendimento Pré-Hospitalar ao Traumatizado"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "57251be146"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q19",
@@ -890,7 +1129,37 @@
         }
       ],
       "g": "c",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Síndrome gripal com anosmia e contato domiciliar sintomático levanta a suspeita de COVID-19. A questão testa a interpretação dos exames diagnósticos: a sensibilidade depende do momento da coleta, e um resultado negativo muito precoce **não exclui** a doença, de modo que, com forte suspeita, o exame deve ser repetido, com ao menos 72 horas do início dos sintomas.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Há indicação de investigação diagnóstica em caso suspeito com sintomas e contato domiciliar sintomático."
+          },
+          "b": {
+            "ok": false,
+            "t": "O teste de antígeno é menos sensível que o RT-PCR, e um resultado negativo isolado não afasta a doença, sobretudo em coleta muito precoce."
+          },
+          "c": {
+            "ok": true,
+            "t": "Com apenas dois dias de sintomas, uma coleta muito precoce pode dar resultado falso-negativo. Havendo forte suspeita clínica e epidemiológica, o exame negativo deve ser repetido, com ao menos 72 horas do início do quadro."
+          },
+          "d": {
+            "ok": false,
+            "t": "O RT-PCR negativo muito cedo pode ser falso-negativo, então não afasta o diagnóstico com segurança."
+          }
+        },
+        "p": "Teste negativo precoce não descarta COVID-19 em quadro clínico e epidemiológico sugestivo.",
+        "f": [
+          "Ministério da Saúde. Guia de Vigilância Epidemiológica da COVID-19"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "b2da9a5675"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q23",
@@ -970,7 +1239,38 @@
         }
       ],
       "g": "d",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Após o uso de dipirona, o paciente evolui com urticária, angioedema e dificuldade respiratória, ou seja, **anafilaxia**. O tratamento inicial é **adrenalina 0,5 mg (0,01 mg/kg, máximo 0,5 mg no adulto) por via intramuscular, no vasto lateral da coxa**. Anti-histamínicos e corticoides são adjuvantes e não substituem a adrenalina.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Anti-histamínico e corticoide não tratam a obstrução de vias aéreas e o choque, e não são drogas de primeira linha. Atrasar a adrenalina aumenta o risco de morte."
+          },
+          "b": {
+            "ok": false,
+            "t": "A dose de 0,5 mg está correta, mas a via subcutânea tem absorção lenta e errática. A via recomendada é a intramuscular."
+          },
+          "c": {
+            "ok": false,
+            "t": "A via e o local estão certos, mas 1,0 mg é o dobro da dose do adulto e aumenta o risco de efeitos adversos cardiovasculares."
+          },
+          "d": {
+            "ok": true,
+            "t": "Adrenalina 0,5 mg IM no vasto lateral da coxa é a dose e a via de primeira linha na anafilaxia do adulto, com absorção rápida e níveis séricos mais altos."
+          }
+        },
+        "p": "A dose de 1 mg corresponde à apresentação em ampola e à parada cardíaca, e não à anafilaxia. Na anafilaxia, a dose do adulto é 0,5 mg IM.",
+        "f": [
+          "Associação Brasileira de Alergia e Imunologia. Diretrizes de Anafilaxia",
+          "World Allergy Organization. Anaphylaxis Guidance"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "c428f68727"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q25",
@@ -995,7 +1295,37 @@
         }
       ],
       "g": "d",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "O quadro é de **colecistite aguda grau III (grave)** pelos Critérios de Tóquio: inflamação local (vesícula distendida, borramento de planos, cálculo impactado em infundíbulo) com disfunção orgânica (hipotensão com noradrenalina, confusão, hipoxemia). A bilirrubina de 3,8 mg/dL e a inflamação sistêmica poderiam sugerir colangite, mas não há dilatação de vias biliares nem causa obstrutiva na imagem, e o foco é a vesícula. Em paciente idoso, crítico e de alto risco cirúrgico (APACHE II 19), a conduta é suporte, antibiótico e **drenagem percutânea da vesícula** como ponte, adiando a colecistectomia.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Não há colangite: as vias biliares não estão dilatadas e o foco é a vesícula. A CPRE com papilotomia trata obstrução do colédoco, que não existe aqui."
+          },
+          "b": {
+            "ok": false,
+            "t": "O diagnóstico está certo, mas colecistectomia imediata em paciente com choque, disfunção orgânica e alto risco cirúrgico não é a conduta indicada no grau III com esse perfil."
+          },
+          "c": {
+            "ok": false,
+            "t": "O diagnóstico de colangite não se sustenta pela USG, e só antibiótico não resolve vesícula distendida com cálculo impactado em paciente grave."
+          },
+          "d": {
+            "ok": true,
+            "t": "Colecistite grau III em paciente sem condição de cirurgia imediata: drenagem percutânea (colecistostomia) com antibiótico e suporte intensivo, e colecistectomia posterior se houver recuperação."
+          }
+        },
+        "p": "A bilirrubina elevada e a dor em hipocôndrio direito sugerem colangite, mas sem dilatação de vias biliares o foco é a vesícula.",
+        "f": [
+          "Tokyo Guidelines 2018 (TG18): diagnóstico e tratamento da colecistite aguda"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "485cecd022"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q26",
@@ -1020,7 +1350,38 @@
         }
       ],
       "g": "c",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Na **pancreatite aguda biliar leve**, a colecistectomia deve ser feita **na mesma internação**, após a resolução do quadro, para reduzir o risco de recorrência da pancreatite e de outras complicações biliares. Esperar semanas expõe a paciente a novos episódios.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Esperar 6 semanas após a resolução é atitude reservada às formas graves ou com coleções, não à pancreatite leve."
+          },
+          "b": {
+            "ok": false,
+            "t": "A normalização da amilase não é critério para o momento da cirurgia; o que importa é a melhora clínica."
+          },
+          "c": {
+            "ok": true,
+            "t": "Na pancreatite biliar leve a colecistectomia é feita na mesma internação, assim que o quadro se resolve, reduzindo a recorrência."
+          },
+          "d": {
+            "ok": false,
+            "t": "Antibiótico não é indicado de rotina na pancreatite leve, e o intervalo de 48 h de antibioticoterapia não define o momento da cirurgia."
+          }
+        },
+        "p": "Confundir a forma leve (cirurgia na mesma internação) com a grave (adiar até resolver coleções).",
+        "f": [
+          "Colégio Brasileiro de Cirurgiões. Diretrizes sobre pancreatite aguda",
+          "American College of Gastroenterology. Guideline: management of acute pancreatitis"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "52e3e7180c"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q27",
@@ -1045,7 +1406,38 @@
         }
       ],
       "g": "a",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Hipertensão importante em paciente jovem, com **hipopotassemia (K 2,8) e função renal normal**, sugere **hiperaldosteronismo primário**. A quarta bulha reflete hipertrofia ventricular esquerda. Pulsos pediosos palpáveis tornam a coarctação pouco provável.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "HAS grave em jovem com hipocalemia espontânea e creatinina normal é o quadro típico de hiperaldosteronismo primário, que deve ser investigado com aldosterona e renina."
+          },
+          "b": {
+            "ok": false,
+            "t": "Há dados sugestivos: hipertensão grave em jovem associada a hipocalemia, que orientam a investigação de causa secundária."
+          },
+          "c": {
+            "ok": false,
+            "t": "Na coarctação esperam-se pulsos femorais/pediosos diminuídos ou retardados e diferença de pressão entre membros, o que não ocorre aqui; a hipocalemia também não é explicada."
+          },
+          "d": {
+            "ok": false,
+            "t": "Hipertensão do avental branco não explica hipocalemia, e a B4 sugere repercussão cardíaca de hipertensão sustentada."
+          }
+        },
+        "p": "A hipocalemia sem uso de diurético é a pista para causa secundária.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Hipertensão Arterial",
+          "Endocrine Society. Clinical Practice Guideline: Primary Aldosteronism"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "fde53cd34e"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q28",
@@ -1070,7 +1462,38 @@
         }
       ],
       "g": "d",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Dor torácica lacerante com irradiação para o dorso, assimetria de pulsos e sopro aórtico configuram **dissecção aguda de aorta** (provável tipo A, pela insuficiência aórtica). O manejo clínico inicial é reduzir a **impulsão e a pressão arterial** de forma rápida, com betabloqueador endovenoso e, se necessário, vasodilatador, buscando PAS entre 100 e 120 mmHg e FC abaixo de 60 bpm, se tolerado.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Trombolisar com suspeita de dissecção é contraindicado e pode ser fatal, mesmo com supra de ST inferior, que pode refletir acometimento coronariano pela dissecção."
+          },
+          "b": {
+            "ok": false,
+            "t": "O tratamento percutâneo em hemodinâmica não é o caminho para a dissecção tipo A, que é cirúrgica de urgência; o diagnóstico é feito por angiotomografia ou ecocardiograma transesofágico."
+          },
+          "c": {
+            "ok": false,
+            "t": "O betabloqueador deve ser endovenoso, de ação rápida e titulável (por exemplo esmolol ou metoprolol EV), e não oral."
+          },
+          "d": {
+            "ok": true,
+            "t": "O controle rápido da pressão (PAS 100 a 120 mmHg, se tolerado) reduz o estresse na parede aórtica e é a meta do tratamento clínico inicial."
+          }
+        },
+        "p": "Betabloqueador oral e trombolítico com supra de ST são armadilhas clássicas na dissecção.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz de doenças da aorta",
+          "AHA/ACC. Guideline for the diagnosis and management of aortic disease"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "43a87a5aee"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q29",

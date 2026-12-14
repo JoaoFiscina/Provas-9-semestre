@@ -136,7 +136,37 @@
         }
       ],
       "g": "c",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "O diagnóstico de hipertensão não deve ser fechado com **uma única aferição** de consultório, mesmo em paciente com vários fatores de risco. Com PA de 140x95 mmHg numa consulta, o passo é confirmar com **MRPA ou MAPA** (medidas fora do consultório) ou repetir as aferições em consultas distintas.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Em paciente diabético, com PA elevada e múltiplos fatores de risco, orientar apenas mudança de estilo de vida e retorno em 6 meses é um intervalo longo demais sem confirmar o diagnóstico."
+          },
+          "b": {
+            "ok": false,
+            "t": "Ele tem muitos fatores de risco: sexo masculino, raça negra, sobrepeso/obesidade (IMC cerca de 30,5), sedentarismo, álcool, tabagismo e diabetes."
+          },
+          "c": {
+            "ok": true,
+            "t": "Correta: a PA está alterada em uma aferição, e a confirmação diagnóstica por MRPA/MAPA é a conduta adequada antes de rotular o paciente como hipertenso."
+          },
+          "d": {
+            "ok": false,
+            "t": "Rotular como hipertenso com base em uma única medida de consultório é prematuro; é preciso confirmação."
+          }
+        },
+        "p": "Os valores já estão acima de 140x90, mas a confirmação diagnóstica é exigida antes de fechar o diagnóstico.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretrizes Brasileiras de Hipertensão Arterial"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "08c6f271ae"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-integrada-2020-2.q4",
@@ -161,7 +191,37 @@
         }
       ],
       "g": "c",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Dor facial, febre alta (acima de 39 °C), tosse que piora ao deitar e gotejamento pós-nasal com exsudato configuram **rinossinusite aguda**. O enunciado traz só 2 dias de evolução, então o quadro também poderia ser viral; a questão, porém, pede a escolha antibacteriana, e a opção adequada entre as listadas é **amoxicilina-clavulanato**, que cobre *S. pneumoniae*, *H. influenzae* e *M. catarrhalis*, incluindo cepas produtoras de beta-lactamase.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A cefalexina (cefalosporina de 1ª geração) tem cobertura insuficiente para *H. influenzae* e não é indicada na rinossinusite."
+          },
+          "b": {
+            "ok": false,
+            "t": "A amoxicilina isolada não cobre cepas produtoras de beta-lactamase de *H. influenzae* e *M. catarrhalis*; com febre alta e sintomas importantes, a associação com clavulanato oferece cobertura mais ampla."
+          },
+          "c": {
+            "ok": true,
+            "t": "Correta: dá cobertura aos principais patógenos, inclusive produtores de beta-lactamase, sendo a opção antibacteriana mais adequada entre as listadas."
+          },
+          "d": {
+            "ok": false,
+            "t": "Fluoroquinolona respiratória costuma ser reservada a alergia a beta-lactâmicos, falha terapêutica ou casos com risco de resistência, para evitar resistência e efeitos adversos."
+          }
+        },
+        "p": "Amoxicilina simples também aparece em diretrizes como primeira linha; aqui a febre alta e o exsudato favorecem a associação com clavulanato. Em geral, o diagnóstico bacteriano exigiria sintomas por 10 dias ou mais, ou piora após melhora inicial.",
+        "f": [
+          "Associação Brasileira de Otorrinolaringologia e Cirurgia Cérvico-Facial. Diretriz Brasileira de Rinossinusites"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "89aedf82b7"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-integrada-2020-2.q5",
@@ -404,7 +464,38 @@
         }
       ],
       "g": "a",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Dispepsia com **sinal de alarme** (perda ponderal não intencional) em paciente com mais de 50 anos exige **endoscopia digestiva alta** de imediato para excluir neoplasia gástrica ou esofágica. Tratamento empírico só é aceitável quando não há sinais de alarme.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Perda de peso, idade acima de 50 anos e sintoma persistente por meses indicam investigação endoscópica precoce para descartar câncer."
+          },
+          "b": {
+            "ok": false,
+            "t": "O teste terapêutico com IBP é para dispepsia sem sinais de alarme. Aqui, tratar primeiro atrasaria o diagnóstico e poderia mascarar a lesão."
+          },
+          "c": {
+            "ok": false,
+            "t": "Dor epigástrica persistente sem relação com alimentação gordurosa e com emagrecimento não é típica de colelitíase, e a ultrassonografia não exclui câncer gástrico."
+          },
+          "d": {
+            "ok": false,
+            "t": "Bloqueador H2 com reavaliação em 8 semanas também é conduta empírica, inadequada diante de sinal de alarme."
+          }
+        },
+        "p": "Tratar empiricamente um paciente com sinal de alarme em vez de investigar.",
+        "f": [
+          "Federação Brasileira de Gastroenterologia. Consenso sobre dispepsia",
+          "Colégio Americano de Gastroenterologia. Diretriz sobre dispepsia"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "4db7781c18"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-integrada-2020-2.q10",
@@ -429,7 +520,37 @@
         }
       ],
       "g": "b",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "A questão pede fatores de risco para câncer colorretal. Entre eles estão **idade acima de 50 anos**, **dieta rica em gordura animal** (e pobre em fibras) e **história familiar** de câncer ou adenoma colorretal. A alternativa b reúne apenas fatores reconhecidos.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Sexo masculino e idade avançada aumentam o risco, mas o antecedente de câncer de próstata não é fator de risco estabelecido para câncer colorretal."
+          },
+          "b": {
+            "ok": true,
+            "t": "Dieta rica em gordura animal, idade acima de 50 anos e história familiar de câncer ou adenoma colorretal são fatores de risco clássicos."
+          },
+          "c": {
+            "ok": false,
+            "t": "O pólipo inflamatório não é lesão precursora (as lesões de risco são os adenomas e os pólipos serrilhados). O sexo feminino não é fator de risco isolado."
+          },
+          "d": {
+            "ok": false,
+            "t": "A dieta rica em fibras é protetora, não de risco. Além disso, o câncer colorretal é mais frequente em populações de áreas mais desenvolvidas."
+          }
+        },
+        "p": "Incluir fator protetor (fibras) ou lesão não precursora (pólipo inflamatório) entre os fatores de risco.",
+        "f": [
+          "Instituto Nacional de Câncer (INCA). Diretrizes para o rastreamento do câncer colorretal"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "a01cdb2a9f"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-integrada-2020-2.q11",
@@ -676,7 +797,38 @@
         }
       ],
       "g": "b",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Trata-se de TCE grave (Glasgow 6) com sinais de herniação (pupilas assimétricas e não fotorreagentes) e ventilação irregular. A prioridade no atendimento é **prevenir lesão secundária**, evitando **hipotensão e hipoxemia/hipoventilação**, que pioram o desfecho neurológico.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Não existe efeito protetor da hipertensão nesse nível; PAS muito elevada é inadequada. A meta é evitar hipotensão, com PAS mínima em torno de 100 a 110 mmHg conforme a faixa etária."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. Hipotensão e hipóxia/hipoventilação são os principais fatores de lesão cerebral secundária e devem ser evitadas e corrigidas de imediato."
+          },
+          "c": {
+            "ok": false,
+            "t": "Coma profundo com pupilas assimétricas e não reagentes indica provável herniação encefálica, não apenas aumento da pressão intracraniana sem herniação."
+          },
+          "d": {
+            "ok": false,
+            "t": "A tomografia vem depois da estabilização de via aérea, ventilação e circulação; o exame não precede as medidas iniciais."
+          }
+        },
+        "p": "Os sinais de herniação (anisocoria sem fotorreação) afastam a alternativa que fala em hipertensão intracraniana sem herniação.",
+        "f": [
+          "American College of Surgeons. ATLS: Advanced Trauma Life Support",
+          "Brain Trauma Foundation. Guidelines for the Management of Severe Traumatic Brain Injury"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "2e24e52497"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-integrada-2020-2.q16",
@@ -758,7 +910,38 @@
         }
       ],
       "g": "b",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Vítima de TCE com Glasgow em queda (12, 10 e 7) e necessidade de via aérea avançada, ainda presa às ferragens. A técnica de intubação \"face a face\" é uma técnica adaptada que permite acesso à via aérea dentro do veículo enquanto o desencarceramento é feito, sendo a conduta adequada segundo o gabarito.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Em pneumotórax hipertensivo identificado, a descompressão/drenagem deve ser feita antes ou junto da ventilação com pressão positiva, então a afirmação é clinicamente razoável. Porém é condicional: o enunciado não descreve pneumotórax e pergunta a conduta de via aérea no paciente ainda preso às ferragens, que é a da alternativa b."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. A intubação adaptada (\"face a face\") pode ser feita dentro do veículo, quando o paciente está preso e precisa de proteção de via aérea."
+          },
+          "c": {
+            "ok": false,
+            "t": "A alternativa trata de um cenário condicional (vítima já retirada do carro antes do helicóptero) e não responde à pergunta, que é a conduta na via aérea com a vítima ainda presa. Dispositivo extraglótico é opção válida em situações selecionadas, mas o ponto cobrado é a técnica adaptada dentro do veículo (b)."
+          },
+          "d": {
+            "ok": false,
+            "t": "A intubação não está contraindicada no atendimento pré-hospitalar por instabilidade; ela é indicada no TCE grave com queda do Glasgow, cuidando-se para evitar hipotensão e hipóxia."
+          }
+        },
+        "p": "Escolher alternativa condicional ou correta em outro contexto (drenagem, extraglótico) em vez da conduta pedida para a via aérea com a vítima ainda encarcerada.",
+        "f": [
+          "American College of Surgeons. ATLS: Advanced Trauma Life Support",
+          "NAEMT. PHTLS: Atendimento Pré-Hospitalar ao Traumatizado"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "229ee42f52"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-integrada-2020-2.q18",
@@ -783,7 +966,38 @@
         }
       ],
       "g": "d",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Paciente com carcinoma de esôfago obstrutivo, disfagia só para líquidos e **perda de 20% do peso** está desnutrido grave. Antes do tratamento oncológico definitivo, é preciso **garantir via de alimentação** e recuperar o estado nutricional. A via (sonda nasoenteral, de preferência sob guia, ou gastrostomia/jejunostomia) deve ser escolhida conforme a viabilidade da passagem pela lesão e o plano cirúrgico.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A quimiorradioterapia exclusiva é usada principalmente em casos irressecáveis ou sem condição cirúrgica, e o estado nutricional precisa ser corrigido antes de qualquer tratamento."
+          },
+          "b": {
+            "ok": false,
+            "t": "A esofagectomia em paciente gravemente desnutrido tem risco elevado de complicações e, em tumor localmente avançado, em geral vem após neoadjuvância."
+          },
+          "c": {
+            "ok": false,
+            "t": "A neoadjuvância seguida de cirurgia é estratégia usada em tumores ressecáveis, mas não é a conduta inicial neste paciente: primeiro é preciso resolver a desnutrição e a dificuldade de alimentação."
+          },
+          "d": {
+            "ok": true,
+            "t": "Correta. A perda ponderal de 20% e a disfagia importante exigem garantir uma via de alimentação como primeiro passo. A escolha entre sonda nasoenteral e gastrostomia/jejunostomia depende de a lesão estenosante permitir a passagem segura da sonda (a passagem às cegas pode ser arriscada) e do plano cirúrgico, pois a gastrostomia pode comprometer o estômago como conduto."
+          }
+        },
+        "p": "Escolher o tratamento oncológico definitivo antes de tratar a desnutrição grave.",
+        "f": [
+          "Ministério da Saúde. Diretrizes diagnósticas e terapêuticas do carcinoma de esôfago",
+          "ESPEN. Guidelines on nutrition in cancer patients"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "c20bd02663"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-integrada-2020-2.q19",
@@ -864,7 +1078,37 @@
         }
       ],
       "g": "b",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "A questão cobre a história natural da infecção pelo HIV. O vírus pode causar **lesão direta** em órgãos e tecidos, independentemente de infecções oportunistas, como nefropatia associada ao HIV, cardiomiopatia e comprometimento neurocognitivo no sistema nervoso central.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A fase de latência clínica (assintomática) dura em média vários anos, não poucos meses, na ausência de tratamento."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta: o HIV causa dano direto, por exemplo nefropatia, miocardiopatia e demência associada ao HIV, além das complicações por imunossupressão."
+          },
+          "c": {
+            "ok": false,
+            "t": "A AIDS inclui também neoplasias definidoras (sarcoma de Kaposi, linfomas), logo as doenças não são exclusivamente infecciosas."
+          },
+          "d": {
+            "ok": false,
+            "t": "A síndrome retroviral aguda ocorre na maioria dos infectados (cerca de 50 a 90%), embora muitas vezes seja pouco valorizada por ser inespecífica."
+          }
+        },
+        "p": "Os termos 'exclusivamente' e 'poucos meses' tornam as alternativas c e a falsas.",
+        "f": [
+          "Ministério da Saúde. Protocolo Clínico e Diretrizes Terapêuticas para Manejo da Infecção pelo HIV em Adultos"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "56bdfc2355"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-integrada-2020-2.q21",
@@ -969,7 +1213,38 @@
         }
       ],
       "g": "c",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Quadro de **pancreatite aguda biliar leve** (sem falência orgânica nem complicações locais). Nesses casos a colecistectomia videolaparoscópica deve ser feita **na mesma internação**, após a melhora clínica da pancreatite, para evitar recorrência.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A TC de imediato não é necessária em pancreatite leve com diagnóstico estabelecido (clínica, enzimas e US) e não define o momento da colecistectomia."
+          },
+          "b": {
+            "ok": false,
+            "t": "Não é preciso esperar a normalização completa da amilase, o critério é a melhora clínica; esperar atrasa a cirurgia e aumenta o risco de recorrência."
+          },
+          "c": {
+            "ok": true,
+            "t": "Correta: na pancreatite biliar leve, opera-se na mesma internação, após a resolução do quadro agudo."
+          },
+          "d": {
+            "ok": false,
+            "t": "O intervalo de 4 a 6 semanas aplica-se a pancreatite com coleções ou necrose, não a casos leves, em que a alta sem cirurgia expõe a nova crise."
+          }
+        },
+        "p": "Esperar 'normalizar a amilase' ou 6 semanas não vale para pancreatite biliar leve.",
+        "f": [
+          "American College of Gastroenterology. Guidelines for the Management of Acute Pancreatitis",
+          "Colégio Brasileiro de Cirurgiões. Diretrizes sobre pancreatite aguda"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "eed82baa26"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-integrada-2020-2.q24",
@@ -1047,7 +1322,37 @@
         }
       ],
       "g": "a",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Tumoração redutível, dolorosa aos esforços e situada **abaixo do ligamento inguinal** é uma **hérnia femoral**. Entre as opções, o reparo de **McVay** (ligamento de Cooper), que fecha o anel femoral, é o clássico da hérnia femoral por via inguinal. Por isso a alternativa correta é a técnica de McVay.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "McVay (reparo pelo ligamento de Cooper) fecha o anel femoral e é a técnica clássica indicada para hérnia femoral."
+          },
+          "b": {
+            "ok": false,
+            "t": "Nyhus é uma classificação das hérnias da região inguinal e também designa uma abordagem pré-peritoneal, mas entre as opções não é o reparo clássico da hérnia femoral por via inguinal, que é o de McVay."
+          },
+          "c": {
+            "ok": false,
+            "t": "Bassini é reparo tecidual da parede posterior do canal inguinal, usado em hérnia inguinal. Não trata o defeito femoral."
+          },
+          "d": {
+            "ok": false,
+            "t": "Lichtenstein é a hernioplastia com tela para hérnia inguinal. A questão trata de hérnia femoral, abaixo do ligamento inguinal."
+          }
+        },
+        "p": "Localização abaixo do ligamento inguinal indica hérnia femoral, não inguinal, o que muda a técnica.",
+        "f": [
+          "Sociedade Brasileira de Hérnia e Parede Abdominal. Diretrizes sobre hérnias da região inguinocrural"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "6d46e13526"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-integrada-2020-2.q26",
@@ -1127,7 +1432,37 @@
         }
       ],
       "g": "d",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Quadro de pneumonia comunitária com confusão mental, FR 34 ipm e PA diastólica de 60 mmHg, com crepitações em terço médio do hemitórax direito. Confusão, FR >= 30 e PAD <= 60 já somam 3 pontos no CURB-65 (a ureia não foi informada), o que indica **internação hospitalar**. O agente mais provável na PAC é o **Streptococcus pneumoniae**. Entre as opções, só a alternativa D combina internação com pneumococo e um antibiótico ativo contra ele.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Meningococo é causa rara de pneumonia. O quadro de tosse com expectoração purulenta e crepitação focal aponta para pneumococo."
+          },
+          "b": {
+            "ok": false,
+            "t": "O paciente tem critérios de gravidade (confusão, taquipneia, PAD 60) e não deve ser tratado em ambulatório. Cefalexina também não é indicada para PAC."
+          },
+          "c": {
+            "ok": false,
+            "t": "E. coli não é o agente habitual de pneumonia adquirida na comunidade. A ceftriaxona seria adequada, mas o agente apontado está errado."
+          },
+          "d": {
+            "ok": true,
+            "t": "Internação é necessária e o pneumococo é o agente mais frequente. Amoxicilina-clavulanato é um betalactâmico ativo contra o pneumococo; na PAC internada, as diretrizes costumam associá-lo a um macrolídeo."
+          }
+        },
+        "p": "A internação se justifica pelos critérios de gravidade, e o pneumococo é o agente mais provável. Dentre as opções, a D é a única coerente com os dois pontos.",
+        "f": [
+          "Sociedade Brasileira de Pneumologia e Tisiologia. Diretrizes brasileiras para pneumonia adquirida na comunidade em adultos imunocompetentes"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "5fd6b5a945"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-integrada-2020-2.q28",
@@ -1152,7 +1487,37 @@
         }
       ],
       "g": "c",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Paciente vigil, lúcida e sem déficits neurológicos, com **hiponatremia (Na 129) assintomática**, portadora de ICC e em uso de medicações não especificadas, que podem contribuir. A conduta é conservadora: suspender fármacos causadores, controlar o balanço hídrico, **seriar o sódio** e vigiar o estado neurológico. Salina hipertônica fica para hiponatremia grave ou sintomática.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Adiar para revisão ambulatorial deixa de tratar uma alteração em paciente internada na UTI, que exige acompanhamento imediato."
+          },
+          "b": {
+            "ok": false,
+            "t": "Salina a 3% é reservada para hiponatremia grave ou sintomática (convulsão, rebaixamento). Aqui o paciente está vigil e sem déficits."
+          },
+          "c": {
+            "ok": true,
+            "t": "Hiponatremia assintomática: tratar a causa, suspender drogas implicadas, controlar o balanço hídrico e acompanhar sódio e estado neurológico."
+          },
+          "d": {
+            "ok": false,
+            "t": "A correção do sódio deve ser lenta: o limite habitual é de cerca de 8 a 10 mEq/L em 24 h, e não 20 mEq/dia, o que torna a opção perigosa. Associar furosemida sem avaliar o estado volêmico também não é conduta inicial."
+          }
+        },
+        "p": "Correção rápida de sódio causa desmielinização osmótica. Sem sintomas graves, não se usa hipertônica.",
+        "f": [
+          "Sociedade Brasileira de Nefrologia. Diretrizes sobre distúrbios do sódio"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "13de9a914e"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-integrada-2020-2.q29",
@@ -1177,7 +1542,38 @@
         }
       ],
       "g": "b",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Hemorragia varicosa aguda em cirrótico, já tratada com **ligadura endoscópica**. O tratamento adjuvante padrão é **droga vasoativa** (octreotide, somatostatina ou terlipressina) por 2 a 5 dias e **antibioticoprofilaxia** (ceftriaxona ou quinolona), que reduz infecção, ressangramento e mortalidade. A ligadura sozinha não basta.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A ligadura controla o sangramento local, mas o paciente ainda precisa de vasoativo e antibiótico profilático."
+          },
+          "b": {
+            "ok": true,
+            "t": "Antibiótico profilático e droga vasoativa associados à terapia endoscópica são o tratamento padrão da hemorragia varicosa aguda."
+          },
+          "c": {
+            "ok": false,
+            "t": "Hb 9,2 g/dL não indica transfusão: a estratégia é restritiva, com alvo em torno de 7 a 8 g/dL. Transfusão excessiva aumenta a pressão portal."
+          },
+          "d": {
+            "ok": false,
+            "t": "TIPS é terapia de resgate para falha do tratamento inicial, ou preemptiva em casos selecionados de alto risco. Não é a conduta inicial."
+          }
+        },
+        "p": "Transfundir por reflexo eleva a pressão portal e favorece ressangramento. O alvo de hemoglobina é restritivo.",
+        "f": [
+          "Baveno VII. Renewing consensus in portal hypertension",
+          "Sociedade Brasileira de Hepatologia. Consenso sobre manejo da hemorragia digestiva por varizes esofágicas"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "7f8c18c6dd"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-integrada-2020-2.q30",
@@ -1202,7 +1598,37 @@
         }
       ],
       "g": "b",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Quadro de **colecistite aguda grave** (disfunção orgânica com hipotensão em uso de noradrenalina, confusão e hipoxemia, além de leucocitose e PCR elevada) em paciente crítico, com alto risco cirúrgico (APACHE II 19). Nesses casos, a conduta é a **drenagem percutânea da vesícula** (colecistostomia), junto de antibioticoterapia e suporte, que controla o foco séptico sem anestesia geral. A colecistectomia fica para depois, se houver recuperação.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "CPRE trata coledocolitíase ou colangite. Aqui a via biliar não está dilatada, sem sinais de obstrução do colédoco."
+          },
+          "b": {
+            "ok": true,
+            "t": "Em colecistite grave com instabilidade e alto risco cirúrgico, a colecistostomia percutânea é a conduta indicada."
+          },
+          "c": {
+            "ok": false,
+            "t": "Cirurgia aberta em paciente em choque e com APACHE alto traz mortalidade excessiva. Não é a melhor opção neste momento."
+          },
+          "d": {
+            "ok": false,
+            "t": "A colecistectomia laparoscópica é o tratamento definitivo de escolha em pacientes estáveis, mas aqui o paciente é instável e não tolera pneumoperitônio e anestesia."
+          }
+        },
+        "p": "Colecistite aguda tem tratamento cirúrgico precoce em pacientes estáveis, mas o paciente crítico em vasopressor vai para drenagem.",
+        "f": [
+          "Tokyo Guidelines 2018 para colecistite aguda e colangite aguda"
+        ],
+        "meta": {
+          "modelo": "sonnet-5.5+opus-verif",
+          "data": "2026-12-14",
+          "h": "bf88a510c3"
+        }
+      }
     }
   ]
 }

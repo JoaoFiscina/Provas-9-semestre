@@ -1,6 +1,15 @@
 {
- "version": "2026-12-15.4",
+ "version": "2026-12-15.5",
  "changes": [
+  {
+   "v": "2026-12-15.5",
+   "date": "15/12/2026",
+   "title": "Explicações por IA completas no 10º semestre",
+   "items": [],
+   "notes": [
+    "Mais 28 questões do Internato ganharam a explicação por IA, depois de uma checagem extra de fatos. Só 3 questões seguem sem explicação, porque a IA discordou do gabarito oficial."
+   ]
+  },
   {
    "v": "2026-12-15.4",
    "date": "15/12/2026",
