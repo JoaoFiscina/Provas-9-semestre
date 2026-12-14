@@ -859,7 +859,7 @@ function render(){
   $('toptxt').textContent=`${idx+1} de ${set.length} · ${right}/${done} certas`;
   $('barfill').style.width=(100*(idx+1)/set.length)+'%';
   const pv=prev0[q.id];
-  let h=`<div class="q-hud"><span class="tag">${rotuloProva(q)} · Questão ${q.n}</span>${pv?`<span class="tag done">Já feita: ${pv.na?'sem gabarito':pv.ok?'acertou':'errou'}</span>`:''}${dupTags(q)}<button class="tag mktog" type="button" aria-pressed="${!!MARK[nkey(q)]}" title="Marca esta questão para rever depois (filtro Marcadas na tela inicial)">${mkTxt(!!MARK[nkey(q)])}</button><button class="tag hltog" type="button" aria-pressed="${hlAuto}" title="Liga ou desliga o grifo automático ao selecionar texto">${hlTogTxt()}</button></div><div class="stem">${md(q.s)}</div>`;
+  let h=`<div class="q-hud"><span class="tag">${rotuloProva(q)} · Questão ${q.n}</span>${seqTag()}${pv?`<span class="tag done">Já feita: ${pv.na?'sem gabarito':pv.ok?'acertou':'errou'}</span>`:''}${dupTags(q)}<button class="tag mktog" type="button" aria-pressed="${!!MARK[nkey(q)]}" title="Marca esta questão para rever depois (filtro Marcadas na tela inicial)">${mkTxt(!!MARK[nkey(q)])}</button><button class="tag hltog" type="button" aria-pressed="${hlAuto}" title="Liga ou desliga o grifo automático ao selecionar texto">${hlTogTxt()}</button></div><div class="stem">${md(q.s)}</div>`;
   if(q.img)h+=`<figure class="fig"><img src="${esc(q.img)}" alt="Imagem da questão${q.imgd?': '+esc(q.imgd):''}"></figure>`;
   if(q.imgd)h+=`<details class="imgd"><summary>Descrição da imagem em texto</summary><p>${md(q.imgd)}</p></details>`;
   h+='<div class="opts">'+order.map(o=>{
@@ -902,6 +902,9 @@ $('quiz').addEventListener('click',e=>{if(e.target.closest('.hltog')){setHlAuto(
   const mb=e.target.closest('.mktog');if(mb){const q=set[idx]?.q;if(!q)return;const k=nkey(q),antM=MARK[k];if(antM)delete MARK[k];else MARK[k]=Date.now();saveMark();const on=!!MARK[k];if(!on)avisar('Tirado de "Ver depois".',{desfazer:()=>{MARK[k]=antM;saveMark();keepScroll(render)}});mb.setAttribute('aria-pressed',on);mb.textContent=mkTxt(on);if(on)confirmar(mb);return}const mk=e.target.closest('mark.hl');if(mk&&getSelection().isCollapsed){unHL(mk.dataset.r);return}
   const x=e.target.closest('.x');if(x){cross(x.dataset.x);return}
   const b=e.target.closest('.opt');if(!b||b.disabled)return;pick(b.dataset.l)});
+// respostas da rodada na ordem em que foram dadas (pelo horário gravado no histórico); questão sem gabarito vem com na
+function respostasDaRodada(){return Object.entries(session).map(([id,a])=>({t:hist[id]?.t||0,ok:!!a.ok,na:!!hist[id]?.na})).sort((x,y)=>x.t-y.t)}
+const seqTag=()=>{const n=window.BQ.sequencia(respostasDaRodada());return n>=3?`<span class="tag">${n} seguidas</span>`:''};
 function answer(l){const {q}=set[idx];if(session[q.id])return;
   const ok=!!q.g&&l===q.g;session[q.id]={pick:l,ok};
   if(q.g)hist[q.id]={ok,pick:l,t:Date.now()};else hist[q.id]={ok:false,na:true,pick:l,t:Date.now()};
@@ -918,8 +921,8 @@ document.addEventListener('keydown',e=>{if($('quiz').classList.contains('hide')|
 function end(fin){
   if(fin)LS.del(SK);
   const items=set.filter(s=>session[s.q.id]),graded=items.filter(s=>s.q.g),ok=graded.filter(s=>session[s.q.id].ok),wrong=graded.filter(s=>!session[s.q.id].ok);
-  const pct=graded.length?Math.round(100*ok.length/graded.length):0,left=set.length-items.length;
-  $('end').innerHTML=`<h1>${ok.length} de ${graded.length} certas</h1><p class="lead">${pct}% de acerto nesta rodada${left?` · ${left} ${fin?'questões puladas':'questões ainda não feitas'}`:''}.</p>
+  const seqMax=window.BQ.maiorSequencia(respostasDaRodada()),pct=graded.length?Math.round(100*ok.length/graded.length):0,left=set.length-items.length;
+  $('end').innerHTML=`<h1>${ok.length} de ${graded.length} certas</h1><p class="lead">${pct}% de acerto nesta rodada${left?` · ${left} ${fin?'questões puladas':'questões ainda não feitas'}`:''}.${seqMax>=3?` Maior sequência: ${seqMax} seguidas.`:''}</p>
   <div class="row"><button class="btn pri" id="redo" ${wrong.length?'':'disabled'}>Refazer as ${wrong.length} erradas</button>${wrong.length?'<button class="btn" id="errrep">Ver relatório do que errei</button>':''}${!fin&&left?'<button class="btn" id="cont">Continuar a rodada</button>':''}<button class="btn" id="home2">Voltar ao início</button></div>
   <div class="list">${items.map(s=>{const a=session[s.q.id];return `<button class="li" data-i="${set.indexOf(s)}"><span class="dot ${s.q.g?(a.ok?'ok':'bad'):''}"></span><span><small>${rotuloProva(s.q)} · Q${s.q.n} · marcou ${esc(a.pick.toUpperCase())}${s.q.g?' · certa '+esc(s.q.g.toUpperCase()):' · sem gabarito'}</small><br>${esc(s.q.s.slice(0,120))}…</span></button>`}).join('')}</div>`;
   show('end');$('toptxt').textContent='Resultado';$('barfill').style.width='100%';

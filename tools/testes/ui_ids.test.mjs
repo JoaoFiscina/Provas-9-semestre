@@ -55,3 +55,9 @@ test('botão Voltar acompanha as etapas: pushState em setEsc e popstate com pass
   assert.match(html, /addEventListener\('popstate'/);
   assert.ok(html.includes('BQ.passoAnterior'));
 });
+
+test('sequência de acertos aparece no HUD e no resultado', () => {
+  assert.ok(html.includes('function respostasDaRodada('));
+  assert.ok(html.includes('BQ.sequencia') && html.includes('BQ.maiorSequencia'));
+  assert.ok(html.includes('seguidas'));
+});
