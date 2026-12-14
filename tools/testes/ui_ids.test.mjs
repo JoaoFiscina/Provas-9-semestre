@@ -71,7 +71,7 @@ test('correções da revisão: foto reaproveitada, erro dos flashcards, prova ig
 
 test('conta e sincronização: campos, projeto Supabase e merge compartilhado', () => {
   const html = fs.readFileSync(new URL('../../index.html', import.meta.url), 'utf8');
-  for (const id of ['ctOff', 'ctOn', 'ctEmail', 'ctSenha', 'ctEntrar', 'ctCriar', 'ctSync', 'ctSair', 'ctmsg'])
+  for (const id of ['btnConta', 'syncl', 'conta', 'ctOff', 'ctOn', 'ctOkv', 'ctEmail', 'ctSenha', 'ctSenha2', 'ctGo', 'ctModo', 'ctSync', 'ctSair', 'ctmsg', 'ctUlt'])
     assert.ok(html.includes(`id="${id}"`), `falta #${id}`);
   assert.ok(html.includes("https://ujoabkdobmnxneynzojc.supabase.co"), 'URL do projeto');
   assert.ok(html.includes('sb_publishable_'), 'chave publishable (pública)');
@@ -79,4 +79,12 @@ test('conta e sincronização: campos, projeto Supabase e merge compartilhado', 
   assert.ok(html.includes('function aplicar(r)'), 'merge único usado por Importar e sincronização');
   assert.ok(/\$\('imp'\)\.addEventListener\('click',\(\)=>\{[\s\S]*?aplicar\(r\)/.test(html), 'Importar usa aplicar');
   assert.ok(!/localStorage\.setItem\([^)]*senha/i.test(html), 'senha nunca guardada');
+});
+
+test('quadro da conta: dialog modal no topo, fora de Ajustes, com blur e sem transition:all', () => {
+  assert.ok(html.indexOf('id="btnConta"') < html.indexOf('id="btnAjustes"'), 'botão de conta antes da engrenagem, no topo');
+  const aju = html.slice(html.indexOf('<section id="aju"'), html.indexOf('<section id="rev"'));
+  assert.ok(!aju.includes('ctEmail'), 'campos de conta não ficam em Ajustes');
+  assert.ok(html.includes('showModal()') && html.includes('.dlg::backdrop') && html.includes('backdrop-filter:blur'), 'quadro modal com fundo desfocado');
+  assert.ok(!/\.dlg[^{]*\{[^}]*transition:all/.test(html), 'sem transition:all');
 });

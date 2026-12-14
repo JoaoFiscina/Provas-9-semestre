@@ -1,6 +1,15 @@
 {
- "version": "2026-12-14.1",
+ "version": "2026-12-14.2",
  "changes": [
+  {
+   "v": "2026-12-14.2",
+   "date": "14/12/2026",
+   "title": "Conta no alto da tela",
+   "items": [],
+   "notes": [
+    "A conta saiu de Ajustes e virou um ícone discreto no alto, ao lado de Atualizar. Ele abre um quadro com o fundo desfocado para entrar ou criar a conta (com repetição da senha), mostra o carregando e uma confirmação animada, e a última sincronização aparece sempre no topo."
+   ]
+  },
   {
    "v": "2026-12-14.1",
    "date": "14/12/2026",

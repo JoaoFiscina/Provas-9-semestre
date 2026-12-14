@@ -149,6 +149,48 @@ details.note .mut{margin:0 14px 12px;font-size:calc(13px*var(--fz))}
 .pgb i{display:block;height:100%}.pgb .k{background:var(--ok)}.pgb .w{background:var(--bad)}
 textarea{width:100%;min-height:96px;font:calc(14px*var(--fz))/1.4 ui-monospace,monospace;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
 .msg{font-size:calc(14px*var(--fz));min-height:1.4em;margin:6px 0 0}
+.usr{position:relative;display:grid;place-items:center;flex:none;width:44px;height:44px;margin:-6px -4px -6px 0;padding:0;border:0;border-radius:999px;background:transparent;color:var(--mute);transition:transform 140ms cubic-bezier(.23,1,.32,1),color 180ms cubic-bezier(.16,1,.3,1)}
+.usr:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.usr:hover{color:var(--ink)}}
+.usrdot{position:absolute;right:9px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 2px var(--bg);opacity:0;transform:scale(.4);transition:opacity .2s cubic-bezier(.16,1,.3,1),transform .2s cubic-bezier(.16,1,.3,1)}
+.usr.on .usrdot{opacity:1;transform:none}
+.usr.on{color:var(--ink)}
+.syncl{padding:0 16px 6px;font-size:calc(12px*var(--fz));color:var(--mute);text-align:right;font-variant-numeric:tabular-nums}
+.syncl.err{color:var(--bad)}
+.dlg{border:0;padding:0;margin:auto;width:min(420px,calc(100vw - 28px));max-height:calc(100dvh - 40px);overflow:auto;border-radius:20px;background:var(--card);color:var(--ink);box-shadow:0 24px 60px -20px rgba(0,0,0,.45),0 0 0 1px var(--line);opacity:0;transform:translateY(14px) scale(.97);transition:opacity .22s cubic-bezier(.16,1,.3,1),transform .22s cubic-bezier(.16,1,.3,1);overscroll-behavior:contain}
+.dlg[open]{opacity:1;transform:none}
+@starting-style{.dlg[open]{opacity:0;transform:translateY(14px) scale(.97)}}
+.dlg.fechando{opacity:0;transform:translateY(8px) scale(.98);transition-duration:.16s}
+.dlg::backdrop{background:light-dark(rgba(245,243,239,.55),rgba(15,17,21,.6));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);animation:bdIn .22s cubic-bezier(.16,1,.3,1) both}
+.dlg.fechando::backdrop{animation:bdOut .16s ease-out both}
+@keyframes bdIn{from{opacity:0}}
+@keyframes bdOut{to{opacity:0}}
+.dlgp{position:relative;padding:22px 20px 18px}
+.dlgp h2{font-size:calc(21px*var(--fz));margin:0 28px 6px 0}
+.dlgp .mut{margin:0 0 14px}
+.dlgx{position:absolute;right:6px;top:6px;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:999px;background:transparent;color:var(--mute)}
+.dlgsync{margin:0 0 6px;font-size:calc(12px*var(--fz));color:var(--mute);min-height:1.2em;font-variant-numeric:tabular-nums}
+.dlgp .seg{margin-bottom:6px}
+.dv{display:none}
+.dlgp[data-estado=form] .dv-form,.dlgp[data-estado=carregando] .dv-form,.dlgp[data-estado=on] .dv-on,.dlgp[data-estado=ok] .dv-ok{display:block;animation:dvIn .22s cubic-bezier(.16,1,.3,1) both}
+@keyframes dvIn{from{opacity:0;transform:translateY(6px)}}
+.dlgp[data-estado=ok] .dlgsync,.dlgp[data-estado=ok] .dlgx{display:none}
+.dlgp[data-estado=carregando] .ctin,.dlgp[data-estado=carregando] .seg button{pointer-events:none;opacity:.6}
+.ctrep{display:grid;grid-template-rows:0fr;transition:grid-template-rows .22s cubic-bezier(.16,1,.3,1)}
+.ctrep>div{overflow:hidden;min-height:0;opacity:0;transition:opacity .2s ease-out}
+.dlgp[data-modo=criar] .ctrep{grid-template-rows:1fr}.dlgp[data-modo=criar] .ctrep>div{opacity:1}
+.ctgo{position:relative;width:100%;margin-top:14px;display:grid;place-items:center}
+.ctgo .ctgot{grid-area:1/1;transition:opacity .15s ease-out}
+.ctgo .spin{grid-area:1/1;width:20px;height:20px;border-radius:50%;border:2.5px solid color-mix(in srgb,currentColor 30%,transparent);border-top-color:currentColor;opacity:0;animation:giro .7s linear infinite;animation-play-state:paused;transition:opacity .15s ease-out}
+.ctgo.ld .ctgot{opacity:0}.ctgo.ld .spin{opacity:1;animation-play-state:running}
+@keyframes giro{to{transform:rotate(360deg)}}
+.dv-ok{text-align:center;padding:8px 0 4px}
+.bigck{color:var(--ok);display:block;margin:0 auto 10px}
+.bigck .bc{stroke-dasharray:145;stroke-dashoffset:0;animation:bcDraw .5s cubic-bezier(.16,1,.3,1) both}
+.bigck .bp{stroke-dasharray:40;stroke-dashoffset:0;animation:bpDraw .32s .28s cubic-bezier(.16,1,.3,1) both}
+@keyframes bcDraw{from{stroke-dashoffset:145}}
+@keyframes bpDraw{from{stroke-dashoffset:40}}
+.dv-ok h2{margin:0 0 4px}.dv-ok .mut{margin:0}
 .ctin{display:block;width:100%;min-height:44px;font:inherit;font-size:calc(16px*var(--fz));padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .tag.hltog{border:1px dashed var(--brand);cursor:pointer;font:inherit;font-size:calc(13px*var(--fz))}
 .tag.mktog{border:1px dashed var(--line);background:transparent;color:var(--mute);cursor:pointer;font:inherit;font-size:calc(13px*var(--fz))}
@@ -266,7 +308,7 @@ p.pulse{display:inline-block}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap topin" id="topin"><b>Banco de Questões</b><span id="toptxt">Provas 1, 2 e 3</span><button class="upd" id="upd" title="Baixa a versão mais recente do app">Atualizar</button><button class="gear" id="btnAjustes" type="button" aria-label="Ajustes"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div><div class="bar"><i id="barfill" style="width:0"></i></div></header>
+<header class="top"><div class="wrap topin" id="topin"><b>Banco de Questões</b><span id="toptxt">Provas 1, 2 e 3</span><button class="upd" id="upd" title="Baixa a versão mais recente do app">Atualizar</button><button class="usr" id="btnConta" type="button" aria-label="Conta e sincronização" aria-haspopup="dialog"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.4" r="3.6"/><path d="M4.6 20c.9-3.6 3.9-5.4 7.4-5.4s6.5 1.8 7.4 5.4"/></svg><i class="usrdot" aria-hidden="true"></i></button><button class="gear" id="btnAjustes" type="button" aria-label="Ajustes"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div><div class="syncl hide" id="syncl" role="status" aria-live="polite"></div><div class="bar"><i id="barfill" style="width:0"></i></div></header>
 <div class="wrap" style="padding-top:10px"><div class="tabs" role="tablist" id="tabs"><button role="tab" data-t="home" aria-selected="true">Questões</button><button role="tab" data-t="rev" aria-selected="false">Revisão</button><button role="tab" data-t="cad" aria-selected="false">Caderno</button><button role="tab" data-t="crd" aria-selected="false">Flashcards</button><button role="tab" data-t="atu" aria-selected="false">Atualizações</button></div></div>
 
 <main class="wrap">
@@ -323,14 +365,7 @@ p.pulse{display:inline-block}
       <div class="card ajb"><h2>Seu progresso</h2><div class="ddb">
           <div class="legend"><span><i style="background:var(--ok)"></i>acertou</span><span><i style="background:var(--bad)"></i>errou</span><span><i style="background:var(--mute);opacity:.45"></i>sem gabarito</span></div>
           <div class="pg" id="pg"></div>
-          <div id="ctOff"><p class="mut">Entre com e-mail e senha para o progresso acompanhar você nos seus aparelhos. Crie a conta uma vez e entre com a mesma nos outros.</p>
-            <label class="lbl" for="ctEmail">E-mail</label><input class="ctin" id="ctEmail" type="email" autocomplete="username" inputmode="email" autocapitalize="off">
-            <label class="lbl" for="ctSenha" style="margin-top:10px">Senha (mínimo 6 caracteres)</label><input class="ctin" id="ctSenha" type="password" autocomplete="current-password">
-            <div class="row" style="margin-top:10px"><button class="btn" id="ctEntrar">Entrar</button><button class="btn" id="ctCriar">Criar conta</button></div></div>
-          <div id="ctOn" class="hide"><p class="mut" id="ctQuem"></p>
-            <div class="row"><button class="btn" id="ctSync">Sincronizar agora</button><button class="btn" id="ctSair">Sair</button></div></div>
-          <p class="msg" id="ctmsg" role="status"></p>
-          <p class="mut" style="margin-top:14px">Sem conta, dá para levar o progresso a outro aparelho copiando o código aqui e cole lá em "Importar". Vale a resposta mais recente, e o código leva também grifos, Caderno, questões marcadas e Flashcards.</p>
+          <p class="mut">Com conta (ícone no alto da tela) o progresso se sincroniza sozinho. Sem conta, dá para levar o progresso a outro aparelho copiando o código aqui e cole lá em "Importar". Vale a resposta mais recente, e o código leva também grifos, Caderno, questões marcadas e Flashcards.</p>
           <div class="row"><button class="btn" id="exp">Copiar código do progresso</button></div>
           <textarea id="expbox" class="hide" readonly aria-label="Código do progresso"></textarea>
           <p class="msg" id="expmsg"></p>
@@ -383,6 +418,27 @@ p.pulse{display:inline-block}
 
   <section id="end" class="home hide"></section>
 </main>
+<dialog id="conta" class="dlg" aria-labelledby="ctTit"><div class="dlgp" data-estado="form" data-modo="entrar">
+  <button type="button" class="dlgx" id="ctFechar" aria-label="Fechar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <p class="dlgsync" id="ctUlt" role="status"></p>
+  <div class="dv dv-form" id="ctOff">
+    <h2 id="ctTit">Sua conta</h2>
+    <p class="mut">Entre para o progresso acompanhar você em todos os aparelhos.</p>
+    <div class="seg g g2" id="ctModo" aria-label="Entrar ou criar conta"><button type="button" data-v="entrar" aria-pressed="true">Entrar</button><button type="button" data-v="criar" aria-pressed="false">Criar conta</button></div>
+    <form id="ctForm" novalidate>
+      <label class="lbl" for="ctEmail">E-mail</label><input class="ctin" id="ctEmail" type="email" autocomplete="username" inputmode="email" autocapitalize="off" spellcheck="false">
+      <label class="lbl" for="ctSenha" style="margin-top:10px">Senha (mínimo 6 caracteres)</label><input class="ctin" id="ctSenha" type="password" autocomplete="current-password">
+      <div class="ctrep"><div><label class="lbl" for="ctSenha2" style="margin-top:10px">Repita a senha</label><input class="ctin" id="ctSenha2" type="password" autocomplete="new-password"></div></div>
+      <button class="btn pri ctgo" id="ctGo" type="submit"><span class="ctgot">Entrar</span><i class="spin" aria-hidden="true"></i></button>
+    </form>
+  </div>
+  <div class="dv dv-on" id="ctOn"><h2>Conectado</h2><p class="mut" id="ctQuem"></p>
+    <button class="btn pri ctgo" id="ctSync" type="button"><span class="ctgot">Sincronizar agora</span><i class="spin" aria-hidden="true"></i></button>
+    <button class="btn" id="ctSair" type="button" style="margin-top:10px;width:100%">Sair da conta</button>
+  </div>
+  <div class="dv dv-ok" id="ctOkv" aria-live="polite"><svg class="bigck" viewBox="0 0 52 52" width="72" height="72" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="bc" cx="26" cy="26" r="23"/><path class="bp" d="M15 27l7.5 7.5L37.5 19"/></svg><h2 id="ctOkT">Tudo certo</h2><p class="mut" id="ctOkS"></p></div>
+  <p class="msg" id="ctmsg" role="status"></p>
+</div></dialog>
 <p class="sig" id="sig"></p>
 <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
 
@@ -542,7 +598,7 @@ function fotografia(){return JSON.stringify({hist,NOTES,HL,MARK,CRD})}
 function restaurar(f){const o=JSON.parse(f);hist=o.hist;NOTES=o.NOTES;HL=o.HL;MARK=o.MARK;CRD=o.CRD;save();saveNotes();saveHL();saveMark();saveCRD();stats();showResume();progress()}
 // conta e sincronização (Supabase): o código BQ2 vai e volta numa linha por usuário (tabela progresso, só o dono lê e grava)
 const SB={url:'https://ujoabkdobmnxneynzojc.supabase.co',key:'sb_publishable_ahXczEqc0MVl9NWAS3jxXw_v4fFu1BV'};
-let CONTA=null,SYNC={busy:false,again:false,t:0,aplicando:false};
+let CONTA=null,SYNC={busy:false,again:false,t:0,aplicando:false,estado:''};
 try{CONTA=JSON.parse(LS.get('bq-conta','null'))}catch(e){CONTA=null}
 const saveConta=()=>CONTA?LS.set('bq-conta',JSON.stringify(CONTA)):LS.del('bq-conta');
 async function sbAuth(path,body){const r=await fetch(SB.url+'/auth/v1/'+path,{method:'POST',headers:{apikey:SB.key,'Content-Type':'application/json'},body:JSON.stringify(body)});
@@ -554,8 +610,8 @@ async function token(){if(!CONTA)throw new Error('sem conta');if(Date.now()<CONT
 async function sbRows(method,qs,body){const t=await token();const r=await fetch(SB.url+'/rest/v1/progresso'+qs,{method,headers:{apikey:SB.key,Authorization:'Bearer '+t,'Content-Type':'application/json',Prefer:'return=representation'},body:body?JSON.stringify(body):undefined});
   if(!r.ok){const e=new Error('erro '+r.status);e.status=r.status;throw e}return r.json()}
 // puxa o que está no servidor, junta ao deste aparelho e devolve o resultado; se outro aparelho gravou no meio, repete
-async function sincronizar(o={}){if(!CONTA||!dadosProntos)return;if(SYNC.busy){SYNC.again=true;return}SYNC.busy=true;clearTimeout(SYNC.t);
-  const msg=t=>{if(o.manual||o.entrou||t.startsWith('Não'))$('ctmsg').textContent=t};
+async function sincronizar(o={}){if(!CONTA||!dadosProntos)return;if(SYNC.busy){SYNC.again=true;return}SYNC.busy=true;SYNC.estado='';clearTimeout(SYNC.t);sincUI();
+  const msg=t=>{if(dlg.open&&dp.dataset.estado!=='ok')$('ctmsg').textContent=t};
   try{let feito=false,add=0;
     for(let k=0;k<3&&!feito;k++){
       const row=(await sbRows('GET','?select=dados,atualizado_em'))[0];
@@ -564,24 +620,48 @@ async function sincronizar(o={}){if(!CONTA||!dadosProntos)return;if(SYNC.busy){S
       if(row){feito=(await sbRows('PATCH','?atualizado_em=eq.'+encodeURIComponent(row.atualizado_em),{dados,atualizado_em:new Date().toISOString()})).length>0}
       else{try{await sbRows('POST','',{dados});feito=true}catch(e){if(e.status!==409)throw e}}}
     if(!feito)throw new Error('conflito');
-    LS.set('bq-sync-em',String(Date.now()));const hh=new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
-    msg(`Sincronizado às ${hh}`+(add?`: ${add} ${add===1?'questão veio':'questões vieram'} de outro aparelho.`:'.'));
+    LS.set('bq-sync-em',String(Date.now()));SYNC.estado='ok';
+    msg(add?`${add} ${add===1?'questão veio':'questões vieram'} de outro aparelho.`:'');
     if(o.entrou&&add)avisar('Progresso trazido da conta.',{foto:o.foto,desfazer:()=>{restaurar(o.foto);$('ctmsg').textContent='Desfeito neste aparelho.'},ms:8000})}
-  catch(e){msg(!navigator.onLine||e instanceof TypeError?'Não deu para sincronizar agora (sem internet). Tento de novo depois.':'Não consegui sincronizar. Tento de novo depois.')}
-  finally{SYNC.busy=false;if(SYNC.again){SYNC.again=false;agendarSync()}}}
+  catch(e){SYNC.estado='erro';msg(!navigator.onLine||e instanceof TypeError?'Não deu para sincronizar agora (sem internet). Tento de novo depois.':'Não consegui sincronizar. Tento de novo depois.')}
+  finally{SYNC.busy=false;sincUI();if(SYNC.again){SYNC.again=false;agendarSync()}}}
 function agendarSync(){if(!CONTA||SYNC.aplicando)return;clearTimeout(SYNC.t);SYNC.t=setTimeout(()=>sincronizar(),4000)}
-function contaUI(){$('ctOff').classList.toggle('hide',!!CONTA);$('ctOn').classList.toggle('hide',!CONTA);if(CONTA)$('ctQuem').textContent='Conectado como '+CONTA.email+'.'}
-async function entrarConta(criar){const email=$('ctEmail').value.trim(),senha=$('ctSenha').value;
-  if(!dadosProntos){$('ctmsg').textContent='Aguarde o app terminar de carregar e tente de novo.';return}
-  if(!/^\S+@\S+\.\S+$/.test(email)||senha.length<6){$('ctmsg').textContent='Informe um e-mail válido e uma senha de pelo menos 6 caracteres.';return}
-  $('ctmsg').textContent=criar?'Criando a conta…':'Entrando…';const foto=fotografia();
+// quadro da conta: abre com blur no fundo; estados form | carregando | on | ok
+const dlg=$('conta'),dp=dlg.firstElementChild;let modoC='entrar',okT=0;
+const hhmm=t=>{const d=new Date(t),h=d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});return d.toDateString()===new Date().toDateString()?'hoje às '+h:'em '+d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+' às '+h};
+function sincUI(){const t=+LS.get('bq-sync-em','0'),on=!!CONTA,s=$('syncl');
+  $('btnConta').classList.toggle('on',on);$('btnConta').setAttribute('aria-label',on?'Conta conectada: '+CONTA.email:'Conta e sincronização');
+  s.classList.toggle('hide',!on);s.classList.toggle('err',on&&SYNC.estado==='erro');
+  s.textContent=!on?'':SYNC.busy?'Sincronizando…':SYNC.estado==='erro'?'Não sincronizou'+(t?' · última '+hhmm(t):''):t?'Sincronizado '+hhmm(t):'Ainda não sincronizou';
+  $('ctUlt').textContent=!on?'':SYNC.busy?'Sincronizando…':t?'Última sincronização: '+hhmm(t):'Ainda não sincronizou'}
+function contaUI(){if(dp.dataset.estado!=='ok'&&dp.dataset.estado!=='carregando')dp.dataset.estado=CONTA?'on':'form';
+  if(CONTA)$('ctQuem').textContent=CONTA.email;sincUI()}
+function abrirConta(){if(dlg.open)return;clearTimeout(okT);dlg.classList.remove('fechando');if(dp.dataset.estado==='ok'||dp.dataset.estado==='carregando')dp.dataset.estado=CONTA?'on':'form';contaUI();$('ctmsg').textContent='';dlg.showModal();
+  if(!CONTA)setTimeout(()=>$('ctEmail').focus({preventScroll:true}),60)}
+function fecharConta(){if(!dlg.open||dlg.classList.contains('fechando'))return;clearTimeout(okT);dlg.classList.add('fechando');setTimeout(()=>{dlg.close();dlg.classList.remove('fechando');contaUI()},170)}
+$('btnConta').addEventListener('click',abrirConta);$('ctFechar').addEventListener('click',fecharConta);
+dlg.addEventListener('cancel',e=>{e.preventDefault();fecharConta()});
+dlg.addEventListener('click',e=>{if(e.target===dlg)fecharConta()});
+function modo(m){modoC=m;dp.dataset.modo=m;for(const b of $('ctModo').children)b.setAttribute('aria-pressed',b.dataset.v===m);
+  $('ctGo').querySelector('.ctgot').textContent=m==='criar'?'Criar conta':'Entrar';$('ctSenha').autocomplete=m==='criar'?'new-password':'current-password';$('ctmsg').textContent=''}
+$('ctModo').addEventListener('click',e=>{const b=e.target.closest('button');if(b)modo(b.dataset.v)});
+function ocupado(btn,on){btn.classList.toggle('ld',on);btn.disabled=on}
+function sucesso(t,s){clearTimeout(okT);dp.dataset.estado='ok';$('ctOkT').textContent=t;$('ctOkS').textContent=s;$('ctmsg').textContent='';okT=setTimeout(fecharConta,1700)}
+async function entrarConta(){const criar=modoC==='criar',email=$('ctEmail').value.trim(),senha=$('ctSenha').value,m=$('ctmsg');
+  if(!dadosProntos){m.textContent='Aguarde o app terminar de carregar e tente de novo.';return}
+  if(!/^\S+@\S+\.\S+$/.test(email)){m.textContent='Informe um e-mail válido.';return}
+  if(senha.length<6){m.textContent='A senha precisa de pelo menos 6 caracteres.';return}
+  if(criar&&senha!==$('ctSenha2').value){m.textContent='As duas senhas não são iguais.';return}
+  m.textContent='';dp.dataset.estado='carregando';ocupado($('ctGo'),true);const foto=fotografia();
   try{const j=await sbAuth(criar?'signup':'token?grant_type=password',{email,password:senha});
-    if(!j.access_token){$('ctmsg').textContent='Conta criada, mas o servidor pede confirmação por e-mail. Avise o Fizzi.';return}
-    guardar(j);$('ctSenha').value='';contaUI();await sincronizar({entrou:true,manual:true,foto})}
-  catch(e){const m=String(e.message||'');$('ctmsg').textContent=e instanceof TypeError?'Sem internet. Tente de novo.':/invalid login/i.test(m)?'E-mail ou senha incorretos. Se ainda não tem conta, use Criar conta.':/already|registered/i.test(m)?'Esse e-mail já tem conta. Use Entrar.':/password/i.test(m)?'Senha fraca ou curta demais. Use pelo menos 6 caracteres.':'Não deu certo: '+m}}
-$('ctEntrar').addEventListener('click',()=>entrarConta(false));$('ctCriar').addEventListener('click',()=>entrarConta(true));
-$('ctSync').addEventListener('click',()=>sincronizar({manual:true}));
-$('ctSair').addEventListener('click',()=>{CONTA=null;saveConta();contaUI();$('ctmsg').textContent='Saiu da conta. O progresso continua neste aparelho.'});
+    if(!j.access_token){dp.dataset.estado='form';m.textContent='Conta criada, mas o servidor pede confirmação por e-mail. Avise o Fizzi.';return}
+    guardar(j);$('ctSenha').value='';$('ctSenha2').value='';await sincronizar({entrou:true,foto});
+    sucesso(criar?'Conta criada':'Você entrou',SYNC.estado==='erro'?'Vou sincronizar assim que der.':'Sincronizado '+hhmm(+LS.get('bq-sync-em','0')||Date.now()));contaUI()}
+  catch(e){dp.dataset.estado='form';const t=String(e.message||'');m.textContent=e instanceof TypeError?'Sem internet. Tente de novo.':/invalid login/i.test(t)?'E-mail ou senha incorretos. Se ainda não tem conta, use Criar conta.':/already|registered/i.test(t)?'Esse e-mail já tem conta. Use Entrar.':/password/i.test(t)?'Senha fraca ou curta demais. Use pelo menos 6 caracteres.':'Não deu certo: '+t}
+  finally{ocupado($('ctGo'),false)}}
+$('ctForm').addEventListener('submit',e=>{e.preventDefault();entrarConta()});
+$('ctSync').addEventListener('click',async()=>{ocupado($('ctSync'),true);await sincronizar({manual:true});ocupado($('ctSync'),false);if(SYNC.estado!=='erro')confirmar($('ctSync'),'Sincronizado')});
+$('ctSair').addEventListener('click',()=>{CONTA=null;saveConta();SYNC.estado='';contaUI();$('ctmsg').textContent='Saiu da conta. O progresso continua neste aparelho.'});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)sincronizar()});addEventListener('online',()=>sincronizar());
 contaUI();
 // junta um progresso decodificado ao deste aparelho: resposta mais recente vence, anotação editada por último, grifos somados
@@ -989,9 +1069,9 @@ function end(fin){
   $('home2').onclick=()=>show('home');
   $('end').querySelector('.list').onclick=e=>{const b=e.target.closest('.li');if(!b)return;idx=+b.dataset.i;show('quiz');render()}}
 
-const APP_VERSION='2026-12-14.1';
+const APP_VERSION='2026-12-14.2';
 // versão que aparece na assinatura: sobe 0.1 a cada atualização publicada (0.9 → 1.0)
-const BQB_V='1.6';
+const BQB_V='1.7';
 $('sig').textContent=`BQB - V. ${BQB_V} - João Fiscina`;
 async function hardUpdate(){$('upd').textContent='Atualizando…';
   try{const regs=await navigator.serviceWorker?.getRegistrations?.()||[];await Promise.all(regs.map(r=>r.update().catch(()=>{})))}catch(e){}
