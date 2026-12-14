@@ -1,552 +1,1215 @@
 {
- "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1",
- "semestre": "s07",
- "materia": "s07-clinica-integrada-iii",
- "titulo": "Avaliação T1 2026.1",
- "periodo": "2026.1",
- "ordem": 14,
- "questoes": [
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q1",
-   "n": 1,
-   "s": "Homem de 52 anos procura atendimento ambulatorial por fadiga e poliúria há cerca de 3 meses. Nega perda ponderal importante. Tem histórico familiar de diabetes tipo 2 (mãe). Não faz uso regular de medicamentos. Ao exame físico: IMC = 31 kg/m², PA = 138 × 86 mmHg, sem outras alterações relevantes.\n\nForam solicitados exames laboratoriais, com os seguintes resultados:\n• Glicemia de jejum: 168 mg/dL\n• HbA1c: 8,1%\n• Creatinina: normal\n• Constantes vitais estáveis\n\nO paciente encontra-se assintomático do ponto de vista metabólico, sem sinais de cetoacidose ou hiperosmolaridade.\n\nCom base nesse quadro, a melhor conduta diagnóstica e terapêutica inicial é:",
-   "o": [
+  "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1",
+  "semestre": "s07",
+  "materia": "s07-clinica-integrada-iii",
+  "titulo": "Avaliação T1 2026.1",
+  "periodo": "2026.1",
+  "ordem": 14,
+  "questoes": [
     {
-     "l": "a",
-     "t": "Iniciar insulinoterapia basal imediatamente, devido ao valor elevado da HbA1c."
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q1",
+      "n": 1,
+      "s": "Homem de 52 anos procura atendimento ambulatorial por fadiga e poliúria há cerca de 3 meses. Nega perda ponderal importante. Tem histórico familiar de diabetes tipo 2 (mãe). Não faz uso regular de medicamentos. Ao exame físico: IMC = 31 kg/m², PA = 138 × 86 mmHg, sem outras alterações relevantes.\n\nForam solicitados exames laboratoriais, com os seguintes resultados:\n• Glicemia de jejum: 168 mg/dL\n• HbA1c: 8,1%\n• Creatinina: normal\n• Constantes vitais estáveis\n\nO paciente encontra-se assintomático do ponto de vista metabólico, sem sinais de cetoacidose ou hiperosmolaridade.\n\nCom base nesse quadro, a melhor conduta diagnóstica e terapêutica inicial é:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Iniciar insulinoterapia basal imediatamente, devido ao valor elevado da HbA1c."
+        },
+        {
+          "l": "b",
+          "t": "O diagnóstico de diabetes mellitus tipo 2 está confirmado; iniciar metformina associada a mudanças no estilo de vida."
+        },
+        {
+          "l": "c",
+          "t": "Repetir a glicemia de jejum para confirmação diagnóstica e iniciar apenas mudanças no estilo de vida."
+        },
+        {
+          "l": "d",
+          "t": "Iniciar sulfonilureia como monoterapia, por promover controle glicêmico mais rápido."
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Homem de 52 anos com poliúria, fadiga, glicemia de jejum de 168 mg/dL e HbA1c de 8,1%. Quando dois exames diferentes da mesma amostra estão acima do limite, como aqui, o diagnóstico de **diabetes tipo 2 está confirmado**, sem precisar repetir a glicemia. A conduta inicial é metformina com mudança de estilo de vida.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A HbA1c de 8,1% sem sintomas catabólicos graves não indica insulina de início. A metformina é a primeira linha."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. A glicemia de jejum e a HbA1c acima do limite na mesma amostra confirmam o diagnóstico. A metformina é a escolha inicial, com função renal normal."
+          },
+          "c": {
+            "ok": false,
+            "t": "Repetir a glicemia não é necessário, porque a HbA1c acima de 6,5% na mesma amostra já confirma o diagnóstico. Apenas mudanças de estilo de vida também não bastam aqui."
+          },
+          "d": {
+            "ok": false,
+            "t": "A sulfonilureia como monoterapia inicial não é a escolha. Ela aumenta o risco de hipoglicemia e não é a primeira linha, que é a metformina."
+          }
+        },
+        "p": "Dois exames acima do limite na mesma amostra confirmam o diagnóstico; não é preciso repetir.",
+        "f": [
+          "Sociedade Brasileira de Diabetes. Diretrizes da Sociedade Brasileira de Diabetes",
+          "American Diabetes Association. Standards of Care in Diabetes"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "ab5499b57a"
+        }
+      }
     },
     {
-     "l": "b",
-     "t": "O diagnóstico de diabetes mellitus tipo 2 está confirmado; iniciar metformina associada a mudanças no estilo de vida."
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q2",
+      "n": 2,
+      "s": "Mulher de 55 anos procura atendimento ambulatorial com queixa de cefaleia recorrente há cerca de 3 semanas, descrita como pressão difusa em região occipital, de intensidade moderada, sem náuseas ou vômitos. Refere piora no final do dia. Nega fotofobia, fonofobia, déficit neurológico focal ou febre.\n\nÉ hipertensa conhecida, em uso irregular de hidroclorotiazida. Relata abandono recente da medicação.\n\nAo exame físico:\n• PA: 182 × 108 mmHg em duas medidas com intervalo de 10 minutos\n• FC: 78 bpm\n• Estado geral bom\n• Exame neurológico: normal\n• Fundoscopia: sem papiledema\n\nSem outros achados relevantes.\n\nDiante desse quadro, a hipótese diagnóstica mais provável e a conduta diagnóstica inicial mais adequada são:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Cefaleia secundária à hipertensão arterial; solicitar tomografia de crânio urgente."
+        },
+        {
+          "l": "b",
+          "t": "Cefaleia associada a hipertensão arterial não complicada; reajustar tratamento anti‑hipertensivo e acompanhar resposta clínica."
+        },
+        {
+          "l": "c",
+          "t": "Enxaqueca sem aura; solicitar ressonância magnética de crânio."
+        },
+        {
+          "l": "d",
+          "t": "Emergência hipertensiva; internar em UTI e reduzir agressivamente a pressão arterial."
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Mulher hipertensa, com uso irregular de hidroclorotiazida, PA de 182 × 108 mmHg e cefaleia occipital leve, sem sinais neurológicos nem papiledema. Isso caracteriza **crise hipertensiva sem lesão de órgão-alvo**, e a conduta é ajustar o tratamento oral e acompanhar, sem redução abrupta da pressão.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Não há sinais de alarme que justifiquem tomografia de urgência. A cefaleia está ligada à PA elevada, sem déficit neurológico."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. A cefaleia é atribuída à PA elevada, sem lesão de órgão-alvo (neurológico normal, sem papiledema). A conduta é reajustar o anti-hipertensivo, reavaliar a adesão e acompanhar."
+          },
+          "c": {
+            "ok": false,
+            "t": "O quadro não é enxaqueca típica, e a cefaleia de pressão ligada à PA alta não se encaixa. Ressonância não é a conduta inicial."
+          },
+          "d": {
+            "ok": false,
+            "t": "Emergência hipertensiva exige lesão aguda de órgão-alvo. Sem isso, internação em UTI e redução agressiva são conduta errada, com risco de hipoperfusão."
+          }
+        },
+        "p": "PA muito alta sem lesão de órgão-alvo não exige UTI nem queda rápida da pressão.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Hipertensão Arterial"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "c695694121"
+        }
+      }
     },
     {
-     "l": "c",
-     "t": "Repetir a glicemia de jejum para confirmação diagnóstica e iniciar apenas mudanças no estilo de vida."
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q3",
+      "n": 3,
+      "s": "Paciente sexo feminino, 75 anos, diabética, com epigastralgia há 40 minutos, eletrocardiograma com bloqueio de ramo esquerdo, não documentado previamente, dosagem de troponina indisponível até o momento. Marque a alternativa correta.",
+      "o": [
+        {
+          "l": "a",
+          "t": "Bloqueio de ramo esquerdo novo, isoladamente, não caracteriza infarto agudo do miocárdio. Realizar dosagem de troponina."
+        },
+        {
+          "l": "b",
+          "t": "Apenas a dosagem positiva de troponina pode caracterizar uma síndrome coronariana aguda"
+        },
+        {
+          "l": "c",
+          "t": "Bloqueio de ramo esquerdo novo, isoladamente, caracteriza infarto agudo do miocárdio. Realizar cateterismo cardíaco."
+        },
+        {
+          "l": "d",
+          "t": "Paciente com diagnóstico improvável de síndrome coronariana aguda a despeito da alteração eletrocardiográfica."
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Mulher diabética de 75 anos com epigastralgia e bloqueio de ramo esquerdo novo, sem troponina disponível. O **bloqueio de ramo esquerdo isolado não caracteriza infarto**, mas em idosa diabética a síndrome coronariana aguda pode ter apresentação atípica. Por isso a troponina é necessária para decidir a conduta.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Correta. O bloqueio de ramo esquerdo novo, isolado, não caracteriza infarto agudo. A troponina é o próximo passo para definir a conduta."
+          },
+          "b": {
+            "ok": false,
+            "t": "A troponina não é o único critério. A síndrome coronariana aguda é um diagnóstico clínico, que considera sintomas, eletrocardiograma e troponina em conjunto."
+          },
+          "c": {
+            "ok": false,
+            "t": "O bloqueio de ramo esquerdo novo, isolado, não é equivalente automático de infarto. O cateterismo não é indicado de forma automática por essa alteração."
+          },
+          "d": {
+            "ok": false,
+            "t": "Idosa diabética com dor epigástrica e alteração eletrocardiográfica tem probabilidade relevante de síndrome coronariana aguda. Esse diagnóstico não pode ser considerado improvável."
+          }
+        },
+        "p": "Bloqueio de ramo esquerdo novo não é supra automático de ST, e a apresentação atípica é comum em idosos e diabéticos.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz da Síndrome Coronariana Aguda"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "f0d772cfe2"
+        }
+      }
     },
     {
-     "l": "d",
-     "t": "Iniciar sulfonilureia como monoterapia, por promover controle glicêmico mais rápido."
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q4",
+      "n": 4,
+      "s": "Homem de 45 anos procura atendimento ambulatorial com queixa de dor epigástrica em queimação há cerca de 4 meses, associada a sensação de plenitude pós-prandial e náuseas ocasionais. Refere piora após refeições volumosas e melhora parcial com antiácidos de venda livre. Nega vômitos persistentes, hematêmese, melena, perda ponderal, disfagia ou anemia conhecida. Não faz uso crônico de anti-inflamatórios não esteroidais. Ao exame físico, apresenta apenas discreta dor à palpação profunda do epigástrio. Sem outros achados relevantes.\n\nDiante desse quadro, a conduta diagnóstica e terapêutica mais adequada é:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Solicitar endoscopia digestiva alta de imediato e iniciar inibidor da bomba de prótons (IBP)."
+        },
+        {
+          "l": "b",
+          "t": "Realizar teste para Helicobacter pylori e, se positivo, erradicar; se negativo, iniciar IBP empírico."
+        },
+        {
+          "l": "c",
+          "t": "Iniciar antibiótico empírico para erradicação de H. pylori sem necessidade de testes prévios."
+        },
+        {
+          "l": "d",
+          "t": "Iniciar procinético e observar resposta clínica antes de qualquer investigação."
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Homem de 45 anos com dispepsia de 4 meses, sem sinais de alarme, como perda de peso, disfagia, hematêmese, melena ou anemia. Nesse caso, a estratégia de **testar e tratar para Helicobacter pylori** é recomendada: se positivo, erradica; se negativo, inicia-se o inibidor da bomba de prótons.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Sem sinais de alarme e com menos de 60 anos, a endoscopia imediata não é necessária. A investigação inicial é o teste para H. pylori."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. O teste para H. pylori é a estratégia inicial, com erradicação se positivo e IBP empírico se negativo, sem endoscopia imediata."
+          },
+          "c": {
+            "ok": false,
+            "t": "Erradicar H. pylori sem teste prévio não é recomendado. Aumenta o uso desnecessário de antibióticos e o risco de resistência."
+          },
+          "d": {
+            "ok": false,
+            "t": "Procinético não é primeira linha para dispepsia com epigastralgia e plenitude. Investigar H. pylori é o passo inicial, antes de qualquer tratamento sintomático."
+          }
+        },
+        "p": "Dispepsia sem alarme em paciente abaixo de 60 anos: testar H. pylori antes de pedir endoscopia.",
+        "f": [
+          "American College of Gastroenterology. Guideline for the Diagnosis and Management of Dyspepsia"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "5bcd602ad2"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q5",
+      "n": 6,
+      "s": "Mulher de 34 anos comparece à unidade básica de saúde relatando perda ponderal não intencional de 6 kg em 2 meses, palpitações, intolerância ao calor, tremores finos em extremidades e ansiedade. Nega febre ou uso de medicamentos. Ao exame físico, apresenta frequência cardíaca de 112 bpm, PA 146 × 88 mmHg, pele quente e úmida, bócio difuso não nodular e tremor fino postural.\n\nExames laboratoriais mostram:\n• TSH < 0,01 μUI/mL (valor de referência: 0,4–4,5)\n• T4 livre elevado\n• T3 elevado\n\nDe acordo com o quadro clínico-laboratorial apresentado, o diagnóstico mais provável e a melhor conduta terapêutica inicial são:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Tireoidite subaguda; iniciar anti-inflamatório não esteroidal e observar evolução clínica."
+        },
+        {
+          "l": "b",
+          "t": "Doença de Graves; iniciar betabloqueador não seletivo e droga antitireoidiana (metimazol)."
+        },
+        {
+          "l": "c",
+          "t": "Adenoma tóxico; indicar radioiodoterapia como tratamento inicial imediato"
+        },
+        {
+          "l": "d",
+          "t": "Hipertireoidismo central; solicitar ressonância magnética de hipófise antes de tratamento."
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A quest├úo testa o diagn├│stico e o manejo inicial do **hipertireoidismo prim├írio por doen├ºa de Graves**. O quadro cl├íssico de tireotoxicose associado a **b├│cio difuso n├úo nodular**, TSH suprimido e T4 livre/T3 elevados aponta para doen├ºa de Graves, sendo a conduta inicial controlar os sintomas adren├®rgicos com **betabloqueador n├úo seletivo** e inibir a s├¡ntese hormonal com **metimazol**.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A tireoidite subaguda costuma cursar com dor cervical anterior, febre e tireoide dolorosa ├á palpa├º├úo, achados ausentes no caso."
+          },
+          "b": {
+            "ok": true,
+            "t": "A doen├ºa de Graves ├® a causa mais comum de hipertireoidismo em mulheres jovens com b├│cio difuso. O manejo inicial combina betabloqueador para al├¡vio sintom├ítico imediato e metimazol como droga antitireoidiana de primeira linha fora do primeiro trimestre da gesta├º├úo."
+          },
+          "c": {
+            "ok": false,
+            "t": "O adenoma t├│xico apresenta-se como n├│dulo tireoidiano ├║nico palp├ível, e n├úo como b├│cio difuso. Al├®m disso, a radioiodoterapia costuma exigir controle pr├®vio da tireotoxicose."
+          },
+          "d": {
+            "ok": false,
+            "t": "No hipertireoidismo central (adenoma hipofis├írio produtor de TSH), o TSH estaria normal ou elevado, e n├úo suprimido como no enunciado."
+          }
+        },
+        "p": "Confundir as causas de tireotoxicose sem atentar para o padr├úo do b├│cio (difuso e indolor) e para o TSH suprimido.",
+        "f": [
+          "Diretrizes da Sociedade Brasileira de Endocrinologia e Metabologia (SBEM)",
+          "Diretrizes da American Thyroid Association (ATA)"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "c2fc7ea0b8"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q6",
+      "n": 7,
+      "s": "Homem, 55 anos, sem comorbidades. Anemia microcítica hipocrômica, ferritina 4 ng/mL. Nega sangramento visível. Não usa AINEs.\n\nAlém de iniciar reposição de ferro, qual é a conduta prioritária?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Solicitar eletroforese de hemoglobina"
+        },
+        {
+          "l": "b",
+          "t": "Investigar sangramento oculto no trato gastrointestinal"
+        },
+        {
+          "l": "c",
+          "t": "Solicitar dosagem de vitamina B12"
+        },
+        {
+          "l": "d",
+          "t": "Pesquisar anticorpos antinucleares"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A quest├úo avalia a investiga├º├úo etiol├│gica obrigat├│ria da **anemia ferropriva** em homens adultos. Diante de anemia microc├¡tica hipocr├┤mica com **ferritina muito baixa** em um homem de 55 anos, a prioridade absoluta, al├®m de repor ferro, ├® **investigar sangramento oculto no trato gastrointestinal** para descartar neoplasias e outras les├Áes digestivas.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A eletroforese de hemoglobina investiga hemoglobinopatias como a talassemia, na qual a ferritina costuma estar normal ou elevada, e n├úo reduzida."
+          },
+          "b": {
+            "ok": true,
+            "t": "Em homens adultos e mulheres p├│s-menopausa, a anemia ferropriva deve ser considerada secund├íria a perda sangu├¡nea gastrointestinal at├® que se prove o contr├írio, exigindo investiga├º├úo endosc├│pica."
+          },
+          "c": {
+            "ok": false,
+            "t": "A defici├¬ncia de vitamina B12 causa classicamente anemia macroc├¡tica (megalobl├ística), n├úo explicando anemia microc├¡tica hipocr├┤mica com ferritina de 4 ng/mL."
+          },
+          "d": {
+            "ok": false,
+            "t": "A pesquisa de anticorpos antinucleares (FAN) n├úo faz parte da investiga├º├úo inicial de anemia ferropriva isolada sem manifesta├º├Áes de doen├ºa autoimune."
+          }
+        },
+        "p": "A aus├¬ncia de sangramento vis├¡vel ou uso de AINEs n├úo exclui perda sangu├¡nea oculta pelo trato gastrointestinal, especialmente neoplasia colorretal.",
+        "f": [
+          "Diretrizes da Associa├º├úo Brasileira de Hematologia, Hemoterapia e Terapia Celular (ABHH)",
+          "Diretrizes da American Gastroenterological Association (AGA)"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "83ada23eb7"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q7",
+      "n": 8,
+      "s": "João, 57 anos, masculino, pedreiro, procura o ambulatório de clínica médica para acompanhamento de diabetes. Tem diabetes mellitus tipo 2 há 6 anos e hipertensão arterial sistêmica há 8 anos. Refere que “às vezes esquece o remédio da pressão”. Usa metformina 850 mg 2x/dia e losartana 50 mg 2x/dia. Apresenta tabagismo de 15 cigarros/dia e sedentarismo. Exame físico: PA 146/92 mmHg, FC 84 bpm, IMC 29 kg/m², cintura abdominal 104 cm. Exames laboratoriais: glicemia de jejum 136 mg/dL, HbA1c 7,8%, colesterol total 228 mg/dL, HDL 38 mg/dL, LDL 142 mg/dL, triglicerídeos 220 mg/dL, creatinina 0,9 mg/dL, EAS sem proteinúria.\nQuestão 1\nQual é a classificação do risco cardiovascular global desse paciente?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Muito alto risco cardiovascular apenas por ser diabético."
+        },
+        {
+          "l": "b",
+          "t": "Alto risco cardiovascular."
+        },
+        {
+          "l": "c",
+          "t": "Risco cardiovascular indefinido, pois faltam exames de função renal."
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A quest├úo testa a **estratifica├º├úo de risco cardiovascular global** em pacientes com diabetes mellitus tipo 2. Por apresentar DM2 associado a m├║ltiplos fatores de risco (idade, hipertens├úo arterial, tabagismo e dislipidemia), mas sem doen├ºa ateroscler├│tica cl├¡nica estabelecida ou les├úo grave de ├│rg├úo-alvo descrita, o paciente ├® classificado como **alto risco cardiovascular**.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O diagn├│stico de diabetes isoladamente n├úo classifica todo paciente como muito alto risco; essa categoria reserva-se a casos com doen├ºa ateroscler├│tica cl├¡nica ou les├úo significativa de ├│rg├úo-alvo."
+          },
+          "b": {
+            "ok": true,
+            "t": "Pacientes com DM2 e m├║ltiplos fatores de risco cardiovascular (hipertens├úo, tabagismo, dislipidemia e obesidade abdominal), sem evento ateroscler├│tico pr├®vio, enquadram-se em alto risco cardiovascular."
+          },
+          "c": {
+            "ok": false,
+            "t": "O enunciado j├í fornece creatinina s├®rica e exame de urina sem protein├║ria, permitindo avaliar a fun├º├úo renal e estratificar o risco sem pend├¬ncias."
+          }
+        },
+        "p": "Assumir que todo paciente diab├®tico pertence automaticamente ├á categoria de muito alto risco cardiovascular.",
+        "f": [
+          "Diretriz Brasileira de Dislipidemias e Preven├º├úo da Aterosclerose (SBC)",
+          "Diretriz Oficial da Sociedade Brasileira de Diabetes (SBD)"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "6eebdaa560"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q8",
+      "n": 9,
+      "s": "Mulher de 74 anos comparece à consulta ambulatorial por fadiga progressiva, lentificação psicomotora e constipação intestinal há cerca de 8 meses. Familiares referem piora recente da memória e do desempenho nas atividades habituais. Nega perda ponderal ou intolerância ao frio importante. Possui antecedentes de hipertensão arterial e doença arterial coronariana estável, em uso de losartana, AAS e atorvastatina.\nAo exame físico:\n• PA: 136 × 82 mmHg\n• FC: 58 bpm\n• Pele seca e fria\n• Reflexos tendinosos com fase de relaxamento lenta\n• Ausência de bócio\nExames laboratoriais:\n• TSH: 18 μUI/mL (VR: 0,4–4,5)\n• T4 livre: 0,6 ng/dL (VR: 0,8–1,9)\n• Hemograma e sódio normais\nDiante desse quadro, a conduta diagnóstica e terapêutica mais adequada é:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Tratar apenas se surgirem sintomas clássicos mais exuberantes, devido à idade avançada."
+        },
+        {
+          "l": "b",
+          "t": "Iniciar levotiroxina em dose plena calculada por peso corporal, visando normalização do TSH."
+        },
+        {
+          "l": "c",
+          "t": "Diagnosticar hipotireoidismo subclínico e apenas acompanhar com nova dosagem hormonal em 6 meses."
+        },
+        {
+          "l": "d",
+          "t": "Confirmar o diagnóstico de hipotireoidismo primário e iniciar levotiroxina em baixa dose, com titulação gradual."
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A quest├úo avalia o diagn├│stico e a reposi├º├úo hormonal segura no **hipotireoidismo prim├írio em idosos com doen├ºa arterial coronariana**. O TSH elevado com T4 livre reduzido confirma hipotireoidismo prim├írio franco, exigindo iniciar **levotiroxina em baixa dose com titula├º├úo gradual** para evitar precipitar isquemia mioc├írdica ou arritmias.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O paciente j├í apresenta hipotireoidismo prim├írio manifesto e sintom├ítico (fadiga, lentifica├º├úo, constipa├º├úo, bradicardia), n├úo havendo justificativa para postergar o tratamento."
+          },
+          "b": {
+            "ok": false,
+            "t": "Iniciar dose plena por peso corporal em idosa com doen├ºa arterial coronariana aumenta o consumo mioc├írdico de oxig├¬nio e o risco de angina, infarto e arritmias."
+          },
+          "c": {
+            "ok": false,
+            "t": "Como o T4 livre est├í abaixo do valor de refer├¬ncia, trata-se de hipotireoidismo prim├írio franco, e n├úo subcl├¡nico (no qual o T4 livre estaria normal)."
+          },
+          "d": {
+            "ok": true,
+            "t": "TSH elevado com T4 livre baixo confirma hipotireoidismo prim├írio. Em idosos e cardiopatas, a conduta padr├úo ├® iniciar levotiroxina em dose baixa e titular progressivamente com monitoramento cl├¡nico e laboratorial."
+          }
+        },
+        "p": "Prescrever dose plena de levotiroxina sem considerar a idade avan├ºada e o antecedente de doen├ºa arterial coronariana.",
+        "f": [
+          "Diretrizes da Sociedade Brasileira de Endocrinologia e Metabologia (SBEM)",
+          "Diretrizes da American Thyroid Association (ATA)"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "a0130c7177"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q9",
+      "n": 10,
+      "s": "Homem de 19 anos procura atendimento ambulatorial relatando poliúria, polidipsia, polifagia e perda ponderal de 7 kg nos últimos 2 meses. Refere fadiga importante e visão borrada recente. Não possui comorbidades conhecidas. Nega uso de medicamentos. Não há história familiar de diabetes tipo 2.\nAo exame físico:\n• IMC: 19 kg/m²\n• PA: 110 × 70 mmHg\n• FC: 96 bpm\n• Estado geral preservado, sem sinais de desidratação grave.\nExames laboratoriais iniciais:\n• Glicemia de jejum: 286 mg/dL\n• HbA1c: 10,8%\n• Cetonúria: positiva (+)\n• Gasometria arterial: sem acidose metabólica\nDiante desse quadro, a conduta diagnóstica e terapêutica mais adequada é:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Solicitar pesquisa de autoanticorpos pancreáticos antes de iniciar qualquer tratamento."
+        },
+        {
+          "l": "b",
+          "t": "Repetir a glicemia de jejum para confirmação diagnóstica e iniciar metformina como monoterapia."
+        },
+        {
+          "l": "c",
+          "t": "Iniciar hipoglicemiante oral associado a mudanças no estilo de vida e acompanhar resposta clínica."
+        },
+        {
+          "l": "d",
+          "t": "Confirmar o diagnóstico clínico de diabetes tipo 1 e iniciar insulinoterapia basal-bolus associada a orientações sobre automonitorização glicêmica."
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A quest├úo testa o reconhecimento cl├¡nico e o tratamento inicial do **diabetes mellitus tipo 1**. Um adulto jovem, magro, com sintomas cl├íssicos de hiperglicemia, perda ponderal importante, glicemia elevada, HbA1c muito alta e ceton├║ria positiva tem diagn├│stico cl├¡nico firmado de DM1, devendo iniciar prontamente **insulinoterapia em esquema basal-bolus** e automonitoriza├º├úo glic├¬mica.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Embora os autoanticorpos possam auxiliar em casos duvidosos, nunca se deve atrasar o in├¡cio da insulinoterapia em um paciente com quadro cl├íssico de DM1 e ceton├║ria."
+          },
+          "b": {
+            "ok": false,
+            "t": "A presen├ºa de sintomas cl├íssicos associados a glicemia e HbA1c elevadas j├í confirma o diagn├│stico, e a metformina em monoterapia ├® inadequada para a defici├¬ncia absoluta de insulina do DM1."
+          },
+          "c": {
+            "ok": false,
+            "t": "Hipoglicemiantes orais n├úo substituem a insulina no DM1 e exp├Áem o paciente ao risco de evolu├º├úo para cetoacidose diab├®tica."
+          },
+          "d": {
+            "ok": true,
+            "t": "O fen├│tipo cl├¡nico-laboratorial caracteriza DM1 sem cetoacidose no momento. O tratamento de escolha ├® a insulinoterapia basal-bolus imediata associada ├á educa├º├úo em diabetes e automonitoriza├º├úo glic├¬mica."
+          }
+        },
+        "p": "Esperar resultados de autoanticorpos ou tentar antidiab├®ticos orais apenas porque o paciente ainda n├úo desenvolveu acidose metab├│lica.",
+        "f": [
+          "Diretriz Oficial da Sociedade Brasileira de Diabetes (SBD)",
+          "Standards of Care in Diabetes (ADA)"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "04ba398fad"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q10",
+      "n": 11,
+      "s": "Homem, 65 anos, com doença renal crônica estágio G4A1, apresenta Hb 10,2 g/dL. Ferro sérico e ferritina normais.\nQual o principal mecanismo da anemia nesse caso?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Deficiência de vitamina B12"
+        },
+        {
+          "l": "b",
+          "t": "Perda sanguínea crônica"
+        },
+        {
+          "l": "c",
+          "t": "Deficiência de eritropoietina"
+        },
+        {
+          "l": "d",
+          "t": "Hemólise intravascular"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A quest├úo aborda a fisiopatologia da **anemia na doen├ºa renal cr├┤nica (DRC)**. Com estoques de ferro preservados em um paciente com DRC avan├ºada (est├ígio G4), o mecanismo principal ├® a **defici├¬ncia relativa de eritropoietina**, horm├┤nio produzido predominantemente pelas c├®lulas peritubulares renais.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A defici├¬ncia de vitamina B12 n├úo ├® o mecanismo t├¡pico da anemia da DRC, al├®m de n├úo haver ind├¡cios cl├¡nicos ou laboratoriais que a sugiram."
+          },
+          "b": {
+            "ok": false,
+            "t": "Perda sangu├¡nea cr├┤nica levaria a deple├º├úo dos estoques de ferro, o que ├® afastado pela ferritina e ferro s├®rico normais."
+          },
+          "c": {
+            "ok": true,
+            "t": "A perda progressiva de par├¬nquima renal na DRC reduz a s├¡ntese de eritropoietina, sendo essa a principal causa de anemia normoc├¡tica e normocr├┤mica nesses pacientes."
+          },
+          "d": {
+            "ok": false,
+            "t": "A hem├│lise intravascular n├úo ├® o mecanismo prim├írio da anemia da DRC e cursaria com marcadores hemol├¡ticos alterados."
+          }
+        },
+        "f": [
+          "Diretrizes KDIGO para Anemia na Doen├ºa Renal Cr├┤nica",
+          "Diretrizes da Sociedade Brasileira de Nefrologia (SBN)"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "9532444056"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q11",
+      "n": 12,
+      "s": "Uma mulher de 68 anos, com história de hipertensão arterial e diabetes mellitus, procura atendimento por dispneia progressiva aos esforços há 6 meses, evoluindo recentemente para dispneia ao repouso e ortopneia. Ao exame físico: PA 150/90 mmHg, FC 96 bpm, crepitações bilaterais em bases e edema de membros inferiores ++/4+.\nO ecocardiograma mostra fração de ejeção de 60%, aumento do átrio esquerdo e padrão de disfunção diastólica grau II.\nQual é o exame complementar mais útil para confirmar o diagnóstico de insuficiência cardíaca nesse contexto clínico?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Dosagem de peptídeo natriurético tipo B (BNP)"
+        },
+        {
+          "l": "b",
+          "t": "Angiotomografia de coronárias"
+        },
+        {
+          "l": "c",
+          "t": "Dosagem sérica de troponina sérica"
+        },
+        {
+          "l": "d",
+          "t": "Teste ergométrico"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A quest├úo testa a confirma├º├úo diagn├│stica da **insufici├¬ncia card├¡aca com fra├º├úo de eje├º├úo preservada (ICFEp)**. Diante de sintomas congestivos t├¡picos, fra├º├úo de eje├º├úo preservada e evid├¬ncia ecocardiogr├ífica de altera├º├úo estrutural/disfun├º├úo diast├│lica, a dosagem de **pept├¡deo natriur├®tico tipo B (BNP)** ├® o exame complementar mais ├║til para confirmar o diagn├│stico.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A eleva├º├úo de pept├¡deos natriur├®ticos (BNP ou NT-proBNP) reflete aumento das press├Áes de enchimento ventricular e ├® crit├®rio fundamental para confirmar ICFEp."
+          },
+          "b": {
+            "ok": false,
+            "t": "A angiotomografia de coron├írias avalia anatomia coronariana e poss├¡vel etiologia isqu├¬mica, mas n├úo confirma o diagn├│stico sindr├┤mico de insufici├¬ncia card├¡aca."
+          },
+          "c": {
+            "ok": false,
+            "t": "A troponina detecta inj├║ria mioc├írdica aguda ou cr├┤nica e auxilia na estratifica├º├úo progn├│stica, mas n├úo ├® o exame de escolha para confirmar IC."
+          },
+          "d": {
+            "ok": false,
+            "t": "O teste ergom├®trico ├® contraindicado na paciente com dispneia ao repouso e sinais de congest├úo descompensada, al├®m de n├úo confirmar o diagn├│stico de IC."
+          }
+        },
+        "p": "Achar que a fra├º├úo de eje├º├úo de 60% afasta insufici├¬ncia card├¡aca e direcionar a investiga├º├úo apenas para doen├ºa coronariana.",
+        "f": [
+          "Diretriz Brasileira de Insufici├¬ncia Card├¡aca Cr├┤nica e Aguda (SBC)",
+          "Diretrizes da European Society of Cardiology (ESC)"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "c409f12f7a"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q12",
+      "n": 13,
+      "s": "Homem de 52 anos, sem comorbidades conhecidas, comparece à consulta ambulatorial para check-up. Refere ser assintomático. Nega tabagismo e etilismo. Ao exame físico, apresenta PA média de 158 × 96 mmHg em medidas realizadas em duas consultas diferentes, com intervalo de uma semana. IMC: 27 kg/m². Exames laboratoriais mostram função renal normal, potássio sérico normal, glicemia e perfil lipídico sem alterações. Não há sinais de lesão de órgão-alvo.\nDe acordo com o consenso mais recente para tratamento da hipertensão arterial, a melhor conduta terapêutica inicial é:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Iniciar terapia farmacológica com associação de dois fármacos anti-hipertensivos de primeira linha."
+        },
+        {
+          "l": "b",
+          "t": "Iniciar monoterapia com diurético de alça, associado a restrição de sódio."
+        },
+        {
+          "l": "c",
+          "t": "Iniciar monoterapia com IECA ou BRA e titular a dose após 3 meses, se necessário."
+        },
+        {
+          "l": "d",
+          "t": "Iniciar monoterapia com betabloqueador, por ser paciente relativamente jovem."
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A quest├úo avalia a terapia farmacol├│gica inicial na **hipertens├úo arterial sist├¬mica**. Com press├úo arterial m├®dia de 158 ├ù 96 mmHg confirmada em duas consultas, os consensos atuais recomendam iniciar **terapia combinada com dois anti-hipertensivos de primeira linha** para atingir a meta press├│rica mais rapidamente e com melhor ades├úo.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "As diretrizes atuais recomendam a associa├º├úo inicial de dois f├írmacos de primeira linha (como IECA/BRA associados a bloqueador de canal de c├ílcio ou diur├®tico tiaz├¡dico) para a maioria dos hipertensos, garantindo maior efic├ícia e menor in├®rcia terap├¬utica."
+          },
+          "b": {
+            "ok": false,
+            "t": "Diur├®ticos de al├ºa n├úo s├úo anti-hipertensivos de primeira linha na HAS n├úo complicada, sendo reservados para situa├º├Áes de sobrecarga vol├¬mica ou DRC avan├ºada."
+          },
+          "c": {
+            "ok": false,
+            "t": "A monoterapia inicial ├® reservada a casos selecionados (como pr├®-hipertens├úo de alto risco, HAS est├ígio 1 de baixo risco ou idosos fr├ígeis), n├úo sendo a prefer├¬ncia geral nos consensos atuais para esses n├¡veis press├│ricos."
+          },
+          "d": {
+            "ok": false,
+            "t": "Betabloqueadores n├úo s├úo primeira linha em monoterapia na HAS sem indica├º├úo espec├¡fica (como insufici├¬ncia card├¡aca, doen├ºa coronariana ou controle de frequ├¬ncia)."
+          }
+        },
+        "p": "Insistir em monoterapia inicial por se tratar de paciente assintom├ítico e sem les├úo de ├│rg├úo-alvo, contrariando a estrat├®gia atual de terapia combinada.",
+        "f": [
+          "Diretrizes Brasileiras de Hipertens├úo Arterial (SBC)",
+          "Diretrizes da European Society of Cardiology (ESC)"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "eca09cb509"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q13",
+      "n": 14,
+      "s": "Paciente de 70 anos, internado por pneumonia grave, evolui com hipotensão e redução da diurese (0,3 mL/kg/h nas últimas 12 horas). Creatinina aumentou de 1,0 para 1,9 mg/dL em 48 horas.\nQual é o mecanismo mais provável da injúria renal?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Necrose tubular aguda isquêmica"
+        },
+        {
+          "l": "b",
+          "t": "Glomerulonefrite rapidamente progressiva"
+        },
+        {
+          "l": "c",
+          "t": "Obstrução urinária por hipertrofia prostática"
+        },
+        {
+          "l": "d",
+          "t": "Nefrite intersticial medicamentosa"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A quest├úo testa a etiologia da **les├úo renal aguda (LRA) em ambiente hospitalar** no contexto de sepse. Um paciente idoso com pneumonia grave que evolui com hipotens├úo, olig├║ria prolongada e eleva├º├úo aguda da creatinina apresenta como mecanismo mais prov├ível a **necrose tubular aguda isqu├¬mica** secund├íria ├á hipoperfus├úo renal.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A hipotens├úo sustentada na sepse grave compromete a perfus├úo renal e leva ├á les├úo das c├®lulas tubulares, sendo a necrose tubular aguda isqu├¬mica a principal causa de LRA intr├¡nseca em pacientes internados."
+          },
+          "b": {
+            "ok": false,
+            "t": "A glomerulonefrite rapidamente progressiva ├® rara nesse contexto e cursa classicamente com hemat├║ria dism├│rfica, cilindros hem├íticos e protein├║ria."
+          },
+          "c": {
+            "ok": false,
+            "t": "Embora a obstru├º├úo urin├íria deva ser sempre lembrada em homens idosos, o gatilho claro de pneumonia grave com hipotens├úo aponta diretamente para les├úo isqu├¬mica."
+          },
+          "d": {
+            "ok": false,
+            "t": "A nefrite intersticial medicamentosa costuma associar-se a exposi├º├úo pr├®via a f├írmacos espec├¡ficos, febre, rash e eosinofilia/eosinofil├║ria, n├úo sendo o mecanismo principal diante de choque s├®ptico."
+          }
+        },
+        "f": [
+          "Diretrizes KDIGO para Les├úo Renal Aguda"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "b9ac0b2edc"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q14",
+      "n": 15,
+      "s": "Paciente de 58 anos com Doença Renal Crônica e proteinúria de 800 mg/g apresenta PA de 152x94 mmHg.\nDentre as opções abaixo, qual classe medicamentosa de anti-hipertensivo oral deve ser priorizada?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Betabloqueador"
+        },
+        {
+          "l": "b",
+          "t": "Bloqueador de canal de cálcio"
+        },
+        {
+          "l": "c",
+          "t": "Inibidor da Enzima Conversora de Angiotensina"
+        },
+        {
+          "l": "d",
+          "t": "Diurético isolado"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A quest├úo avalia a escolha do anti-hipertensivo nefroprotetor na **doen├ºa renal cr├┤nica (DRC) com protein├║ria**. Em pacientes com protein├║ria significativa e hipertens├úo, deve-se priorizar um **inibidor da enzima conversora de angiotensina (IECA)** (ou BRA), pois reduz a press├úo intraglomerular, diminui a protein├║ria e retarda a progress├úo da DRC.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Betabloqueadores n├úo oferecem o mesmo efeito antiprotein├║rico e nefroprotetor direto que os bloqueadores do sistema renina-angiotensina."
+          },
+          "b": {
+            "ok": false,
+            "t": "Bloqueadores de canal de c├ílcio s├úo ├║teis como terapia associada para controle press├│rico, mas n├úo s├úo a classe priorit├íria isolada para reduzir protein├║ria."
+          },
+          "c": {
+            "ok": true,
+            "t": "Os IECA promovem vasodilata├º├úo preferencial da arter├¡ola eferente, reduzindo a hiperfiltra├º├úo glomerular e a protein├║ria, sendo primeira escolha na DRC protein├║rica."
+          },
+          "d": {
+            "ok": false,
+            "t": "Diur├®ticos auxiliam no controle da volemia e da press├úo arterial, mas isoladamente n├úo conferem a prote├º├úo antiprotein├║rica espec├¡fica dos IECA."
+          }
+        },
+        "f": [
+          "Diretrizes KDIGO para Doen├ºa Renal Cr├┤nica",
+          "Diretrizes Brasileiras de Hipertens├úo Arterial (SBC)"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "c51bcf1ecc"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q15",
+      "n": 16,
+      "s": "Homem de 47 anos comparece à consulta ambulatorial para avaliação de exames de rotina. Refere vida sedentária e ganho ponderal progressivo nos últimos anos. Nega sintomas cardiovasculares ou endócrinos específicos. Não faz uso regular de medicamentos.\nAo exame físico:\n• IMC: 31 kg/m²\n• Circunferência abdominal: 104 cm\n• PA: 142 × 92 mmHg\n• FC: 78 bpm\n• Exame físico geral sem outras alterações\nExames laboratoriais:\n• Glicemia de jejum: 116 mg/dL\n• Triglicerídeos: 228 mg/dL\n• HDL-colesterol: 36 mg/dL\n• LDL-colesterol: 122 mg/dL\n• TSH: normal\n• Função renal: normal\nDiante desse quadro, a hipótese diagnóstica mais provável e a conduta diagnóstica mais adequada são:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Síndrome metabólica; confirmar critérios diagnósticos e avaliar risco cardiovascular global."
+        },
+        {
+          "l": "b",
+          "t": "Síndrome de Cushing; solicitar cortisol urinário de 24 horas."
+        },
+        {
+          "l": "c",
+          "t": "Diabetes mellitus tipo 2; solicitar HbA1c para confirmação diagnóstica imediata."
+        },
+        {
+          "l": "d",
+          "t": "Hipotireoidismo subclínico; solicitar T4 livre e iniciar levotiroxina."
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A quest├úo testa o reconhecimento da **s├¡ndrome metab├│lica** e sua abordagem inicial. O paciente preenche os cinco crit├®rios diagn├│sticos (obesidade abdominal, press├úo arterial elevada, glicemia de jejum alterada, triglicer├¡deos elevados e HDL baixo), sendo a conduta mais adequada **confirmar os crit├®rios diagn├│sticos e avaliar o risco cardiovascular global**.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "O conjunto de circunfer├¬ncia abdominal aumentada, PA elevada, glicemia de jejum ÔëÑ 100 mg/dL, triglicer├¡deos elevados e HDL baixo caracteriza s├¡ndrome metab├│lica, exigindo estratifica├º├úo do risco cardiovascular global e interven├º├úo no estilo de vida."
+          },
+          "b": {
+            "ok": false,
+            "t": "N├úo h├í estigmas cl├¡nicos sugestivos de hipercortisolismo (como estrias viol├íceas, pletora facial ou fraqueza muscular proximal) que justifiquem rastreamento inicial de s├¡ndrome de Cushing."
+          },
+          "c": {
+            "ok": false,
+            "t": "A glicemia de jejum de 116 mg/dL situa-se na faixa de pr├®-diabetes (glicemia de jejum alterada), e n├úo de diabetes mellitus tipo 2."
+          },
+          "d": {
+            "ok": false,
+            "t": "O TSH est├í normal, o que descarta hipotireoidismo subcl├¡nico e contraindica o uso de levotiroxina."
+          }
+        },
+        "p": "Confundir glicemia de jejum de 116 mg/dL (pr├®-diabetes) com crit├®rio diagn├│stico de diabetes mellitus tipo 2.",
+        "f": [
+          "Diretriz Brasileira de S├¡ndrome Metab├│lica (SBC)",
+          "Diretriz Oficial da Sociedade Brasileira de Diabetes (SBD)"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "332dd9eec0"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q16",
+      "n": 17,
+      "s": "Paciente feminina, 29 anos, com lúpus eritematoso sistêmico, apresenta-se clinicamente estável com as seguintes alterações nos exames laboratoriais: hematúria, proteinúria de 3,7 g/dia e elevação da creatinina.\nQual é a melhor conduta nesse caso?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Iniciar antibiótic"
+        },
+        {
+          "l": "b",
+          "t": "Realizar biópsia renal"
+        },
+        {
+          "l": "c",
+          "t": "Realizar corticoide empiricamente"
+        },
+        {
+          "l": "d",
+          "t": "Iniciar diurético"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A quest├úo avalia a conduta diante de suspeita de **nefrite l├║pica** em paciente clinicamente est├ível. A presen├ºa de hemat├║ria, **protein├║ria em faixa nefr├│tica** e eleva├º├úo da creatinina em paciente com l├║pus eritematoso sist├¬mico indica a realiza├º├úo de **bi├│psia renal** para confirmar o diagn├│stico, definir a classe histol├│gica e guiar o esquema imunossupressor.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "N├úo h├í sinais cl├¡nicos ou laboratoriais de infec├º├úo do trato urin├írio; hemat├║ria com protein├║ria nefr├│tica e perda de fun├º├úo renal no LES sugere glomerulopatia."
+          },
+          "b": {
+            "ok": true,
+            "t": "A bi├│psia renal ├® fundamental na suspeita de nefrite l├║pica para classificar a les├úo (classes I a VI), avaliar ├¡ndices de atividade e cronicidade e definir a imunossupress├úo adequada."
+          },
+          "c": {
+            "ok": false,
+            "t": "Como a paciente est├í clinicamente est├ível, n├úo se deve apenas tratar empiricamente sem defini├º├úo histol├│gica, pois o esquema imunossupressor varia conforme a classe da nefrite l├║pica."
+          },
+          "d": {
+            "ok": false,
+            "t": "Diur├®ticos podem auxiliar no manejo sintom├ítico de edema, mas n├úo estabelecem o diagn├│stico nem tratam a inflama├º├úo glomerular subjacente."
+          }
+        },
+        "p": "Optar por corticoide emp├¡rico sem bi├│psia em uma paciente est├ível, perdendo a defini├º├úo histol├│gica essencial para escolher a imunossupress├úo correta.",
+        "f": [
+          "Diretrizes KDIGO para Nefrite L├║pica",
+          "Diretrizes da Sociedade Brasileira de Reumatologia (SBR)"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "faabf70fe8"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q17",
+      "n": 18,
+      "s": "Paciente de 60 anos apresenta TFG estimada de 52 mL/min/1,73m² e relação albumina/creatinina urinária de 50 mg/g, persistentes em exames repetidos após 4 meses.\nCom base nesses dados, qual é o diagnóstico mais adequado",
+      "o": [
+        {
+          "l": "a",
+          "t": "Síndrome nefrótica"
+        },
+        {
+          "l": "b",
+          "t": "Síndrome nefrítica"
+        },
+        {
+          "l": "c",
+          "t": "Doença renal crônica"
+        },
+        {
+          "l": "d",
+          "t": "Injúria renal aguda"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A questão testa a classificação da **doença renal crônica (DRC)** a partir de dois marcadores persistentes. A TFG de 52 mL/min/1,73m² corresponde ao estágio G3a e a relação albumina/creatinina de 50 mg/g indica albuminúria moderadamente aumentada (A2). Como as alterações persistem por mais de 3 meses, o diagnóstico é **doença renal crônica**.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A síndrome nefrótica exige proteinúria em faixa nefrótica (acima de 3,5 g/24 h), com edema e hipoalbuminemia. Uma albuminúria de 50 mg/g é muito inferior a isso."
+          },
+          "b": {
+            "ok": false,
+            "t": "A síndrome nefrítica é um quadro agudo, com hematúria, cilindros hemáticos e hipertensão. O enunciado não descreve nada disso, e a alteração persiste de forma estável."
+          },
+          "c": {
+            "ok": true,
+            "t": "TFG reduzida e albuminúria persistentes por mais de 3 meses definem DRC. A TFG de 52 mL/min/1,73m² corresponde ao estágio G3a, e a albuminúria A2 aumenta o risco de progressão."
+          },
+          "d": {
+            "ok": false,
+            "t": "A injúria renal aguda é uma perda de função de início recente, em dias. A persistência por 4 meses descarta o quadro agudo."
+          }
+        },
+        "p": "A pegadinha é a albuminúria discreta: ela não é nefrótica, mas basta para classificar a DRC quando persiste por mais de 3 meses.",
+        "f": [
+          "KDIGO. Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "60f85d0ab1"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q18",
+      "n": 19,
+      "s": "Mulher de 38 anos procura atendimento ambulatorial com queixa de dor abdominal recorrente há cerca de 4 meses, localizada predominantemente em hipogástrio, de intensidade variável, tipo cólica, associada a distensão abdominal e alteração do hábito intestinal. Refere períodos alternados de constipação e fezes amolecidas. Relata melhora parcial da dor após evacuação. Nega febre, emagrecimento, sangramento digestivo, vômitos persistentes ou dor noturna.\nAntecedentes pessoais sem relevância. Nega uso de anti-inflamatórios.\nAo exame físico:\n• Estado geral bom\n• Abdome plano, flácido, ruídos hidroaéreos presentes\n• Dor difusa leve à palpação profunda, sem sinais de irritação peritoneal\n• Sem massas palpáveis ou visceromegalias\nExames prévios trazidos pela paciente:\n• Hemograma: normal\n• PCR: normal\n• Função renal e hepática: normais\nDiante desse quadro, a hipótese diagnóstica mais provável e a conduta diagnóstica inicial mais adequada são:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Colelitíase; solicitar ultrassonografia de abdome total."
+        },
+        {
+          "l": "b",
+          "t": "Doença inflamatória intestinal; solicitar colonoscopia com biópsias."
+        },
+        {
+          "l": "c",
+          "t": "Endometriose intestinal; solicitar tomografia computadorizada de abdome com contraste."
+        },
+        {
+          "l": "d",
+          "t": "Síndrome do intestino irritável; estabelecer diagnóstico clínico e solicitar exames apenas para exclusão de sinais de alarme."
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A questão testa o diagnóstico de **síndrome do intestino irritável (SII)** por critérios clínicos. Dor em hipogástrio ligada à alteração do hábito intestinal, com melhora após a evacuação, sem sinais de alarme e com exames normais, sustenta o diagnóstico clínico. Os exames são pedidos só para excluir sinais de alarme, e não como rotina.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A dor não tem padrão biliar, como em hipocôndrio direito ou pós-prandial após gordura, e a função hepática está normal. A ultrassonografia não é a conduta inicial para esse quadro."
+          },
+          "b": {
+            "ok": false,
+            "t": "Sem sangramento, perda de peso, febre ou PCR elevada, a suspeita de doença inflamatória intestinal é pouco provável. Colonoscopia não é a conduta inicial sem sinais de alarme."
+          },
+          "c": {
+            "ok": false,
+            "t": "O enunciado não traz dor cíclica nem sintomas ginecológicos. Além disso, tomografia com contraste não é exame de rotina para esse caso."
+          },
+          "d": {
+            "ok": true,
+            "t": "A dor recorrente, a alteração do hábito intestinal com melhora após a evacuação e a ausência de sinais de alarme configuram SII. O diagnóstico é clínico, e os exames servem para excluir alarmes."
+          }
+        },
+        "p": "A pegadinha é pedir exames de rotina; sem sinais de alarme, o diagnóstico de SII é clínico.",
+        "f": [
+          "Fundação Roma. Critérios de Roma IV para os distúrbios gastrointestinais funcionais"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "09dc819693"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q19",
+      "n": 21,
+      "s": "Homem de 54 anos, recém-diagnosticado com diabetes mellitus tipo 2, retorna à consulta após 3 meses de seguimento. No diagnóstico inicial, apresentava HbA1c de 7,2% e glicemia de jejum de 148 mg/dL. Optou-se, naquele momento, por mudança intensiva do estilo de vida, com orientação nutricional estruturada, incentivo à prática regular de atividade física e redução do peso corporal.\nNa consulta atual, o paciente relata que:\n• Reduziu parcialmente o consumo de açúcares simples,\n• Não conseguiu manter atividade física regular por limitações de rotina,\n• Obteve perda ponderal de apenas 1 kg no período.\nExames laboratoriais atuais mostram:\n• HbA1c: 7,6%\n• Glicemia de jejum: 156 mg/dL\n• IMC: 30 kg/m²\n• Função renal e hepática normais\n• Ausência de sintomas de hiperglicemia, hipoglicemia ou perda ponderal importante\n• Sem doença cardiovascular conhecida\nDe acordo com as recomendações atuais para o manejo do diabetes mellitus tipo 2, a conduta terapêutica mais adequada neste momento é:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Iniciar insulinoterapia basal devido à elevação progressiva da HbA1c."
+        },
+        {
+          "l": "b",
+          "t": "Iniciar terapia combinada com dois hipoglicemiantes orais, devido à falha do tratamento inicial."
+        },
+        {
+          "l": "c",
+          "t": "Substituir a estratégia não farmacológica por sulfonilureia, visando maior rapidez no controle glicêmico."
+        },
+        {
+          "l": "d",
+          "t": "Iniciar metformina, associada à intensificação estruturada das mudanças do estilo de vida, com reavaliação em 3 meses."
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A questão testa a intensificação do tratamento do **diabetes tipo 2** quando as medidas de estilo de vida falham. Após 3 meses, a HbA1c subiu de 7,2% para 7,6%, com adesão parcial e perda de peso de apenas 1 kg. Nesse caso, a conduta é iniciar **metformina**, o fármaco de primeira linha, mantendo a intensificação estruturada do estilo de vida e reavaliando em 3 meses.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A insulina não é a primeira escolha com HbA1c de 7,6%, sem sintomas de hiperglicemia importante. Antes disso, usa-se metformina."
+          },
+          "b": {
+            "ok": false,
+            "t": "Dupla terapia oral não é o primeiro passo. A metformina em monoterapia é a etapa inicial, e a combinação fica para quando ela não bastar."
+          },
+          "c": {
+            "ok": false,
+            "t": "A sulfonilureia não é a primeira escolha, tem mais risco de hipoglicemia e ganho de peso, e não deve substituir a estratégia não farmacológica."
+          },
+          "d": {
+            "ok": true,
+            "t": "A metformina é a primeira linha no diabetes tipo 2. Associada à intensificação das mudanças de estilo de vida e reavaliação em 3 meses, é a conduta indicada nesse quadro."
+          }
+        },
+        "p": "A pegadinha é achar que a falha justifica insulina ou duas drogas; a conduta é metformina somada ao estilo de vida.",
+        "f": [
+          "Sociedade Brasileira de Diabetes. Diretriz da Sociedade Brasileira de Diabetes sobre tratamento do diabetes tipo 2",
+          "American Diabetes Association. Standards of Care in Diabetes"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "baa1593609"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q20",
+      "n": 22,
+      "s": "Antonio, 63 anos, masculino, motorista, procura o ambulatório de clínica médica para acompanhamento de diabetes. Tem diabetes mellitus tipo 2 há 6 anos e hipertensão arterial sistêmica há 8 anos. Refere que “às vezes esquece o remédio da pressão”. Usa metformina 850 mg 2x/dia e losartana 50 mg 2x/dia. Apresenta tabagismo de 15 cigarros/dia e sedentarismo. Exame físico: PA 153/92 mmHg, FC 84 bpm, IMC 29 kg/m², cintura abdominal 105 cm. Exames laboratoriais: glicemia de jejum 138 mg/dL, HbA1c 7,8%, colesterol total 236 mg/dL, HDL 38 mg/dL, LDL 141 mg/dL, triglicerídeos 280 mg/dL, creatinina 0,9 mg/dL, EAS sem proteinúria. Qual das opções abaixo reúne corretamente os principais objetivos terapêuticos no controle multifatorial?",
+      "o": [
+        {
+          "l": "a",
+          "t": "PA < 140/90 mmHg, HbA1c < 8,5%, LDL < 100 mg/dL., cessar tabagismo iniciar atividade física"
+        },
+        {
+          "l": "b",
+          "t": "PA <ou= 120/80 mmHg, HbA1c < 7% individualizado, LDL < 70 mg/dL ou redução ≥ 50%, cessar tabagismo e reduzir peso."
+        },
+        {
+          "l": "c",
+          "t": "PA < 150/90 mmHg, HbA1c < 6%, LDL < 130 mg/dL, atividade física leve para manter o peso."
+        },
+        {
+          "l": "d",
+          "t": "PA < 120/70 mmHg, HbA1c < 5,5% e LDL < 50 mg/dL , perda de peso e cessar tabagismo"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A questão testa o **controle multifatorial** do diabetes tipo 2 em um paciente com hipertensão, dislipidemia, tabagismo e obesidade abdominal. A alternativa correta reúne metas de PA, HbA1c individualizada e LDL reduzido, além de cessar o tabagismo e reduzir peso.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "HbA1c menor que 8,5% é uma meta frouxa para quem tem diabetes e risco cardiovascular alto. A PA menor que 140/90 também é mais permissiva que a meta usual, de 130/80."
+          },
+          "b": {
+            "ok": true,
+            "t": "Reúne as metas principais: HbA1c individualizada (menor que 7%), LDL reduzido (menor que 70 mg/dL ou redução de 50% ou mais no risco alto), cessação do tabagismo e redução de peso. A PA de 120/80 é mais estrita que a meta usual de 130/80, mas é a opção mais próxima das recomendações."
+          },
+          "c": {
+            "ok": false,
+            "t": "PA menor que 150/90 e HbA1c menor que 6% se afastam das metas, e LDL menor que 130 é alto para risco elevado. Atividade física leve não atende ao manejo do tabagismo."
+          },
+          "d": {
+            "ok": false,
+            "t": "Metas excessivas, como HbA1c menor que 5,5%, PA menor que 120/70 e LDL menor que 50, aumentam o risco de hipoglicemia e hipotensão sem benefício comprovado."
+          }
+        },
+        "p": "A meta mais estrita nem sempre é a correta: as metas devem ser individualizadas ao risco do paciente.",
+        "f": [
+          "Sociedade Brasileira de Diabetes. Diretriz da Sociedade Brasileira de Diabetes sobre tratamento do diabetes tipo 2",
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "5ada64a1bb"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q21",
+      "n": 23,
+      "s": "Homem de 28 anos procura atendimento em pronto atendimento relatando que, há 18 horas, manteve relação sexual anal receptiva sem preservativo com parceiro ocasional de sorologia desconhecida. Encontra-se assintomático. Nega uso prévio de PrEP. Não possui doenças crônicas e não faz uso regular de medicações.\n\nAo exame físico, não há alterações. Refere ansiedade em relação ao risco de infecção pelo HIV.\n\nCom base nesse cenário, qual é a conduta diagnóstica e terapêutica mais adequada?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Solicitar sorologia para HIV e orientar retorno apenas se surgirem sintomas."
+        },
+        {
+          "l": "b",
+          "t": "Realizar teste rápido para HIV, iniciar profilaxia pós-exposição (PEP) imediatamente e agendar seguimento ambulatorial."
+        },
+        {
+          "l": "c",
+          "t": "Orientar uso de preservativos e iniciar PrEP após 30 dias do contato de risco."
+        },
+        {
+          "l": "d",
+          "t": "Solicitar carga viral para HIV e aguardar resultado antes de iniciar qualquer tratamento."
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A questão testa a conduta após **exposição sexual de risco ao HIV**. Com 18 horas de exposição, há indicação de **profilaxia pós-exposição (PEP)**, que deve começar o mais cedo possível, dentro de 72 horas. Realiza-se teste rápido para HIV e seguimento ambulatorial, sem esperar sintomas ou exames de carga viral.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Adiar a PEP para aguardar sintomas ou apenas a sorologia atrasa uma profilaxia que precisa começar dentro de 72 horas."
+          },
+          "b": {
+            "ok": true,
+            "t": "O teste rápido orienta o diagnóstico imediato, e a PEP deve começar sem demora, dentro de 72 horas, com seguimento ambulatorial para testagem e acompanhamento."
+          },
+          "c": {
+            "ok": false,
+            "t": "A PrEP serve para prevenção antes da exposição, não para a exposição já ocorrida. Iniciá-la após 30 dias não protege contra o risco atual."
+          },
+          "d": {
+            "ok": false,
+            "t": "A carga viral não é exame de triagem para decidir a PEP. Esperar o resultado atrasa a profilaxia."
+          }
+        },
+        "p": "A pegadinha é a janela de 72 horas: a PEP começa logo, sem esperar sintomas ou carga viral.",
+        "f": [
+          "Ministério da Saúde. Protocolo Clínico e Diretrizes Terapêuticas para Profilaxia Pós-Exposição (PEP) de Risco à Infecção pelo HIV, IST e Hepatites Virais"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "6940648ac5"
+        }
+      }
+    },
+    {
+      "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q22",
+      "n": 24,
+      "s": "Paciente de 73 anos, diagnóstico de hipertensão há 10 anos, em acompanhamento regular no ADAB. Vem em uso de Losartana 50mg 12/12h, Hidroclorotiazida 25mg/dia e Anlodipino 10mg/dia. Não tem história de doença cardiovascular prévia.\nCom base na Diretriz Brasileira de Hipertensão 2025, qual das alternativas abaixo está CORRETA para este paciente?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Por se tratar de um paciente idoso, a meta pressórica recomendada é PA < 140/90mmHg"
+        },
+        {
+          "l": "b",
+          "t": "Caso esse paciente não alcance a meta pressórica recomendada, deve-se substituir a hidroclorotiazida por um diurético de alça"
+        },
+        {
+          "l": "c",
+          "t": "A MAPA é o melhor exame para acompanhamento da pressão arterial deste paciente e a aferição no consultório não deve ser usada como a principal estratégia para ajuste de suas medicações"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "A questão testa o manejo da **hipertensão** em idoso já em três fármacos, com foco na **monitorização** da pressão. A MAPA é o método preferido para acompanhar e ajustar o tratamento, e a aferição isolada no consultório não deve guiar as trocas de medicação.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A meta usual é PA menor que 130/80 mmHg quando tolerada. Idade avançada não torna a meta mais frouxa, embora em idosos frágeis a individualização seja necessária."
+          },
+          "b": {
+            "ok": false,
+            "t": "Trocar a hidroclorotiazida por diurético de alça não é a estratégia para PA não controlada. Antes, revisam-se adesão, técnica de aferição e MAPA; se persistir, a classe indicada em hipertensão resistente é a espironolactona."
+          },
+          "c": {
+            "ok": true,
+            "t": "A MAPA é o método preferido para acompanhar e ajustar o tratamento. A aferição de consultório pode enganar, por efeito do avental branco ou hipertensão mascarada, e não deve ser a base principal para ajustar os fármacos."
+          }
+        },
+        "p": "A pegadinha é o avental branco e a hipertensão mascarada: o consultório sozinho engana no ajuste.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Hipertensão Arterial"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "be27a06017"
+        }
+      }
     }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q2",
-   "n": 2,
-   "s": "Mulher de 55 anos procura atendimento ambulatorial com queixa de cefaleia recorrente há cerca de 3 semanas, descrita como pressão difusa em região occipital, de intensidade moderada, sem náuseas ou vômitos. Refere piora no final do dia. Nega fotofobia, fonofobia, déficit neurológico focal ou febre.\n\nÉ hipertensa conhecida, em uso irregular de hidroclorotiazida. Relata abandono recente da medicação.\n\nAo exame físico:\n• PA: 182 × 108 mmHg em duas medidas com intervalo de 10 minutos\n• FC: 78 bpm\n• Estado geral bom\n• Exame neurológico: normal\n• Fundoscopia: sem papiledema\n\nSem outros achados relevantes.\n\nDiante desse quadro, a hipótese diagnóstica mais provável e a conduta diagnóstica inicial mais adequada são:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Cefaleia secundária à hipertensão arterial; solicitar tomografia de crânio urgente."
-    },
-    {
-     "l": "b",
-     "t": "Cefaleia associada a hipertensão arterial não complicada; reajustar tratamento anti‑hipertensivo e acompanhar resposta clínica."
-    },
-    {
-     "l": "c",
-     "t": "Enxaqueca sem aura; solicitar ressonância magnética de crânio."
-    },
-    {
-     "l": "d",
-     "t": "Emergência hipertensiva; internar em UTI e reduzir agressivamente a pressão arterial."
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q3",
-   "n": 3,
-   "s": "Paciente sexo feminino, 75 anos, diabética, com epigastralgia há 40 minutos, eletrocardiograma com bloqueio de ramo esquerdo, não documentado previamente, dosagem de troponina indisponível até o momento. Marque a alternativa correta.",
-   "o": [
-    {
-     "l": "a",
-     "t": "Bloqueio de ramo esquerdo novo, isoladamente, não caracteriza infarto agudo do miocárdio. Realizar dosagem de troponina."
-    },
-    {
-     "l": "b",
-     "t": "Apenas a dosagem positiva de troponina pode caracterizar uma síndrome coronariana aguda"
-    },
-    {
-     "l": "c",
-     "t": "Bloqueio de ramo esquerdo novo, isoladamente, caracteriza infarto agudo do miocárdio. Realizar cateterismo cardíaco."
-    },
-    {
-     "l": "d",
-     "t": "Paciente com diagnóstico improvável de síndrome coronariana aguda a despeito da alteração eletrocardiográfica."
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q4",
-   "n": 4,
-   "s": "Homem de 45 anos procura atendimento ambulatorial com queixa de dor epigástrica em queimação há cerca de 4 meses, associada a sensação de plenitude pós-prandial e náuseas ocasionais. Refere piora após refeições volumosas e melhora parcial com antiácidos de venda livre. Nega vômitos persistentes, hematêmese, melena, perda ponderal, disfagia ou anemia conhecida. Não faz uso crônico de anti-inflamatórios não esteroidais. Ao exame físico, apresenta apenas discreta dor à palpação profunda do epigástrio. Sem outros achados relevantes.\n\nDiante desse quadro, a conduta diagnóstica e terapêutica mais adequada é:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Solicitar endoscopia digestiva alta de imediato e iniciar inibidor da bomba de prótons (IBP)."
-    },
-    {
-     "l": "b",
-     "t": "Realizar teste para Helicobacter pylori e, se positivo, erradicar; se negativo, iniciar IBP empírico."
-    },
-    {
-     "l": "c",
-     "t": "Iniciar antibiótico empírico para erradicação de H. pylori sem necessidade de testes prévios."
-    },
-    {
-     "l": "d",
-     "t": "Iniciar procinético e observar resposta clínica antes de qualquer investigação."
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q5",
-   "n": 6,
-   "s": "Mulher de 34 anos comparece à unidade básica de saúde relatando perda ponderal não intencional de 6 kg em 2 meses, palpitações, intolerância ao calor, tremores finos em extremidades e ansiedade. Nega febre ou uso de medicamentos. Ao exame físico, apresenta frequência cardíaca de 112 bpm, PA 146 × 88 mmHg, pele quente e úmida, bócio difuso não nodular e tremor fino postural.\n\nExames laboratoriais mostram:\n• TSH < 0,01 μUI/mL (valor de referência: 0,4–4,5)\n• T4 livre elevado\n• T3 elevado\n\nDe acordo com o quadro clínico-laboratorial apresentado, o diagnóstico mais provável e a melhor conduta terapêutica inicial são:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Tireoidite subaguda; iniciar anti-inflamatório não esteroidal e observar evolução clínica."
-    },
-    {
-     "l": "b",
-     "t": "Doença de Graves; iniciar betabloqueador não seletivo e droga antitireoidiana (metimazol)."
-    },
-    {
-     "l": "c",
-     "t": "Adenoma tóxico; indicar radioiodoterapia como tratamento inicial imediato"
-    },
-    {
-     "l": "d",
-     "t": "Hipertireoidismo central; solicitar ressonância magnética de hipófise antes de tratamento."
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q6",
-   "n": 7,
-   "s": "Homem, 55 anos, sem comorbidades. Anemia microcítica hipocrômica, ferritina 4 ng/mL. Nega sangramento visível. Não usa AINEs.\n\nAlém de iniciar reposição de ferro, qual é a conduta prioritária?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Solicitar eletroforese de hemoglobina"
-    },
-    {
-     "l": "b",
-     "t": "Investigar sangramento oculto no trato gastrointestinal"
-    },
-    {
-     "l": "c",
-     "t": "Solicitar dosagem de vitamina B12"
-    },
-    {
-     "l": "d",
-     "t": "Pesquisar anticorpos antinucleares"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q7",
-   "n": 8,
-   "s": "João, 57 anos, masculino, pedreiro, procura o ambulatório de clínica médica para acompanhamento de diabetes. Tem diabetes mellitus tipo 2 há 6 anos e hipertensão arterial sistêmica há 8 anos. Refere que “às vezes esquece o remédio da pressão”. Usa metformina 850 mg 2x/dia e losartana 50 mg 2x/dia. Apresenta tabagismo de 15 cigarros/dia e sedentarismo. Exame físico: PA 146/92 mmHg, FC 84 bpm, IMC 29 kg/m², cintura abdominal 104 cm. Exames laboratoriais: glicemia de jejum 136 mg/dL, HbA1c 7,8%, colesterol total 228 mg/dL, HDL 38 mg/dL, LDL 142 mg/dL, triglicerídeos 220 mg/dL, creatinina 0,9 mg/dL, EAS sem proteinúria.\nQuestão 1\nQual é a classificação do risco cardiovascular global desse paciente?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Muito alto risco cardiovascular apenas por ser diabético."
-    },
-    {
-     "l": "b",
-     "t": "Alto risco cardiovascular."
-    },
-    {
-     "l": "c",
-     "t": "Risco cardiovascular indefinido, pois faltam exames de função renal."
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q8",
-   "n": 9,
-   "s": "Mulher de 74 anos comparece à consulta ambulatorial por fadiga progressiva, lentificação psicomotora e constipação intestinal há cerca de 8 meses. Familiares referem piora recente da memória e do desempenho nas atividades habituais. Nega perda ponderal ou intolerância ao frio importante. Possui antecedentes de hipertensão arterial e doença arterial coronariana estável, em uso de losartana, AAS e atorvastatina.\nAo exame físico:\n• PA: 136 × 82 mmHg\n• FC: 58 bpm\n• Pele seca e fria\n• Reflexos tendinosos com fase de relaxamento lenta\n• Ausência de bócio\nExames laboratoriais:\n• TSH: 18 μUI/mL (VR: 0,4–4,5)\n• T4 livre: 0,6 ng/dL (VR: 0,8–1,9)\n• Hemograma e sódio normais\nDiante desse quadro, a conduta diagnóstica e terapêutica mais adequada é:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Tratar apenas se surgirem sintomas clássicos mais exuberantes, devido à idade avançada."
-    },
-    {
-     "l": "b",
-     "t": "Iniciar levotiroxina em dose plena calculada por peso corporal, visando normalização do TSH."
-    },
-    {
-     "l": "c",
-     "t": "Diagnosticar hipotireoidismo subclínico e apenas acompanhar com nova dosagem hormonal em 6 meses."
-    },
-    {
-     "l": "d",
-     "t": "Confirmar o diagnóstico de hipotireoidismo primário e iniciar levotiroxina em baixa dose, com titulação gradual."
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q9",
-   "n": 10,
-   "s": "Homem de 19 anos procura atendimento ambulatorial relatando poliúria, polidipsia, polifagia e perda ponderal de 7 kg nos últimos 2 meses. Refere fadiga importante e visão borrada recente. Não possui comorbidades conhecidas. Nega uso de medicamentos. Não há história familiar de diabetes tipo 2.\nAo exame físico:\n• IMC: 19 kg/m²\n• PA: 110 × 70 mmHg\n• FC: 96 bpm\n• Estado geral preservado, sem sinais de desidratação grave.\nExames laboratoriais iniciais:\n• Glicemia de jejum: 286 mg/dL\n• HbA1c: 10,8%\n• Cetonúria: positiva (+)\n• Gasometria arterial: sem acidose metabólica\nDiante desse quadro, a conduta diagnóstica e terapêutica mais adequada é:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Solicitar pesquisa de autoanticorpos pancreáticos antes de iniciar qualquer tratamento."
-    },
-    {
-     "l": "b",
-     "t": "Repetir a glicemia de jejum para confirmação diagnóstica e iniciar metformina como monoterapia."
-    },
-    {
-     "l": "c",
-     "t": "Iniciar hipoglicemiante oral associado a mudanças no estilo de vida e acompanhar resposta clínica."
-    },
-    {
-     "l": "d",
-     "t": "Confirmar o diagnóstico clínico de diabetes tipo 1 e iniciar insulinoterapia basal-bolus associada a orientações sobre automonitorização glicêmica."
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q10",
-   "n": 11,
-   "s": "Homem, 65 anos, com doença renal crônica estágio G4A1, apresenta Hb 10,2 g/dL. Ferro sérico e ferritina normais.\nQual o principal mecanismo da anemia nesse caso?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Deficiência de vitamina B12"
-    },
-    {
-     "l": "b",
-     "t": "Perda sanguínea crônica"
-    },
-    {
-     "l": "c",
-     "t": "Deficiência de eritropoietina"
-    },
-    {
-     "l": "d",
-     "t": "Hemólise intravascular"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q11",
-   "n": 12,
-   "s": "Uma mulher de 68 anos, com história de hipertensão arterial e diabetes mellitus, procura atendimento por dispneia progressiva aos esforços há 6 meses, evoluindo recentemente para dispneia ao repouso e ortopneia. Ao exame físico: PA 150/90 mmHg, FC 96 bpm, crepitações bilaterais em bases e edema de membros inferiores ++/4+.\nO ecocardiograma mostra fração de ejeção de 60%, aumento do átrio esquerdo e padrão de disfunção diastólica grau II.\nQual é o exame complementar mais útil para confirmar o diagnóstico de insuficiência cardíaca nesse contexto clínico?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Dosagem de peptídeo natriurético tipo B (BNP)"
-    },
-    {
-     "l": "b",
-     "t": "Angiotomografia de coronárias"
-    },
-    {
-     "l": "c",
-     "t": "Dosagem sérica de troponina sérica"
-    },
-    {
-     "l": "d",
-     "t": "Teste ergométrico"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q12",
-   "n": 13,
-   "s": "Homem de 52 anos, sem comorbidades conhecidas, comparece à consulta ambulatorial para check-up. Refere ser assintomático. Nega tabagismo e etilismo. Ao exame físico, apresenta PA média de 158 × 96 mmHg em medidas realizadas em duas consultas diferentes, com intervalo de uma semana. IMC: 27 kg/m². Exames laboratoriais mostram função renal normal, potássio sérico normal, glicemia e perfil lipídico sem alterações. Não há sinais de lesão de órgão-alvo.\nDe acordo com o consenso mais recente para tratamento da hipertensão arterial, a melhor conduta terapêutica inicial é:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Iniciar terapia farmacológica com associação de dois fármacos anti-hipertensivos de primeira linha."
-    },
-    {
-     "l": "b",
-     "t": "Iniciar monoterapia com diurético de alça, associado a restrição de sódio."
-    },
-    {
-     "l": "c",
-     "t": "Iniciar monoterapia com IECA ou BRA e titular a dose após 3 meses, se necessário."
-    },
-    {
-     "l": "d",
-     "t": "Iniciar monoterapia com betabloqueador, por ser paciente relativamente jovem."
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q13",
-   "n": 14,
-   "s": "Paciente de 70 anos, internado por pneumonia grave, evolui com hipotensão e redução da diurese (0,3 mL/kg/h nas últimas 12 horas). Creatinina aumentou de 1,0 para 1,9 mg/dL em 48 horas.\nQual é o mecanismo mais provável da injúria renal?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Necrose tubular aguda isquêmica"
-    },
-    {
-     "l": "b",
-     "t": "Glomerulonefrite rapidamente progressiva"
-    },
-    {
-     "l": "c",
-     "t": "Obstrução urinária por hipertrofia prostática"
-    },
-    {
-     "l": "d",
-     "t": "Nefrite intersticial medicamentosa"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q14",
-   "n": 15,
-   "s": "Paciente de 58 anos com Doença Renal Crônica e proteinúria de 800 mg/g apresenta PA de 152x94 mmHg.\nDentre as opções abaixo, qual classe medicamentosa de anti-hipertensivo oral deve ser priorizada?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Betabloqueador"
-    },
-    {
-     "l": "b",
-     "t": "Bloqueador de canal de cálcio"
-    },
-    {
-     "l": "c",
-     "t": "Inibidor da Enzima Conversora de Angiotensina"
-    },
-    {
-     "l": "d",
-     "t": "Diurético isolado"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q15",
-   "n": 16,
-   "s": "Homem de 47 anos comparece à consulta ambulatorial para avaliação de exames de rotina. Refere vida sedentária e ganho ponderal progressivo nos últimos anos. Nega sintomas cardiovasculares ou endócrinos específicos. Não faz uso regular de medicamentos.\nAo exame físico:\n• IMC: 31 kg/m²\n• Circunferência abdominal: 104 cm\n• PA: 142 × 92 mmHg\n• FC: 78 bpm\n• Exame físico geral sem outras alterações\nExames laboratoriais:\n• Glicemia de jejum: 116 mg/dL\n• Triglicerídeos: 228 mg/dL\n• HDL-colesterol: 36 mg/dL\n• LDL-colesterol: 122 mg/dL\n• TSH: normal\n• Função renal: normal\nDiante desse quadro, a hipótese diagnóstica mais provável e a conduta diagnóstica mais adequada são:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Síndrome metabólica; confirmar critérios diagnósticos e avaliar risco cardiovascular global."
-    },
-    {
-     "l": "b",
-     "t": "Síndrome de Cushing; solicitar cortisol urinário de 24 horas."
-    },
-    {
-     "l": "c",
-     "t": "Diabetes mellitus tipo 2; solicitar HbA1c para confirmação diagnóstica imediata."
-    },
-    {
-     "l": "d",
-     "t": "Hipotireoidismo subclínico; solicitar T4 livre e iniciar levotiroxina."
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q16",
-   "n": 17,
-   "s": "Paciente feminina, 29 anos, com lúpus eritematoso sistêmico, apresenta-se clinicamente estável com as seguintes alterações nos exames laboratoriais: hematúria, proteinúria de 3,7 g/dia e elevação da creatinina.\nQual é a melhor conduta nesse caso?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Iniciar antibiótic"
-    },
-    {
-     "l": "b",
-     "t": "Realizar biópsia renal"
-    },
-    {
-     "l": "c",
-     "t": "Realizar corticoide empiricamente"
-    },
-    {
-     "l": "d",
-     "t": "Iniciar diurético"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q17",
-   "n": 18,
-   "s": "Paciente de 60 anos apresenta TFG estimada de 52 mL/min/1,73m² e relação albumina/creatinina urinária de 50 mg/g, persistentes em exames repetidos após 4 meses.\nCom base nesses dados, qual é o diagnóstico mais adequado",
-   "o": [
-    {
-     "l": "a",
-     "t": "Síndrome nefrótica"
-    },
-    {
-     "l": "b",
-     "t": "Síndrome nefrítica"
-    },
-    {
-     "l": "c",
-     "t": "Doença renal crônica"
-    },
-    {
-     "l": "d",
-     "t": "Injúria renal aguda"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q18",
-   "n": 19,
-   "s": "Mulher de 38 anos procura atendimento ambulatorial com queixa de dor abdominal recorrente há cerca de 4 meses, localizada predominantemente em hipogástrio, de intensidade variável, tipo cólica, associada a distensão abdominal e alteração do hábito intestinal. Refere períodos alternados de constipação e fezes amolecidas. Relata melhora parcial da dor após evacuação. Nega febre, emagrecimento, sangramento digestivo, vômitos persistentes ou dor noturna.\nAntecedentes pessoais sem relevância. Nega uso de anti-inflamatórios.\nAo exame físico:\n• Estado geral bom\n• Abdome plano, flácido, ruídos hidroaéreos presentes\n• Dor difusa leve à palpação profunda, sem sinais de irritação peritoneal\n• Sem massas palpáveis ou visceromegalias\nExames prévios trazidos pela paciente:\n• Hemograma: normal\n• PCR: normal\n• Função renal e hepática: normais\nDiante desse quadro, a hipótese diagnóstica mais provável e a conduta diagnóstica inicial mais adequada são:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Colelitíase; solicitar ultrassonografia de abdome total."
-    },
-    {
-     "l": "b",
-     "t": "Doença inflamatória intestinal; solicitar colonoscopia com biópsias."
-    },
-    {
-     "l": "c",
-     "t": "Endometriose intestinal; solicitar tomografia computadorizada de abdome com contraste."
-    },
-    {
-     "l": "d",
-     "t": "Síndrome do intestino irritável; estabelecer diagnóstico clínico e solicitar exames apenas para exclusão de sinais de alarme."
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q19",
-   "n": 21,
-   "s": "Homem de 54 anos, recém-diagnosticado com diabetes mellitus tipo 2, retorna à consulta após 3 meses de seguimento. No diagnóstico inicial, apresentava HbA1c de 7,2% e glicemia de jejum de 148 mg/dL. Optou-se, naquele momento, por mudança intensiva do estilo de vida, com orientação nutricional estruturada, incentivo à prática regular de atividade física e redução do peso corporal.\nNa consulta atual, o paciente relata que:\n• Reduziu parcialmente o consumo de açúcares simples,\n• Não conseguiu manter atividade física regular por limitações de rotina,\n• Obteve perda ponderal de apenas 1 kg no período.\nExames laboratoriais atuais mostram:\n• HbA1c: 7,6%\n• Glicemia de jejum: 156 mg/dL\n• IMC: 30 kg/m²\n• Função renal e hepática normais\n• Ausência de sintomas de hiperglicemia, hipoglicemia ou perda ponderal importante\n• Sem doença cardiovascular conhecida\nDe acordo com as recomendações atuais para o manejo do diabetes mellitus tipo 2, a conduta terapêutica mais adequada neste momento é:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Iniciar insulinoterapia basal devido à elevação progressiva da HbA1c."
-    },
-    {
-     "l": "b",
-     "t": "Iniciar terapia combinada com dois hipoglicemiantes orais, devido à falha do tratamento inicial."
-    },
-    {
-     "l": "c",
-     "t": "Substituir a estratégia não farmacológica por sulfonilureia, visando maior rapidez no controle glicêmico."
-    },
-    {
-     "l": "d",
-     "t": "Iniciar metformina, associada à intensificação estruturada das mudanças do estilo de vida, com reavaliação em 3 meses."
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q20",
-   "n": 22,
-   "s": "Antonio, 63 anos, masculino, motorista, procura o ambulatório de clínica médica para acompanhamento de diabetes. Tem diabetes mellitus tipo 2 há 6 anos e hipertensão arterial sistêmica há 8 anos. Refere que “às vezes esquece o remédio da pressão”. Usa metformina 850 mg 2x/dia e losartana 50 mg 2x/dia. Apresenta tabagismo de 15 cigarros/dia e sedentarismo. Exame físico: PA 153/92 mmHg, FC 84 bpm, IMC 29 kg/m², cintura abdominal 105 cm. Exames laboratoriais: glicemia de jejum 138 mg/dL, HbA1c 7,8%, colesterol total 236 mg/dL, HDL 38 mg/dL, LDL 141 mg/dL, triglicerídeos 280 mg/dL, creatinina 0,9 mg/dL, EAS sem proteinúria. Qual das opções abaixo reúne corretamente os principais objetivos terapêuticos no controle multifatorial?",
-   "o": [
-    {
-     "l": "a",
-     "t": "PA < 140/90 mmHg, HbA1c < 8,5%, LDL < 100 mg/dL., cessar tabagismo iniciar atividade física"
-    },
-    {
-     "l": "b",
-     "t": "PA <ou= 120/80 mmHg, HbA1c < 7% individualizado, LDL < 70 mg/dL ou redução ≥ 50%, cessar tabagismo e reduzir peso."
-    },
-    {
-     "l": "c",
-     "t": "PA < 150/90 mmHg, HbA1c < 6%, LDL < 130 mg/dL, atividade física leve para manter o peso."
-    },
-    {
-     "l": "d",
-     "t": "PA < 120/70 mmHg, HbA1c < 5,5% e LDL < 50 mg/dL , perda de peso e cessar tabagismo"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q21",
-   "n": 23,
-   "s": "Homem de 28 anos procura atendimento em pronto atendimento relatando que, há 18 horas, manteve relação sexual anal receptiva sem preservativo com parceiro ocasional de sorologia desconhecida. Encontra-se assintomático. Nega uso prévio de PrEP. Não possui doenças crônicas e não faz uso regular de medicações.\n\nAo exame físico, não há alterações. Refere ansiedade em relação ao risco de infecção pelo HIV.\n\nCom base nesse cenário, qual é a conduta diagnóstica e terapêutica mais adequada?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Solicitar sorologia para HIV e orientar retorno apenas se surgirem sintomas."
-    },
-    {
-     "l": "b",
-     "t": "Realizar teste rápido para HIV, iniciar profilaxia pós-exposição (PEP) imediatamente e agendar seguimento ambulatorial."
-    },
-    {
-     "l": "c",
-     "t": "Orientar uso de preservativos e iniciar PrEP após 30 dias do contato de risco."
-    },
-    {
-     "l": "d",
-     "t": "Solicitar carga viral para HIV e aguardar resultado antes de iniciar qualquer tratamento."
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada III"
-  },
-  {
-   "id": "s07-clinica-integrada-iii-avaliacao-t1-2026-1.q22",
-   "n": 24,
-   "s": "Paciente de 73 anos, diagnóstico de hipertensão há 10 anos, em acompanhamento regular no ADAB. Vem em uso de Losartana 50mg 12/12h, Hidroclorotiazida 25mg/dia e Anlodipino 10mg/dia. Não tem história de doença cardiovascular prévia.\nCom base na Diretriz Brasileira de Hipertensão 2025, qual das alternativas abaixo está CORRETA para este paciente?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Por se tratar de um paciente idoso, a meta pressórica recomendada é PA < 140/90mmHg"
-    },
-    {
-     "l": "b",
-     "t": "Caso esse paciente não alcance a meta pressórica recomendada, deve-se substituir a hidroclorotiazida por um diurético de alça"
-    },
-    {
-     "l": "c",
-     "t": "A MAPA é o melhor exame para acompanhamento da pressão arterial deste paciente e a aferição no consultório não deve ser usada como a principal estratégia para ajuste de suas medicações"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada III"
-  }
- ]
+  ]
 }

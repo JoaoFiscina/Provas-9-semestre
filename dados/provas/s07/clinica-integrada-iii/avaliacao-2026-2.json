@@ -29,7 +29,37 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Mulher com DM2, HAS e doença renal crônica com albuminúria persistente (480 mg/g) e TFG de 46 mL/min/1,73 m². O ponto da questão é escolher a classe com benefício renal e cardiovascular comprovado, já que a HbA1c de 7,1% está próxima da meta. Os inibidores de SGLT2, como a **empagliflozina**, reduzem a progressão da doença renal e os desfechos cardiovasculares nesse perfil, por isso são a escolha prioritária.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Acarbose reduz a glicemia pós-prandial, mas não tem benefício renal demonstrado e não é a prioridade nesse cenário."
+          },
+          "b": {
+            "ok": true,
+            "t": "Empagliflozina é um inibidor de SGLT2 com redução comprovada da progressão da DRC e de desfechos cardiorrenais em pacientes com DM2 e albuminúria, inclusive com TFG reduzida."
+          },
+          "c": {
+            "ok": false,
+            "t": "Sitagliptina é um inibidor de DPP-4, neutro para desfechos renais, e não atende à necessidade de nefroproteção neste caso."
+          },
+          "d": {
+            "ok": false,
+            "t": "Glimepirida é uma sulfonilureia que aumenta o risco de hipoglicemia, sobretudo com TFG reduzida, e não tem efeito nefroprotetor."
+          }
+        },
+        "p": "A HbA1c de 7,1% já está próxima da meta, então o motivo da escolha é o benefício renal, não o controle glicêmico.",
+        "f": [
+          "Kidney Disease: Improving Global Outcomes (KDIGO). Diretriz de manejo do diabetes na doença renal crônica"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "d4919b465d"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q2",
@@ -54,7 +84,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Quadro de síndrome de Cushing: obesidade central, estrias violáceas largas, fraqueza proximal e equimoses, com hipertensão e diabetes de início recente, sem uso de glicocorticoides. Na investigação inicial, o objetivo é confirmar o **hipercortisolismo**, e o teste de supressão noturna com 1 mg de dexametasona é um dos testes de triagem usados para isso.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "IGF-1 investiga acromegalia, que causa crescimento de extremidades e feições acromegálicas, não estrias violáceas e equimoses."
+          },
+          "b": {
+            "ok": false,
+            "t": "A relação aldosterona/renina rastreia hiperaldosteronismo primário, que não explica adiposidade central com estrias e equimoses."
+          },
+          "c": {
+            "ok": false,
+            "t": "TSH e T4 livre investigam disfunção tireoidiana, que não se encaixa no conjunto de achados do quadro."
+          },
+          "d": {
+            "ok": true,
+            "t": "Na suspeita de hipercortisolismo, a dexametasona 1 mg à noite é um teste de triagem; cortisol sérico suprimido após a dose afasta a síndrome, e cortisol elevado direciona a novos exames."
+          }
+        },
+        "p": "O quadro é de excesso de glicocorticoide sem uso de corticoide exógeno, o que orienta para causa endógena.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "245d563614"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q3",
@@ -79,7 +137,35 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Icterícia colestática com dilatação das vias biliares na ultrassonografia, sem colangite e sem causa identificada no exame. O próximo passo é mapear a árvore biliar e localizar a obstrução, e a **colangiorressonância magnética** faz isso de forma não invasiva.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Biópsia hepática não é o próximo passo, pois a causa obstrutiva precisa ser identificada antes de qualquer análise histológica."
+          },
+          "b": {
+            "ok": false,
+            "t": "Elastografia avalia fibrose hepática e não identifica a causa da obstrução biliar."
+          },
+          "c": {
+            "ok": true,
+            "t": "A colangiorressonância mostra a anatomia das vias biliares sem os riscos de procedimento invasivo e localiza a obstrução, como litíase, estenose ou neoplasia."
+          },
+          "d": {
+            "ok": false,
+            "t": "Cintilografia hepatobiliar avalia a excreção do radiofármaco e a patência do fluxo biliar, mas não detalha a anatomia para identificar a causa."
+          }
+        },
+        "p": "A dilatação já foi vista na ultrassonografia; o passo seguinte é detalhar a causa, não avaliar o parênquima.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "92f5968ba9"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q4",
@@ -104,7 +190,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Lesão renal aguda em homem com perdas gastrointestinais, hipotensão postural e oligúria, sem diuréticos. A **FENa de 0,3%** e o sedimento sem cilindros granulosos apontam para hipoperfusão renal pré-renal, e não para lesão tubular.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Na necrose tubular aguda estabelecida, a FENa costuma estar elevada e o sedimento tem cilindros granulosos; nenhum desses achados está presente."
+          },
+          "b": {
+            "ok": false,
+            "t": "Inflamação glomerular aguda cursa com hematúria dismórfica e cilindros hemáticos, sem o contexto de perdas volêmicas descrito."
+          },
+          "c": {
+            "ok": false,
+            "t": "Obstrução bilateral não explica a FENa baixa, e o quadro não descreve dilatação das vias urinárias."
+          },
+          "d": {
+            "ok": true,
+            "t": "A depleção volêmica reduz a perfusão renal e aumenta a reabsorção de sódio, por isso a FENa cai abaixo de 1%, padrão típico do mecanismo pré-renal."
+          }
+        },
+        "p": "A FENa baixa indica que o rim está retendo sódio, o que é esperado na hipoperfusão, e não lesão do túbulo.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "e2609c193e"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q5",
@@ -129,7 +243,35 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Mulher jovem com artrite de pequenas articulações, fotossensibilidade, úlceras orais, leucopenia, proteinúria de 850 mg/24 horas, FAN 1:640 e consumo de C3 e C4. Esse conjunto de critérios aponta para **lúpus eritematoso sistêmico**, com possível acometimento renal a ser confirmado.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Doença mista do tecido conjuntivo se caracteriza por anti-RNP de alto título, e não é o diagnóstico que melhor integra o conjunto de achados."
+          },
+          "b": {
+            "ok": true,
+            "t": "O LES reúne artrite, fotossensibilidade, úlceras orais, leucopenia, FAN de alto título e consumo de complemento, com proteinúria sugerindo nefropatia lúpica."
+          },
+          "c": {
+            "ok": false,
+            "t": "Artrite reumatoide não causa fotossensibilidade, úlceras orais nem nefropatia proteinúrica com consumo de complemento."
+          },
+          "d": {
+            "ok": false,
+            "t": "Síndrome de Sjögren primária cursa com ressecamento e anticorpos anti-SSA/SSB; não explica a nefropatia com consumo de complemento."
+          }
+        },
+        "p": "Consumo de C3 e C4 associado a proteinúria aponta para atividade imunológica sistêmica, característica do LES.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "2596dfcb03"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q6",
@@ -154,7 +296,35 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Homem com doença falciforme HbSS internado por crise dolorosa, que evolui com febre, dor torácica, dispneia, saturação de 87% e infiltrado pulmonar novo. Esse quadro é a **síndrome torácica aguda**, complicação pulmonar da doença falciforme que pode progredir rapidamente.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "TEP é diagnóstico diferencial possível, mas a febre e o infiltrado novo após crise dolorosa apontam para a síndrome torácica aguda, que é a síndrome a reconhecer aqui."
+          },
+          "b": {
+            "ok": false,
+            "t": "Crise aplástica é causada pelo parvovírus B19 e cursa com queda de hemoglobina e reticulocitopenia, sem infiltrado pulmonar."
+          },
+          "c": {
+            "ok": true,
+            "t": "A síndrome torácica aguda é definida por novo infiltrado pulmonar com sintomas respiratórios e hipoxemia em paciente falciforme, muitas vezes após crise dolorosa."
+          },
+          "d": {
+            "ok": false,
+            "t": "Sequestro esplênico agudo cursa com aumento súbito do baço e queda da hemoglobina, sem infiltrado pulmonar."
+          }
+        },
+        "p": "Em falciformes, dor torácica e hipoxemia após crise dolorosa exigem reconhecer a síndrome torácica aguda sem atrasar a conduta.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "d2b61a6df5"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q7",
@@ -179,7 +349,37 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Hipertensão resistente com hipocalemia em paciente que usa três drogas, incluindo diurético, em doses adequadas. Hipertensão com hipocalemia sugere **hiperaldosteronismo primário**, e a investigação prioritária é a dosagem de aldosterona e renina plasmáticas, após a correção do potássio.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O teste de supressão com dexametasona investiga hipercortisolismo e não é a primeira investigação quando o quadro sugere excesso de mineralocorticoide."
+          },
+          "b": {
+            "ok": false,
+            "t": "Angiotomografia das artérias renais investiga estenose de artéria renal, que cursa com renina elevada e não com o padrão de hipocalemia."
+          },
+          "c": {
+            "ok": false,
+            "t": "Metanefrinas investigam feocromocitoma, que cursa com crises paroxísticas de cefaleia, sudorese e taquicardia, sem o padrão deste quadro."
+          },
+          "d": {
+            "ok": true,
+            "t": "Na hipertensão resistente com hipocalemia, a relação aldosterona/renina é o rastreio do hiperaldosteronismo primário, a causa secundária mais frequente e tratável."
+          }
+        },
+        "p": "A hipocalemia pode ser atribuída ao diurético, mas em hipertensão resistente ela deve levar à dosagem hormonal, não só a mais exames de imagem.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Hipertensão Arterial"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "a071ba338c"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q8",
@@ -204,7 +404,37 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Mulher com DM2, pressão elevada sem tratamento e albuminúria de 280 mg/g, com função renal e potássio normais. Nesse cenário, o **bloqueador do receptor de angiotensina II** é a classe prioritária, pois reduz a albuminúria e protege o rim além de baixar a pressão.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "O bloqueador do receptor de angiotensina II reduz a pressão e a albuminúria em pacientes com DM2 e albuminúria, sendo a classe de primeira escolha nesse cenário, com monitorização de potássio e creatinina."
+          },
+          "b": {
+            "ok": false,
+            "t": "Diurético tiazídico reduz a pressão, mas não tem o benefício nefroprotetor do bloqueio do sistema renina-angiotensina quando há albuminúria."
+          },
+          "c": {
+            "ok": false,
+            "t": "Bloqueador de canal de cálcio diidropiridínico reduz a pressão, mas não reduz a albuminúria de forma comparável; pode ser associado depois."
+          },
+          "d": {
+            "ok": false,
+            "t": "Betabloqueador cardiosseletivo não tem indicação prioritária na hipertensão sem outra indicação específica, como insuficiência cardíaca ou angina."
+          }
+        },
+        "p": "Albuminúria em DM2 muda a escolha anti-hipertensiva: o bloqueio do sistema renina-angiotensina passa a ser prioritário.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Hipertensão Arterial"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "893b440aef"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q9",
@@ -229,7 +459,37 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Hipertensão no consultório sem lesão de órgão-alvo, com a MAPA normal nas médias de 24 horas, vigília e sono. Esse padrão corresponde à **hipertensão do jaleco branco**, que não exige tratamento medicamentoso imediato e pede mudanças de estilo de vida com acompanhamento periódico, incluindo nova MAPA.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A elevação isolada no consultório não basta para iniciar tratamento quando a MAPA está normal e não há lesão de órgão-alvo."
+          },
+          "b": {
+            "ok": false,
+            "t": "Não há dados que sugiram hipertensão secundária, e investigá-la antes do acompanhamento não se justifica neste quadro."
+          },
+          "c": {
+            "ok": true,
+            "t": "Com MAPA dentro da normalidade e sem lesão de órgão-alvo, a conduta é orientar mudanças no estilo de vida e acompanhar periodicamente, com nova MAPA para reavaliação."
+          },
+          "d": {
+            "ok": false,
+            "t": "Não há indicação de tratar a elevação noturna, pois a média do sono está normal, em 110/66 mmHg."
+          }
+        },
+        "p": "Pressão alta só no consultório não é hipertensão confirmada: a MAPA é o exame que decide.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Hipertensão Arterial"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "cedeebebb2"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q10",
@@ -254,7 +514,35 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Linfonodomegalias indolores com febre, sudorese noturna e perda ponderal, somadas a mediastino aumentado, sugerem linfoma. Para **confirmar e classificar** a doença, é preciso biópsia excisional do linfonodo, que preserva a arquitetura do tecido para histologia e imuno-histoquímica.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Desidrogenase láctica é marcador de carga tumoral e de prognóstico, mas não confirma o diagnóstico nem classifica a doença."
+          },
+          "b": {
+            "ok": true,
+            "t": "A biópsia excisional fornece tecido para histologia e imuno-histoquímica, necessários para confirmar e subtipar o linfoma."
+          },
+          "c": {
+            "ok": false,
+            "t": "Aspirado de medula isolado não confirma nem classifica um linfoma nodal; pode fazer parte do estadiamento, mas não substitui a biópsia do linfonodo."
+          },
+          "d": {
+            "ok": false,
+            "t": "Punção aspirativa por agulha fina tem rendimento insuficiente para classificar linfoma, porque não preserva a arquitetura do tecido."
+          }
+        },
+        "p": "Na suspeita de linfoma, a PAAF costuma ser insuficiente; a biópsia excisional é o padrão.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "7715de0d4b"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q11",
@@ -279,7 +567,37 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Mulher com obesidade, poliúria e fadiga, com glicemia de jejum de 132 mg/dL e HbA1c de 6,8%, ambas acima do limiar diagnóstico de diabetes e realizadas em laboratório certificado. Dois exames diferentes acima do ponto de corte confirmam o **diagnóstico de diabetes mellitus**, sem necessidade de repetir os testes.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Pré-diabetes não se aplica, pois os valores estão acima dos limiares de diabetes (glicemia de jejum de 126 mg/dL ou mais e HbA1c de 6,5% ou mais)."
+          },
+          "b": {
+            "ok": true,
+            "t": "Glicemia de jejum e HbA1c acima dos limiares, na mesma condição laboratorial e sem interferentes, bastam para o diagnóstico de diabetes."
+          },
+          "c": {
+            "ok": false,
+            "t": "Teste oral de tolerância à glicose não é necessário quando dois exames diferentes já atingem o limiar de diabetes."
+          },
+          "d": {
+            "ok": false,
+            "t": "Hiperglicemia transitória não explica a HbA1c elevada, que reflete a média dos últimos três meses, nem os sintomas de poliúria e fadiga."
+          }
+        },
+        "p": "Dois exames diferentes acima do limiar na mesma amostra já confirmam o diagnóstico; não é preciso repetir.",
+        "f": [
+          "Sociedade Brasileira de Diabetes. Diretriz Brasileira de Diabetes"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "edf0024d70"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q12",
@@ -304,7 +622,37 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Dispepsia em homem de 42 anos sem sinais de alarme (perda ponderal, disfagia, vômitos persistentes, sangramento), sem uso de anti-inflamatórios e nunca investigado para H. pylori. A estratégia inicial é o **teste não invasivo para H. pylori**, com tratamento se positivo, reservando a endoscopia para alarme ou falha terapêutica.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Endoscopia digestiva alta não é a primeira escolha em dispepsia sem sinais de alarme num paciente jovem; a estratégia inicial é o teste não invasivo."
+          },
+          "b": {
+            "ok": true,
+            "t": "O teste não invasivo identifica a infecção por H. pylori; se positivo, indica tratamento, dispensando endoscopia de rotina nesse perfil."
+          },
+          "c": {
+            "ok": false,
+            "t": "Ultrassonografia de abdome superior não avalia a mucosa gástrica nem a infecção por H. pylori."
+          },
+          "d": {
+            "ok": false,
+            "t": "Tomografia abdominal não tem indicação na dispepsia sem alarme, pois não diagnostica a infecção nem a gastrite."
+          }
+        },
+        "p": "Dispepsia sem alarme em paciente jovem não pede endoscopia de rotina: o teste de H. pylori vem primeiro.",
+        "f": [
+          "Consenso de Maastricht sobre Helicobacter pylori (Maastricht Consensus Report)"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "294dcad839"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q13",
@@ -329,7 +677,38 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Homem de alto risco cardiovascular, com LDL de 162 mg/dL. A prioridade farmacológica é a **estatina de alta intensidade**, que reduz o LDL e os eventos cardiovasculares com a maior evidência nesse perfil. Mudança de estilo de vida isolada não basta quando o risco é alto.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O ácido acetilsalicílico em prevenção primária não é a prioridade. Sem doença cardiovascular estabelecida, o benefício é pequeno frente ao risco de sangramento, e a indicação é individual."
+          },
+          "b": {
+            "ok": false,
+            "t": "O fibrato é voltado sobretudo à hipertrigliceridemia. O problema central aqui é o LDL, e o fibrato não tem o benefício cardiovascular de uma estatina."
+          },
+          "c": {
+            "ok": false,
+            "t": "A ezetimiba reduz o LDL, mas como monoterapia inicial é inferior à estatina. Em alto risco, a estatina vem primeiro, e a ezetimiba entra como adição se o alvo não for atingido."
+          },
+          "d": {
+            "ok": true,
+            "t": "Correta. Em alto risco cardiovascular, a estatina de alta intensidade é a primeira escolha para reduzir o LDL e o risco de eventos."
+          }
+        },
+        "p": "Alto risco pede redução farmacológica do LDL, e não apenas mudança de estilo de vida.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose",
+          "American College of Cardiology e American Heart Association. Guideline on the Management of Blood Cholesterol"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "70f5518c14"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q14",
@@ -354,7 +733,37 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Cetoacidose diabética com potássio de 2,8 mEq/L. A hipocalemia grave é o perigo imediato, porque a insulina desloca o potássio para dentro da célula e pode desencadear arritmia. Por isso a insulina só deve ser iniciada após a reposição de potássio, que é a prioridade agora.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A insulina venosa é o tratamento da cetoacidose, mas só deve começar depois de repor o potássio. Com K de 2,8 mEq/L, iniciá-la agora piora a hipocalemia e aumenta o risco de arritmia."
+          },
+          "b": {
+            "ok": false,
+            "t": "O bicarbonato não é rotina na cetoacidose. Com pH de 7,12, ele não é a prioridade e não substitui o controle da hipocalemia e da insulinoterapia."
+          },
+          "c": {
+            "ok": false,
+            "t": "A insulina subcutânea de ação rápida não é o tratamento da cetoacidose grave. A via venosa é a indicada, e o início também depende do potássio."
+          },
+          "d": {
+            "ok": true,
+            "t": "Correta. Com potássio abaixo de 3,3 mEq/L, a reposição vem antes da insulina, para evitar arritmia fatal quando a insulina for iniciada."
+          }
+        },
+        "p": "A glicemia alta parece urgente, mas a hipocalemia é o risco imediato que vem antes da insulina.",
+        "f": [
+          "American Diabetes Association. Standards of Care in Diabetes"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "d4e25f975a"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q15",
@@ -379,7 +788,38 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Mulher idosa e hipertensa com dispneia, ortopneia, edema, NT-proBNP elevado e alterações estruturais, como hipertrofia ventricular e aumento do átrio esquerdo, com **fração de ejeção de 62%**. Esse quadro é insuficiência cardíaca com fração de ejeção preservada, pela classificação que usa a FE como critério.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A FE melhorada exige FE previamente reduzida que voltou a subir acima de 40% com melhora de pelo menos 10 pontos. Não há histórico de FE reduzida aqui."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. FE de 62%, com sinais de congestão, NT-proBNP elevado e alterações estruturais, define insuficiência cardíaca com FE preservada."
+          },
+          "c": {
+            "ok": false,
+            "t": "A FE levemente reduzida fica entre 41% e 49%. A FE de 62% não se encaixa nessa faixa."
+          },
+          "d": {
+            "ok": false,
+            "t": "A FE reduzida é de 40% ou menos. Com FE de 62%, essa classificação não se aplica."
+          }
+        },
+        "p": "A classificação da insuficiência cardíaca segue a fração de ejeção, e não só os sintomas.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Insuficiência Cardíaca Crônica",
+          "European Society of Cardiology. Guidelines for the diagnosis and treatment of acute and chronic heart failure"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "e9950c9952"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q16",
@@ -404,7 +844,38 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Diabetes tipo 2 com HbA1c de 7,9% em uso de metformina, obesidade e infarto prévio. O mecanismo a priorizar é a ativação do **receptor GLP-1**, que reduz glicemia e peso e tem benefício cardiovascular comprovado, o que orienta a escolha nesse paciente.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Os inibidores da DPP-4 reduzem a glicemia com pouco efeito sobre o peso e sem benefício cardiovascular comprovado. Não são a melhor escolha para esse perfil."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. Os agonistas do GLP-1 aumentam a secreção de insulina dependente da glicose, reduzem apetite e peso e têm benefício cardiovascular em pacientes com doença aterosclerótica."
+          },
+          "c": {
+            "ok": false,
+            "t": "O bloqueio dos canais KATP é o mecanismo das sulfonilureias. Elas causam mais hipoglicemia e ganho de peso, sem benefício cardiovascular."
+          },
+          "d": {
+            "ok": false,
+            "t": "A ativação do PPAR-gama é o mecanismo das tiazolidinedionas. Elas aumentam a sensibilidade à insulina, mas causam ganho de peso e retenção hídrica, sem o benefício cardiovascular do GLP-1."
+          }
+        },
+        "p": "Em paciente com doença cardiovascular e obesidade, o benefício cardiovascular e o efeito no peso pesam tanto quanto a HbA1c.",
+        "f": [
+          "American Diabetes Association. Standards of Care in Diabetes",
+          "Sociedade Brasileira de Diabetes. Diretrizes da Sociedade Brasileira de Diabetes"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "f210bf604b"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q17",
@@ -429,7 +900,37 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Hemiparesia súbita por hematoma intraparenquimatoso de 24 mL e pressão de 210/114 mmHg. Na hemorragia intracerebral, a PA deve ser reduzida de forma controlada, com **meta de sistólica próxima de 140 mmHg**, usando anti-hipertensivo intravenoso titulável. Reduções bruscas ou excessivas também são prejudiciais.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A conduta oral com reavaliação em 24 horas é lenta demais para a fase aguda, em que a PA alta favorece a expansão do hematoma. O controle deve ser feito por via intravenosa."
+          },
+          "b": {
+            "ok": false,
+            "t": "Manter a sistólica acima de 180 mmHg não tem base para a hemorragia intracerebral. A PA alta favorece a expansão do hematoma."
+          },
+          "c": {
+            "ok": false,
+            "t": "Reduzir a sistólica para menos de 120 mmHg de forma rápida é uma queda excessiva, com risco de hipoperfusão cerebral."
+          },
+          "d": {
+            "ok": true,
+            "t": "Correta. A redução intravenosa titulável, com meta próxima de 140 mmHg e controle sustentado sem quedas excessivas, é a conduta recomendada."
+          }
+        },
+        "p": "O erro comum é achar que a PA alta deve ser mantida para preservar o cérebro. Na hemorragia, ela é reduzida com controle.",
+        "f": [
+          "American Heart Association. Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "b6e409533a"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q18",
@@ -456,7 +957,35 @@
       "g": "c",
       "img": "img/s07-ci3b-q18.jpg",
       "a": "Clínica Integrada III",
-      "imgd": "Duas radiografias de abdome (A e B) com distensão de alças."
+      "imgd": "Duas radiografias de abdome (A e B) com distensão de alças.",
+      "ia": {
+        "r": "Paciente com cirurgias abdominais prévias por trauma, com dor difusa, distensão, vômitos e radiografias mostrando alças distendidas na região central, com aspecto de intestino delgado. A **obstrução do delgado por bridas** é a causa mais provável, porque a aderência pós-operatória é a causa mais comum nesse contexto.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O fecaloma causa distensão predominante do cólon, com fezes na radiografia. As alças centrais da imagem são de delgado, e não de cólon."
+          },
+          "b": {
+            "ok": false,
+            "t": "A síndrome de Ogilvie é uma pseudo-obstrução colônica sem obstrução mecânica. Não explica a distensão de delgado e não tem o contexto de cirurgia prévia com aderências."
+          },
+          "c": {
+            "ok": true,
+            "t": "Correta. Distensão de alças de delgado em paciente com cirurgias abdominais prévias sugere obstrução mecânica por bridas."
+          },
+          "d": {
+            "ok": false,
+            "t": "A neoplasia do delgado é causa rara de obstrução. Diante de cirurgia prévia, as bridas são muito mais prováveis, e a neoplasia não é o diagnóstico mais provável."
+          }
+        },
+        "p": "Cirurgia abdominal prévia é a principal pista para bridas como causa de obstrução do delgado.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "f8fb6ff489"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q19",
@@ -481,7 +1010,37 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada III"
+      "a": "Clínica Integrada III",
+      "ia": {
+        "r": "Homem com dor torácica de 70 minutos e supradesnivelamento de ST em DII, DIII e aVF, ou seja, IAM com supra de ST inferior. Ele está estável e o hospital tem hemodinâmica disponível, então a **intervenção coronariana percutânea primária** é a estratégia preferencial de reperfusão.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O fibrinolítico é a alternativa quando a angioplastia primária não pode ser feita no prazo recomendado. Aqui a ICP primária está disponível, e ela tem resultado superior."
+          },
+          "b": {
+            "ok": false,
+            "t": "No supradesnivelamento de ST, a reperfusão não espera a troponina. O diagnóstico é eletrocardiográfico, e a espera atrasa o tratamento."
+          },
+          "c": {
+            "ok": true,
+            "t": "Correta. A ICP primária é a estratégia preferencial quando pode ser feita em tempo adequado, e o paciente está estável."
+          },
+          "d": {
+            "ok": false,
+            "t": "A angiotomografia de coronárias não substitui a reperfusão em IAM com supra de ST e não deve atrasar a intervenção."
+          }
+        },
+        "p": "Supra de ST com dor recente pede reperfusão imediata, sem esperar troponina nem exames de imagem.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz da Síndrome Coronariana Aguda"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "2ba2bdffff"
+        }
+      }
     },
     {
       "id": "s07-clinica-integrada-iii-avaliacao-2026-2.q20",
@@ -508,7 +1067,35 @@
       "g": "a",
       "img": "img/s07-ci3b-q20.jpg",
       "a": "Clínica Integrada III",
-      "imgd": "Imagem 1: TC de tórax em janela pulmonar; Imagem 2: TC em janela mediastinal."
+      "imgd": "Imagem 1: TC de tórax em janela pulmonar; Imagem 2: TC em janela mediastinal.",
+      "ia": {
+        "r": "Homem tabagista de 64 anos com tosse persistente, hemoptise, perda de peso e massa sólida no lobo superior direito, com **contornos espiculados** e retração pleural, além de linfonodos paratraqueais direitos aumentados. A hipótese mais provável é **carcinoma pulmonar primário**, sobretudo o adenocarcinoma, e o achado que mais sustenta isso são os contornos espiculados. O diagnóstico definitivo exige biópsia.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Correta. O adenocarcinoma é o tipo mais comum de carcinoma pulmonar em tabagistas, e os contornos espiculados são o achado tomográfico que mais sugere malignidade."
+          },
+          "b": {
+            "ok": false,
+            "t": "Metástase solitária é possível, mas o tamanho maior que 3 cm não diferencia metástase de tumor primário. Em tabagista com massa espiculada, a neoplasia primária é a hipótese mais provável."
+          },
+          "c": {
+            "ok": false,
+            "t": "O hamartoma costuma ser pequeno, bem delimitado e pode ter gordura ou calcificação em pipoca. Não é causa típica de linfonodomegalia mediastinal."
+          },
+          "d": {
+            "ok": false,
+            "t": "O granuloma cicatricial tem geralmente bordas lisas e calcificação. Contornos espiculados e linfonodos aumentados não são típicos dele."
+          }
+        },
+        "p": "Margens espiculadas e linfonodos mediastinais sugerem malignidade; tamanho isolado não resolve.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-14",
+          "h": "d5918fefee"
+        }
+      }
     }
   ]
 }
