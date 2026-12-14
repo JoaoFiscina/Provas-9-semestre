@@ -128,7 +128,7 @@ function mesclar(a) {
       const grave = v.critica.some(x => x.gravidade === 'grave' || (a.rigido && x.gravidade === 'media'));
       const liberado = dec[e.id] && dec[e.id].liberar === true;
       if (v.erros.length) { retidos.push({ id: e.id, motivo: 'erro de validação' }); continue; }
-      if ((diverge || grave || v.sinais.length) && !liberado) { retidos.push({ id: e.id, motivo: diverge ? 'divergência' : grave ? 'crítica grave' : 'números/anos a conferir' }); continue; }
+      if ((diverge || grave || (a.sinais && v.sinais.length)) && !liberado) { retidos.push({ id: e.id, motivo: diverge ? 'divergência' : grave ? 'crítica grave' : 'números/anos a conferir' }); continue; }
       const ia = { ...e.ia };
       const alerta = (dec[e.id] && dec[e.id].alerta) || e.contesta;
       if (alerta) ia.alerta = alerta;
