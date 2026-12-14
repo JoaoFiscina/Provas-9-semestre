@@ -19,7 +19,7 @@ A cada atualização publicada, suba `BQB_V` no `index.html` em 0.1 (0.1 → 0.2
 
 ## Design e telas
 
-Regras visuais em `DESIGN.md` (leia antes de mexer em CSS). A tela inicial segue semestre → matéria → prova (`BQ.etapa`); as opções gerais ficam em Ajustes (botão ⚙).
+Regras visuais em `DESIGN.md` (leia antes de mexer em CSS). A tela inicial segue semestre → matéria → prova (`BQ.etapa`); as opções gerais ficam em Ajustes (botão ⚙). O escopo escolhido vale em Questões, Revisão, Caderno e Flashcards; ações que apagam mostram um aviso com Desfazer (`avisar`).
 
 ## Cadastrar uma prova nova (qualquer semestre)
 

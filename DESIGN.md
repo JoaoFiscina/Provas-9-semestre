@@ -65,6 +65,8 @@ Curvas: `--ease-out` = `cubic-bezier(.16,1,.3,1)` (padrão) · `(.23,1,.32,1)` n
 - **Chip/segmento**: pílula (raio 999), `min-height:44px`, `--card` + `--line`; selecionado `--brand`/`--onbrand`.
 - **Botão primário**: `.btn.pri`, `--brand`; secundário `--card` + `--line`; confirma com o pulse; rótulo nunca muda de largura (reserve espaço).
 - **Cartão de etapa do menu** (`.opc`, uma tela por passo: semestre → matéria → provas): largura total, `min-height:68px`, raio 16, título Source Serif 19px/600, subtítulo `--mute` 14px com `tabular-nums`, chevron nos que avançam; toque `scale(.985)`; selecionado (provas) borda `--brand` + fundo `--brandbg`. Cada tela tem título grande ("Qual semestre?") e botão "‹ voltar" ≥ 44px; nada além do passo atual na tela.
+- **Aviso com Desfazer** (`#aviso`): barra fixa embaixo (acima do Começar e da área segura), `--elev` + borda `--line` + `--sh`, raio 14, texto 15px, botão "Desfazer" ≥ 44px em `--brand`; entra `translateY(12px→0)` + opacidade 220ms `cubic-bezier(.16,1,.3,1)`, sai em 160ms; um por vez (o novo descarta o anterior); 5 s, 8 s nas ações grandes (zerar, importar). Usar em toda ação que apaga ou sobrescreve, no lugar de "toque de novo para confirmar".
+- **Faixa de escopo** (`.faixa`): linha `--mute` 14px com o escopo atual e o botão "Mudar" (≥ 44px, `--brand`); aparece em Revisão e Caderno quando há semestre escolhido.
 - **Selo/tag**: raio 8, 12,5px, fundo suave da cor semântica, texto na cor forte (`--warnink` para alerta).
 - **Nota/apoio** (`.sub`, `.msg`): `--mute`, 14px, sempre acompanha o pulse, nunca o substitui.
 - Futuro, **não aprovado**: toast com "Desfazer", skeleton atrasado (250ms), paleta de comandos.

@@ -1,6 +1,15 @@
 {
- "version": "2026-12-13.3",
+ "version": "2026-12-13.4",
  "changes": [
+  {
+   "v": "2026-12-13.4",
+   "date": "13/12/2026",
+   "title": "Desfazer, flashcards por matéria e seguidas",
+   "items": [],
+   "notes": [
+    "Agora dá para desfazer: zerar histórico, importar progresso, apagar anotação, apagar grifo e tirar \"Ver depois\" mostram um aviso com Desfazer. Os Flashcards seguem o mesmo caminho (semestre, matéria, baralho), a Revisão e o Caderno mostram só o que você escolheu (com \"Mudar\"), o botão Voltar do iPhone volta um passo na escolha, e aparece \"N seguidas\" quando você acerta 3 ou mais em sequência."
+   ]
+  },
   {
    "v": "2026-12-13.3",
    "date": "13/12/2026",
