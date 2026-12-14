@@ -1,285 +1,312 @@
 {
- "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2",
- "semestre": "s06",
- "materia": "s06-clinica-integrada-ii",
- "titulo": "Avaliação Integrada 2ª (Grupo C1) 2024.2",
- "periodo": "2024.2",
- "ordem": 13,
- "questoes": [
-  {
-   "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q1",
-   "n": 1,
-   "s": "Joana, sexo feminino, 42 anos, comparece à Emergência de uma Unidade Hospitalar com registro de dor abdominal, em região epigástrica, intensidade progressiva, de moderada a grande intensidade, com início há 10 dias, porém com piora expressiva, nas últimas 12 horas. Registra que a dor tornou-se mais intensa bruscamente, no momento, abrangendo todo o abdome. Além disso, descreve náuseas, associada a episódio de vômitos com presença de quantidade expressiva de sangue, vermelho-vivo, evoluindo também com presença de melena. À avaliação, mantém postura antálgica, com mecanismo de defesa em região abdominal., TA 90/60mmHg, FC 114bpm, abdome tenso, doloroso à palpação, com descompressão brusca positiva.\nConsiderando o diagnóstico mais provável para a dor abdominal de Joana, assinale a alternativa que traz dados da anamnese que reforça essa suspeita.",
-   "o": [
+  "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2",
+  "semestre": "s06",
+  "materia": "s06-clinica-integrada-ii",
+  "titulo": "Avaliação Integrada 2ª (Grupo C1) 2024.2",
+  "periodo": "2024.2",
+  "ordem": 13,
+  "questoes": [
     {
-     "l": "a",
-     "t": "Infecção atual por Giardia lambia"
+      "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q1",
+      "n": 1,
+      "s": "Joana, sexo feminino, 42 anos, comparece à Emergência de uma Unidade Hospitalar com registro de dor abdominal, em região epigástrica, intensidade progressiva, de moderada a grande intensidade, com início há 10 dias, porém com piora expressiva, nas últimas 12 horas. Registra que a dor tornou-se mais intensa bruscamente, no momento, abrangendo todo o abdome. Além disso, descreve náuseas, associada a episódio de vômitos com presença de quantidade expressiva de sangue, vermelho-vivo, evoluindo também com presença de melena. À avaliação, mantém postura antálgica, com mecanismo de defesa em região abdominal., TA 90/60mmHg, FC 114bpm, abdome tenso, doloroso à palpação, com descompressão brusca positiva.\nConsiderando o diagnóstico mais provável para a dor abdominal de Joana, assinale a alternativa que traz dados da anamnese que reforça essa suspeita.",
+      "o": [
+        {
+          "l": "a",
+          "t": "Infecção atual por Giardia lambia"
+        },
+        {
+          "l": "b",
+          "t": "Consumo diário de Canabis sp"
+        },
+        {
+          "l": "c",
+          "t": "Uso de cetoprofeno"
+        },
+        {
+          "l": "d",
+          "t": "Aumento ponderal recente"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada II"
     },
     {
-     "l": "b",
-     "t": "Consumo diário de Canabis sp"
+      "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q2",
+      "n": 2,
+      "s": "Após confirmação do quadro etiológico de Joana, a equipe médica optou pelo uso de um opióide forte para o controle da dor. Sabe-se que a dor é um dos maiores desafios da clínica médica. É definida como uma sensação desagradável, que pode ser aguda ou crônica, e é conseqüência de complexos processos neuroquímicos nos sistemas nervoso periférico e central. Com relação aos analgésicos opióides, é CORRETO afirmar que:",
+      "o": [
+        {
+          "l": "a",
+          "t": "A morfina é um analgésico opioide somente de uso oral cujos efeitos são: analgesia, euforia e sedação, depressão respiratória e diarréia."
+        },
+        {
+          "l": "b",
+          "t": "A codeína é um analgésico opióide de uso oral tão potente quanto a morfina. Produz acentuada euforia e dependência e geralmente é associada ao paracetamol como medicamento de venda livre para tratar cefaléias, lombalgias e dor de dente"
+        },
+        {
+          "l": "c",
+          "t": "O tramadol não é mais utilizado como analgésico para dor pós-operatória em virtude de sua baixa potência."
+        },
+        {
+          "l": "d",
+          "t": "Metadona pode ser utilizada em pacientes com dependência à morfina"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada II"
     },
     {
-     "l": "c",
-     "t": "Uso de cetoprofeno"
+      "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q3",
+      "n": 4,
+      "s": "Luisa informou que anteriormente a essa quadro, já havia feito uso de esomeprazol, com melhora importante dos sintomas.\nQual das alternativas abaixo descreve corretamente o mecanismo de ação da medicação utilizada por Luísa?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Bloqueiam os receptores H2 nas células parietais, reduzindo a secreção ácida."
+        },
+        {
+          "l": "b",
+          "t": "Inibem a enzima anidrase carbônica, diminuindo a produção de ácido gástrico."
+        },
+        {
+          "l": "c",
+          "t": "Inibem irreversivelmente a bomba de prótons H+/K+ ATPase nas células parietais gástricas."
+        },
+        {
+          "l": "d",
+          "t": "Neutralizam diretamente o ácido presente no estômago, reduzindo sua acidez."
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada II"
     },
     {
-     "l": "d",
-     "t": "Aumento ponderal recente"
+      "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q4",
+      "n": 6,
+      "s": "Eduardo informou que devido à melhora expressiva ao uso de corticoide, optou por decisão própria, manter o uso do medicamento prescrito por 60 dias, aumentando a dose para 60mg/dia, considerando que não teria novos episódios. Após esse período, ele percebeu aumento de peso importante, elevação de níveis tensionais e insônia, optando por suspender a medicação. Compareceu à emergência, após 01 semana com quadro de prostração, hipoglicemias e hipotensão. O que justifica os sintomas e qual a conduta?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Paciente desenvolveu insuficiência adrenal e necessita de uso de corticoide continuamente"
+        },
+        {
+          "l": "b",
+          "t": "Paciente desenvolveu insuficiência adrenal e necessita uso de corticoide com desmame"
+        },
+        {
+          "l": "c",
+          "t": "Paciente perdeu massa magra durante internação e necessita de uso de suplementos protéicos"
+        },
+        {
+          "l": "d",
+          "t": "Paciente desenvolveu insuficiência hipofisária permanente pelo uso de corticoide por 60 dias, sendo diagnóstico feito com dosagem"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada II"
+    },
+    {
+      "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q5",
+      "n": 7,
+      "s": "Flávia, sexo feminino, 28 anos, comparece ao ADAB, para avaliação de um quadro poliarticular importante, associado a outros sintomas e sinais sistêmicos.\n\nQual das seguintes perguntas pode ajudar a distinguir a poliartrite inflamatória da poliartrite não inflamatória?",
+      "o": [
+        {
+          "l": "a",
+          "t": "\"Você sente melhora da dor com repouso?\""
+        },
+        {
+          "l": "b",
+          "t": "\"Você tem tido febre recentemente?\""
+        },
+        {
+          "l": "c",
+          "t": "\"Você tem tido dores musculares?\""
+        },
+        {
+          "l": "d",
+          "t": "\"Você tem sentido rigidez articular matinal?\""
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada II"
+    },
+    {
+      "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q6",
+      "n": 8,
+      "s": "Flávia, sexo feminino, 28 anos, comparece ao ADAB, para avaliação de um quadro poliarticular importante, associado a outros sintomas e sinais sistêmicos.\n\nO médico assistente iniciou prednisona 60 mg/dia. Qual das opções abaixo são cuidados que o médico deve ter ao prescrever esse fármaco?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Possibilidade de descompensação de diabetes"
+        },
+        {
+          "l": "b",
+          "t": "Atentar para risco de hemorragia digestiva baixa"
+        },
+        {
+          "l": "c",
+          "t": "Atentar para risco de hipotensão"
+        },
+        {
+          "l": "d",
+          "t": "Atentar para risco de hipocalemia"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada II"
+    },
+    {
+      "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q7",
+      "n": 9,
+      "s": "José Antônio, 50 anos, comparece ao ADAB, para investigação de dispneia crônica, com piora há 02 semanas. Durante a avaliação dos pacientes, os professores e os alunos discutiram sobre diagnóstico diferencial de causas respiratórias de dispneia.\n\nQual dos seguintes sintomas é mais comum em pacientes com asma do que em pacientes com DPOC?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Fadiga muscular"
+        },
+        {
+          "l": "b",
+          "t": "Tosse crônica"
+        },
+        {
+          "l": "c",
+          "t": "Tosse produtiva"
+        },
+        {
+          "l": "d",
+          "t": "Sibilos intermitentes"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada II"
+    },
+    {
+      "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q8",
+      "n": 10,
+      "s": "José Antônio, 50 anos, comparece ao ADAB, para investigação de dispneia crônica, com piora há 02 semanas. Durante a avaliação dos pacientes, os professores e os alunos discutiram sobre diagnóstico diferencial de causas respiratórias de dispneia.\nQuais dos seguintes fármacos abaixo são anticolinérgicos inalatórios de curta e de longa ação respectivamente ?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Tiotrópio e formoterol"
+        },
+        {
+          "l": "b",
+          "t": "Ipratrópio e tiotrópio"
+        },
+        {
+          "l": "c",
+          "t": "Umeclidíneo e escopolamina"
+        },
+        {
+          "l": "d",
+          "t": "Ipratório e montelucaste"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada II"
+    },
+    {
+      "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q9",
+      "n": 13,
+      "s": "Angélica, 34 anos, é uma pessoa que vive com o HIV desde os 20 anos, em uso irregular de terapia antirretroviral (TARV). Apresentou quadro de perda ponderal, febre vespertina e dispneia progressiva, com piora importante, no último mês. À avaliação clínica e laboratorial, confirmado diagnóstico de tuberculose pleural (Figura 2).\n\nQual dos seguintes achados no exame físico é mais comum em pacientes com derrame pleural?\n\n(Figura 2)",
+      "o": [
+        {
+          "l": "a",
+          "t": "Ruídos adventícios inspiratórios"
+        },
+        {
+          "l": "b",
+          "t": "Macicez à percussão"
+        },
+        {
+          "l": "c",
+          "t": "Aumento do frêmito toracovocal"
+        },
+        {
+          "l": "d",
+          "t": "Turgência jugular aumentada"
+        }
+      ],
+      "g": "b",
+      "img": "img/s06-ci2b-q13.jpg",
+      "a": "Clínica Integrada II",
+      "imgd": "Radiografia de tórax com velamento no hemitórax direito (derrame pleural)."
+    },
+    {
+      "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q10",
+      "n": 17,
+      "s": "Beatriz, sexo feminino, 28 anos, estava em uma consulta médica, e ela descreveu alguns sinais e sintomas da semiologia do aparelho urinário. Abaixo segue uma parte deste diálogo:\n\nMédico: “O que você está sentindo, Beatriz?”\n\nBeatriz: \"Eu tenho sentido uma necessidade repentina e intensa de urinar, como se minha bexiga estivesse sempre cheia. Às vezes, sinto que não vou conseguir segurar e preciso correr para o banheiro para evitar um acidente.\"\n\nA opção que melhor define o descrito por Beatriz é:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Incontinência urinária"
+        },
+        {
+          "l": "b",
+          "t": "Urgência Miccional"
+        },
+        {
+          "l": "c",
+          "t": "Hesitação miccional"
+        },
+        {
+          "l": "d",
+          "t": "Estranguria"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada II"
+    },
+    {
+      "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q11",
+      "n": 18,
+      "s": "Beatriz, sexo feminino, 28 anos, estava em uma consulta médica, e ela descreveu alguns sinais e sintomas da semiologia do aparelho urinário. Abaixo segue uma parte deste diálogo:\n\nMédico: “O que você está sentindo, Beatriz?”\n\nBeatriz: \"Eu tenho sentido uma necessidade repentina e intensa de urinar, como se minha bexiga estivesse sempre cheia. Às vezes, sinto que não vou conseguir segurar e preciso correr para o banheiro para evitar um acidente.\"\n\nQual bactéria abaixo é causa comum de cistite aguda e sensível a beta-lactâmicos :",
+      "o": [
+        {
+          "l": "a",
+          "t": "Pseudomonas"
+        },
+        {
+          "l": "b",
+          "t": "Salmonela"
+        },
+        {
+          "l": "c",
+          "t": "Klebsiella"
+        },
+        {
+          "l": "d",
+          "t": "Escherichia coli"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada II"
+    },
+    {
+      "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q12",
+      "n": 19,
+      "s": "Valentina, 32 anos, comparece à consulta devido a suspeita de uma infecção do trato urinária (ITU) não-complicada. Após avaliação minuciosa à anamnese e exame físico, a suspeita foi confirmada pela médica que a atendeu.\n\nQuais são os principais sintomas relatados por pacientes com ITU não-complicada?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Febre, calafrios e dor abdominal"
+        },
+        {
+          "l": "b",
+          "t": "Urgência urinária, polaciúria e disúria"
+        },
+        {
+          "l": "c",
+          "t": "Dor lombar, náusea e vômito"
+        },
+        {
+          "l": "d",
+          "t": "Incontinência urinária, hesitação miccional e hematúria"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada II"
     }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q2",
-   "n": 2,
-   "s": "Após confirmação do quadro etiológico de Joana, a equipe médica optou pelo uso de um opióide forte para o controle da dor. Sabe-se que a dor é um dos maiores desafios da clínica médica. É definida como uma sensação desagradável, que pode ser aguda ou crônica, e é conseqüência de complexos processos neuroquímicos nos sistemas nervoso periférico e central. Com relação aos analgésicos opióides, é CORRETO afirmar que:",
-   "o": [
-    {
-     "l": "a",
-     "t": "A morfina é um analgésico opioide somente de uso oral cujos efeitos são: analgesia, euforia e sedação, depressão respiratória e diarréia."
-    },
-    {
-     "l": "b",
-     "t": "A codeína é um analgésico opióide de uso oral tão potente quanto a morfina. Produz acentuada euforia e dependência e geralmente é associada ao paracetamol como medicamento de venda livre para tratar cefaléias, lombalgias e dor de dente"
-    },
-    {
-     "l": "c",
-     "t": "O tramadol não é mais utilizado como analgésico para dor pós-operatória em virtude de sua baixa potência."
-    },
-    {
-     "l": "d",
-     "t": "Metadona pode ser utilizada em pacientes com dependência à morfina"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q3",
-   "n": 4,
-   "s": "Luisa informou que anteriormente a essa quadro, já havia feito uso de esomeprazol, com melhora importante dos sintomas.\nQual das alternativas abaixo descreve corretamente o mecanismo de ação da medicação utilizada por Luísa?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Bloqueiam os receptores H2 nas células parietais, reduzindo a secreção ácida."
-    },
-    {
-     "l": "b",
-     "t": "Inibem a enzima anidrase carbônica, diminuindo a produção de ácido gástrico."
-    },
-    {
-     "l": "c",
-     "t": "Inibem irreversivelmente a bomba de prótons H+/K+ ATPase nas células parietais gástricas."
-    },
-    {
-     "l": "d",
-     "t": "Neutralizam diretamente o ácido presente no estômago, reduzindo sua acidez."
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q4",
-   "n": 6,
-   "s": "Eduardo informou que devido à melhora expressiva ao uso de corticoide, optou por decisão própria, manter o uso do medicamento prescrito por 60 dias, aumentando a dose para 60mg/dia, considerando que não teria novos episódios. Após esse período, ele percebeu aumento de peso importante, elevação de níveis tensionais e insônia, optando por suspender a medicação. Compareceu à emergência, após 01 semana com quadro de prostração, hipoglicemias e hipotensão. O que justifica os sintomas e qual a conduta?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Paciente desenvolveu insuficiência adrenal e necessita de uso de corticoide continuamente"
-    },
-    {
-     "l": "b",
-     "t": "Paciente desenvolveu insuficiência adrenal e necessita uso de corticoide com desmame"
-    },
-    {
-     "l": "c",
-     "t": "Paciente perdeu massa magra durante internação e necessita de uso de suplementos protéicos"
-    },
-    {
-     "l": "d",
-     "t": "Paciente desenvolveu insuficiência hipofisária permanente pelo uso de corticoide por 60 dias, sendo diagnóstico feito com dosagem"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q5",
-   "n": 7,
-   "s": "Flávia, sexo feminino, 28 anos, comparece ao ADAB, para avaliação de um quadro poliarticular importante, associado a outros sintomas e sinais sistêmicos.\n\nQual das seguintes perguntas pode ajudar a distinguir a poliartrite inflamatória da poliartrite não inflamatória?",
-   "o": [
-    {
-     "l": "a",
-     "t": "\"Você sente melhora da dor com repouso?\""
-    },
-    {
-     "l": "b",
-     "t": "\"Você tem tido febre recentemente?\""
-    },
-    {
-     "l": "c",
-     "t": "\"Você tem tido dores musculares?\""
-    },
-    {
-     "l": "d",
-     "t": "\"Você tem sentido rigidez articular matinal?\""
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q6",
-   "n": 8,
-   "s": "Flávia, sexo feminino, 28 anos, comparece ao ADAB, para avaliação de um quadro poliarticular importante, associado a outros sintomas e sinais sistêmicos.\n\nO médico assistente iniciou prednisona 60 mg/dia. Qual das opções abaixo são cuidados que o médico deve ter ao prescrever esse fármaco?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Possibilidade de descompensação de diabetes"
-    },
-    {
-     "l": "b",
-     "t": "Atentar para risco de hemorragia digestiva baixa"
-    },
-    {
-     "l": "c",
-     "t": "Atentar para risco de hipotensão"
-    },
-    {
-     "l": "d",
-     "t": "Atentar para risco de hipocalemia"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q7",
-   "n": 9,
-   "s": "José Antônio, 50 anos, comparece ao ADAB, para investigação de dispneia crônica, com piora há 02 semanas. Durante a avaliação dos pacientes, os professores e os alunos discutiram sobre diagnóstico diferencial de causas respiratórias de dispneia.\n\nQual dos seguintes sintomas é mais comum em pacientes com asma do que em pacientes com DPOC?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Fadiga muscular"
-    },
-    {
-     "l": "b",
-     "t": "Tosse crônica"
-    },
-    {
-     "l": "c",
-     "t": "Tosse produtiva"
-    },
-    {
-     "l": "d",
-     "t": "Sibilos intermitentes"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q8",
-   "n": 10,
-   "s": "José Antônio, 50 anos, comparece ao ADAB, para investigação de dispneia crônica, com piora há 02 semanas. Durante a avaliação dos pacientes, os professores e os alunos discutiram sobre diagnóstico diferencial de causas respiratórias de dispneia.\nQuais dos seguintes fármacos abaixo são anticolinérgicos inalatórios de curta e de longa ação respectivamente ?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Tiotrópio e formoterol"
-    },
-    {
-     "l": "b",
-     "t": "Ipratrópio e tiotrópio"
-    },
-    {
-     "l": "c",
-     "t": "Umeclidíneo e escopolamina"
-    },
-    {
-     "l": "d",
-     "t": "Ipratório e montelucaste"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q9",
-   "n": 17,
-   "s": "Beatriz, sexo feminino, 28 anos, estava em uma consulta médica, e ela descreveu alguns sinais e sintomas da semiologia do aparelho urinário. Abaixo segue uma parte deste diálogo:\n\nMédico: “O que você está sentindo, Beatriz?”\n\nBeatriz: \"Eu tenho sentido uma necessidade repentina e intensa de urinar, como se minha bexiga estivesse sempre cheia. Às vezes, sinto que não vou conseguir segurar e preciso correr para o banheiro para evitar um acidente.\"\n\nA opção que melhor define o descrito por Beatriz é:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Incontinência urinária"
-    },
-    {
-     "l": "b",
-     "t": "Urgência Miccional"
-    },
-    {
-     "l": "c",
-     "t": "Hesitação miccional"
-    },
-    {
-     "l": "d",
-     "t": "Estranguria"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q10",
-   "n": 18,
-   "s": "Beatriz, sexo feminino, 28 anos, estava em uma consulta médica, e ela descreveu alguns sinais e sintomas da semiologia do aparelho urinário. Abaixo segue uma parte deste diálogo:\n\nMédico: “O que você está sentindo, Beatriz?”\n\nBeatriz: \"Eu tenho sentido uma necessidade repentina e intensa de urinar, como se minha bexiga estivesse sempre cheia. Às vezes, sinto que não vou conseguir segurar e preciso correr para o banheiro para evitar um acidente.\"\n\nQual bactéria abaixo é causa comum de cistite aguda e sensível a beta-lactâmicos :",
-   "o": [
-    {
-     "l": "a",
-     "t": "Pseudomonas"
-    },
-    {
-     "l": "b",
-     "t": "Salmonela"
-    },
-    {
-     "l": "c",
-     "t": "Klebsiella"
-    },
-    {
-     "l": "d",
-     "t": "Escherichia coli"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q11",
-   "n": 19,
-   "s": "Valentina, 32 anos, comparece à consulta devido a suspeita de uma infecção do trato urinária (ITU) não-complicada. Após avaliação minuciosa à anamnese e exame físico, a suspeita foi confirmada pela médica que a atendeu.\n\nQuais são os principais sintomas relatados por pacientes com ITU não-complicada?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Febre, calafrios e dor abdominal"
-    },
-    {
-     "l": "b",
-     "t": "Urgência urinária, polaciúria e disúria"
-    },
-    {
-     "l": "c",
-     "t": "Dor lombar, náusea e vômito"
-    },
-    {
-     "l": "d",
-     "t": "Incontinência urinária, hesitação miccional e hematúria"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada II"
-  }
- ]
+  ]
 }

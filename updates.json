@@ -1,6 +1,15 @@
 {
- "version": "2026-12-15.1",
+ "version": "2026-12-15.2",
  "changes": [
+  {
+   "v": "2026-12-15.2",
+   "date": "15/12/2026",
+   "title": "Mais questões do 3º ao 7º semestre, agora com figuras",
+   "items": [],
+   "notes": [
+    "Subiram as questões que ficaram de fora na versão anterior: as que têm figura (gráficos, raios-X, tomografias, ECG) e as que precisavam de conferência. Agora são 262 questões do 3º ao 7º semestre. Questões sem gabarito confirmado continuam de fora."
+   ]
+  },
   {
    "v": "2026-12-15.1",
    "date": "15/12/2026",

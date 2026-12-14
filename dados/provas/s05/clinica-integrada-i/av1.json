@@ -1,881 +1,1014 @@
 {
- "id": "s05-clinica-integrada-i-av1",
- "semestre": "s05",
- "materia": "s05-clinica-integrada-i",
- "titulo": "AV1",
- "periodo": "2023.2",
- "ordem": 8,
- "questoes": [
-  {
-   "id": "s05-clinica-integrada-i-av1.q1",
-   "n": 1,
-   "s": "Paciente de 70 anos, tabagista (carga tabágica: 40 anos/maço), com queixa de dispneia progressiva (atualmente MRCm 3). O interno do ambulatório de Clínica Médica fez a suspeita diagnóstica de DPOC e solicitou a espirometria. Que achados espirométricos você esperaria encontrar nesse caso?",
-   "o": [
+  "id": "s05-clinica-integrada-i-av1",
+  "semestre": "s05",
+  "materia": "s05-clinica-integrada-i",
+  "titulo": "AV1",
+  "periodo": "2023.2",
+  "ordem": 8,
+  "questoes": [
     {
-     "l": "a",
-     "t": "Redução do Volume residual (VR) e redução da relação VEF1/CVF (< 0,7)"
+      "id": "s05-clinica-integrada-i-av1.q1",
+      "n": 1,
+      "s": "Paciente de 70 anos, tabagista (carga tabágica: 40 anos/maço), com queixa de dispneia progressiva (atualmente MRCm 3). O interno do ambulatório de Clínica Médica fez a suspeita diagnóstica de DPOC e solicitou a espirometria. Que achados espirométricos você esperaria encontrar nesse caso?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Redução do Volume residual (VR) e redução da relação VEF1/CVF (< 0,7)"
+        },
+        {
+          "l": "b",
+          "t": "Redução do VEF1 e aumento da relação VEF1/CVF (> 0,7)"
+        },
+        {
+          "l": "c",
+          "t": "Redução do Capacidade Vital Forçada (CVF) e aumento do Volume Expiratório no Primeiro Segundo (VEF1)."
+        },
+        {
+          "l": "d",
+          "t": "Redução do VEF1 e redução da relação VEF1/CVF (<0,7)."
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
     },
     {
-     "l": "b",
-     "t": "Redução do VEF1 e aumento da relação VEF1/CVF (> 0,7)"
+      "id": "s05-clinica-integrada-i-av1.q2",
+      "n": 2,
+      "s": "Paciente de 76 anos, tabagista (carga tabágica: 32 anos/maço), com queixa de tosse produtiva crônica e dispneia progressiva (atualmente MRCm 3) há cerca de 10 anos. O interno do ambulatório de Clínica Médica fez a suspeita diagnóstica de DPOC e solicitou exames complementares. Assinale a alternativa mais correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "A radiografia de tórax é o exame complementar mais importante para o diagnóstico da DPOC."
+        },
+        {
+          "l": "b",
+          "t": "As alterações na espirometria em DPOC são: redução da Capacidade Vital Forçada (CVF), redução do Volume Expiratório do Primeiro segundo (VEF1) e relação VEF1/CVF aumentada."
+        },
+        {
+          "l": "c",
+          "t": "Presença de linhas B de Kerley é um achado frequente em radiografia de tórax de paciente com DPOC."
+        },
+        {
+          "l": "d",
+          "t": "Os achados espirométricos mais importantes para diagnóstico de DPOC são a redução do VEF1 e da relação VEF/CVF."
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
     },
     {
-     "l": "c",
-     "t": "Redução do Capacidade Vital Forçada (CVF) e aumento do Volume Expiratório no Primeiro Segundo (VEF1)."
+      "id": "s05-clinica-integrada-i-av1.q3",
+      "n": 3,
+      "s": "Queda é uma das principais causas de mortalidade em pacientes idosos. Em relação às causas imediatas da morte associada à síndrome de queda, assinale a alternativa correta de maior prevalência e que está mais fortemente associada aos fatores de risco: tabagismo, obesidade e imobilidade.",
+      "o": [
+        {
+          "l": "a",
+          "t": "Sepse de foco pulmonar."
+        },
+        {
+          "l": "b",
+          "t": "Síndrome coronariana aguda."
+        },
+        {
+          "l": "c",
+          "t": "Embolia gordurosa."
+        },
+        {
+          "l": "d",
+          "t": "Tromboembolismo pulmonar."
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
     },
     {
-     "l": "d",
-     "t": "Redução do VEF1 e redução da relação VEF1/CVF (<0,7)."
+      "id": "s05-clinica-integrada-i-av1.q4",
+      "n": 4,
+      "s": "Paciente do sexo feminino, 45 anos, natural de Cachoeira e residente de Salvador há 03 anos, dá entrada na emergência com quadro de dispneia em repouso há 24 horas, ortopneia e edema de MMII. A paciente refere que tem dispneia aos esforços há 02 anos, mas que vem piorando nos últimos 06 meses. Refere ser diabética há 08 anos. Nega etilismo e tabagismo. Ao exame: dispneica, afebril, TA= 100/60mmHg, FC: 110bpm, arrítmico, FR: 26irpm. Pescoço: estase de jugulares. ACV: Presença de B3; sopro sistólico III/VI em foco mitral. Abd: ruídos hidroaéreos presentes, hepatomegalia dolorosa. O residente solicitou ECG, RX de tórax e outros exames laboratoriais.\nQual o exame de imagem a ser solicitado para completar a investigação?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Cineangiocoronografia"
+        },
+        {
+          "l": "b",
+          "t": "Ecocardiograma bidimensional com doppler"
+        },
+        {
+          "l": "c",
+          "t": "Duplex scan de carótidas"
+        },
+        {
+          "l": "d",
+          "t": "Tomografia de tórax com contraste"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q5",
+      "n": 5,
+      "s": "Observe a imagem de radiografia de tórax de paciente com DPOC em estágio mais avançado.\nQue achados mais característicos da DPOC você espera encontrar?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Hiperinsuflação pulmonar, achatamento (retificação) das cúpulas diafragmáticas e aumento do diâmetro antero-posterior do tórax"
+        },
+        {
+          "l": "b",
+          "t": "Cefalização da trama vascular pulmonar, hiperinsuflação pulmonar e linhas B de Kerley"
+        },
+        {
+          "l": "c",
+          "t": "Aumento do diâmetro antero-posterior do tórax, achatamento (retificação) das cúpulas diafragmáticas e cefalização da trama vascular pulmonar."
+        },
+        {
+          "l": "d",
+          "t": "Hiperinsuflação pulmonar, infiltrado para hilar em “asa de borboleta” e cefalização da trama vascular pulmonar."
+        }
+      ],
+      "g": "a",
+      "img": "img/s05-av1-dpoc.jpg",
+      "a": "Clínica Integrada I",
+      "imgd": "Radiografia de tórax em PA e perfil de paciente com DPOC avançada."
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q6",
+      "n": 6,
+      "s": "Marque a alternativa correta",
+      "o": [
+        {
+          "l": "a",
+          "t": "Na Insuficiência Cardíaca (IC) os achados de anamnese e exame físico são pouco específicos."
+        },
+        {
+          "l": "b",
+          "t": "O diagnóstico de IC e a classificação de sua gravidade são possíveis apenas após os resultados dos exames laboratoriais."
+        },
+        {
+          "l": "c",
+          "t": "O desvio do ictus ao exame físico e o aumento no índice cardiotorácico na radiografia de tórax ocorre em todos os casos."
+        },
+        {
+          "l": "d",
+          "t": "A IC pode ser determinada de acordo com a fração de ejeção (preservada, intermediária e reduzida), a gravidade dos sintomas (classificação funcional da New York Heart Association - NYHA) e o tempo e progressão da doença (diferentes estágios)."
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q7",
+      "n": 7,
+      "s": "Segundo os critérios de Framingham para avaliação diagnóstica de insuficiência cardíaca, são considerados critérios maiores:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Dispneia paroxística noturna, turgência jugular a 45 graus, dor torácica ventilatório dependente"
+        },
+        {
+          "l": "b",
+          "t": "Cianose de extremidades, edema de tornozelo bilateralmente e dispneia aos mínimos esforços."
+        },
+        {
+          "l": "c",
+          "t": "Edema de tornozelo bilateralmente, dispneia aos mínimos esforços e arritmias cardíacas."
+        },
+        {
+          "l": "d",
+          "t": "Presença de B3, cardiomegalia e dispneia paroxística noturna."
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q8",
+      "n": 8,
+      "s": "Uma mulher de 60 anos, portadora de miocardiopatia chagásica avançada é atendida na UBS. Sua radiografia de tórax em PA, além da cardiomegalia, também evidenciou outras alterações nos campos pulmonares secundárias à insuficiência ventricular esquerda, entre elas as linhas \"B\" de Kerley. Podemos afirmar sobre essas linhas:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Indicam congestão dos septos interlobulares, por congestão e dilatação dos vasos linfáticos pulmonares."
+        },
+        {
+          "l": "b",
+          "t": "Indicam edema por congestão das paredes de brônquios e bronquíolos."
+        },
+        {
+          "l": "c",
+          "t": "Indicam o fenômeno denominado “cefalização” da trama vascular pulmonar."
+        },
+        {
+          "l": "d",
+          "t": "Indicam congestão dos alvéolos."
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q9",
+      "n": 9,
+      "s": "Mulher de 23 anos de idade, previamente hígida, chegou no PS com quadro de dispneia há 2 horas acompanhada de dor torácica. Nega tosse e febre. Ao exame: Bom estado geral, corada, afebril, acianótica, orientada, vígil. Pulmões: roncos esparsos, FR=30 ipm, saturando 92%, RCR em 2T, BNF, FC=120 bpm, PA= 100/80mmHg, membros inferiores sem edemas. Calculado o escore de Wells que foi considerado de baixa probabilidade, qual a investigação mais adequada neste momento?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Cintilografia ventilação-perfusão."
+        },
+        {
+          "l": "b",
+          "t": "Dosar D-dímero."
+        },
+        {
+          "l": "c",
+          "t": "Angio TC de tórax."
+        },
+        {
+          "l": "d",
+          "t": "Ecocardiograma, troponina e BNP."
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q10",
+      "n": 10,
+      "s": "Mulher de 50 anos, dá entrada na emergência com quadro de dispneia há 02 anos, com piora progressiva há 06 meses e piora importante há 72 horas para dispneia em repouso, ortopneia e edema de MMII. Na anamnese, o residente que a atendeu, anotou que ela era natural de Cachoeira e morava em Salvador há 03 anos apenas. Refere ser diabética há 08 anos. Nega etilismo e tabagismo. Ao exame: dispneica, afebril, pele fria. TA= 100/60mmHg, FC: 110bpm, arrítmico por fibrilação atrial, FR: 26irpm. Pescoço: estase de jugulares. ACV: Presença de B3; Sopro Sistólico III/VI em Foco Mitral. AR: presença de crépitos em terços inferiores de ambos hemitóraces. Abd: hepatomegalia dolorosa e macicez móvel presente.\nDo ponto de vista fisiopatológico, como explicar a presença de crépitos e da hepatomegalia dolorosa? Marque a alternativa correta",
+      "o": [
+        {
+          "l": "a",
+          "t": "Crépitos: insuficiência ventricular direita; Hepatomegalia: insuficiência ventricular direita"
+        },
+        {
+          "l": "b",
+          "t": "Crépitos: insuficiência ventricular esquerda; Hepatomegalia: insuficiência ventricular esquerda"
+        },
+        {
+          "l": "c",
+          "t": "Crépitos: insuficiência ventricular esquerda; Hepatomegalia: insuficiência ventricular direita"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q11",
+      "n": 11,
+      "s": "Mulher de 50 anos, dá entrada na emergência com quadro de dispneia há 02 anos, com piora progressiva há 06 meses e piora importante há 72 horas para dispneia em repouso, ortopneia e edema de MMII. Na anamnese, o residente que a atendeu, anotou que ela era natural de Cachoeira e morava em Salvador há 03 anos apenas. Refere ser diabética há 08 anos. Nega etilismo e tabagismo. Ao exame: dispneica, afebril, pele fria. TA= 100/60mmHg, FC: 110bpm, arrítmico por fibrilação atrial, FR: 26irpm. Pescoço: estase de jugulares. ACV: Presença de B3; Sopro Sistólico III/VI em Foco Mitral. AR: presença de crépitos em terços inferiores de ambos hemitóraces. Abd: hepatomegalia dolorosa e macicez móvel presente.\nPara o plano diagnóstico de imagem dessa paciente, qual a melhor escolha dentre as opções abaixo:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Radiografia de tórax e Angio ressonância"
+        },
+        {
+          "l": "b",
+          "t": "Radiografia de tórax e Angio TC"
+        },
+        {
+          "l": "c",
+          "t": "Radiografia de tórax e Ecocardiograma transesofágico"
+        },
+        {
+          "l": "d",
+          "t": "Radiografia de tórax e Ecocardiograma transtorácico bidimensional"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q12",
+      "n": 12,
+      "s": "Paciente de 45 anos, realizou cirurgia de plástica abdominal há 7 dias e há 3 dias vem apresentando dispneia moderada e dor ventilatório dependente na base posterior do HTD. Refere que também apresentou hemoptoico. É hipertensa há 5 anos, nega DM. Paciente fumou por 8 anos/maço\nPA 120 x 85 mmHg. P 90 bpm regular. Saturação 94% IMC 30\nPositivo ao exame físico: Crepitos na base pulmonar D. Presença de hiperfonese da segunda bulha em FP . Edema em panturrilha E.\nPaciente foi para a emergência de um hospital em Salvador e a plantonista suspeitou de TVP e TEP.\nQual o exame que deverá ser realizado que tem maior rendimento, sensibilidade e especificidade?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Níveis de troponina, (BNP) e de pró-BNP."
+        },
+        {
+          "l": "b",
+          "t": "Angiotomografia pulmonar."
+        },
+        {
+          "l": "c",
+          "t": "Radiografia do tórax associado a um ecocardiograma."
+        },
+        {
+          "l": "d",
+          "t": "Ecocardiograma associado a um ECG."
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q13",
+      "n": 13,
+      "s": "Paciente de 45 anos, realizou cirurgia de plástica abdominal há 7 dias e há 3 dias vem apresentando dispneia moderada e dor ventilatório dependente na base posterior do HTD. Refere que também apresentou hemoptoico. É hipertensa há 5 anos, nega DM. Paciente fumou por 8 anos/maço\nPA 120 x 85 mmHg. P 90 bpm regular. Saturação 94% IMC 30\nPositivo ao exame físico: Crepitos na base pulmonar D. Presença de hiperfonese da segunda bulha em FP . Edema em panturrilha E.\nPaciente foi para a emergência de um hospital em Salvador e a plantonista suspeitou de TVP e TEP.\nEm relação a fisiopatologia do edema na panturrilha pode-se afirmar:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Imobilidade e a Tríade de Wirchow são fatores de risco."
+        },
+        {
+          "l": "b",
+          "t": "A causa mais provável foi a hipertensão associado ao tabagismo"
+        },
+        {
+          "l": "c",
+          "t": "Paciente tem uma coagulopatia."
+        },
+        {
+          "l": "d",
+          "t": "A causa do provável trombo em MMII foi o IMC"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q14",
+      "n": 14,
+      "s": "Paciente de 45 anos, realizou cirurgia de plástica abdominal há 7 dias e há 3 dias vem apresentando dispneia moderada e dor ventilatório dependente na base posterior do HTD. Refere que também apresentou hemoptoico. É hipertensa há 5 anos, nega DM. Paciente fumou por 8 anos/maço\nPA 120 x 85 mmHg. P 90 bpm regular. Saturação 94% IMC 30\nPositivo ao exame físico: Crepitos na base pulmonar D. Presença de hiperfonese da segunda bulha em FP . Edema em panturrilha E.\nPaciente foi para a emergência de um hospital em Salvador e a plantonista suspeitou de TVP e TEP.\nQual a causa da hiperfonese da 2º no FP e da hipoxemia?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Tamponamento cardíaco e Pneumotórax."
+        },
+        {
+          "l": "b",
+          "t": "Hipertensão arterial sistêmica e ICC."
+        },
+        {
+          "l": "c",
+          "t": "Hipertensão pulmonar arterial e efeito shunt."
+        },
+        {
+          "l": "d",
+          "t": "Edema pulmonar e congestão."
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q15",
+      "n": 15,
+      "s": "JRS, 78 anos, sexo masculino, hipertenso e tabagista (carga tabágica: 45 anos/maço) apresenta quadro clínico de tosse produtiva com expectoração ora mucoide, ora mucopurulenta há 15 anos e dispneia progressiva há 10 anos (atualmente MRCm 4). Há cerca de cinco anos ele vem sendo acompanhado no ambulatório de referência com diagnóstico de DPOC confirmado pelo exame de espirometria e está em uso regular de broncodilatadores via inalatória (tiotrópio + olodaterol). Na consulta atual, ele referiu mudança do caráter da tosse (aumento de frequência e de volume da expectoração), episódios de hemoptise e perda significativa de peso (7 kg) nos últimos dois meses. No mesmo dia da consulta, o residente solicitou uma radiografia de tórax que evidenciou atelectasia total do pulmão esquerdo mostrada na imagem abaixo (alteração não visualizada na radiografia de tórax realizada 6 meses antes).\nQual o plano diagnóstico mais adequado para confirmar sua suspeita?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Broncoscopia e gasometria"
+        },
+        {
+          "l": "b",
+          "t": "Gasometria arterial e TC de tórax."
+        },
+        {
+          "l": "c",
+          "t": "TC de tórax e baciloscopia."
+        },
+        {
+          "l": "d",
+          "t": "Broncoscopia e TC de tórax."
+        }
+      ],
+      "g": "d",
+      "img": "img/s05-av1-jrs.jpg",
+      "a": "Clínica Integrada I",
+      "imgd": "Radiografia de tórax com atelectasia total do pulmão esquerdo."
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q16",
+      "n": 16,
+      "s": "JRS, 78 anos, sexo masculino, hipertenso e tabagista (carga tabágica: 45 anos/maço) apresenta quadro clínico de tosse produtiva com expectoração ora mucoide, ora mucopurulenta há 15 anos e dispneia progressiva há 10 anos (atualmente MRCm 4). Tem diagnóstico de DPOC confirmado pelo exame de espirometria e está em uso regular de broncodilatadores via inalatória (tiotrópio + olodaterol). Na consulta atual, ele referiu mudança do caráter da tosse (aumento de frequência e de volume da expectoração), episódios de hemoptise e perda significativa de peso (7 Kg) nos últimos dois meses. No mesmo dia da consulta, o residente solicitou uma radiografia de tórax que evidenciou atelectasia total do pulmão esquerdo mostrada na imagem abaixo (alteração não visualizada na radiografia de tórax realizada 6 meses antes).\nQual a suspeita diagnóstica (SD) mais provável para justificar esse quadro clínico dos últimos dois meses nesse paciente?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Neoplasia de pulmão"
+        },
+        {
+          "l": "b",
+          "t": "Pneumonia pneumocócica"
+        },
+        {
+          "l": "c",
+          "t": "Pneumotórax hipertensivo"
+        },
+        {
+          "l": "d",
+          "t": "Tuberculose"
+        }
+      ],
+      "g": "a",
+      "img": "img/s05-av1-jrs.jpg",
+      "a": "Clínica Integrada I",
+      "imgd": "Radiografia de tórax com atelectasia total do pulmão esquerdo."
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q17",
+      "n": 17,
+      "s": "Em relação aos exames utilizados para avaliação da IC marque a alternativa correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "O ECG avalia sinais de cardiopatia estrutural tipo hipertrofia de VE e fibrose miocárdica"
+        },
+        {
+          "l": "b",
+          "t": "A ressonância informa sobre distúrbios de condução"
+        },
+        {
+          "l": "c",
+          "t": "A cintilografia miocárdica informa sobre volume cardíaco"
+        },
+        {
+          "l": "d",
+          "t": "Para o diagnóstico da fibrilação atrial o método de escolha e o ecocardiograma"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q18",
+      "n": 18,
+      "s": "Sobre a DOENÇA PULMONAR OBSTRUTIVA CRÔNICA (DPOC), leia as afirmações a seguir e assinale a alternativa correta:\nI) A DPOC é caracterizada como doença que cursa com limitação crônica ao fluxo aéreo totalmente reversível após uso de broncodilatador.\nII) Na fisiopatologia da DPOC, o processo inflamatório da mucosa brônquica induzido por inalação tabaco e outros agentes gera edema de mucosa e hipersecreção ocasionando aumento de resistência nas vias aéreas.\nIII) O diagnóstico da DPOC deve ser confirmado apenas pelo quadro clínico de tosse crônica e dispneia, sem necessidade de exames complementares.\nIV) A gasometria arterial com hipoxemia e hipercarbia são observadas em casos mais avançados de DPOC, podendo ser normal em estágios mais precoces da doença.\nV) O exame complementar mais importante para confirmar DPOC é a espirometria.",
+      "o": [
+        {
+          "l": "a",
+          "t": "II, III e IV apenas"
+        },
+        {
+          "l": "b",
+          "t": "II, IV e V apenas."
+        },
+        {
+          "l": "c",
+          "t": "I, II e V apenas."
+        },
+        {
+          "l": "d",
+          "t": "I, II, IV e V apenas"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q19",
+      "n": 19,
+      "s": "Sobre a fisiopatologia da DOENÇA PULMONAR OBSTRUTIVA CRÔNICA (DPOC), leia as afirmações a seguir e assinale a alternativa correta:\nI) A DPOC é caracterizada como doença que cursa com limitação crônica ao fluxo aéreo totalmente reversível após uso de broncodilatador.\nII) Na fisiopatologia da DPOC, o processo inflamatório da mucosa brônquica induzido por inalação tabaco e outros agentes gera edema de mucosa e hipersecreção ocasionando aumento de resistência nas vias aéreas.\nIII) O desequilíbrio do sistema proteases/antiproteases na DPOC (componente enfisema) gera destruição parenquimatosa de espaços aéreos distais (paredes alveolares) com perda da retração elástica pulmonar.\nIV) Os achados na gasometria arterial com hipoxemia e hipercarbia são observados em pacientes com diagnóstico de DPOC nos estágios mais tardios da doença.\nV) A inalação de fumaça de cigarro é o único desencadeador do processo inflamatório crônico das vias aéreas envolvido na fisiopatologia da DPOC.\nMarque a alternativa correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "I, III e V apenas"
+        },
+        {
+          "l": "b",
+          "t": "I, II, IV e V apenas"
+        },
+        {
+          "l": "c",
+          "t": "II, III e IV apenas"
+        },
+        {
+          "l": "d",
+          "t": "I, III e IV apenas"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q20",
+      "n": 20,
+      "s": "João, 19 anos, pardo, estudante. Procurou médico por conta de dispneia aos esforços, escarros hemáticos, tosse e também referiu poliartrite migratória. Refere ter tido vários episódios de amigdalite na infância. Ao exame, o médico um sopro cardíaco diastólico em foco mitral e pulso arrítmico.\nQual a alteração que está na base fisiopatológica da FA neste caso? (0,5)",
+      "o": [
+        {
+          "l": "a",
+          "t": "Estenose tricúspide"
+        },
+        {
+          "l": "b",
+          "t": "Estenose mitral"
+        },
+        {
+          "l": "c",
+          "t": "Insuficiência mitral"
+        },
+        {
+          "l": "d",
+          "t": "Insuficiência tricúspide"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q21",
+      "n": 21,
+      "s": "João, 19 anos, pardo, estudante. Procurou médico por conta de dispneia aos esforços, escarros hemáticos, tosse e também referiu poliartrite migratória. Refere ter tido vários episódios de amigdalite na infância. Ao exame, o médico um sopro cardíaco diastólico em foco mitral e pulso arrítmico.\nQual escala, e quantos critérios, devem ser utilizados para confirmar sua suspeita clínica para esse paciente? (0,5)",
+      "o": [
+        {
+          "l": "a",
+          "t": "Jones, 02 maiores"
+        },
+        {
+          "l": "b",
+          "t": "Jones, 01 menor e 01 maior"
+        },
+        {
+          "l": "c",
+          "t": "Framingham, 02 menores"
+        },
+        {
+          "l": "d",
+          "t": "Framingham, 02 maiores"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q22",
+      "n": 22,
+      "s": "Em relação Probabilidade pré-teste de Tromboembolismo pulmonar de (Wells) qual deste parâmetro não é incluído?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Sinais e sintomas de TVP, Ausência de diagnóstico diferencial mais provável."
+        },
+        {
+          "l": "b",
+          "t": "Imobilização ou cirurgia nas últimas 4 semanas."
+        },
+        {
+          "l": "c",
+          "t": "Hemoptise, Neoplasia ativa."
+        },
+        {
+          "l": "d",
+          "t": "HAS, DM e tabagismo."
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q23",
+      "n": 23,
+      "s": "Paula, 30 anos, doméstica, queixa-se de dispneia e dor torácica à direita há 03 horas, de início súbito. Ao exame físico foi evidenciado varizes de membros inferiores. Nunca teve episódio como esse antes. Faz uso de anticoncepcional oral.\nEsse caso teve sua probabilidade avaliada. Assinale a opção correta acerca do raciocínio diagnóstico para situações outras que têm a mesma suspeita, mas probabilidades diferentes. (0,5)",
+      "o": [
+        {
+          "l": "a",
+          "t": "A gasometria arterial raramente apresenta alterações no nível de CO2"
+        },
+        {
+          "l": "b",
+          "t": "A radiografia de tórax é de pouca valia"
+        },
+        {
+          "l": "c",
+          "t": "A presença de síncope, hipotensão, cianose e hipoxemia sugere quadro grave, de envolvimento maciço."
+        },
+        {
+          "l": "d",
+          "t": "O diagnóstico é clínico e não exige a identificação do evento"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q24",
+      "n": 24,
+      "s": "Sobre a fisiopatologia da insuficiência cardíaca congestiva (IC), é correto afirmar, EXCETO:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Tireotoxicose pode levar a IC com baixo débito cardíaco"
+        },
+        {
+          "l": "b",
+          "t": "A dispneia paroxística noturna ocorre no paciente com IC porque, ao se deitar, reduz o retorno venoso e pode ocorrer congestão pulmonar"
+        },
+        {
+          "l": "c",
+          "t": "A IC pode ser causada por alteração da função sistólica, produz redução do volume sistólico ou alteração do enchimento ventricular"
+        },
+        {
+          "l": "d",
+          "t": "Na IC com fibrilação atrial não se encontra quarta bulha"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q25",
+      "n": 25,
+      "s": "Quais são os principais indicadores sugestivos do diagnóstico de DPOC em uma história clínica?\nI- Dispneia, tosse crônica.\nII- Só dispneia\nIII- História de exposição a fatores de risco (tabagismo, poeira e substâncias químicas de natureza ocupacionais, fumaça de lenha (para cozinhar) e de combustível para aquecimento.\nIV- História de tabagismo, tosse crônica\nMarque a alternativa correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "I, III e IV"
+        },
+        {
+          "l": "b",
+          "t": "II, III e IV"
+        },
+        {
+          "l": "c",
+          "t": "I e IV"
+        },
+        {
+          "l": "d",
+          "t": "II e III"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q26",
+      "n": 26,
+      "s": "Paula, 30 anos, doméstica, queixa-se de dispneia e dor torácica à direita há 03 horas, de início súbito. Ao exame físico foi evidenciado varizes de membros inferiores. Nunca teve episódio como esse antes. Faz uso de anticoncepcional oral.\nEm relação ao exame físico da paciente descrita, ao fazer a dorsiflexão do pé, ela referiu dor. Qual o nome desse sinal? (0,5)",
+      "o": [
+        {
+          "l": "a",
+          "t": "Dumphy"
+        },
+        {
+          "l": "b",
+          "t": "Kallás"
+        },
+        {
+          "l": "c",
+          "t": "Murphy"
+        },
+        {
+          "l": "d",
+          "t": "Homans"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q27",
+      "n": 27,
+      "s": "Paula, 30 anos, doméstica, queixa-se de dispneia e dor torácica à direita há 03 horas, de início súbito. Ao exame físico foi evidenciado varizes de membros inferiores. Nunca teve episódio como esse antes. Faz uso de anticoncepcional oral.\nDe acordo com o escore de Wells qual a probabilidade e a investigação diagnóstica mais adequada neste momento? (0,5)",
+      "o": [
+        {
+          "l": "a",
+          "t": "Baixa, dosar D-dímero"
+        },
+        {
+          "l": "b",
+          "t": "Alta, fazer cintilografia ventilação-perfusão"
+        },
+        {
+          "l": "c",
+          "t": "Baixa, fazer ecocardiograma, troponina e BNP"
+        },
+        {
+          "l": "d",
+          "t": "Baixa, fazer angio TC de tórax"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q28",
+      "n": 28,
+      "s": "Como vimos na Simulação, sobre a fisiopatologia da tosse, assinale a única alternativa correta: (0,25)",
+      "o": [
+        {
+          "l": "a",
+          "t": "A tosse aguda é um dos alertas para suspeição de tuberculose pulmonar"
+        },
+        {
+          "l": "b",
+          "t": "A tosse é decorrente de um reflexo simples, sendo o controle voluntário o mais importante"
+        },
+        {
+          "l": "c",
+          "t": "As principais causas de tosse crônica podem ter em comum o envolvimento inflamatório nas vias aéreas"
+        },
+        {
+          "l": "d",
+          "t": "Os receptores eferentes estão distribuídos por brônquios e alvéolos, o que provoca tosse nas pneumonias"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q29",
+      "n": 29,
+      "s": "O escore de Wells é um modelo de predição clínica, baseado em sinais e sintomas, fatores de risco e diagnósticos alternativos, que estima a probabilidade pré-teste para TEP.\nBaseado neste conhecimento marque a alternativa correta em relação aos casos clínicos abaixo que tem possibilidade de complicar com TEP:\nI- Paciente 65 anos, masculino, internado durante 3 dias para ressecção de próstata por diagnóstico de neoplasia.\nII- Paciente feminina, 32 anos, trabalha em cal center num turno de 8 horas seguidas. Faz uso de anticoncepcional desde 18 anos. Sem queixas\nIII- Paciente feminina, portadora de miocardiopatia chagásica. Foi admitida na enfermaria e o residente identificou ausência de ritmo de base, com amplitude variável de pulso.\nIV- Paciente masculino, 28 anos, com queixas de pirose e regurgitação cerca de 3x/semana há 3 meses. Exame físico sem alterações\nV- Paciente 48 anos, masculino, internado em CTI com suspeita de sepsis. Fez uso de antibioticoterapia venosa por 14 dias e teve alta melhorado.",
+      "o": [
+        {
+          "l": "a",
+          "t": "Apenas I, II, III e V são corretas"
+        },
+        {
+          "l": "b",
+          "t": "Todas são corretas"
+        },
+        {
+          "l": "c",
+          "t": "Apenas II, III , IV  e V são corretas"
+        },
+        {
+          "l": "d",
+          "t": "Apenas I, II e III são corretas"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q30",
+      "n": 30,
+      "s": "Paciente 68 anos, com quadro de dispneia e tosse crônicas há cerca de 20 anos. Feito suspeita diagnóstica de enfisema pulmonar. Em relação diagnóstico marque as alternativas corretas:\nI- A história clínica e exame físico são a base para o diagnóstico\nII- A espirometria deverá demonstrar disturbio restritivo\nIII- A radiografia do tórax deverá mostrar hipertransparência e retificação das cúpulas frênicas\nIV- A espirometria deve modificar após uso de broncodilatador",
+      "o": [
+        {
+          "l": "a",
+          "t": "I, II e III estão corretas"
+        },
+        {
+          "l": "b",
+          "t": "I e III estão corretas"
+        },
+        {
+          "l": "c",
+          "t": "I, III e IV estão corretas"
+        },
+        {
+          "l": "d",
+          "t": "Todas estão corretas"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q31",
+      "n": 31,
+      "s": "O quadro clínico de tromboembolismo pulmonar é potencialmente fatal nas primeiras horas de ocorrência de um evento agudo. Portanto, é muito importante identificar condições clínicas que predisponham o paciente a desenvolver o problema e os elementos que compõem os condicionantes básicos da trombogênese aguda, os quais incluem\nI- estase do fluxo venoso; II- inflamação; III- lesão endotelial; IV- estado de hipercoagulabilidade; V - queda da imunidade.\nA quantidade de itens corretos acima é:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Todos os itens"
+        },
+        {
+          "l": "b",
+          "t": "4 itens"
+        },
+        {
+          "l": "c",
+          "t": "2 itens"
+        },
+        {
+          "l": "d",
+          "t": "3 itens"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q32",
+      "n": 32,
+      "s": "Paciente internado com quadro de dispneia. Realizou a seguinte radiografia do tórax:\nAvaliando essa radiografia podemos concluir:\nI- Este paciente tem dispneia por alteração da relação ventilação/ perfusão levando a hipoxemia\nII- Podem ser observadas linhas B de Kerley e borramento para hilar\nIII- Pode haver broncoespasmo reflexo\nIV- Espera-se neste paciente que tenha tosse com secreção rósea espumosa por ter evidências radiológicas de edema agudo de pulmão",
+      "o": [
+        {
+          "l": "a",
+          "t": "Apenas I, II e III estão corretas"
+        },
+        {
+          "l": "b",
+          "t": "Apenas I, II e IV estão corretas"
+        },
+        {
+          "l": "c",
+          "t": "Apenas I e II estão corretas"
+        },
+        {
+          "l": "d",
+          "t": "Apenas I e IV estão corretas"
+        }
+      ],
+      "g": "a",
+      "img": "img/s05-av1-rx-icc.jpg",
+      "a": "Clínica Integrada I",
+      "imgd": "Radiografia de tórax com cardiomegalia e congestão pulmonar."
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q33",
+      "n": 33,
+      "s": "Assinale a opção correta acerca do diagnóstico de tromboembolismo pulmonar agudo:",
+      "o": [
+        {
+          "l": "a",
+          "t": "O diagnóstico é clínico e não exige a identificação do evento tromboembólico."
+        },
+        {
+          "l": "b",
+          "t": "O aumento da concentração plasmática de dímeros D tem alta especificidade para o diagnóstico."
+        },
+        {
+          "l": "c",
+          "t": "A radiografia de tórax é de pouca valia, pois raramente indica achados sugestivos de tromboembolismo pulmonar."
+        },
+        {
+          "l": "d",
+          "t": "A presença de síncope, hipotensão, cianose e hipoxemia sugere tromboembolismo maciço."
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q34",
+      "n": 34,
+      "s": "Em relação a insuficiência cardíaca analise as alternativas abaixo e marque a alternativa correta:\nIMulher, 54 anos, comparece a consulta clínica com queixas de dispneia progressiva há 8 meses e há 15 dias passou a apresentar edema em membros inferiores. Sabe ser hipertensa há 20 anos e faz uso irregular de losartan e hidroclorotiazida. Ao exame: Estase de jugulares a 45o, Pulso radial de 68bpm, débil , creptos em bases pulmonares, ictus no 6o. EIE pouco impulsivo, para fora da LMC cerca de 2,0cm, SS grau III/VI em FM com irradiação para axila, B3, hepatomegalia dolorosa, edema em membros inferiores até joelho\nFeito SD de Insuficiência cardíaca congestiva secundário a cardiopatia hipertensiva.\nMarque a alternativa correta:\nI- A B3 pode ser gerada devido a hipertrofia do VE pela hipertensão\nII- A estase de jugular é devido a insuficiência ventricular esquerda\nIII- O sopro no foco mitral é devido a insuficiência mitral\nIV- Os creptos em bases sugerem espessamento de parede dos bronquios\nV- A hepatomegalia dolorosa traduz congestão passiva crônica do fígado",
+      "o": [
+        {
+          "l": "a",
+          "t": "Apenas I, III e V"
+        },
+        {
+          "l": "b",
+          "t": "Apenas II, III e IV"
+        },
+        {
+          "l": "c",
+          "t": "Apenas II, III, IV e V"
+        },
+        {
+          "l": "d",
+          "t": "Apenas I, II e III"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q35",
+      "n": 35,
+      "s": "Homem, 63 anos, portador de HAS em uso irregular de medicação, vem ao consultório com queixas de dispneia aos médios esforços há 1 ano e que progrediu para pequenos esforços há três meses, associada à dispneia paroxística noturna e ortopneia, além de tosse seca e edema de membros inferiores. Ao exame físico: FC = 123 bpm arrítmico; P- 100bpm arrítmico com variação de amplitude; PA= 110X76mmHg; turgência jugular a 30°; B3; estertores crepitantes em 1/3 médio bilateralmente no tórax; hepatomegalia a 3cm do rebordo costal direito.\nECG evidencia ritmo de fibrilação atrial e Bloqueio Completo de Ramo Esquerdo.\nECO evidencia hipocinesia difusa do ventrículo esquerdo e fração de ejeção de 29%, além de dilatação das quatro câmaras cardíacas.\nAssinale a alternativa correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Pelos achados do Eocardiograma pode-se afirmar que o paciente tem cardiopatia hipertensiva"
+        },
+        {
+          "l": "b",
+          "t": "A fibrilação atrial pode ter contribuído para a descompensação da IC neste caso."
+        },
+        {
+          "l": "c",
+          "t": "Pela Classificação da NYHA, trata-se de paciente com IC classe funcional IV"
+        },
+        {
+          "l": "d",
+          "t": "Este paciente pode ser descrito como um caso de IC com fração de ejeção preservada."
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q36",
+      "n": 36,
+      "s": "Paciente de 68 anos, sexo masculino, chega a emergência com queixa de dispneia intensa e tosse produtiva, com expectoração purulenta. Refere que o quadro começou há 01 semana. Informa que sempre tem dispneia aos esforços, mas que houve piora. Tabagista de 02 maços de cigarro/dia desde os 18 anos.\nResponda as questões abaixo marcando a verdadeira. No DPOC temos:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Distúrbio ventilatório obstrutivo e inflamação brônquica."
+        },
+        {
+          "l": "b",
+          "t": "Distúrbio ventilatório restritivo e liberação de histamina."
+        },
+        {
+          "l": "c",
+          "t": "Distúrbio ventilatório obstrutivo e liberação de histamina."
+        },
+        {
+          "l": "d",
+          "t": "Distúrbio ventilatório misto e liberação de histamina."
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q37",
+      "n": 37,
+      "s": "Mulher de 50 anos, dá entrada na emergência com quadro de dispneia há 02 anos, com piora progressiva há 06 meses e piora importante há 72 horas para dispneia em repouso, ortopneia e edema de MMII. Na anamnese, o residente que a atendeu, anotou que ela era natural de Cachoeira e morava em Salvador há 03 anos apenas. Refere ser diabética há 08 anos. Nega etilismo e tabagismo. Ao exame: dispneica, afebril, pele fria. TA= 100/60mmHg, FC: 110bpm, arrítmico por fibrilação atrial, FR: 26irpm. Pescoço: estase de jugulares. ACV: Presença de B3, Sopro Sistólico III/VI em Foco Mitral. AR: presença de crépitos em terços inferiores de ambos hemitóraces. Abd: hepatomegalia dolorosa e macicez móvel presente.\nDo ponto de vista fisiopatológico, marque a alternativa correta em relação as alterações encontradas:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Hepatomegalia dolorosa secundário a isquemia do parênquima"
+        },
+        {
+          "l": "b",
+          "t": "Crépitos em hemitóraces por processo infeccioso secundário a S.pneumoniae"
+        },
+        {
+          "l": "c",
+          "t": "Macicez móvel indicando ascite de grande volume"
+        },
+        {
+          "l": "d",
+          "t": "Sopro sistólico em Foco Mitral secundário a insuficiência mitral"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q38",
+      "n": 38,
+      "s": "Um homem de 52 anos, em pós-operatório recente de artroplastia de quadril, chega ao PS com um quadro clínico que fez o médico plantonista suspeitar de tromboembolismo pulmonar (TEP). Dentre os achados ao exame físico listados abaixo, qual deles está associado com mais frequência ao TEP?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Hiperfonese de B2"
+        },
+        {
+          "l": "b",
+          "t": "4ª bulha"
+        },
+        {
+          "l": "c",
+          "t": "Crépitos pulmonares"
+        },
+        {
+          "l": "d",
+          "t": "Choque circulatório"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q39",
+      "n": 39,
+      "s": "Sobre a fisiopatologia da DOENÇA PULMONAR OBSTRUTIVA CRÔNICA (DPOC), leia as afirmações a seguir e assinale a alternativa correta:\nI) Na DPOC, os achados patológicos fundamentais são a inflamação e o remodelamento das vias aéreas periféricas, mas sem destruição do parênquima pulmonar.\nII) A perda da retração elástica do pulmão e o aumento da resistência das vias aéreas exercem papel importante na limitação crônica ao fluxo aéreo observada na DPOC.\nIII) Alteração na gasometria arterial caracterizada por hipoxemia e hipercarbia é um achado esperado em todo paciente com diagnóstico de DPOC, mesmo nos estágios precoces da doença.\nIV) O distúrbio ventilação/perfusão (V/Q) na DPOC pode ser causado por diversas anormalidades patológicas em diferentes estruturas pulmonares, incluindo vias aéreas, parênquima e vasculatura pulmonar.\nV) A DPOC avançada se associa com anormalidade na troca gasosa, inicialmente hipoxemia e mais tarde, hipoxemia com hipercarbia.",
+      "o": [
+        {
+          "l": "a",
+          "t": "I, II, IV e V apenas"
+        },
+        {
+          "l": "b",
+          "t": "II, IV e V apenas."
+        },
+        {
+          "l": "c",
+          "t": "I, II e V apenas."
+        },
+        {
+          "l": "d",
+          "t": "II, III e IV apenas"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av1.q40",
+      "n": 40,
+      "s": "Paciente masculino, 56 anos, comparece a emergência com queixas de dispneia progressiva há 2 anos, anteriormente aos esforços extra-habituais e há 6 meses vem cursando com piora, apresentando mesmo em repouso. Tem ortopneia e há 3 meses vem cursando com edema progressivo, vespertino em membros inferiores.\nNo início do quadro teve diagnóstico de cardiopatia hipertensiva e vem em uso irregular de medicações.\nMarque a alternativa correta em relação a IC:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Na Insuficiência Cardíaca (IC) os achados de anamnese e exame físico são pouco específicos."
+        },
+        {
+          "l": "b",
+          "t": "O diagnóstico de IC e a classificação de sua gravidade são possíveis apenas após os resultados dos exames laboratoriais."
+        },
+        {
+          "l": "c",
+          "t": "A IC pode ser determinada de acordo com a fração de ejeção (preservada, intermediária e reduzida), a gravidade dos sintomas (classificação funcional da New York Heart Association - NYHA) e o tempo e progressão da doença (diferentes estágios)."
+        },
+        {
+          "l": "d",
+          "t": "O desvio do ictus ao exame físico e o aumento no índice cardiotorácico na radiografia de tórax ocorre em todos os casos."
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
     }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q2",
-   "n": 2,
-   "s": "Paciente de 76 anos, tabagista (carga tabágica: 32 anos/maço), com queixa de tosse produtiva crônica e dispneia progressiva (atualmente MRCm 3) há cerca de 10 anos. O interno do ambulatório de Clínica Médica fez a suspeita diagnóstica de DPOC e solicitou exames complementares. Assinale a alternativa mais correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "A radiografia de tórax é o exame complementar mais importante para o diagnóstico da DPOC."
-    },
-    {
-     "l": "b",
-     "t": "As alterações na espirometria em DPOC são: redução da Capacidade Vital Forçada (CVF), redução do Volume Expiratório do Primeiro segundo (VEF1) e relação VEF1/CVF aumentada."
-    },
-    {
-     "l": "c",
-     "t": "Presença de linhas B de Kerley é um achado frequente em radiografia de tórax de paciente com DPOC."
-    },
-    {
-     "l": "d",
-     "t": "Os achados espirométricos mais importantes para diagnóstico de DPOC são a redução do VEF1 e da relação VEF/CVF."
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q3",
-   "n": 3,
-   "s": "Queda é uma das principais causas de mortalidade em pacientes idosos. Em relação às causas imediatas da morte associada à síndrome de queda, assinale a alternativa correta de maior prevalência e que está mais fortemente associada aos fatores de risco: tabagismo, obesidade e imobilidade.",
-   "o": [
-    {
-     "l": "a",
-     "t": "Sepse de foco pulmonar."
-    },
-    {
-     "l": "b",
-     "t": "Síndrome coronariana aguda."
-    },
-    {
-     "l": "c",
-     "t": "Embolia gordurosa."
-    },
-    {
-     "l": "d",
-     "t": "Tromboembolismo pulmonar."
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q4",
-   "n": 4,
-   "s": "Paciente do sexo feminino, 45 anos, natural de Cachoeira e residente de Salvador há 03 anos, dá entrada na emergência com quadro de dispneia em repouso há 24 horas, ortopneia e edema de MMII. A paciente refere que tem dispneia aos esforços há 02 anos, mas que vem piorando nos últimos 06 meses. Refere ser diabética há 08 anos. Nega etilismo e tabagismo. Ao exame: dispneica, afebril, TA= 100/60mmHg, FC: 110bpm, arrítmico, FR: 26irpm. Pescoço: estase de jugulares. ACV: Presença de B3; sopro sistólico III/VI em foco mitral. Abd: ruídos hidroaéreos presentes, hepatomegalia dolorosa. O residente solicitou ECG, RX de tórax e outros exames laboratoriais.\nQual o exame de imagem a ser solicitado para completar a investigação?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Cineangiocoronografia"
-    },
-    {
-     "l": "b",
-     "t": "Ecocardiograma bidimensional com doppler"
-    },
-    {
-     "l": "c",
-     "t": "Duplex scan de carótidas"
-    },
-    {
-     "l": "d",
-     "t": "Tomografia de tórax com contraste"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q5",
-   "n": 5,
-   "s": "Marque a alternativa correta",
-   "o": [
-    {
-     "l": "a",
-     "t": "Na Insuficiência Cardíaca (IC) os achados de anamnese e exame físico são pouco específicos."
-    },
-    {
-     "l": "b",
-     "t": "O diagnóstico de IC e a classificação de sua gravidade são possíveis apenas após os resultados dos exames laboratoriais."
-    },
-    {
-     "l": "c",
-     "t": "O desvio do ictus ao exame físico e o aumento no índice cardiotorácico na radiografia de tórax ocorre em todos os casos."
-    },
-    {
-     "l": "d",
-     "t": "A IC pode ser determinada de acordo com a fração de ejeção (preservada, intermediária e reduzida), a gravidade dos sintomas (classificação funcional da New York Heart Association - NYHA) e o tempo e progressão da doença (diferentes estágios)."
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q6",
-   "n": 6,
-   "s": "Segundo os critérios de Framingham para avaliação diagnóstica de insuficiência cardíaca, são considerados critérios maiores:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Dispneia paroxística noturna, turgência jugular a 45 graus, dor torácica ventilatório dependente"
-    },
-    {
-     "l": "b",
-     "t": "Cianose de extremidades, edema de tornozelo bilateralmente e dispneia aos mínimos esforços."
-    },
-    {
-     "l": "c",
-     "t": "Edema de tornozelo bilateralmente, dispneia aos mínimos esforços e arritmias cardíacas."
-    },
-    {
-     "l": "d",
-     "t": "Presença de B3, cardiomegalia e dispneia paroxística noturna."
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q7",
-   "n": 7,
-   "s": "Uma mulher de 60 anos, portadora de miocardiopatia chagásica avançada é atendida na UBS. Sua radiografia de tórax em PA, além da cardiomegalia, também evidenciou outras alterações nos campos pulmonares secundárias à insuficiência ventricular esquerda, entre elas as linhas \"B\" de Kerley. Podemos afirmar sobre essas linhas:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Indicam congestão dos septos interlobulares, por congestão e dilatação dos vasos linfáticos pulmonares."
-    },
-    {
-     "l": "b",
-     "t": "Indicam edema por congestão das paredes de brônquios e bronquíolos."
-    },
-    {
-     "l": "c",
-     "t": "Indicam o fenômeno denominado “cefalização” da trama vascular pulmonar."
-    },
-    {
-     "l": "d",
-     "t": "Indicam congestão dos alvéolos."
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q8",
-   "n": 8,
-   "s": "Mulher de 23 anos de idade, previamente hígida, chegou no PS com quadro de dispneia há 2 horas acompanhada de dor torácica. Nega tosse e febre. Ao exame: Bom estado geral, corada, afebril, acianótica, orientada, vígil. Pulmões: roncos esparsos, FR=30 ipm, saturando 92%, RCR em 2T, BNF, FC=120 bpm, PA= 100/80mmHg, membros inferiores sem edemas. Calculado o escore de Wells que foi considerado de baixa probabilidade, qual a investigação mais adequada neste momento?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Cintilografia ventilação-perfusão."
-    },
-    {
-     "l": "b",
-     "t": "Dosar D-dímero."
-    },
-    {
-     "l": "c",
-     "t": "Angio TC de tórax."
-    },
-    {
-     "l": "d",
-     "t": "Ecocardiograma, troponina e BNP."
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q9",
-   "n": 9,
-   "s": "Mulher de 50 anos, dá entrada na emergência com quadro de dispneia há 02 anos, com piora progressiva há 06 meses e piora importante há 72 horas para dispneia em repouso, ortopneia e edema de MMII. Na anamnese, o residente que a atendeu, anotou que ela era natural de Cachoeira e morava em Salvador há 03 anos apenas. Refere ser diabética há 08 anos. Nega etilismo e tabagismo. Ao exame: dispneica, afebril, pele fria. TA= 100/60mmHg, FC: 110bpm, arrítmico por fibrilação atrial, FR: 26irpm. Pescoço: estase de jugulares. ACV: Presença de B3; Sopro Sistólico III/VI em Foco Mitral. AR: presença de crépitos em terços inferiores de ambos hemitóraces. Abd: hepatomegalia dolorosa e macicez móvel presente.\nDo ponto de vista fisiopatológico, como explicar a presença de crépitos e da hepatomegalia dolorosa? Marque a alternativa correta",
-   "o": [
-    {
-     "l": "a",
-     "t": "Crépitos: insuficiência ventricular direita; Hepatomegalia: insuficiência ventricular direita"
-    },
-    {
-     "l": "b",
-     "t": "Crépitos: insuficiência ventricular esquerda; Hepatomegalia: insuficiência ventricular esquerda"
-    },
-    {
-     "l": "c",
-     "t": "Crépitos: insuficiência ventricular esquerda; Hepatomegalia: insuficiência ventricular direita"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q10",
-   "n": 10,
-   "s": "Mulher de 50 anos, dá entrada na emergência com quadro de dispneia há 02 anos, com piora progressiva há 06 meses e piora importante há 72 horas para dispneia em repouso, ortopneia e edema de MMII. Na anamnese, o residente que a atendeu, anotou que ela era natural de Cachoeira e morava em Salvador há 03 anos apenas. Refere ser diabética há 08 anos. Nega etilismo e tabagismo. Ao exame: dispneica, afebril, pele fria. TA= 100/60mmHg, FC: 110bpm, arrítmico por fibrilação atrial, FR: 26irpm. Pescoço: estase de jugulares. ACV: Presença de B3; Sopro Sistólico III/VI em Foco Mitral. AR: presença de crépitos em terços inferiores de ambos hemitóraces. Abd: hepatomegalia dolorosa e macicez móvel presente.\nPara o plano diagnóstico de imagem dessa paciente, qual a melhor escolha dentre as opções abaixo:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Radiografia de tórax e Angio ressonância"
-    },
-    {
-     "l": "b",
-     "t": "Radiografia de tórax e Angio TC"
-    },
-    {
-     "l": "c",
-     "t": "Radiografia de tórax e Ecocardiograma transesofágico"
-    },
-    {
-     "l": "d",
-     "t": "Radiografia de tórax e Ecocardiograma transtorácico bidimensional"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q11",
-   "n": 11,
-   "s": "Paciente de 45 anos, realizou cirurgia de plástica abdominal há 7 dias e há 3 dias vem apresentando dispneia moderada e dor ventilatório dependente na base posterior do HTD. Refere que também apresentou hemoptoico. É hipertensa há 5 anos, nega DM. Paciente fumou por 8 anos/maço\nPA 120 x 85 mmHg. P 90 bpm regular. Saturação 94% IMC 30\nPositivo ao exame físico: Crepitos na base pulmonar D. Presença de hiperfonese da segunda bulha em FP . Edema em panturrilha E.\nPaciente foi para a emergência de um hospital em Salvador e a plantonista suspeitou de TVP e TEP.\nQual o exame que deverá ser realizado que tem maior rendimento, sensibilidade e especificidade?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Níveis de troponina, (BNP) e de pró-BNP."
-    },
-    {
-     "l": "b",
-     "t": "Angiotomografia pulmonar."
-    },
-    {
-     "l": "c",
-     "t": "Radiografia do tórax associado a um ecocardiograma."
-    },
-    {
-     "l": "d",
-     "t": "Ecocardiograma associado a um ECG."
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q12",
-   "n": 12,
-   "s": "Paciente de 45 anos, realizou cirurgia de plástica abdominal há 7 dias e há 3 dias vem apresentando dispneia moderada e dor ventilatório dependente na base posterior do HTD. Refere que também apresentou hemoptoico. É hipertensa há 5 anos, nega DM. Paciente fumou por 8 anos/maço\nPA 120 x 85 mmHg. P 90 bpm regular. Saturação 94% IMC 30\nPositivo ao exame físico: Crepitos na base pulmonar D. Presença de hiperfonese da segunda bulha em FP . Edema em panturrilha E.\nPaciente foi para a emergência de um hospital em Salvador e a plantonista suspeitou de TVP e TEP.\nEm relação a fisiopatologia do edema na panturrilha pode-se afirmar:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Imobilidade e a Tríade de Wirchow são fatores de risco."
-    },
-    {
-     "l": "b",
-     "t": "A causa mais provável foi a hipertensão associado ao tabagismo"
-    },
-    {
-     "l": "c",
-     "t": "Paciente tem uma coagulopatia."
-    },
-    {
-     "l": "d",
-     "t": "A causa do provável trombo em MMII foi o IMC"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q13",
-   "n": 13,
-   "s": "Paciente de 45 anos, realizou cirurgia de plástica abdominal há 7 dias e há 3 dias vem apresentando dispneia moderada e dor ventilatório dependente na base posterior do HTD. Refere que também apresentou hemoptoico. É hipertensa há 5 anos, nega DM. Paciente fumou por 8 anos/maço\nPA 120 x 85 mmHg. P 90 bpm regular. Saturação 94% IMC 30\nPositivo ao exame físico: Crepitos na base pulmonar D. Presença de hiperfonese da segunda bulha em FP . Edema em panturrilha E.\nPaciente foi para a emergência de um hospital em Salvador e a plantonista suspeitou de TVP e TEP.\nQual a causa da hiperfonese da 2º no FP e da hipoxemia?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Tamponamento cardíaco e Pneumotórax."
-    },
-    {
-     "l": "b",
-     "t": "Hipertensão arterial sistêmica e ICC."
-    },
-    {
-     "l": "c",
-     "t": "Hipertensão pulmonar arterial e efeito shunt."
-    },
-    {
-     "l": "d",
-     "t": "Edema pulmonar e congestão."
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q14",
-   "n": 14,
-   "s": "Em relação aos exames utilizados para avaliação da IC marque a alternativa correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "O ECG avalia sinais de cardiopatia estrutural tipo hipertrofia de VE e fibrose miocárdica"
-    },
-    {
-     "l": "b",
-     "t": "A ressonância informa sobre distúrbios de condução"
-    },
-    {
-     "l": "c",
-     "t": "A cintilografia miocárdica informa sobre volume cardíaco"
-    },
-    {
-     "l": "d",
-     "t": "Para o diagnóstico da fibrilação atrial o método de escolha e o ecocardiograma"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q15",
-   "n": 15,
-   "s": "Sobre a DOENÇA PULMONAR OBSTRUTIVA CRÔNICA (DPOC), leia as afirmações a seguir e assinale a alternativa correta:\nI) A DPOC é caracterizada como doença que cursa com limitação crônica ao fluxo aéreo totalmente reversível após uso de broncodilatador.\nII) Na fisiopatologia da DPOC, o processo inflamatório da mucosa brônquica induzido por inalação tabaco e outros agentes gera edema de mucosa e hipersecreção ocasionando aumento de resistência nas vias aéreas.\nIII) O diagnóstico da DPOC deve ser confirmado apenas pelo quadro clínico de tosse crônica e dispneia, sem necessidade de exames complementares.\nIV) A gasometria arterial com hipoxemia e hipercarbia são observadas em casos mais avançados de DPOC, podendo ser normal em estágios mais precoces da doença.\nV) O exame complementar mais importante para confirmar DPOC é a espirometria.",
-   "o": [
-    {
-     "l": "a",
-     "t": "II, III e IV apenas"
-    },
-    {
-     "l": "b",
-     "t": "II, IV e V apenas."
-    },
-    {
-     "l": "c",
-     "t": "I, II e V apenas."
-    },
-    {
-     "l": "d",
-     "t": "I, II, IV e V apenas"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q16",
-   "n": 16,
-   "s": "Sobre a fisiopatologia da DOENÇA PULMONAR OBSTRUTIVA CRÔNICA (DPOC), leia as afirmações a seguir e assinale a alternativa correta:\nI) A DPOC é caracterizada como doença que cursa com limitação crônica ao fluxo aéreo totalmente reversível após uso de broncodilatador.\nII) Na fisiopatologia da DPOC, o processo inflamatório da mucosa brônquica induzido por inalação tabaco e outros agentes gera edema de mucosa e hipersecreção ocasionando aumento de resistência nas vias aéreas.\nIII) O desequilíbrio do sistema proteases/antiproteases na DPOC (componente enfisema) gera destruição parenquimatosa de espaços aéreos distais (paredes alveolares) com perda da retração elástica pulmonar.\nIV) Os achados na gasometria arterial com hipoxemia e hipercarbia são observados em pacientes com diagnóstico de DPOC nos estágios mais tardios da doença.\nV) A inalação de fumaça de cigarro é o único desencadeador do processo inflamatório crônico das vias aéreas envolvido na fisiopatologia da DPOC.\nMarque a alternativa correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "I, III e V apenas"
-    },
-    {
-     "l": "b",
-     "t": "I, II, IV e V apenas"
-    },
-    {
-     "l": "c",
-     "t": "II, III e IV apenas"
-    },
-    {
-     "l": "d",
-     "t": "I, III e IV apenas"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q17",
-   "n": 17,
-   "s": "João, 19 anos, pardo, estudante. Procurou médico por conta de dispneia aos esforços, escarros hemáticos, tosse e também referiu poliartrite migratória. Refere ter tido vários episódios de amigdalite na infância. Ao exame, o médico um sopro cardíaco diastólico em foco mitral e pulso arrítmico.\nQual a alteração que está na base fisiopatológica da FA neste caso? (0,5)",
-   "o": [
-    {
-     "l": "a",
-     "t": "Estenose tricúspide"
-    },
-    {
-     "l": "b",
-     "t": "Estenose mitral"
-    },
-    {
-     "l": "c",
-     "t": "Insuficiência mitral"
-    },
-    {
-     "l": "d",
-     "t": "Insuficiência tricúspide"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q18",
-   "n": 18,
-   "s": "João, 19 anos, pardo, estudante. Procurou médico por conta de dispneia aos esforços, escarros hemáticos, tosse e também referiu poliartrite migratória. Refere ter tido vários episódios de amigdalite na infância. Ao exame, o médico um sopro cardíaco diastólico em foco mitral e pulso arrítmico.\nQual escala, e quantos critérios, devem ser utilizados para confirmar sua suspeita clínica para esse paciente? (0,5)",
-   "o": [
-    {
-     "l": "a",
-     "t": "Jones, 02 maiores"
-    },
-    {
-     "l": "b",
-     "t": "Jones, 01 menor e 01 maior"
-    },
-    {
-     "l": "c",
-     "t": "Framingham, 02 menores"
-    },
-    {
-     "l": "d",
-     "t": "Framingham, 02 maiores"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q19",
-   "n": 19,
-   "s": "Em relação Probabilidade pré-teste de Tromboembolismo pulmonar de (Wells) qual deste parâmetro não é incluído?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Sinais e sintomas de TVP, Ausência de diagnóstico diferencial mais provável."
-    },
-    {
-     "l": "b",
-     "t": "Imobilização ou cirurgia nas últimas 4 semanas."
-    },
-    {
-     "l": "c",
-     "t": "Hemoptise, Neoplasia ativa."
-    },
-    {
-     "l": "d",
-     "t": "HAS, DM e tabagismo."
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q20",
-   "n": 20,
-   "s": "Paula, 30 anos, doméstica, queixa-se de dispneia e dor torácica à direita há 03 horas, de início súbito. Ao exame físico foi evidenciado varizes de membros inferiores. Nunca teve episódio como esse antes. Faz uso de anticoncepcional oral.\nEsse caso teve sua probabilidade avaliada. Assinale a opção correta acerca do raciocínio diagnóstico para situações outras que têm a mesma suspeita, mas probabilidades diferentes. (0,5)",
-   "o": [
-    {
-     "l": "a",
-     "t": "A gasometria arterial raramente apresenta alterações no nível de CO2"
-    },
-    {
-     "l": "b",
-     "t": "A radiografia de tórax é de pouca valia"
-    },
-    {
-     "l": "c",
-     "t": "A presença de síncope, hipotensão, cianose e hipoxemia sugere quadro grave, de envolvimento maciço."
-    },
-    {
-     "l": "d",
-     "t": "O diagnóstico é clínico e não exige a identificação do evento"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q21",
-   "n": 21,
-   "s": "Sobre a fisiopatologia da insuficiência cardíaca congestiva (IC), é correto afirmar, EXCETO:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Tireotoxicose pode levar a IC com baixo débito cardíaco"
-    },
-    {
-     "l": "b",
-     "t": "A dispneia paroxística noturna ocorre no paciente com IC porque, ao se deitar, reduz o retorno venoso e pode ocorrer congestão pulmonar"
-    },
-    {
-     "l": "c",
-     "t": "A IC pode ser causada por alteração da função sistólica, produz redução do volume sistólico ou alteração do enchimento ventricular"
-    },
-    {
-     "l": "d",
-     "t": "Na IC com fibrilação atrial não se encontra quarta bulha"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q22",
-   "n": 22,
-   "s": "Paula, 30 anos, doméstica, queixa-se de dispneia e dor torácica à direita há 03 horas, de início súbito. Ao exame físico foi evidenciado varizes de membros inferiores. Nunca teve episódio como esse antes. Faz uso de anticoncepcional oral.\nEm relação ao exame físico da paciente descrita, ao fazer a dorsiflexão do pé, ela referiu dor. Qual o nome desse sinal? (0,5)",
-   "o": [
-    {
-     "l": "a",
-     "t": "Dumphy"
-    },
-    {
-     "l": "b",
-     "t": "Kallás"
-    },
-    {
-     "l": "c",
-     "t": "Murphy"
-    },
-    {
-     "l": "d",
-     "t": "Homans"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q23",
-   "n": 23,
-   "s": "Paula, 30 anos, doméstica, queixa-se de dispneia e dor torácica à direita há 03 horas, de início súbito. Ao exame físico foi evidenciado varizes de membros inferiores. Nunca teve episódio como esse antes. Faz uso de anticoncepcional oral.\nDe acordo com o escore de Wells qual a probabilidade e a investigação diagnóstica mais adequada neste momento? (0,5)",
-   "o": [
-    {
-     "l": "a",
-     "t": "Baixa, dosar D-dímero"
-    },
-    {
-     "l": "b",
-     "t": "Alta, fazer cintilografia ventilação-perfusão"
-    },
-    {
-     "l": "c",
-     "t": "Baixa, fazer ecocardiograma, troponina e BNP"
-    },
-    {
-     "l": "d",
-     "t": "Baixa, fazer angio TC de tórax"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q24",
-   "n": 24,
-   "s": "Como vimos na Simulação, sobre a fisiopatologia da tosse, assinale a única alternativa correta: (0,25)",
-   "o": [
-    {
-     "l": "a",
-     "t": "A tosse aguda é um dos alertas para suspeição de tuberculose pulmonar"
-    },
-    {
-     "l": "b",
-     "t": "A tosse é decorrente de um reflexo simples, sendo o controle voluntário o mais importante"
-    },
-    {
-     "l": "c",
-     "t": "As principais causas de tosse crônica podem ter em comum o envolvimento inflamatório nas vias aéreas"
-    },
-    {
-     "l": "d",
-     "t": "Os receptores eferentes estão distribuídos por brônquios e alvéolos, o que provoca tosse nas pneumonias"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q25",
-   "n": 25,
-   "s": "O escore de Wells é um modelo de predição clínica, baseado em sinais e sintomas, fatores de risco e diagnósticos alternativos, que estima a probabilidade pré-teste para TEP.\nBaseado neste conhecimento marque a alternativa correta em relação aos casos clínicos abaixo que tem possibilidade de complicar com TEP:\nI- Paciente 65 anos, masculino, internado durante 3 dias para ressecção de próstata por diagnóstico de neoplasia.\nII- Paciente feminina, 32 anos, trabalha em cal center num turno de 8 horas seguidas. Faz uso de anticoncepcional desde 18 anos. Sem queixas\nIII- Paciente feminina, portadora de miocardiopatia chagásica. Foi admitida na enfermaria e o residente identificou ausência de ritmo de base, com amplitude variável de pulso.\nIV- Paciente masculino, 28 anos, com queixas de pirose e regurgitação cerca de 3x/semana há 3 meses. Exame físico sem alterações\nV- Paciente 48 anos, masculino, internado em CTI com suspeita de sepsis. Fez uso de antibioticoterapia venosa por 14 dias e teve alta melhorado.",
-   "o": [
-    {
-     "l": "a",
-     "t": "Apenas I, II, III e V são corretas"
-    },
-    {
-     "l": "b",
-     "t": "Todas são corretas"
-    },
-    {
-     "l": "c",
-     "t": "Apenas II, III , IV  e V são corretas"
-    },
-    {
-     "l": "d",
-     "t": "Apenas I, II e III são corretas"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q26",
-   "n": 26,
-   "s": "Paciente 68 anos, com quadro de dispneia e tosse crônicas há cerca de 20 anos. Feito suspeita diagnóstica de enfisema pulmonar. Em relação diagnóstico marque as alternativas corretas:\nI- A história clínica e exame físico são a base para o diagnóstico\nII- A espirometria deverá demonstrar disturbio restritivo\nIII- A radiografia do tórax deverá mostrar hipertransparência e retificação das cúpulas frênicas\nIV- A espirometria deve modificar após uso de broncodilatador",
-   "o": [
-    {
-     "l": "a",
-     "t": "I, II e III estão corretas"
-    },
-    {
-     "l": "b",
-     "t": "I e III estão corretas"
-    },
-    {
-     "l": "c",
-     "t": "I, III e IV estão corretas"
-    },
-    {
-     "l": "d",
-     "t": "Todas estão corretas"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q27",
-   "n": 27,
-   "s": "O quadro clínico de tromboembolismo pulmonar é potencialmente fatal nas primeiras horas de ocorrência de um evento agudo. Portanto, é muito importante identificar condições clínicas que predisponham o paciente a desenvolver o problema e os elementos que compõem os condicionantes básicos da trombogênese aguda, os quais incluem\nI- estase do fluxo venoso; II- inflamação; III- lesão endotelial; IV- estado de hipercoagulabilidade; V - queda da imunidade.\nA quantidade de itens corretos acima é:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Todos os itens"
-    },
-    {
-     "l": "b",
-     "t": "4 itens"
-    },
-    {
-     "l": "c",
-     "t": "2 itens"
-    },
-    {
-     "l": "d",
-     "t": "3 itens"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q28",
-   "n": 28,
-   "s": "Assinale a opção correta acerca do diagnóstico de tromboembolismo pulmonar agudo:",
-   "o": [
-    {
-     "l": "a",
-     "t": "O diagnóstico é clínico e não exige a identificação do evento tromboembólico."
-    },
-    {
-     "l": "b",
-     "t": "O aumento da concentração plasmática de dímeros D tem alta especificidade para o diagnóstico."
-    },
-    {
-     "l": "c",
-     "t": "A radiografia de tórax é de pouca valia, pois raramente indica achados sugestivos de tromboembolismo pulmonar."
-    },
-    {
-     "l": "d",
-     "t": "A presença de síncope, hipotensão, cianose e hipoxemia sugere tromboembolismo maciço."
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q29",
-   "n": 29,
-   "s": "Em relação a insuficiência cardíaca analise as alternativas abaixo e marque a alternativa correta:\nIMulher, 54 anos, comparece a consulta clínica com queixas de dispneia progressiva há 8 meses e há 15 dias passou a apresentar edema em membros inferiores. Sabe ser hipertensa há 20 anos e faz uso irregular de losartan e hidroclorotiazida. Ao exame: Estase de jugulares a 45o, Pulso radial de 68bpm, débil , creptos em bases pulmonares, ictus no 6o. EIE pouco impulsivo, para fora da LMC cerca de 2,0cm, SS grau III/VI em FM com irradiação para axila, B3, hepatomegalia dolorosa, edema em membros inferiores até joelho\nFeito SD de Insuficiência cardíaca congestiva secundário a cardiopatia hipertensiva.\nMarque a alternativa correta:\nI- A B3 pode ser gerada devido a hipertrofia do VE pela hipertensão\nII- A estase de jugular é devido a insuficiência ventricular esquerda\nIII- O sopro no foco mitral é devido a insuficiência mitral\nIV- Os creptos em bases sugerem espessamento de parede dos bronquios\nV- A hepatomegalia dolorosa traduz congestão passiva crônica do fígado",
-   "o": [
-    {
-     "l": "a",
-     "t": "Apenas I, III e V"
-    },
-    {
-     "l": "b",
-     "t": "Apenas II, III e IV"
-    },
-    {
-     "l": "c",
-     "t": "Apenas II, III, IV e V"
-    },
-    {
-     "l": "d",
-     "t": "Apenas I, II e III"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q30",
-   "n": 30,
-   "s": "Homem, 63 anos, portador de HAS em uso irregular de medicação, vem ao consultório com queixas de dispneia aos médios esforços há 1 ano e que progrediu para pequenos esforços há três meses, associada à dispneia paroxística noturna e ortopneia, além de tosse seca e edema de membros inferiores. Ao exame físico: FC = 123 bpm arrítmico; P- 100bpm arrítmico com variação de amplitude; PA= 110X76mmHg; turgência jugular a 30°; B3; estertores crepitantes em 1/3 médio bilateralmente no tórax; hepatomegalia a 3cm do rebordo costal direito.\nECG evidencia ritmo de fibrilação atrial e Bloqueio Completo de Ramo Esquerdo.\nECO evidencia hipocinesia difusa do ventrículo esquerdo e fração de ejeção de 29%, além de dilatação das quatro câmaras cardíacas.\nAssinale a alternativa correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Pelos achados do Eocardiograma pode-se afirmar que o paciente tem cardiopatia hipertensiva"
-    },
-    {
-     "l": "b",
-     "t": "A fibrilação atrial pode ter contribuído para a descompensação da IC neste caso."
-    },
-    {
-     "l": "c",
-     "t": "Pela Classificação da NYHA, trata-se de paciente com IC classe funcional IV"
-    },
-    {
-     "l": "d",
-     "t": "Este paciente pode ser descrito como um caso de IC com fração de ejeção preservada."
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q31",
-   "n": 31,
-   "s": "Paciente de 68 anos, sexo masculino, chega a emergência com queixa de dispneia intensa e tosse produtiva, com expectoração purulenta. Refere que o quadro começou há 01 semana. Informa que sempre tem dispneia aos esforços, mas que houve piora. Tabagista de 02 maços de cigarro/dia desde os 18 anos.\nResponda as questões abaixo marcando a verdadeira. No DPOC temos:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Distúrbio ventilatório obstrutivo e inflamação brônquica."
-    },
-    {
-     "l": "b",
-     "t": "Distúrbio ventilatório restritivo e liberação de histamina."
-    },
-    {
-     "l": "c",
-     "t": "Distúrbio ventilatório obstrutivo e liberação de histamina."
-    },
-    {
-     "l": "d",
-     "t": "Distúrbio ventilatório misto e liberação de histamina."
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q32",
-   "n": 32,
-   "s": "Mulher de 50 anos, dá entrada na emergência com quadro de dispneia há 02 anos, com piora progressiva há 06 meses e piora importante há 72 horas para dispneia em repouso, ortopneia e edema de MMII. Na anamnese, o residente que a atendeu, anotou que ela era natural de Cachoeira e morava em Salvador há 03 anos apenas. Refere ser diabética há 08 anos. Nega etilismo e tabagismo. Ao exame: dispneica, afebril, pele fria. TA= 100/60mmHg, FC: 110bpm, arrítmico por fibrilação atrial, FR: 26irpm. Pescoço: estase de jugulares. ACV: Presença de B3, Sopro Sistólico III/VI em Foco Mitral. AR: presença de crépitos em terços inferiores de ambos hemitóraces. Abd: hepatomegalia dolorosa e macicez móvel presente.\nDo ponto de vista fisiopatológico, marque a alternativa correta em relação as alterações encontradas:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Hepatomegalia dolorosa secundário a isquemia do parênquima"
-    },
-    {
-     "l": "b",
-     "t": "Crépitos em hemitóraces por processo infeccioso secundário a S.pneumoniae"
-    },
-    {
-     "l": "c",
-     "t": "Macicez móvel indicando ascite de grande volume"
-    },
-    {
-     "l": "d",
-     "t": "Sopro sistólico em Foco Mitral secundário a insuficiência mitral"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q33",
-   "n": 33,
-   "s": "Um homem de 52 anos, em pós-operatório recente de artroplastia de quadril, chega ao PS com um quadro clínico que fez o médico plantonista suspeitar de tromboembolismo pulmonar (TEP). Dentre os achados ao exame físico listados abaixo, qual deles está associado com mais frequência ao TEP?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Hiperfonese de B2"
-    },
-    {
-     "l": "b",
-     "t": "4ª bulha"
-    },
-    {
-     "l": "c",
-     "t": "Crépitos pulmonares"
-    },
-    {
-     "l": "d",
-     "t": "Choque circulatório"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q34",
-   "n": 34,
-   "s": "Sobre a fisiopatologia da DOENÇA PULMONAR OBSTRUTIVA CRÔNICA (DPOC), leia as afirmações a seguir e assinale a alternativa correta:\nI) Na DPOC, os achados patológicos fundamentais são a inflamação e o remodelamento das vias aéreas periféricas, mas sem destruição do parênquima pulmonar.\nII) A perda da retração elástica do pulmão e o aumento da resistência das vias aéreas exercem papel importante na limitação crônica ao fluxo aéreo observada na DPOC.\nIII) Alteração na gasometria arterial caracterizada por hipoxemia e hipercarbia é um achado esperado em todo paciente com diagnóstico de DPOC, mesmo nos estágios precoces da doença.\nIV) O distúrbio ventilação/perfusão (V/Q) na DPOC pode ser causado por diversas anormalidades patológicas em diferentes estruturas pulmonares, incluindo vias aéreas, parênquima e vasculatura pulmonar.\nV) A DPOC avançada se associa com anormalidade na troca gasosa, inicialmente hipoxemia e mais tarde, hipoxemia com hipercarbia.",
-   "o": [
-    {
-     "l": "a",
-     "t": "I, II, IV e V apenas"
-    },
-    {
-     "l": "b",
-     "t": "II, IV e V apenas."
-    },
-    {
-     "l": "c",
-     "t": "I, II e V apenas."
-    },
-    {
-     "l": "d",
-     "t": "II, III e IV apenas"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av1.q35",
-   "n": 35,
-   "s": "Paciente masculino, 56 anos, comparece a emergência com queixas de dispneia progressiva há 2 anos, anteriormente aos esforços extra-habituais e há 6 meses vem cursando com piora, apresentando mesmo em repouso. Tem ortopneia e há 3 meses vem cursando com edema progressivo, vespertino em membros inferiores.\nNo início do quadro teve diagnóstico de cardiopatia hipertensiva e vem em uso irregular de medicações.\nMarque a alternativa correta em relação a IC:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Na Insuficiência Cardíaca (IC) os achados de anamnese e exame físico são pouco específicos."
-    },
-    {
-     "l": "b",
-     "t": "O diagnóstico de IC e a classificação de sua gravidade são possíveis apenas após os resultados dos exames laboratoriais."
-    },
-    {
-     "l": "c",
-     "t": "A IC pode ser determinada de acordo com a fração de ejeção (preservada, intermediária e reduzida), a gravidade dos sintomas (classificação funcional da New York Heart Association - NYHA) e o tempo e progressão da doença (diferentes estágios)."
-    },
-    {
-     "l": "d",
-     "t": "O desvio do ictus ao exame físico e o aumento no índice cardiotorácico na radiografia de tórax ocorre em todos os casos."
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  }
- ]
+  ]
 }

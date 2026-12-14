@@ -109,6 +109,31 @@
   {
    "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q5",
    "n": 5,
+   "s": "Em relação aos dados antropométricos e dados vitais, assinale as opções verdadeira ou falsas.\na) O IMC é um dado de antropometria pouco utilizado na avaliação inicial do paciente. ( )\nb) A frequência respiratória aumentada (acima de 20 ipm) é chamada taquipnéia. ( )\nc) A medida da circunferência abdominal está diretamente relacionada com doenças cardiovasculares.( )\nd) Os dados vitais apenas compreendem pulso radial, pressão arterial e frequência respiratória. ( )",
+   "o": [
+    {
+     "l": "a",
+     "t": "F F V F"
+    },
+    {
+     "l": "b",
+     "t": "F V V V"
+    },
+    {
+     "l": "c",
+     "t": "V V V F"
+    },
+    {
+     "l": "d",
+     "t": "F V V F"
+    }
+   ],
+   "g": "d",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q6",
+   "n": 6,
    "s": "Em relação ao exame das características de elasticidade e turgor da pele, assinale a alternativa correta:",
    "o": [
     {
@@ -132,8 +157,8 @@
    "a": "Semiologia"
   },
   {
-   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q6",
-   "n": 6,
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q7",
+   "n": 7,
    "s": "Assinale a alternativa que mais adequadamente representa os dados vitais que devem ser aferidos no exame físico de seu paciente:",
    "o": [
     {
@@ -157,8 +182,8 @@
    "a": "Semiologia"
   },
   {
-   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q7",
-   "n": 7,
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q8",
+   "n": 8,
    "s": "Para que a medida da pressão arterial (PA) seja confiável, alguns aspectos devem ser lembrados. Assinale a alternativa correta:",
    "o": [
     {
@@ -182,8 +207,8 @@
    "a": "Semiologia"
   },
   {
-   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q8",
-   "n": 8,
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q9",
+   "n": 9,
    "s": "As lesões elementares de pele com alteração de coloração e sem alteração de relevo são denominadas de:",
    "o": [
     {
@@ -207,8 +232,8 @@
    "a": "Semiologia"
   },
   {
-   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q9",
-   "n": 9,
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q10",
+   "n": 10,
    "s": "Em relação à técnica de aferição da pressão arterial (PA), assinale a alternativa correta:",
    "o": [
     {
@@ -232,8 +257,8 @@
    "a": "Semiologia"
   },
   {
-   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q10",
-   "n": 10,
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q11",
+   "n": 11,
    "s": "O aspecto geral compreende o início do exame físico, no qual o médico tem a sua primeira impressão do paciente. Analise se as afirmações abaixo são verdadeiras (V) ou falsas (F). Assinale a alternativa correta que representa a sequência de V ou F:\na) Estado geral e nutricional são classificados como: bom, regular ou mau (também descrito como péssimo ou precário). ( )\nb) O tipo de fácies é avaliado em aspecto geral, assim como atitude do paciente. ( )\nc) No exame físico do paciente, o biotipo é geralmente descrito no tópico de dados antropométricos. ( )\nd) O nível de consciência é avaliado somente no exame físico neurológico. ( )\ne) A fácies caraterística de uma doença é descrita como atípica. ( )",
    "o": [
     {
@@ -257,8 +282,8 @@
    "a": "Semiologia"
   },
   {
-   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q11",
-   "n": 11,
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q12",
+   "n": 12,
    "s": "Em relação à Queixa Principal (QP), assinale a alternativa mais correta:",
    "o": [
     {
@@ -282,8 +307,58 @@
    "a": "Semiologia"
   },
   {
-   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q12",
-   "n": 12,
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q13",
+   "n": 13,
+   "s": "O exame do pulso arterial permite contar a frequência cardíaca, determinar seu ritmo, avaliar sua amplitude. Com relação a esses critérios assinale as opções verdadeira ou falsas.\na) Consideramos bradicardia quando a frequência cardíaca está abaixo de 60 bpm ( )\nb) A identificação do pulso radial deve ser realizada com a polpa digital dos dedos indicador e médio. ( )\nc) A fibrilação atrial só é identificada pela ausculta cardíaca, não sendo percebida no exame de pulso ( )\nd) Ao examinar o pulso radial, algumas características devem ser observadas, como: frequência, amplitude e ritmo.( )",
+   "o": [
+    {
+     "l": "a",
+     "t": "V V F V"
+    },
+    {
+     "l": "b",
+     "t": "F F V F"
+    },
+    {
+     "l": "c",
+     "t": "V V V V"
+    },
+    {
+     "l": "d",
+     "t": "V V F F"
+    }
+   ],
+   "g": "a",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q14",
+   "n": 14,
+   "s": "Sobre o exame da pele e anexos, assinale as opções verdadeira ou falsas.\na) As etapas do exame da pele são inspeção, palpação e exame com lupa.( )\nb) As lesões de pele com alteração de cor sem alteração de relevo são chamadas de mancha e mácula. ( )\nc) As lesões sólidas são divididas em pústulas e hematomas. ( )\nd) Dentre as características da pele avaliadas na palpação, encontram-se temperatura, textura, turgor / elasticidade. ( )",
+   "o": [
+    {
+     "l": "a",
+     "t": "V F F F"
+    },
+    {
+     "l": "b",
+     "t": "F F V F"
+    },
+    {
+     "l": "c",
+     "t": "V F V F"
+    },
+    {
+     "l": "d",
+     "t": "F V F V"
+    }
+   ],
+   "g": "d",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q15",
+   "n": 15,
    "s": "Você avaliou os dados antropométricos de seu paciente e anotou no prontuário: “Peso: 94,6 Kg; Altura: 1,58m”. Agora, calcule o IMC (expresse o número com uma casa decimal) e responda a alternativa correta:",
    "o": [
     {
@@ -307,8 +382,33 @@
    "a": "Semiologia"
   },
   {
-   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q13",
-   "n": 13,
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q16",
+   "n": 16,
+   "s": "Em relação a Aspecto Geral, correlacione a coluna da direita e da esquerda e assinale a alternativa correta dessa correlação.\n\nA) Estado geral\nB) Fácies\nC) Biotipo\nD) Nível de Consciência\nE) Atitude\n\n1) Atípica, mixedematosa, hipocrática\n2) Alerta, obnubilado, comatoso\n3) Ativa, passiva\n4) Normolíneo, brevelíneo, longelíneo\n5) Bom, regular e péssimo",
+   "o": [
+    {
+     "l": "a",
+     "t": "A5 B1 C4 D2 E3"
+    },
+    {
+     "l": "b",
+     "t": "A1 B2 C4 D5 E3"
+    },
+    {
+     "l": "c",
+     "t": "A5 B1 C4 D3 E2"
+    },
+    {
+     "l": "d",
+     "t": "A5 B2 C4 D3 E1"
+    }
+   ],
+   "g": "a",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q17",
+   "n": 17,
    "s": "Assinale a alternativa que representa exemplos de lesões elementares de pele com conteúdo sólido:",
    "o": [
     {
@@ -332,8 +432,8 @@
    "a": "Semiologia"
   },
   {
-   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q14",
-   "n": 14,
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q18",
+   "n": 18,
    "s": "Uma paciente do sexo feminino, 68 anos, apresenta no exame físico os seguintes dados antropométricos: Peso: 74,7 Kg; Altura: 1,65 m; IMC: 27,4  Kg/m²; Circunferência abdominal (ou medida da cintura): 118 cm; Medida do quadril: 124 cm; Relação cintura quadril: 0,95. Em relação a esses dados, assinale a alternativa correta:",
    "o": [
     {
@@ -357,8 +457,33 @@
    "a": "Semiologia"
   },
   {
-   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q15",
-   "n": 15,
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q19",
+   "n": 19,
+   "s": "O aspecto geral compreende o início do exame físico, momento em qual o médico tem sua primeira impressão do paciente. Assinale as opções verdadeira ou falsa.\na) Estado geral e estado nutricional são classificados como bom, regular e precário. ( )\nb) O tipo de fácies também é avaliado no aspecto geral, juntamente com a atitude do paciente. ( )\nc) Biotipo é avaliado como Brevelíneo, Normolíneo ou Longelíneo. ( )\nd) O nível de consciência é avaliado apenas no exame neurológico. ( )",
+   "o": [
+    {
+     "l": "a",
+     "t": "V V V F"
+    },
+    {
+     "l": "b",
+     "t": "V V V V"
+    },
+    {
+     "l": "c",
+     "t": "V V F V"
+    },
+    {
+     "l": "d",
+     "t": "F V F V"
+    }
+   ],
+   "g": "a",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q20",
+   "n": 20,
    "s": "Ao iniciar o exame físico, você registrou a primeira impressão que teve do seu paciente no prontuário: “Regular estado geral, precário estado nutricional, normolíneo, passivo no leito”. Quais os tópicos do item Aspecto Geral você não descreveu no prontuário? Assinale a alternativa mais correta.",
    "o": [
     {
@@ -382,8 +507,8 @@
    "a": "Semiologia"
   },
   {
-   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q16",
-   "n": 16,
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q21",
+   "n": 21,
    "s": "Em relação à pressão arterial (PA), podemos afirmar que:",
    "o": [
     {
@@ -407,8 +532,8 @@
    "a": "Semiologia"
   },
   {
-   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q17",
-   "n": 17,
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q22",
+   "n": 22,
    "s": "Em relação ao exame físico de pele, assinale a alternativa que corresponde à série de verdadeiro (V) ou falso (F) mais correta na ordem das seguintes afirmativas:\nI. Púrpura é uma lesão secundária de pele, caracterizada por coloração vermelho-violácea que desaparece à digito ou vitro pressão. ( )\nII. As lesões elementares de pele com conteúdo sólido são pústulas e hematomas ( )\nIII. As manchas ou máculas são lesões elementares de pele com alteração de coloração e sem relevo. ( )\nIV. A liquenificação é uma lesão secundária de pele caracterizada por espessamento da mesma e acentuação dos sulcos e do quadriculado normal da pele. ( )\nV. Vesícula é uma lesão elementar de pele com conteúdo purulento. ( )",
    "o": [
     {
@@ -432,8 +557,8 @@
    "a": "Semiologia"
   },
   {
-   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q18",
-   "n": 18,
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q23",
+   "n": 23,
    "s": "Em relação ao pulso arterial, assinale a alternativa correta:",
    "o": [
     {
@@ -454,6 +579,31 @@
     }
    ],
    "g": "c",
+   "a": "Semiologia"
+  },
+  {
+   "id": "s03-semiologia-avaliacao-3-semestre-mp-20-2.q24",
+   "n": 24,
+   "s": "Em relação às lesões de pele, correlacione a coluna da direita com a da esquerda. Assinale a alternativa que representa a sequência correta.\nA) Lesões de pele de conteúdo líquido\nB) Lesões de pele secundárias\nC) Lesões de pele de conteúdo sólido\nD) Lesões de alteração de coloração da pele\n1) Queratose, liquenificação\n2) Pápulas, vegetações\n3) Manchas/máculas\n4) Pústula, hematomas",
+   "o": [
+    {
+     "l": "a",
+     "t": "A2 B1 C4 D3"
+    },
+    {
+     "l": "b",
+     "t": "A1 B3 C2 D4"
+    },
+    {
+     "l": "c",
+     "t": "A4 B1 C3 D4"
+    },
+    {
+     "l": "d",
+     "t": "A4 B1 C2 D3"
+    }
+   ],
+   "g": "d",
    "a": "Semiologia"
   }
  ]

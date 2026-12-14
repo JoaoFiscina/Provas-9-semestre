@@ -26,8 +26,8 @@
               "ordem": 6,
               "titulo": "Avaliação 3º semestre (MP 20.2)",
               "periodo": "2020.2",
-              "total": 18,
-              "unicas": 18,
+              "total": 24,
+              "unicas": 24,
               "repetidas": 0,
               "semGabarito": 0
             }
@@ -86,6 +86,24 @@
             ],
             "s03-semiologia-avaliacao-3-semestre-mp-20-2.q18": [
               "s03-semiologia-avaliacao-3-semestre-mp-20-2.q18"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q19": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q19"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q20": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q20"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q21": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q21"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q22": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q22"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q23": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q23"
+            ],
+            "s03-semiologia-avaliacao-3-semestre-mp-20-2.q24": [
+              "s03-semiologia-avaliacao-3-semestre-mp-20-2.q24"
             ]
           }
         }
@@ -106,8 +124,8 @@
               "ordem": 7,
               "titulo": "Avaliação Integrada Fisio/Semio 2024.1",
               "periodo": "2024.1",
-              "total": 24,
-              "unicas": 24,
+              "total": 29,
+              "unicas": 29,
               "repetidas": 0,
               "semGabarito": 0
             }
@@ -184,6 +202,21 @@
             ],
             "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q24": [
               "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q24"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q25": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q25"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q26": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q26"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q27": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q27"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q28": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q28"
+            ],
+            "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q29": [
+              "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q29"
             ]
           }
         }
@@ -204,8 +237,8 @@
               "ordem": 8,
               "titulo": "AV1",
               "periodo": "2023.2",
-              "total": 35,
-              "unicas": 35,
+              "total": 40,
+              "unicas": 40,
               "repetidas": 0,
               "semGabarito": 0
             },
@@ -215,8 +248,8 @@
               "ordem": 9,
               "titulo": "AV2",
               "periodo": "2023.2",
-              "total": 30,
-              "unicas": 30,
+              "total": 34,
+              "unicas": 34,
               "repetidas": 0,
               "semGabarito": 0
             },
@@ -237,8 +270,8 @@
               "ordem": 11,
               "titulo": "AV4",
               "periodo": "2024.1",
-              "total": 37,
-              "unicas": 37,
+              "total": 41,
+              "unicas": 41,
               "repetidas": 0,
               "semGabarito": 0
             }
@@ -349,6 +382,21 @@
             "s05-clinica-integrada-i-av1.q35": [
               "s05-clinica-integrada-i-av1.q35"
             ],
+            "s05-clinica-integrada-i-av1.q36": [
+              "s05-clinica-integrada-i-av1.q36"
+            ],
+            "s05-clinica-integrada-i-av1.q37": [
+              "s05-clinica-integrada-i-av1.q37"
+            ],
+            "s05-clinica-integrada-i-av1.q38": [
+              "s05-clinica-integrada-i-av1.q38"
+            ],
+            "s05-clinica-integrada-i-av1.q39": [
+              "s05-clinica-integrada-i-av1.q39"
+            ],
+            "s05-clinica-integrada-i-av1.q40": [
+              "s05-clinica-integrada-i-av1.q40"
+            ],
             "s05-clinica-integrada-i-av2.q1": [
               "s05-clinica-integrada-i-av2.q1"
             ],
@@ -438,6 +486,18 @@
             ],
             "s05-clinica-integrada-i-av2.q30": [
               "s05-clinica-integrada-i-av2.q30"
+            ],
+            "s05-clinica-integrada-i-av2.q31": [
+              "s05-clinica-integrada-i-av2.q31"
+            ],
+            "s05-clinica-integrada-i-av2.q32": [
+              "s05-clinica-integrada-i-av2.q32"
+            ],
+            "s05-clinica-integrada-i-av2.q33": [
+              "s05-clinica-integrada-i-av2.q33"
+            ],
+            "s05-clinica-integrada-i-av2.q34": [
+              "s05-clinica-integrada-i-av2.q34"
             ],
             "s05-clinica-integrada-i-av3.q1": [
               "s05-clinica-integrada-i-av3.q1"
@@ -610,6 +670,18 @@
             ],
             "s05-clinica-integrada-i-av4.q37": [
               "s05-clinica-integrada-i-av4.q37"
+            ],
+            "s05-clinica-integrada-i-av4.q38": [
+              "s05-clinica-integrada-i-av4.q38"
+            ],
+            "s05-clinica-integrada-i-av4.q39": [
+              "s05-clinica-integrada-i-av4.q39"
+            ],
+            "s05-clinica-integrada-i-av4.q40": [
+              "s05-clinica-integrada-i-av4.q40"
+            ],
+            "s05-clinica-integrada-i-av4.q41": [
+              "s05-clinica-integrada-i-av4.q41"
             ]
           }
         }
@@ -641,8 +713,8 @@
               "ordem": 13,
               "titulo": "Avaliação Integrada 2ª (Grupo C1) 2024.2",
               "periodo": "2024.2",
-              "total": 11,
-              "unicas": 11,
+              "total": 12,
+              "unicas": 12,
               "repetidas": 0,
               "semGabarito": 0
             }
@@ -737,6 +809,9 @@
             ],
             "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q11": [
               "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q11"
+            ],
+            "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q12": [
+              "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q12"
             ]
           }
         }
@@ -768,8 +843,8 @@
               "ordem": 15,
               "titulo": "Avaliação 2026.2",
               "periodo": "2026.2",
-              "total": 18,
-              "unicas": 18,
+              "total": 20,
+              "unicas": 20,
               "repetidas": 0,
               "semGabarito": 0
             }
@@ -894,6 +969,12 @@
             ],
             "s07-clinica-integrada-iii-avaliacao-2026-2.q18": [
               "s07-clinica-integrada-iii-avaliacao-2026-2.q18"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q19": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q19"
+            ],
+            "s07-clinica-integrada-iii-avaliacao-2026-2.q20": [
+              "s07-clinica-integrada-iii-avaliacao-2026-2.q20"
             ]
           }
         }
@@ -2057,7 +2138,13 @@
         "s03-semiologia-avaliacao-3-semestre-mp-20-2.q15",
         "s03-semiologia-avaliacao-3-semestre-mp-20-2.q16",
         "s03-semiologia-avaliacao-3-semestre-mp-20-2.q17",
-        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q18"
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q18",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q19",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q20",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q21",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q22",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q23",
+        "s03-semiologia-avaliacao-3-semestre-mp-20-2.q24"
       ]
     },
     {
@@ -2088,7 +2175,12 @@
         "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q21",
         "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q22",
         "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q23",
-        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q24"
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q24",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q25",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q26",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q27",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q28",
+        "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q29"
       ]
     },
     {
@@ -2130,7 +2222,12 @@
         "s05-clinica-integrada-i-av1.q32",
         "s05-clinica-integrada-i-av1.q33",
         "s05-clinica-integrada-i-av1.q34",
-        "s05-clinica-integrada-i-av1.q35"
+        "s05-clinica-integrada-i-av1.q35",
+        "s05-clinica-integrada-i-av1.q36",
+        "s05-clinica-integrada-i-av1.q37",
+        "s05-clinica-integrada-i-av1.q38",
+        "s05-clinica-integrada-i-av1.q39",
+        "s05-clinica-integrada-i-av1.q40"
       ]
     },
     {
@@ -2167,7 +2264,11 @@
         "s05-clinica-integrada-i-av2.q27",
         "s05-clinica-integrada-i-av2.q28",
         "s05-clinica-integrada-i-av2.q29",
-        "s05-clinica-integrada-i-av2.q30"
+        "s05-clinica-integrada-i-av2.q30",
+        "s05-clinica-integrada-i-av2.q31",
+        "s05-clinica-integrada-i-av2.q32",
+        "s05-clinica-integrada-i-av2.q33",
+        "s05-clinica-integrada-i-av2.q34"
       ]
     },
     {
@@ -2239,7 +2340,11 @@
         "s05-clinica-integrada-i-av4.q34",
         "s05-clinica-integrada-i-av4.q35",
         "s05-clinica-integrada-i-av4.q36",
-        "s05-clinica-integrada-i-av4.q37"
+        "s05-clinica-integrada-i-av4.q37",
+        "s05-clinica-integrada-i-av4.q38",
+        "s05-clinica-integrada-i-av4.q39",
+        "s05-clinica-integrada-i-av4.q40",
+        "s05-clinica-integrada-i-av4.q41"
       ]
     },
     {
@@ -2283,7 +2388,8 @@
         "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q8",
         "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q9",
         "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q10",
-        "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q11"
+        "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q11",
+        "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q12"
       ]
     },
     {
@@ -2337,7 +2443,9 @@
         "s07-clinica-integrada-iii-avaliacao-2026-2.q15",
         "s07-clinica-integrada-iii-avaliacao-2026-2.q16",
         "s07-clinica-integrada-iii-avaliacao-2026-2.q17",
-        "s07-clinica-integrada-iii-avaliacao-2026-2.q18"
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q18",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q19",
+        "s07-clinica-integrada-iii-avaliacao-2026-2.q20"
       ]
     }
   ]

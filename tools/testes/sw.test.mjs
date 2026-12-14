@@ -6,7 +6,7 @@ import vm from 'node:vm';
 const raiz = new URL('../../', import.meta.url);
 const src = fs.readFileSync(new URL('sw.js', raiz), 'utf8');
 const cat = JSON.parse(fs.readFileSync(new URL('dados/catalogo.json', raiz), 'utf8'));
-const SHELL = 'bq-shell-v35', DATA = 'bq-data-v1';
+const SHELL = 'bq-shell-v36', DATA = 'bq-data-v1';
 
 function carregar({ existentes = [], falhaRede = false, cacheado = null } = {}) {
   const ls = {}, abertos = [], addAll = {}, puts = {}, apagados = [];
@@ -43,7 +43,7 @@ test('todo caminho pré-cacheado existe no disco e as provas batem com o catálo
 test('install abre exatamente os dois caches com as listas certas', async () => {
   const t = carregar(); const e = t.evento(); t.ls.install(e); await tudo(e);
   assert.deepEqual([...t.abertos].sort(), [DATA, SHELL].sort());
-  assert.deepEqual(t.addAll[SHELL], ['./', './index.html', './cartoes.json', './updates.json', './manifest.json', './js/nucleo.js', './dados/catalogo.json', './img/q92.jpg', './img/q113.jpg','./img/s10-2023-q11.jpg','./img/s10-2023-q16.jpg','./img/s10-2020-p2-rx.jpg', './img/icon-180.png', './img/icon-512.png']);
+  assert.deepEqual(t.addAll[SHELL], ['./', './index.html', './cartoes.json', './updates.json', './manifest.json', './js/nucleo.js', './dados/catalogo.json', './img/q92.jpg', './img/q113.jpg','./img/s10-2023-q11.jpg','./img/s10-2023-q16.jpg','./img/s10-2020-p2-rx.jpg','./img/s04-bio-q1.jpg','./img/s04-bio-q8.jpg','./img/s04-bio-q23.jpg','./img/s04-bio-q28.jpg','./img/s05-av1-dpoc.jpg','./img/s05-av1-jrs.jpg','./img/s05-av1-rx-icc.jpg','./img/s05-av4-melanoma.jpg','./img/s05-av4-tc-cranio.jpg','./img/s06-ci2b-q13.jpg','./img/s07-ci3b-q18.jpg','./img/s07-ci3b-q20.jpg', './img/icon-180.png', './img/icon-512.png']);
   assert.ok(!t.addAll[SHELL].some(p => /questoes\.json/.test(p)));
 });
 test('activate apaga só bq-v25 e bq-shell-v25', async () => {

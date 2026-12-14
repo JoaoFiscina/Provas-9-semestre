@@ -1,935 +1,1041 @@
 {
- "id": "s05-clinica-integrada-i-av4",
- "semestre": "s05",
- "materia": "s05-clinica-integrada-i",
- "titulo": "AV4",
- "periodo": "2024.1",
- "ordem": 11,
- "questoes": [
-  {
-   "id": "s05-clinica-integrada-i-av4.q1",
-   "n": 1,
-   "s": "Paciente, masculino, com 56 anos, vai ao médico referindo dificuldade de equilíbrio e de execução de algumas tarefas, como escovar dentes, pentear o cabelo, colocar objetos empilhados.\nDevemos no exame físico do paciente avaliarmos a marcha, coordenação e força, entre outros pontos.\nAo examinar o paciente verificou-se a presença de dismetria. Podemos concluir que:",
-   "o": [
+  "id": "s05-clinica-integrada-i-av4",
+  "semestre": "s05",
+  "materia": "s05-clinica-integrada-i",
+  "titulo": "AV4",
+  "periodo": "2024.1",
+  "ordem": 11,
+  "questoes": [
     {
-     "l": "a",
-     "t": "Este achado não está presente nas alterações sensitivas"
+      "id": "s05-clinica-integrada-i-av4.q1",
+      "n": 1,
+      "s": "Paciente, masculino, com 56 anos, vai ao médico referindo dificuldade de equilíbrio e de execução de algumas tarefas, como escovar dentes, pentear o cabelo, colocar objetos empilhados.\nDevemos no exame físico do paciente avaliarmos a marcha, coordenação e força, entre outros pontos.\nAo examinar o paciente verificou-se a presença de dismetria. Podemos concluir que:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Este achado não está presente nas alterações sensitivas"
+        },
+        {
+          "l": "b",
+          "t": "Esta alteração é comum nas lesões cerebelares"
+        },
+        {
+          "l": "c",
+          "t": "A doença de Parkinson não provoca este tipo de alteração"
+        },
+        {
+          "l": "d",
+          "t": "Pode ser decorrente de lesões isquêmicas, toxinas e infecções"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
     },
     {
-     "l": "b",
-     "t": "Esta alteração é comum nas lesões cerebelares"
+      "id": "s05-clinica-integrada-i-av4.q2",
+      "n": 2,
+      "s": "Sobre as lesões elementares de pele, podemos afirmar que uma lesão elevada, menor que 1 cm de diâmetro, com conteúdo seroso é denominada de:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Vegetação"
+        },
+        {
+          "l": "b",
+          "t": "Flictena"
+        },
+        {
+          "l": "c",
+          "t": "Vesícula"
+        },
+        {
+          "l": "d",
+          "t": "Bolha"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
     },
     {
-     "l": "c",
-     "t": "A doença de Parkinson não provoca este tipo de alteração"
+      "id": "s05-clinica-integrada-i-av4.q3",
+      "n": 3,
+      "s": "Sobre a avaliação estática do equilíbrio, assinale a alteração verdadeira:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Uma ataxia que está presente com os olhos abertos, sem crise vertiginosa, é sugestiva de comprometimento da propriocepção"
+        },
+        {
+          "l": "b",
+          "t": "Nos distúrbios labirínticos, o desequilíbrio surge de forma rápida, consiste de uma inclinação lateral lenta do corpo, é de pequena amplitude, sempre no mesmo sentido e pode variar com a posição da cabeça"
+        },
+        {
+          "l": "c",
+          "t": "Vertigem é uma sensação subjetiva na qual o indivíduo sente-se rodar no ambiente ou sente que este gira em sua volta. Pode ou não ser acompanhada de sintomas neurovegetativos, como náuseas, vômitos, sudorese e palidez."
+        },
+        {
+          "l": "d",
+          "t": "Uma propriocepção prejudicada não pode ser superada pelo feedback visual e vestibular"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
     },
     {
-     "l": "d",
-     "t": "Pode ser decorrente de lesões isquêmicas, toxinas e infecções"
+      "id": "s05-clinica-integrada-i-av4.q4",
+      "n": 4,
+      "s": "Sobre a avaliação com a manobra de Romberg, assinale a verdadeira:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Na alteração somatossensorial, o balanço começa tardiamente após os olhos serem fechados, ocorre em todas as direções"
+        },
+        {
+          "l": "b",
+          "t": "Nas afecções centrais, a queda ocorre geralmente para frente ou para trás (Romberg clássico) enquanto nos distúrbios do sistema proprioceptivo, não há lado preferencial para a queda. Nas cerebelopatias o paciente procura manter a base alargada (abasia), caindo ao aproximar os pés, mesmo de olhos abertos."
+        },
+        {
+          "l": "c",
+          "t": "Teste de Romberg é um exame Neurológico que avalia possíveis alterações no equilíbrio dinâmico. Sua realização se resume em o paciente em pé (os pés devem estar juntos), mãos ao lado do corpo e olhos fechados por um minuto"
+        },
+        {
+          "l": "d",
+          "t": "Um teste Romberg positivo, ou seja, rápida piora do equilíbrio com os olhos fechados, sugere que a ataxia é de natureza vestibular, ou seja, depende da perda da propriocepção"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q5",
+      "n": 5,
+      "s": "João, 35 anos, evoluiu há 24h com redução do nível de consciência e crise convulsiva. O plantonista após avaliação evidenciou rigidez de nuca. Paciente estava torporoso e evoluiu posteriormente com piora do sensório, insuficiência respiratória e anisocoria. Foi intubado e solicitado exame de imagem (em anexo). Paciente tem HAS e insuficiência renal crônica dialítica.\nA equipe decide por prosseguir a investigação diagnóstica. Qual seria o próximo exame invasivo de imagem?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Arteriografia cerebral"
+        },
+        {
+          "l": "b",
+          "t": "Cineangiocoronariografia"
+        },
+        {
+          "l": "c",
+          "t": "Arteriografia pulmonar"
+        },
+        {
+          "l": "d",
+          "t": "Cintilografia renal"
+        }
+      ],
+      "g": "a",
+      "img": "img/s05-av4-tc-cranio.jpg",
+      "a": "Clínica Integrada I",
+      "imgd": "Tomografia de crânio sem contraste com hiperdensidade nas cisternas e sulcos."
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q6",
+      "n": 6,
+      "s": "João, 35 anos, evoluiu há 24h com redução do nível de consciência e crise convulsiva. O plantonista após avaliação evidenciou rigidez de nuca. Paciente estava torporoso e evoluiu posteriormente com piora do sensório, insuficiência respiratória e anisocoria. Foi intubado e solicitado exame de imagem (em anexo). Paciente tem HAS e insuficiência renal crônica dialítica.\nComo você explica a piora do quadro do paciente, com insuficiência respiratória, correlacionando com suas lesões neurológicas?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Hipertensão arterial"
+        },
+        {
+          "l": "b",
+          "t": "Uremia"
+        },
+        {
+          "l": "c",
+          "t": "Vasculite"
+        },
+        {
+          "l": "d",
+          "t": "Edema cerebral"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q7",
+      "n": 7,
+      "s": "Um homem de 30 anos, de coloração de pele parda, procura um serviço de saúde com uma lesão enegrecida, de bordas irregulares, de cerca de 6 cm, no leito ungueal do polegar direito, que surgiu e cresceu rapidamente em 2 meses. Selecione entre as alternativas abaixo aquela que apresenta possíveis fatores de risco para lesões como a descrita nesse caso:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Antecedente de queimaduras solares"
+        },
+        {
+          "l": "b",
+          "t": "Uso de antialérgicos"
+        },
+        {
+          "l": "c",
+          "t": "Antecedente de cicatrizes hipertróficas"
+        },
+        {
+          "l": "d",
+          "t": "Infecções de pele de repetição"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q8",
+      "n": 8,
+      "s": "Paciente, masculino, com 56 anos, vai ao médico referindo dificuldade de equilíbrio e de execução de algumas tarefas, como escovar dentes, pentear o cabelo, colocar objetos empilhados.\nDevemos no exame físico do paciente avaliarmos a marcha, coordenação e força, entre outros pontos.",
+      "o": [
+        {
+          "l": "a",
+          "t": "O Diabetes Mellitus pode provocar alteração de marcha"
+        },
+        {
+          "l": "b",
+          "t": "Alterações medulares não provocam distúrbio de marcha"
+        },
+        {
+          "l": "c",
+          "t": "A marcha ebriosa costuma ser decorrente de alteração do lobo frontal"
+        },
+        {
+          "l": "d",
+          "t": "As alterações da marcha que ocorrem em pacientes com distúrbio sensitivo tende a piorar ao ser realizada com olhos abertos"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q9",
+      "n": 9,
+      "s": "João, 35 anos, evoluiu há 24h com redução do nível de consciência e crise convulsiva. O plantonista após avaliação evidenciou rigidez de nuca. Paciente estava torporoso e evoluiu posteriormente com piora do sensório, insuficiência respiratória e anisocoria. Foi intubado e solicitado exame de imagem (em anexo). Paciente tem HAS e insuficiência renal crônica dialítica.\nDiante da história e do exame de imagem, qual a melhor possibilidade diagnóstica deste paciente?",
+      "o": [
+        {
+          "l": "a",
+          "t": "AVC hemorrágico secundário a tumoração"
+        },
+        {
+          "l": "b",
+          "t": "AVC isquêmico secundário a episódio tromboembólico"
+        },
+        {
+          "l": "c",
+          "t": "Meningite secundária a infecção viral"
+        },
+        {
+          "l": "d",
+          "t": "Hemorragia subaracnóide secundária a ruptura de aneurisma"
+        }
+      ],
+      "g": "d",
+      "img": "img/s05-av4-tc-cranio.jpg",
+      "a": "Clínica Integrada I",
+      "imgd": "Tomografia de crânio sem contraste com hiperdensidade nas cisternas e sulcos."
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q10",
+      "n": 10,
+      "s": "Em relação a Acidente Vascular Encefálico (AVE), assinale a alternativa correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "A embolização por fibrilação atrial é a causa mais frequente de AVE isquêmico"
+        },
+        {
+          "l": "b",
+          "t": "O uso de anticoncepcional não é considerado fator de risco para AVE"
+        },
+        {
+          "l": "c",
+          "t": "Independente da origem do AVE a anticoagulação está indicada"
+        },
+        {
+          "l": "d",
+          "t": "Os aneurismas de Charcot-Bouchard são comuns em pacientes hipertensos e uma das principais causas do AVE hemorrágico do tipo intraparenquimatoso."
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q11",
+      "n": 11,
+      "s": "Sobre o melanoma podemos afirmar:",
+      "o": [
+        {
+          "l": "a",
+          "t": "É o tumor de pele com maior percentual de mortalidade entre as neoplasias de pele"
+        },
+        {
+          "l": "b",
+          "t": "Apesar de muito invasivo, é um tumor de excelente prognóstico quando a lesão sofre exérese completa"
+        },
+        {
+          "l": "c",
+          "t": "Apesar de raras, as metástases, quando ocorrem, são loco-regionais"
+        },
+        {
+          "l": "d",
+          "t": "Não ocorrem em áreas da pele protegidas do sol"
+        }
+      ],
+      "g": "a",
+      "img": "img/s05-av4-melanoma.jpg",
+      "a": "Clínica Integrada I",
+      "imgd": "Lesão pigmentada escura, de bordas irregulares e coloração heterogênea."
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q12",
+      "n": 12,
+      "s": "Paciente do gênero masculino, 77 anos, é levado ao PA torporoso, com escala de Coma de Glasgow 8. Familiares dizem que o paciente foi dormir às 22h sem queixas, e foi encontrado assim pela manhã.\nAM – diabete tipo 2 com diagnóstico há 25 anos e hipertensão arterial há 30 anos.\nHF – mãe falecida por IAM.\nAo exame: PA – 200X110mmHg, PR – 80 bpm, com fibrilação atrial. Afebril. Padrão respiratório de Cheyne Stokes. Hemiplegia à E, desvio de comissura para a D.\nDiante do quadro neurológico apresentado, qual o possível diagnóstico e causa? Marque a alternativa correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Crise hipertensiva e hipertensão descompensada"
+        },
+        {
+          "l": "b",
+          "t": "AVC e Fibrilação atrial"
+        },
+        {
+          "l": "c",
+          "t": "Cetoacidose e diabetes descompensado"
+        },
+        {
+          "l": "d",
+          "t": "Síncope e arritmia"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q13",
+      "n": 13,
+      "s": "Paciente, masculino de 60 anos, pescador, com queixa de mancha no lábio inferior, persistente, vermelha, com bordas irregulares, que rapidamente evoluiu para verruga, que sangra facilmente e cicatriza com dificuldade. A lesão cresceu sobre cicatriz em lábio adquirida em acidente de pesca. É tabagista ativo com carga tabágica de 30 maços por ano. Transplantado renal. Ao exame físico: dados positivos são: caucasiano com fototipo de Fitzpatrick classe II. Em lábio inferior observa-se placa eritematosa ceratótica e áspera com vegetação ulcerada e sangrante.\nEscolha dentre as itens abaixo qual a alternativa correta que traz a suspeita diagnóstica e os fatores de risco associados obtidos pelos dados clínicos do caso do paciente:",
+      "o": [
+        {
+          "l": "a",
+          "t": "A estratégia de prevenção de câncer de pele baseia-se na detecção precoce. A prevenção do eritema após a exposição solar com uso de protetores solares e bloqueio direto agrega apenas redução do risco de envelhecimento precoce"
+        },
+        {
+          "l": "b",
+          "t": "CEC pois tem exposição à radiação ultravioleta (UVA), por ser tabagista, por usar imunossupressão, e por ter crescimento rápido."
+        },
+        {
+          "l": "c",
+          "t": "CBC pois é tumor cutâneo mais frequente nos pacientes transplantados"
+        },
+        {
+          "l": "d",
+          "t": "Melanoma nodular: a lesão é a ceratose actínica e esta tem potencial de evolução para melanoma"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q14",
+      "n": 14,
+      "s": "Um paciente hipertenso refere forte cefaleia de início súbito há 2 horas. Na evolução, apresenta diminuição da consciência e hemiparesia esquerda. Sua pressão arterial é de 145 x 90 mmHg. Qual das alternativas abaixo, relacionadas ao caso, está CORRETA?",
+      "o": [
+        {
+          "l": "a",
+          "t": "AVE isquêmico"
+        },
+        {
+          "l": "b",
+          "t": "Cefaleia vascular"
+        },
+        {
+          "l": "c",
+          "t": "AVE hemorrágico"
+        },
+        {
+          "l": "d",
+          "t": "Crise hipertensiva"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q15",
+      "n": 15,
+      "s": "Uma mulher de 47 anos, vendedora ambulante, procura o médico com relato de surgimento de uma lesão ulcerada, friável, com telangiectasias, em antebraço direito, há cerca de 4 meses. Refere exposição solar intensa devido ao seu trabalho. Tem antecedente de uma lesão prévia com diagnóstico de ceratose actínica, submetida a exérese. Qual o mais provável diagnóstico nesse caso atual?\nCarcinoma basocelular - Distúrbios da pele - Manual MSD Versão Saúde para a Família",
+      "o": [
+        {
+          "l": "a",
+          "t": "Hanseníase"
+        },
+        {
+          "l": "b",
+          "t": "Melanoma maligno"
+        },
+        {
+          "l": "c",
+          "t": "Carcinoma basocelular"
+        },
+        {
+          "l": "d",
+          "t": "Linfoma cutâneo"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q16",
+      "n": 16,
+      "s": "Para realizarmos um bom exame de pele pode ser necessário realizar algumas manobras especiais, como promover descamação, avaliar estiramento e resposta à vitropressão. Assinale a alternativa que apresenta uma lesão que desaparece à vitropressão:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Petéquia"
+        },
+        {
+          "l": "b",
+          "t": "Hipercromia"
+        },
+        {
+          "l": "c",
+          "t": "Eritema"
+        },
+        {
+          "l": "d",
+          "t": "Equimose"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q17",
+      "n": 17,
+      "s": "Com relação as alterações de equilíbrio podemos afirmar:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Alterações isquêmicas provocam distúrbio da motilidade mas não do equilíbrio"
+        },
+        {
+          "l": "b",
+          "t": "Não pode ser associada a neurotoxoplasmose"
+        },
+        {
+          "l": "c",
+          "t": "São decorrentes apenas de alterações cocleares"
+        },
+        {
+          "l": "d",
+          "t": "Podem estar relacionadas a hipovitaminose B e a processos auto imunes"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q18",
+      "n": 18,
+      "s": "Uma mulher de 28 anos é atendida em um serviço de saúde com uma lesão de pele com aspecto sugestivo de melanoma maligno. A lesão de pele dessa paciente provavelmente apresentava qual dos aspectos abaixo?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Base eritematosa e prurido"
+        },
+        {
+          "l": "b",
+          "t": "Pilificação e descamação"
+        },
+        {
+          "l": "c",
+          "t": "Coloração escurecida heterogênea"
+        },
+        {
+          "l": "d",
+          "t": "Bordas elevadas e bem delimitadas"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q19",
+      "n": 19,
+      "s": "Paciente masculino, motorista de onibus, 60 anos, comparece ao ambulatório com queixas de lesão em pele em abdomen, piorando com o calor, com prurido. O residente olhou e a achou compatível com liquenificação. Em relação a essa lesão podemos afirmar:",
+      "o": [
+        {
+          "l": "a",
+          "t": "É espessa com acentuação de sulcos cutâneos"
+        },
+        {
+          "l": "b",
+          "t": "É crostosa e com descamação"
+        },
+        {
+          "l": "c",
+          "t": "É descamativa e tem pústulas"
+        },
+        {
+          "l": "d",
+          "t": "É eritematosa e tem pápulas"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q20",
+      "n": 20,
+      "s": "No exame físico de um paciente para avaliarmos a presença de ataxia podemos verificar:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Prova index-nariz e prova calcanhar joelho"
+        },
+        {
+          "l": "b",
+          "t": "Convergência e abdução do olhar"
+        },
+        {
+          "l": "c",
+          "t": "Reflexos patelares e bicipital"
+        },
+        {
+          "l": "d",
+          "t": "Reflexo de Babinski"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q21",
+      "n": 21,
+      "s": "Uma senhora de 71 anos, de cor de pele branca, procura o médico após o surgimento de uma lesão ulcerada na face. Trata-se de paciente hipertensa, em uso regular de losartana. Tem ainda como antecedentes neoplasia de colo uterino tratada há 20 anos e diversos episódios recorrentes de dermatite atópica. Após realização de biópsia, é feito o diagnóstico de carcinoma basocelular. Selecione dentre as alternativas abaixo aquela que representa os fatores de risco para Câncer de pele não melanoma apresentados pela paciente.",
+      "o": [
+        {
+          "l": "a",
+          "t": "Uso crônico de losartana"
+        },
+        {
+          "l": "b",
+          "t": "Antecedente de neoplasia uterina"
+        },
+        {
+          "l": "c",
+          "t": "Idade e cor da pele"
+        },
+        {
+          "l": "d",
+          "t": "Dermatite de contato"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q22",
+      "n": 22,
+      "s": "Paciente do gênero masculino, 77 anos, é levado ao PA torporoso, com escala de Coma de Glasgow 8. Familiares dizem que o paciente foi dormir às 22h sem queixas, e foi encontrado assim pela manhã. AM – diabete tipo 2 com diagnóstico há 25 anos e hipertensão arterial há 30 anos. HF – mãe falecida por IAM. Ao exame: TA – 200X110mmHg, PR – 80 bpm, com fibrilação atrial. Afebril. Padrão respiratório de Cheyne Stokes. Hemiplegia à E, desvio de comissura para a D.\nQual o exame de imagem inicial a ser feito neste paciente?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Tomografia de crânio com constraste"
+        },
+        {
+          "l": "b",
+          "t": "Ressonância magnética"
+        },
+        {
+          "l": "c",
+          "t": "Duplex scan de carótidas"
+        },
+        {
+          "l": "d",
+          "t": "Tomografia de crânio sem contraste"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q23",
+      "n": 23,
+      "s": "Uma criança se apresenta ao médico com quadro de mancha avermelhada difusa por todo o corpo, levemente pruriginosa, associada a febre. Houve suspeita de tratar-se de sarampo.\nA denominação ideal desse tipo de lesão de pele é:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Urticária"
+        },
+        {
+          "l": "b",
+          "t": "Exantema"
+        },
+        {
+          "l": "c",
+          "t": "Petéquia"
+        },
+        {
+          "l": "d",
+          "t": "Enantema"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q24",
+      "n": 24,
+      "s": "Paciente de 48 anos, refere dificuldade de deambular há 3 meses. Refere sentir parestesia em ambos os pés até perna e mãos há 4 meses. Nega cefaleia, tonturas e outros sintomas neurológicos.\nAM: refere diabetes há 15 anos sem acompanhamento adequado. Etilista importante há 10 anos. Ao exame físico de alterado:\nMembros superiores e inferiores: força muscular (2+/4+) bilateralmente, formigamento, dificuldade para deambular, dificuldade para escrever, ataxia da marcha, porém sem edemas\nPodemos afirmar que este paciente:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Tem ataxia cerebelar aguda"
+        },
+        {
+          "l": "b",
+          "t": "Tem ataxia sensitiva ou sensorial"
+        },
+        {
+          "l": "c",
+          "t": "Tem ataxia por doença mitocondrial"
+        },
+        {
+          "l": "d",
+          "t": "Tem ataxia mista"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q25",
+      "n": 25,
+      "s": "Na avaliação das ataxias podemos ter dismetria, que se caracteriza por:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Incapacidade de controlar a força dos movimentos"
+        },
+        {
+          "l": "b",
+          "t": "Incapacidade de realizar adequadamente movimentos rápidos alternados"
+        },
+        {
+          "l": "c",
+          "t": "Falta de coordenação da escrita"
+        },
+        {
+          "l": "d",
+          "t": "Incapacidade de alcançar um ponto específico com a ponta dos dedos"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q26",
+      "n": 26,
+      "s": "Sobre avaliação dos pares cranianos, assinale a correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "O nervo facial (VII) é responsável pela motricidade da mímica da face. Na paralisia facial periférica há comprometimento apenas da hemiface inferior. Já na paralisia facial de origem central, ocorre comprometimento de toda hemiface do lado contralateral à lesão."
+        },
+        {
+          "l": "b",
+          "t": "O I par passou a ser frequentemente pesquisado na suspeita de Covid 19 , devido a alta frequência de amaurose complicando este quadro viral."
+        },
+        {
+          "l": "c",
+          "t": "O reflexo fotomotor (aferência pelo óptico e eferência pelo oculomotor) deve ser testado com a lanterna da periferia para a posição em frente ao olho. A iluminação de olho leva a constrição pupilar homolateral (fotomotor consensual) e contralateral (fotomotor direto)"
+        },
+        {
+          "l": "d",
+          "t": "Se houver paralisia do nervo oculomotor, perceberemos midríase fotoplégica como no caso da compressão resultante de hérnia uncal ou aneurisma da comunicante posterior"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q27",
+      "n": 27,
+      "s": "Após atender um paciente com uma lesão de pele, um médico suspeitou que a mesma se tratasse de carcinoma basocelular. Entre as possíveis características de uma lesão de pele, qual delas provavelmente levou o médico a tal suspeita nesse paciente?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Lesão ulcero-infiltrativa friável"
+        },
+        {
+          "l": "b",
+          "t": "Placa eritematosa descamativa"
+        },
+        {
+          "l": "c",
+          "t": "Área de alteração da espessura da pele, com liquenificação"
+        },
+        {
+          "l": "d",
+          "t": "Lesão vesicular de conteúdo hemático"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q28",
+      "n": 28,
+      "s": "Sobre a abordagem ao exame neurológico utilizando escalas padronizadas, assinale a correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "A National Institute of Health Stroke Scale (NIHSS) é uma escala quantitativa de severidade e magnitude do déficit neurológico após o Acidente Vascular Cerebral (AVC). Ela baseia-se em 11 itens do exame neurológico que são normalmente afetados pelo AVC, sendo eles: nível de consciência, desvio ocular, função motora e sensitiva dos membros e ataxia. A pontuação varia de 0 a 42, sendo quanto maior a pontuação, menor o déficit"
+        },
+        {
+          "l": "b",
+          "t": "Na avaliação do estado de consciência pode se utilizar a escala de Glasgow. Deve-se avaliar sempre a melhor resposta e do melhor lado. Varia de 15 (normal) a 0 ponto (coma profundo)."
+        },
+        {
+          "l": "c",
+          "t": "Quando avaliamos a força muscular uma das escalas mais utilizadas é MRC (Medical Research Concil) 0: ausência de contração; 1: contração sem deslocamento do segmento; 2: contração com deslocamento do segmento a favor da gravidade; 3: movimento ativo contra a gravidade; 4: movimento ativo que vence alguma resistência; 5: movimento ativo normal. Comentar que usualmente utilizamos graus 4 - (menos) ou 4 + (mais) para denotar uma força anormal que vence uma resistência pequena ou moderada."
+        },
+        {
+          "l": "d",
+          "t": "O Miniexame do Estado Mental (MEEM) é um exame de rastreamento para quadros demenciais, pouco utilizado por ser de difícil aplicabilidade e interpretação. Os domínios cognitivos avaliados no MEEM são: orientação temporal, orientação espacial, atenção, memória, cálculo, linguagem e habilidade de copiar um desenho. No entanto, é um teste."
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q29",
+      "n": 29,
+      "s": "Sr ABS, 60 anos, branco, comparece à consulta porque sua esposa está preocupada com manchas que o paciente possui na testa e na face posterior do pescoço. ABS relata que tem as manchas há alguns anos e usa protetor solar quando vai à praia e, por isso, discorda da esposa. Durante a consulta, quais dados de anamnese e exame físico devem obrigatoriamente ser investigados para orientar o casal?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Presença de descamação, fatores de melhora e piora e coloração"
+        },
+        {
+          "l": "b",
+          "t": "Presença de prurido, intensidade, fatores de melhora e piora"
+        },
+        {
+          "l": "c",
+          "t": "Tempo de surgimento das manchas; coloração; distribuição"
+        },
+        {
+          "l": "d",
+          "t": "Mudança de tamanho, forma ou de cor durante o tempo; coloração"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q30",
+      "n": 30,
+      "s": "Sobre manobras para avaliação no exame neurológico, assinale a correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "A hiperreflexia é característica da síndrome do neurônio motor inferior e a hiporreflexia ou arreflexia é característica das lesões piramidais"
+        },
+        {
+          "l": "b",
+          "t": "Quando se avalia o tônus muscular é possível se encontrar diferentes padrões de hipertonia. O sinal da roda denteada é característico de parkinsonismo e caracteriza-se por resistência ao estiramento muscular, com interrupções, de modo semelhante ao que se observa quando se movimenta uma engrenagem defeituosa"
+        },
+        {
+          "l": "c",
+          "t": "O reflexo cutaneoplantar ou Sinal de Babinski, caracterizado pela extensão do hálux, é sempre patológico"
+        },
+        {
+          "l": "d",
+          "t": "No reflexo cutaneoplantar, ao excitar a borda lateral do pé com uma “espátula”, iniciando na região correspondente ao calcanhar e prosseguindo p/ cima, se ocorrer flexão do hálux, temos o Sinal de Babinski – sinal mais fiel de lesão piramidal"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q31",
+      "n": 31,
+      "s": "Sr ABS, 60 anos, branco, comparece à consulta porque sua esposa está preocupada com manchas que o paciente possui na testa e na face posterior do pescoço. ABS relata que tem as manchas há alguns anos e usa protetor solar quando vai à praia e, por isso, discorda da esposa.\nDentre as orientações abaixo qual a alternativa mais correta que devem ser dadas a ABS e sua esposa?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Uso de proteção à radiação UV com camisa de manga longa, calça e chapéu de aba larga, pois o protetor solar não evita surgimento de ceratose actínica"
+        },
+        {
+          "l": "b",
+          "t": "Procurar Dermatologista para obter orientações de prevenção ao câncer de pele após exame dermatoscópico e microscopia confocal"
+        },
+        {
+          "l": "c",
+          "t": "Uso de proteção à radiação UV com roupa e chapéu além do uso de protetor solar; observar características das manchas e procurar o Dermatologista"
+        },
+        {
+          "l": "d",
+          "t": "Uso de protetor solar das 10h às 16h; procurar Dermatologista se apresentar sangramento nas manchas"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q32",
+      "n": 32,
+      "s": "Paciente 45 anos, masculino, ex-atleta de futebol. Procura ambulatório com queixa de problema na pele da face que descreve como lesão em região nasal que parecia acne mas que evoluiu para ferida que não cicatriza, com crescimento lento e sem sintomas.\nO paciente é ex-jogador de futebol e tem hábitos frequentes de passeios no mar. Não usa protetor solar e se expõe nos horário de pico da incidência solar (entre as 10 às 16h) pois \"gosta de ficar com a cor do verão\" ...\nAo exame os dados positivos são: é caucasiano de olhos claros (verdes), com fototipo de Fitzpatrick (descrição sensibilidade ao sol) classe I (pele muito branca: queima facilmente e dificilmente se bronzeia). Em asa nasal esquerda observa-se pápula perolada com crosta central, com telangiectasias, ulcerada que sangra, com 7mm de diâmetro.\nQual a suspeita diagnóstica mais provável para o paciente:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Carcinoma epidermoide (CEC)"
+        },
+        {
+          "l": "b",
+          "t": "Carcinoma basocelular (CBC) nódulo-ulcerativo"
+        },
+        {
+          "l": "c",
+          "t": "CPNM (Câncer de pele não melanoma)"
+        },
+        {
+          "l": "d",
+          "t": "Queratose actínica"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q33",
+      "n": 33,
+      "s": "Paciente 45 anos, masculino, ex-atleta de futebol. Procura ambulatório com queixa de problema na pele da face que descreve como lesão em região nasal que parecia acne mas que evoluiu para ferida que não cicatriza, com crescimento lento e sem sintomas.\nO paciente é ex-jogador de futebol e tem hábitos frequentes de passeios no mar. Não usa protetor solar e se expõe nos horário de pico da incidência solar (entre as 10 às 16h) pois \"gosta de ficar com a cor do verão\"...\nAo exame os dados dignos de nota são: é caucasiano de olhos claros (verdes), com fototipo de Fitzpatrick (descrição sensibilidade ao sol) classe I (pele muito branca: queima facilmente e dificilmente se bronzeia). Em asa nasal esquerda observa-se pápula perolada com crosta central, com telangiectasias, ulcerada que sangra, com 7mm de diâmetro.\nQuais são os fatores de risco associados à suspeita clínica do paciente?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Ter passado de queimaduras solares, exposições intermitentes e desde a infância ao sol e pele, olhos e cabelos claros"
+        },
+        {
+          "l": "b",
+          "t": "Ter antecedente de ceratose actínica"
+        },
+        {
+          "l": "c",
+          "t": "Exposição solar contínua e a traumas de repetição"
+        },
+        {
+          "l": "d",
+          "t": "Ser portador de infecção por HPV e ser tabagista"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q34",
+      "n": 34,
+      "s": "R.F.D., masculino, 29 anos, caucasiano, solteiro, telefonista, cursando ensino médio, natural e procedente de Feira de Santana.\nAos 9 anos de idade passou a cursar com desequilíbrio, incoordenação motora e fraqueza difusa, com piora progressiva, evoluindo para dificuldade de deambulação, tornando-se restrito à cadeira de rodas desde os 27 anos. Negou comorbidades, incluindo cardiopatia e diabetes mellitus.\nApós investigação foi suspeitado que o paciente apresentava ataxia hereditária sendo possivelmente a mais comum das ataxias: a ataxia de Friedreich – AF\nNo exame físico de um paciente para avaliarmos a presença de ataxia podemos verificar",
+      "o": [
+        {
+          "l": "a",
+          "t": "Reflexo de Babinski"
+        },
+        {
+          "l": "b",
+          "t": "Convergência e abdução do olhar"
+        },
+        {
+          "l": "c",
+          "t": "Reflexos patelares e bicipital"
+        },
+        {
+          "l": "d",
+          "t": "Prova index-nariz e prova calcanhar joelho"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q35",
+      "n": 35,
+      "s": "R.F.D., masculino, 29 anos, caucasiano, solteiro, telefonista, cursando ensino médio, natural e procedente de Feira de Santana, iniciou aos 9 anos de idade com desequilíbrio, incoordenação motora e fraqueza difusa, com piora progressiva, evoluindo para dificuldade de deambulação, tornando-se restrito à cadeira de rodas desde os 27 anos. Negou comorbidades, incluindo cardiopatia e diabetes mellitus.\nApós investigação foi suspeitado que o paciente apresenta ataxia hereditária  sendo possivelmente a mais comum das ataxias: a ataxia de Friedreich – AF\nPodemos afirmar que as ataxias:",
+      "o": [
+        {
+          "l": "a",
+          "t": "As ataxias são decorrentes primordialmente de lesões do córtex motor"
+        },
+        {
+          "l": "b",
+          "t": "Geralmente se manifestam como hemiplegia"
+        },
+        {
+          "l": "c",
+          "t": "Se manifestam inicialmente apenas em pacientes por volta da segunda e terceira décadas"
+        },
+        {
+          "l": "d",
+          "t": "Podem ter origem cerebelar, sensitiva ou mista"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q36",
+      "n": 36,
+      "s": "R.F.D., masculino, 29 anos, caucasiano, solteiro, telefonista, cursando ensino médio, natural e procedente de Feira de Santana, iniciou aos 9 anos de idade com desequilíbrio, incoordenação motora e fraqueza difusa, com piora progressiva, evoluindo para dificuldade de deambulação, tornando-se restrito à cadeira de rodas desde os 27 anos. Negou comorbidades, incluindo cardiopatia e diabetes mellitus.\nApós investigação foi suspeitado que o paciente apresenta ataxia hereditária  sendo possivelmente a mais comum das ataxias: a ataxia de Friedreich – AF\nNa avaliação de ataxia podemos ter disdiadocinesia, que se caracteriza por:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Incapacidade de alcançar um ponto específico com a ponta dos dedos"
+        },
+        {
+          "l": "b",
+          "t": "Incapacidade de realizar adequadamente movimentos rápidos alternados"
+        },
+        {
+          "l": "c",
+          "t": "Incapacidade de controlar a força dos movimentos"
+        },
+        {
+          "l": "d",
+          "t": "falta de coordenação da escrita"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q37",
+      "n": 37,
+      "s": "Sobre as lesões elementares primárias de pele escolha dentre os itens abaixo qual descreve corretamente a lesão",
+      "o": [
+        {
+          "l": "a",
+          "t": "Goma: infiltrado sólido e circunscrito bem delimitado, persistente podendo ser elevado ou situado profundamente na derme, com 1 a 3 cm de diâmetro sendo ser mais palpável que visível."
+        },
+        {
+          "l": "b",
+          "t": "Púrpura: modificações de coloração da pele sem alteração de relevo ou consistência. Podendo ser de dois tipos: vásculo-sanguínea por congestão ou constrição vascular ou extravasamento de hemácias"
+        },
+        {
+          "l": "c",
+          "t": "Pústula: coleção de pus localizada e profunda com sinais flogísticos causada por infecção, inflamação ou degeneração tumoral."
+        },
+        {
+          "l": "d",
+          "t": "Pápula: lesão sólida e circunscrita, menor que 1cm de diâmetro, elevada e com superfície plana ou encurvada"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q38",
+      "n": 38,
+      "s": "Paciente masculino, 68 anos, comparece com quadro de lesões vesículo-bolhosas em região intercostal direita há 3 dias, acompanhada de dor intensa e sensação de queimação no local. Marque a alternativa correta que representa o diagnóstico:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Varicela"
+        },
+        {
+          "l": "b",
+          "t": "Impetigo bolhoso"
+        },
+        {
+          "l": "c",
+          "t": "Herpes zoster"
+        },
+        {
+          "l": "d",
+          "t": "Herpes simples"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q39",
+      "n": 39,
+      "s": "Paciente de 78 anos, hipertenso, diabético, portador de doença vascular periférica e arterial coronariana, comparece a consulta de rotina. Ao deslocar-se para mesa de exames observa-se o caminhar que apresenta a base alargada, pernas projetadas para frente e para os lados, com movimentos largos e imprecisos, com desequilíbrio e olhar voltado aos membros inferiores.\nEsse tipo de marcha deve ser descrito como:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Marcha cerebelar ou marcha do ébrio"
+        },
+        {
+          "l": "b",
+          "t": "Marcha em tesoura ou espástica"
+        },
+        {
+          "l": "c",
+          "t": "Marcha Parkinsoniana"
+        },
+        {
+          "l": "d",
+          "t": "Marcha anserina ou do pato"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q40",
+      "n": 40,
+      "s": "Considerando a avaliação de imagem em paciente com linfadenomegalia, assinale a alternativa mais correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "A ultrassonografia diferencia a causa etiológica da linfadenomegalia periférica, evitando a necessidade de punção aspirativa de agulha fina (PAAF)"
+        },
+        {
+          "l": "b",
+          "t": "Em linfadenomegalia cervical, a tomografia computadorizada de pescoço deve ser o exame de imagem a ser solicitado em avaliação inicial de rotina"
+        },
+        {
+          "l": "c",
+          "t": "A Ultrassonografia de axila é útil para identificar precocemente linfonodomegalia metastática em pacientes com neoplasia de mama"
+        },
+        {
+          "l": "d",
+          "t": "Em todos os casos de linfadenomegalia periférica a ultrassonografia deve ser solicitada rotineiramente"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av4.q41",
+      "n": 41,
+      "s": "Em um paciente portador de  miopatia com fraqueza da musculatura da cintura pélvica, quais os achados esperados na marcha",
+      "o": [
+        {
+          "l": "a",
+          "t": "Passos curtos, sem movimentação dos braços."
+        },
+        {
+          "l": "b",
+          "t": "Ao andar toca o chão com a ponta do pé"
+        },
+        {
+          "l": "c",
+          "t": "Base alargada com pernas projetadas para frente"
+        },
+        {
+          "l": "d",
+          "t": "Rotação exagerada da pelve, arremessando o quadril de um lado para o outro a cada passo"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
     }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q2",
-   "n": 2,
-   "s": "Sobre as lesões elementares de pele, podemos afirmar que uma lesão elevada, menor que 1 cm de diâmetro, com conteúdo seroso é denominada de:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Vegetação"
-    },
-    {
-     "l": "b",
-     "t": "Flictena"
-    },
-    {
-     "l": "c",
-     "t": "Vesícula"
-    },
-    {
-     "l": "d",
-     "t": "Bolha"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q3",
-   "n": 3,
-   "s": "Sobre a avaliação estática do equilíbrio, assinale a alteração verdadeira:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Uma ataxia que está presente com os olhos abertos, sem crise vertiginosa, é sugestiva de comprometimento da propriocepção"
-    },
-    {
-     "l": "b",
-     "t": "Nos distúrbios labirínticos, o desequilíbrio surge de forma rápida, consiste de uma inclinação lateral lenta do corpo, é de pequena amplitude, sempre no mesmo sentido e pode variar com a posição da cabeça"
-    },
-    {
-     "l": "c",
-     "t": "Vertigem é uma sensação subjetiva na qual o indivíduo sente-se rodar no ambiente ou sente que este gira em sua volta. Pode ou não ser acompanhada de sintomas neurovegetativos, como náuseas, vômitos, sudorese e palidez."
-    },
-    {
-     "l": "d",
-     "t": "Uma propriocepção prejudicada não pode ser superada pelo feedback visual e vestibular"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q4",
-   "n": 4,
-   "s": "Sobre a avaliação com a manobra de Romberg, assinale a verdadeira:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Na alteração somatossensorial, o balanço começa tardiamente após os olhos serem fechados, ocorre em todas as direções"
-    },
-    {
-     "l": "b",
-     "t": "Nas afecções centrais, a queda ocorre geralmente para frente ou para trás (Romberg clássico) enquanto nos distúrbios do sistema proprioceptivo, não há lado preferencial para a queda. Nas cerebelopatias o paciente procura manter a base alargada (abasia), caindo ao aproximar os pés, mesmo de olhos abertos."
-    },
-    {
-     "l": "c",
-     "t": "Teste de Romberg é um exame Neurológico que avalia possíveis alterações no equilíbrio dinâmico. Sua realização se resume em o paciente em pé (os pés devem estar juntos), mãos ao lado do corpo e olhos fechados por um minuto"
-    },
-    {
-     "l": "d",
-     "t": "Um teste Romberg positivo, ou seja, rápida piora do equilíbrio com os olhos fechados, sugere que a ataxia é de natureza vestibular, ou seja, depende da perda da propriocepção"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q5",
-   "n": 5,
-   "s": "João, 35 anos, evoluiu há 24h com redução do nível de consciência e crise convulsiva. O plantonista após avaliação evidenciou rigidez de nuca. Paciente estava torporoso e evoluiu posteriormente com piora do sensório, insuficiência respiratória e anisocoria. Foi intubado e solicitado exame de imagem (em anexo). Paciente tem HAS e insuficiência renal crônica dialítica.\nComo você explica a piora do quadro do paciente, com insuficiência respiratória, correlacionando com suas lesões neurológicas?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Hipertensão arterial"
-    },
-    {
-     "l": "b",
-     "t": "Uremia"
-    },
-    {
-     "l": "c",
-     "t": "Vasculite"
-    },
-    {
-     "l": "d",
-     "t": "Edema cerebral"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q6",
-   "n": 6,
-   "s": "Um homem de 30 anos, de coloração de pele parda, procura um serviço de saúde com uma lesão enegrecida, de bordas irregulares, de cerca de 6 cm, no leito ungueal do polegar direito, que surgiu e cresceu rapidamente em 2 meses. Selecione entre as alternativas abaixo aquela que apresenta possíveis fatores de risco para lesões como a descrita nesse caso:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Antecedente de queimaduras solares"
-    },
-    {
-     "l": "b",
-     "t": "Uso de antialérgicos"
-    },
-    {
-     "l": "c",
-     "t": "Antecedente de cicatrizes hipertróficas"
-    },
-    {
-     "l": "d",
-     "t": "Infecções de pele de repetição"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q7",
-   "n": 7,
-   "s": "Paciente, masculino, com 56 anos, vai ao médico referindo dificuldade de equilíbrio e de execução de algumas tarefas, como escovar dentes, pentear o cabelo, colocar objetos empilhados.\nDevemos no exame físico do paciente avaliarmos a marcha, coordenação e força, entre outros pontos.",
-   "o": [
-    {
-     "l": "a",
-     "t": "O Diabetes Mellitus pode provocar alteração de marcha"
-    },
-    {
-     "l": "b",
-     "t": "Alterações medulares não provocam distúrbio de marcha"
-    },
-    {
-     "l": "c",
-     "t": "A marcha ebriosa costuma ser decorrente de alteração do lobo frontal"
-    },
-    {
-     "l": "d",
-     "t": "As alterações da marcha que ocorrem em pacientes com distúrbio sensitivo tende a piorar ao ser realizada com olhos abertos"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q8",
-   "n": 8,
-   "s": "Em relação a Acidente Vascular Encefálico (AVE), assinale a alternativa correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "A embolização por fibrilação atrial é a causa mais frequente de AVE isquêmico"
-    },
-    {
-     "l": "b",
-     "t": "O uso de anticoncepcional não é considerado fator de risco para AVE"
-    },
-    {
-     "l": "c",
-     "t": "Independente da origem do AVE a anticoagulação está indicada"
-    },
-    {
-     "l": "d",
-     "t": "Os aneurismas de Charcot-Bouchard são comuns em pacientes hipertensos e uma das principais causas do AVE hemorrágico do tipo intraparenquimatoso."
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q9",
-   "n": 9,
-   "s": "Paciente do gênero masculino, 77 anos, é levado ao PA torporoso, com escala de Coma de Glasgow 8. Familiares dizem que o paciente foi dormir às 22h sem queixas, e foi encontrado assim pela manhã.\nAM – diabete tipo 2 com diagnóstico há 25 anos e hipertensão arterial há 30 anos.\nHF – mãe falecida por IAM.\nAo exame: PA – 200X110mmHg, PR – 80 bpm, com fibrilação atrial. Afebril. Padrão respiratório de Cheyne Stokes. Hemiplegia à E, desvio de comissura para a D.\nDiante do quadro neurológico apresentado, qual o possível diagnóstico e causa? Marque a alternativa correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Crise hipertensiva e hipertensão descompensada"
-    },
-    {
-     "l": "b",
-     "t": "AVC e Fibrilação atrial"
-    },
-    {
-     "l": "c",
-     "t": "Cetoacidose e diabetes descompensado"
-    },
-    {
-     "l": "d",
-     "t": "Síncope e arritmia"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q10",
-   "n": 10,
-   "s": "Paciente, masculino de 60 anos, pescador, com queixa de mancha no lábio inferior, persistente, vermelha, com bordas irregulares, que rapidamente evoluiu para verruga, que sangra facilmente e cicatriza com dificuldade. A lesão cresceu sobre cicatriz em lábio adquirida em acidente de pesca. É tabagista ativo com carga tabágica de 30 maços por ano. Transplantado renal. Ao exame físico: dados positivos são: caucasiano com fototipo de Fitzpatrick classe II. Em lábio inferior observa-se placa eritematosa ceratótica e áspera com vegetação ulcerada e sangrante.\nEscolha dentre as itens abaixo qual a alternativa correta que traz a suspeita diagnóstica e os fatores de risco associados obtidos pelos dados clínicos do caso do paciente:",
-   "o": [
-    {
-     "l": "a",
-     "t": "A estratégia de prevenção de câncer de pele baseia-se na detecção precoce. A prevenção do eritema após a exposição solar com uso de protetores solares e bloqueio direto agrega apenas redução do risco de envelhecimento precoce"
-    },
-    {
-     "l": "b",
-     "t": "CEC pois tem exposição à radiação ultravioleta (UVA), por ser tabagista, por usar imunossupressão, e por ter crescimento rápido."
-    },
-    {
-     "l": "c",
-     "t": "CBC pois é tumor cutâneo mais frequente nos pacientes transplantados"
-    },
-    {
-     "l": "d",
-     "t": "Melanoma nodular: a lesão é a ceratose actínica e esta tem potencial de evolução para melanoma"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q11",
-   "n": 11,
-   "s": "Um paciente hipertenso refere forte cefaleia de início súbito há 2 horas. Na evolução, apresenta diminuição da consciência e hemiparesia esquerda. Sua pressão arterial é de 145 x 90 mmHg. Qual das alternativas abaixo, relacionadas ao caso, está CORRETA?",
-   "o": [
-    {
-     "l": "a",
-     "t": "AVE isquêmico"
-    },
-    {
-     "l": "b",
-     "t": "Cefaleia vascular"
-    },
-    {
-     "l": "c",
-     "t": "AVE hemorrágico"
-    },
-    {
-     "l": "d",
-     "t": "Crise hipertensiva"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q12",
-   "n": 12,
-   "s": "Para realizarmos um bom exame de pele pode ser necessário realizar algumas manobras especiais, como promover descamação, avaliar estiramento e resposta à vitropressão. Assinale a alternativa que apresenta uma lesão que desaparece à vitropressão:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Petéquia"
-    },
-    {
-     "l": "b",
-     "t": "Hipercromia"
-    },
-    {
-     "l": "c",
-     "t": "Eritema"
-    },
-    {
-     "l": "d",
-     "t": "Equimose"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q13",
-   "n": 13,
-   "s": "Com relação as alterações de equilíbrio podemos afirmar:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Alterações isquêmicas provocam distúrbio da motilidade mas não do equilíbrio"
-    },
-    {
-     "l": "b",
-     "t": "Não pode ser associada a neurotoxoplasmose"
-    },
-    {
-     "l": "c",
-     "t": "São decorrentes apenas de alterações cocleares"
-    },
-    {
-     "l": "d",
-     "t": "Podem estar relacionadas a hipovitaminose B e a processos auto imunes"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q14",
-   "n": 14,
-   "s": "Uma mulher de 28 anos é atendida em um serviço de saúde com uma lesão de pele com aspecto sugestivo de melanoma maligno. A lesão de pele dessa paciente provavelmente apresentava qual dos aspectos abaixo?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Base eritematosa e prurido"
-    },
-    {
-     "l": "b",
-     "t": "Pilificação e descamação"
-    },
-    {
-     "l": "c",
-     "t": "Coloração escurecida heterogênea"
-    },
-    {
-     "l": "d",
-     "t": "Bordas elevadas e bem delimitadas"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q15",
-   "n": 15,
-   "s": "Paciente masculino, motorista de onibus, 60 anos, comparece ao ambulatório com queixas de lesão em pele em abdomen, piorando com o calor, com prurido. O residente olhou e a achou compatível com liquenificação. Em relação a essa lesão podemos afirmar:",
-   "o": [
-    {
-     "l": "a",
-     "t": "É espessa com acentuação de sulcos cutâneos"
-    },
-    {
-     "l": "b",
-     "t": "É crostosa e com descamação"
-    },
-    {
-     "l": "c",
-     "t": "É descamativa e tem pústulas"
-    },
-    {
-     "l": "d",
-     "t": "É eritematosa e tem pápulas"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q16",
-   "n": 16,
-   "s": "No exame físico de um paciente para avaliarmos a presença de ataxia podemos verificar:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Prova index-nariz e prova calcanhar joelho"
-    },
-    {
-     "l": "b",
-     "t": "Convergência e abdução do olhar"
-    },
-    {
-     "l": "c",
-     "t": "Reflexos patelares e bicipital"
-    },
-    {
-     "l": "d",
-     "t": "Reflexo de Babinski"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q17",
-   "n": 17,
-   "s": "Uma senhora de 71 anos, de cor de pele branca, procura o médico após o surgimento de uma lesão ulcerada na face. Trata-se de paciente hipertensa, em uso regular de losartana. Tem ainda como antecedentes neoplasia de colo uterino tratada há 20 anos e diversos episódios recorrentes de dermatite atópica. Após realização de biópsia, é feito o diagnóstico de carcinoma basocelular. Selecione dentre as alternativas abaixo aquela que representa os fatores de risco para Câncer de pele não melanoma apresentados pela paciente.",
-   "o": [
-    {
-     "l": "a",
-     "t": "Uso crônico de losartana"
-    },
-    {
-     "l": "b",
-     "t": "Antecedente de neoplasia uterina"
-    },
-    {
-     "l": "c",
-     "t": "Idade e cor da pele"
-    },
-    {
-     "l": "d",
-     "t": "Dermatite de contato"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q18",
-   "n": 18,
-   "s": "Paciente do gênero masculino, 77 anos, é levado ao PA torporoso, com escala de Coma de Glasgow 8. Familiares dizem que o paciente foi dormir às 22h sem queixas, e foi encontrado assim pela manhã. AM – diabete tipo 2 com diagnóstico há 25 anos e hipertensão arterial há 30 anos. HF – mãe falecida por IAM. Ao exame: TA – 200X110mmHg, PR – 80 bpm, com fibrilação atrial. Afebril. Padrão respiratório de Cheyne Stokes. Hemiplegia à E, desvio de comissura para a D.\nQual o exame de imagem inicial a ser feito neste paciente?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Tomografia de crânio com constraste"
-    },
-    {
-     "l": "b",
-     "t": "Ressonância magnética"
-    },
-    {
-     "l": "c",
-     "t": "Duplex scan de carótidas"
-    },
-    {
-     "l": "d",
-     "t": "Tomografia de crânio sem contraste"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q19",
-   "n": 19,
-   "s": "Uma criança se apresenta ao médico com quadro de mancha avermelhada difusa por todo o corpo, levemente pruriginosa, associada a febre. Houve suspeita de tratar-se de sarampo.\nA denominação ideal desse tipo de lesão de pele é:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Urticária"
-    },
-    {
-     "l": "b",
-     "t": "Exantema"
-    },
-    {
-     "l": "c",
-     "t": "Petéquia"
-    },
-    {
-     "l": "d",
-     "t": "Enantema"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q20",
-   "n": 20,
-   "s": "Paciente de 48 anos, refere dificuldade de deambular há 3 meses. Refere sentir parestesia em ambos os pés até perna e mãos há 4 meses. Nega cefaleia, tonturas e outros sintomas neurológicos.\nAM: refere diabetes há 15 anos sem acompanhamento adequado. Etilista importante há 10 anos. Ao exame físico de alterado:\nMembros superiores e inferiores: força muscular (2+/4+) bilateralmente, formigamento, dificuldade para deambular, dificuldade para escrever, ataxia da marcha, porém sem edemas\nPodemos afirmar que este paciente:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Tem ataxia cerebelar aguda"
-    },
-    {
-     "l": "b",
-     "t": "Tem ataxia sensitiva ou sensorial"
-    },
-    {
-     "l": "c",
-     "t": "Tem ataxia por doença mitocondrial"
-    },
-    {
-     "l": "d",
-     "t": "Tem ataxia mista"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q21",
-   "n": 21,
-   "s": "Na avaliação das ataxias podemos ter dismetria, que se caracteriza por:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Incapacidade de controlar a força dos movimentos"
-    },
-    {
-     "l": "b",
-     "t": "Incapacidade de realizar adequadamente movimentos rápidos alternados"
-    },
-    {
-     "l": "c",
-     "t": "Falta de coordenação da escrita"
-    },
-    {
-     "l": "d",
-     "t": "Incapacidade de alcançar um ponto específico com a ponta dos dedos"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q22",
-   "n": 22,
-   "s": "Sobre avaliação dos pares cranianos, assinale a correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "O nervo facial (VII) é responsável pela motricidade da mímica da face. Na paralisia facial periférica há comprometimento apenas da hemiface inferior. Já na paralisia facial de origem central, ocorre comprometimento de toda hemiface do lado contralateral à lesão."
-    },
-    {
-     "l": "b",
-     "t": "O I par passou a ser frequentemente pesquisado na suspeita de Covid 19 , devido a alta frequência de amaurose complicando este quadro viral."
-    },
-    {
-     "l": "c",
-     "t": "O reflexo fotomotor (aferência pelo óptico e eferência pelo oculomotor) deve ser testado com a lanterna da periferia para a posição em frente ao olho. A iluminação de olho leva a constrição pupilar homolateral (fotomotor consensual) e contralateral (fotomotor direto)"
-    },
-    {
-     "l": "d",
-     "t": "Se houver paralisia do nervo oculomotor, perceberemos midríase fotoplégica como no caso da compressão resultante de hérnia uncal ou aneurisma da comunicante posterior"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q23",
-   "n": 23,
-   "s": "Após atender um paciente com uma lesão de pele, um médico suspeitou que a mesma se tratasse de carcinoma basocelular. Entre as possíveis características de uma lesão de pele, qual delas provavelmente levou o médico a tal suspeita nesse paciente?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Lesão ulcero-infiltrativa friável"
-    },
-    {
-     "l": "b",
-     "t": "Placa eritematosa descamativa"
-    },
-    {
-     "l": "c",
-     "t": "Área de alteração da espessura da pele, com liquenificação"
-    },
-    {
-     "l": "d",
-     "t": "Lesão vesicular de conteúdo hemático"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q24",
-   "n": 24,
-   "s": "Sobre a abordagem ao exame neurológico utilizando escalas padronizadas, assinale a correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "A National Institute of Health Stroke Scale (NIHSS) é uma escala quantitativa de severidade e magnitude do déficit neurológico após o Acidente Vascular Cerebral (AVC). Ela baseia-se em 11 itens do exame neurológico que são normalmente afetados pelo AVC, sendo eles: nível de consciência, desvio ocular, função motora e sensitiva dos membros e ataxia. A pontuação varia de 0 a 42, sendo quanto maior a pontuação, menor o déficit"
-    },
-    {
-     "l": "b",
-     "t": "Na avaliação do estado de consciência pode se utilizar a escala de Glasgow. Deve-se avaliar sempre a melhor resposta e do melhor lado. Varia de 15 (normal) a 0 ponto (coma profundo)."
-    },
-    {
-     "l": "c",
-     "t": "Quando avaliamos a força muscular uma das escalas mais utilizadas é MRC (Medical Research Concil) 0: ausência de contração; 1: contração sem deslocamento do segmento; 2: contração com deslocamento do segmento a favor da gravidade; 3: movimento ativo contra a gravidade; 4: movimento ativo que vence alguma resistência; 5: movimento ativo normal. Comentar que usualmente utilizamos graus 4 - (menos) ou 4 + (mais) para denotar uma força anormal que vence uma resistência pequena ou moderada."
-    },
-    {
-     "l": "d",
-     "t": "O Miniexame do Estado Mental (MEEM) é um exame de rastreamento para quadros demenciais, pouco utilizado por ser de difícil aplicabilidade e interpretação. Os domínios cognitivos avaliados no MEEM são: orientação temporal, orientação espacial, atenção, memória, cálculo, linguagem e habilidade de copiar um desenho. No entanto, é um teste."
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q25",
-   "n": 25,
-   "s": "Sr ABS, 60 anos, branco, comparece à consulta porque sua esposa está preocupada com manchas que o paciente possui na testa e na face posterior do pescoço. ABS relata que tem as manchas há alguns anos e usa protetor solar quando vai à praia e, por isso, discorda da esposa. Durante a consulta, quais dados de anamnese e exame físico devem obrigatoriamente ser investigados para orientar o casal?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Presença de descamação, fatores de melhora e piora e coloração"
-    },
-    {
-     "l": "b",
-     "t": "Presença de prurido, intensidade, fatores de melhora e piora"
-    },
-    {
-     "l": "c",
-     "t": "Tempo de surgimento das manchas; coloração; distribuição"
-    },
-    {
-     "l": "d",
-     "t": "Mudança de tamanho, forma ou de cor durante o tempo; coloração"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q26",
-   "n": 26,
-   "s": "Sobre manobras para avaliação no exame neurológico, assinale a correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "A hiperreflexia é característica da síndrome do neurônio motor inferior e a hiporreflexia ou arreflexia é característica das lesões piramidais"
-    },
-    {
-     "l": "b",
-     "t": "Quando se avalia o tônus muscular é possível se encontrar diferentes padrões de hipertonia. O sinal da roda denteada é característico de parkinsonismo e caracteriza-se por resistência ao estiramento muscular, com interrupções, de modo semelhante ao que se observa quando se movimenta uma engrenagem defeituosa"
-    },
-    {
-     "l": "c",
-     "t": "O reflexo cutaneoplantar ou Sinal de Babinski, caracterizado pela extensão do hálux, é sempre patológico"
-    },
-    {
-     "l": "d",
-     "t": "No reflexo cutaneoplantar, ao excitar a borda lateral do pé com uma “espátula”, iniciando na região correspondente ao calcanhar e prosseguindo p/ cima, se ocorrer flexão do hálux, temos o Sinal de Babinski – sinal mais fiel de lesão piramidal"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q27",
-   "n": 27,
-   "s": "Sr ABS, 60 anos, branco, comparece à consulta porque sua esposa está preocupada com manchas que o paciente possui na testa e na face posterior do pescoço. ABS relata que tem as manchas há alguns anos e usa protetor solar quando vai à praia e, por isso, discorda da esposa.\nDentre as orientações abaixo qual a alternativa mais correta que devem ser dadas a ABS e sua esposa?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Uso de proteção à radiação UV com camisa de manga longa, calça e chapéu de aba larga, pois o protetor solar não evita surgimento de ceratose actínica"
-    },
-    {
-     "l": "b",
-     "t": "Procurar Dermatologista para obter orientações de prevenção ao câncer de pele após exame dermatoscópico e microscopia confocal"
-    },
-    {
-     "l": "c",
-     "t": "Uso de proteção à radiação UV com roupa e chapéu além do uso de protetor solar; observar características das manchas e procurar o Dermatologista"
-    },
-    {
-     "l": "d",
-     "t": "Uso de protetor solar das 10h às 16h; procurar Dermatologista se apresentar sangramento nas manchas"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q28",
-   "n": 28,
-   "s": "Paciente 45 anos, masculino, ex-atleta de futebol. Procura ambulatório com queixa de problema na pele da face que descreve como lesão em região nasal que parecia acne mas que evoluiu para ferida que não cicatriza, com crescimento lento e sem sintomas.\nO paciente é ex-jogador de futebol e tem hábitos frequentes de passeios no mar. Não usa protetor solar e se expõe nos horário de pico da incidência solar (entre as 10 às 16h) pois \"gosta de ficar com a cor do verão\" ...\nAo exame os dados positivos são: é caucasiano de olhos claros (verdes), com fototipo de Fitzpatrick (descrição sensibilidade ao sol) classe I (pele muito branca: queima facilmente e dificilmente se bronzeia). Em asa nasal esquerda observa-se pápula perolada com crosta central, com telangiectasias, ulcerada que sangra, com 7mm de diâmetro.\nQual a suspeita diagnóstica mais provável para o paciente:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Carcinoma epidermoide (CEC)"
-    },
-    {
-     "l": "b",
-     "t": "Carcinoma basocelular (CBC) nódulo-ulcerativo"
-    },
-    {
-     "l": "c",
-     "t": "CPNM (Câncer de pele não melanoma)"
-    },
-    {
-     "l": "d",
-     "t": "Queratose actínica"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q29",
-   "n": 29,
-   "s": "Paciente 45 anos, masculino, ex-atleta de futebol. Procura ambulatório com queixa de problema na pele da face que descreve como lesão em região nasal que parecia acne mas que evoluiu para ferida que não cicatriza, com crescimento lento e sem sintomas.\nO paciente é ex-jogador de futebol e tem hábitos frequentes de passeios no mar. Não usa protetor solar e se expõe nos horário de pico da incidência solar (entre as 10 às 16h) pois \"gosta de ficar com a cor do verão\"...\nAo exame os dados dignos de nota são: é caucasiano de olhos claros (verdes), com fototipo de Fitzpatrick (descrição sensibilidade ao sol) classe I (pele muito branca: queima facilmente e dificilmente se bronzeia). Em asa nasal esquerda observa-se pápula perolada com crosta central, com telangiectasias, ulcerada que sangra, com 7mm de diâmetro.\nQuais são os fatores de risco associados à suspeita clínica do paciente?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Ter passado de queimaduras solares, exposições intermitentes e desde a infância ao sol e pele, olhos e cabelos claros"
-    },
-    {
-     "l": "b",
-     "t": "Ter antecedente de ceratose actínica"
-    },
-    {
-     "l": "c",
-     "t": "Exposição solar contínua e a traumas de repetição"
-    },
-    {
-     "l": "d",
-     "t": "Ser portador de infecção por HPV e ser tabagista"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q30",
-   "n": 30,
-   "s": "R.F.D., masculino, 29 anos, caucasiano, solteiro, telefonista, cursando ensino médio, natural e procedente de Feira de Santana.\nAos 9 anos de idade passou a cursar com desequilíbrio, incoordenação motora e fraqueza difusa, com piora progressiva, evoluindo para dificuldade de deambulação, tornando-se restrito à cadeira de rodas desde os 27 anos. Negou comorbidades, incluindo cardiopatia e diabetes mellitus.\nApós investigação foi suspeitado que o paciente apresentava ataxia hereditária sendo possivelmente a mais comum das ataxias: a ataxia de Friedreich – AF\nNo exame físico de um paciente para avaliarmos a presença de ataxia podemos verificar",
-   "o": [
-    {
-     "l": "a",
-     "t": "Reflexo de Babinski"
-    },
-    {
-     "l": "b",
-     "t": "Convergência e abdução do olhar"
-    },
-    {
-     "l": "c",
-     "t": "Reflexos patelares e bicipital"
-    },
-    {
-     "l": "d",
-     "t": "Prova index-nariz e prova calcanhar joelho"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q31",
-   "n": 31,
-   "s": "R.F.D., masculino, 29 anos, caucasiano, solteiro, telefonista, cursando ensino médio, natural e procedente de Feira de Santana, iniciou aos 9 anos de idade com desequilíbrio, incoordenação motora e fraqueza difusa, com piora progressiva, evoluindo para dificuldade de deambulação, tornando-se restrito à cadeira de rodas desde os 27 anos. Negou comorbidades, incluindo cardiopatia e diabetes mellitus.\nApós investigação foi suspeitado que o paciente apresenta ataxia hereditária  sendo possivelmente a mais comum das ataxias: a ataxia de Friedreich – AF\nPodemos afirmar que as ataxias:",
-   "o": [
-    {
-     "l": "a",
-     "t": "As ataxias são decorrentes primordialmente de lesões do córtex motor"
-    },
-    {
-     "l": "b",
-     "t": "Geralmente se manifestam como hemiplegia"
-    },
-    {
-     "l": "c",
-     "t": "Se manifestam inicialmente apenas em pacientes por volta da segunda e terceira décadas"
-    },
-    {
-     "l": "d",
-     "t": "Podem ter origem cerebelar, sensitiva ou mista"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q32",
-   "n": 32,
-   "s": "R.F.D., masculino, 29 anos, caucasiano, solteiro, telefonista, cursando ensino médio, natural e procedente de Feira de Santana, iniciou aos 9 anos de idade com desequilíbrio, incoordenação motora e fraqueza difusa, com piora progressiva, evoluindo para dificuldade de deambulação, tornando-se restrito à cadeira de rodas desde os 27 anos. Negou comorbidades, incluindo cardiopatia e diabetes mellitus.\nApós investigação foi suspeitado que o paciente apresenta ataxia hereditária  sendo possivelmente a mais comum das ataxias: a ataxia de Friedreich – AF\nNa avaliação de ataxia podemos ter disdiadocinesia, que se caracteriza por:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Incapacidade de alcançar um ponto específico com a ponta dos dedos"
-    },
-    {
-     "l": "b",
-     "t": "Incapacidade de realizar adequadamente movimentos rápidos alternados"
-    },
-    {
-     "l": "c",
-     "t": "Incapacidade de controlar a força dos movimentos"
-    },
-    {
-     "l": "d",
-     "t": "falta de coordenação da escrita"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q33",
-   "n": 33,
-   "s": "Sobre as lesões elementares primárias de pele escolha dentre os itens abaixo qual descreve corretamente a lesão",
-   "o": [
-    {
-     "l": "a",
-     "t": "Goma: infiltrado sólido e circunscrito bem delimitado, persistente podendo ser elevado ou situado profundamente na derme, com 1 a 3 cm de diâmetro sendo ser mais palpável que visível."
-    },
-    {
-     "l": "b",
-     "t": "Púrpura: modificações de coloração da pele sem alteração de relevo ou consistência. Podendo ser de dois tipos: vásculo-sanguínea por congestão ou constrição vascular ou extravasamento de hemácias"
-    },
-    {
-     "l": "c",
-     "t": "Pústula: coleção de pus localizada e profunda com sinais flogísticos causada por infecção, inflamação ou degeneração tumoral."
-    },
-    {
-     "l": "d",
-     "t": "Pápula: lesão sólida e circunscrita, menor que 1cm de diâmetro, elevada e com superfície plana ou encurvada"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q34",
-   "n": 34,
-   "s": "Paciente masculino, 68 anos, comparece com quadro de lesões vesículo-bolhosas em região intercostal direita há 3 dias, acompanhada de dor intensa e sensação de queimação no local. Marque a alternativa correta que representa o diagnóstico:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Varicela"
-    },
-    {
-     "l": "b",
-     "t": "Impetigo bolhoso"
-    },
-    {
-     "l": "c",
-     "t": "Herpes zoster"
-    },
-    {
-     "l": "d",
-     "t": "Herpes simples"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q35",
-   "n": 35,
-   "s": "Paciente de 78 anos, hipertenso, diabético, portador de doença vascular periférica e arterial coronariana, comparece a consulta de rotina. Ao deslocar-se para mesa de exames observa-se o caminhar que apresenta a base alargada, pernas projetadas para frente e para os lados, com movimentos largos e imprecisos, com desequilíbrio e olhar voltado aos membros inferiores.\nEsse tipo de marcha deve ser descrito como:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Marcha cerebelar ou marcha do ébrio"
-    },
-    {
-     "l": "b",
-     "t": "Marcha em tesoura ou espástica"
-    },
-    {
-     "l": "c",
-     "t": "Marcha Parkinsoniana"
-    },
-    {
-     "l": "d",
-     "t": "Marcha anserina ou do pato"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q36",
-   "n": 36,
-   "s": "Considerando a avaliação de imagem em paciente com linfadenomegalia, assinale a alternativa mais correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "A ultrassonografia diferencia a causa etiológica da linfadenomegalia periférica, evitando a necessidade de punção aspirativa de agulha fina (PAAF)"
-    },
-    {
-     "l": "b",
-     "t": "Em linfadenomegalia cervical, a tomografia computadorizada de pescoço deve ser o exame de imagem a ser solicitado em avaliação inicial de rotina"
-    },
-    {
-     "l": "c",
-     "t": "A Ultrassonografia de axila é útil para identificar precocemente linfonodomegalia metastática em pacientes com neoplasia de mama"
-    },
-    {
-     "l": "d",
-     "t": "Em todos os casos de linfadenomegalia periférica a ultrassonografia deve ser solicitada rotineiramente"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av4.q37",
-   "n": 37,
-   "s": "Em um paciente portador de  miopatia com fraqueza da musculatura da cintura pélvica, quais os achados esperados na marcha",
-   "o": [
-    {
-     "l": "a",
-     "t": "Passos curtos, sem movimentação dos braços."
-    },
-    {
-     "l": "b",
-     "t": "Ao andar toca o chão com a ponta do pé"
-    },
-    {
-     "l": "c",
-     "t": "Base alargada com pernas projetadas para frente"
-    },
-    {
-     "l": "d",
-     "t": "Rotação exagerada da pelve, arremessando o quadril de um lado para o outro a cada passo"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  }
- ]
+  ]
 }
