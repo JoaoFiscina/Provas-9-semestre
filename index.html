@@ -210,6 +210,7 @@ details.imgd{margin:-8px 0 16px;font-size:calc(15px*var(--fz));color:var(--mute)
 .fb .ia{background:var(--card);border:1.5px dashed var(--line);white-space:normal}
 .fb .ia p{margin:0 0 8px}.fb .ia p:last-child{margin:0;white-space:pre-wrap}
 .iah{font-weight:700;color:var(--brand)}
+.fb .ia .iaalerta{border-left:3px solid var(--warn);padding:6px 10px;background:var(--warnbg);color:var(--warnink)}
 .iah::before{content:"IA";display:inline-block;font-size:calc(11.5px*var(--fz));letter-spacing:.04em;padding:1px 6px;margin-right:8px;border-radius:6px;background:var(--brand);color:var(--card);vertical-align:1px}
 .iasub{font-size:calc(13.5px*var(--fz));color:var(--mute)}
 .fb .iax p:last-child{white-space:normal}
@@ -987,7 +988,7 @@ $('al').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b&
 function iaBlock(q,order,a){const x=q.ia;
   const li=order.map(o=>{const v=x.a?.[o.l];if(!v)return'';const pk=a&&a.pick===o.l&&!v.ok;
     return `<li class="${v.ok?'ok':pk?'pk':''}"><span class="L">${esc(o.l)}</span><span><small>${v.ok?(q.g?'Resposta':'Resposta provável'):'Não é a resposta'}${a&&a.pick===o.l?' · você marcou':''}</small>${md(v.t)}</span></li>`}).join('');
-  return `<div class="ex ia iax"><p class="iah">Explicação por alternativa</p><p class="iasub">Escrita por inteligência artificial com base na correção da prova e em diretrizes. Pode conter erros: confira na bibliografia.</p><p>${md(x.r)}</p><ul class="iaal">${li}</ul>${x.p?`<p class="iapg"><b>Pegadinha:</b> ${md(x.p)}</p>`:''}${x.f?.length?`<p class="iaf">Base: ${x.f.map(esc).join('; ')}</p>`:''}</div>`}
+  return `<div class="ex ia iax"><p class="iah">Explicação por alternativa</p><p class="iasub">Escrita por inteligência artificial com base na correção da prova e em diretrizes. Pode conter erros: confira na bibliografia.</p>${x.alerta?`<p class="iaalerta"><b>Atenção:</b> ${md(x.alerta)}</p>`:''}<p>${md(x.r)}</p><ul class="iaal">${li}</ul>${x.p?`<p class="iapg"><b>Pegadinha:</b> ${md(x.p)}</p>`:''}${x.f?.length?`<p class="iaf">Base: ${x.f.map(esc).join('; ')}</p>`:''}</div>`}
 function dupTags(q){return Q.filter(x=>gk(x)===gk(q)&&x.id!==q.id).map(x=>`<span class="tag">Também na ${rotuloProva(x)}, Q${x.n}</span>`).join('')}
 
 function render(){
