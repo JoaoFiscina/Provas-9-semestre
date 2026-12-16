@@ -29,7 +29,34 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada II"
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Dor epigástrica de início antigo com piora súbita, hematêmese, melena, sinais de choque (TA 90/60 mmHg, FC 114 bpm) e abdome tenso com descompressão positiva sugerem **perfuração de úlcera péptica**. O que se testa é o fator de risco da anamnese, o uso de anti-inflamatório não esteroide.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Falsa. A Giardia causa diarreia e má absorção, mas não é fator de risco para úlcera perfurada."
+          },
+          "b": {
+            "ok": false,
+            "t": "Falsa. O uso de cannabis não é fator de risco reconhecido para úlcera péptica perfurada."
+          },
+          "c": {
+            "ok": true,
+            "t": "Correta. Anti-inflamatórios não esteroides, como o cetoprofeno, inibem as prostaglandinas que protegem a mucosa gástrica e são fator de risco para úlcera e perfuração."
+          },
+          "d": {
+            "ok": false,
+            "t": "Falsa. Aumento ponderal não é dado que reforce o diagnóstico de úlcera perfurada."
+          }
+        },
+        "p": "O uso de cetoprofeno, um AINE, é o dado da anamnese que liga o quadro à úlcera.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "9c8b50c41e"
+        }
+      }
     },
     {
       "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q2",
@@ -54,7 +81,34 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada II"
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "O que se testa é o perfil dos opioides usados no controle da dor. A **metadona** é usada no tratamento de manutenção da dependência de opioides, inclusive de morfina ou heroína.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Falsa. A morfina tem várias vias de administração, não só a oral, e causa constipação, não diarreia."
+          },
+          "b": {
+            "ok": false,
+            "t": "Falsa. A codeína é bem menos potente que a morfina e não é indicada para dor leve de forma indiscriminada."
+          },
+          "c": {
+            "ok": false,
+            "t": "Falsa. O tramadol continua sendo usado em dor pós-operatória moderada; a potência menor não o retirou da prática."
+          },
+          "d": {
+            "ok": true,
+            "t": "Correta. A metadona pode ser usada em pacientes com dependência de morfina, como terapia de manutenção."
+          }
+        },
+        "p": "Morfina causa constipação, não diarreia.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "3142675065"
+        }
+      }
     },
     {
       "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q3",
@@ -79,7 +133,34 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada II"
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Paciente que melhorou com esomeprazol. O que se testa é o mecanismo do inibidor da bomba de prótons, que se liga de forma covalente e **irreversível à H+/K+ ATPase** das células parietais, bloqueando a secreção ácida.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Falsa. Bloqueio de receptores H2 é o mecanismo dos antagonistas H2, outra classe."
+          },
+          "b": {
+            "ok": false,
+            "t": "Falsa. Inibir a anidrase carbônica não é o mecanismo do esomeprazol."
+          },
+          "c": {
+            "ok": true,
+            "t": "Correta. Os IBP inibem irreversivelmente a bomba H+/K+ ATPase das células parietais."
+          },
+          "d": {
+            "ok": false,
+            "t": "Falsa. Neutralizar o ácido é o papel dos antiácidos, de ação rápida e curta."
+          }
+        },
+        "p": "Antagonista H2 bloqueia o receptor; IBP bloqueia a bomba.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "43af98fc3e"
+        }
+      }
     },
     {
       "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q4",
@@ -104,7 +185,35 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada II"
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Paciente que usou corticoide em dose alta por 60 dias e suspendeu de forma abrupta, evoluindo com prostração, hipoglicemia e hipotensão. O quadro é de **insuficiência adrenal por supressão iatrogênica**, que exige reintrodução do corticoide e desmame gradual com reavaliação do eixo.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Falsa. Não há indicação de uso contínuo por padrão; o objetivo é o desmame, com reavaliação do eixo adrenal."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. A insuficiência adrenal por supressão exige corticoide com desmame gradual e reavaliação."
+          },
+          "c": {
+            "ok": false,
+            "t": "Falsa. Os sintomas não se explicam por perda de massa magra; são de insuficiência adrenal."
+          },
+          "d": {
+            "ok": false,
+            "t": "Falsa. O quadro não é insuficiência hipofisária permanente; a supressão do eixo após corticoide em dose alta costuma ser reversível."
+          }
+        },
+        "p": "Suspender corticoide de forma abrupta após uso prolongado pode levar à insuficiência adrenal.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "a4038f33a4"
+        }
+      }
     },
     {
       "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q5",
@@ -129,7 +238,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada II"
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Paciente com poliartrite importante e sintomas sistêmicos. O que se testa é a anamnese que separa artrite inflamatória de não inflamatória: a **rigidez matinal prolongada** é o marcador clássico de inflamação articular.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Falsa como marcador de inflamação: a melhora com repouso sugere origem mecânica, mas é menos específica que a rigidez matinal."
+          },
+          "b": {
+            "ok": false,
+            "t": "Falsa. Febre é sintoma sistêmico que aparece em muitas doenças e não separa inflamação articular."
+          },
+          "c": {
+            "ok": false,
+            "t": "Falsa. Mialgia é sintoma difuso e não diferencia poliartrite inflamatória de não inflamatória."
+          },
+          "d": {
+            "ok": true,
+            "t": "Correta. A rigidez matinal prolongada, geralmente acima de 30 minutos, é característica da artrite inflamatória."
+          }
+        },
+        "p": "Piora com repouso e rigidez matinal prolongada são os sinais da artrite inflamatória.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "502e6e0844"
+        }
+      }
     },
     {
       "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q6",
@@ -154,7 +291,34 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada II"
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "A questão testa os cuidados ao prescrever **prednisona em dose alta (60 mg/dia)**, uma corticoterapia sistêmica intensa. O efeito mais previsível é a **hiperglicemia**, que pode descompensar um diabetes prévio, por isso a glicemia precisa ser monitorada.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Correta. A corticoterapia em dose alta aumenta a gliconeogênese e a resistência insulínica, podendo descompensar diabetes prévio ou causar hiperglicemia de novo."
+          },
+          "b": {
+            "ok": false,
+            "t": "Errada. O risco digestivo do corticoide concentra-se na via alta (úlcera e hemorragia digestiva alta), sobretudo quando associado a AINEs. Hemorragia digestiva baixa não é o alerta clássico."
+          },
+          "c": {
+            "ok": false,
+            "t": "Errada. Hipotensão não é efeito típico da prednisona. O corticoide tende a causar retenção de sódio e elevação da pressão arterial."
+          },
+          "d": {
+            "ok": false,
+            "t": "Hipocalemia pode ocorrer em doses altas (ação mineralocorticoide), mas não é o cuidado central desta prescrição, que é o controle glicêmico."
+          }
+        },
+        "p": "Corticoide em dose alta é lembrado sobretudo pela glicose, não pela hipotensão.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "5d8159119f"
+        }
+      }
     },
     {
       "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q7",
@@ -179,7 +343,38 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada II"
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "A questão compara **asma** e **DPOC** no diagnóstico diferencial da dispneia crônica. A asma cursa com obstrução reversível e sintomas episódicos, e a DPOC com tosse crônica e expectoração. Por isso, **sibilos intermitentes** são mais típicos da asma.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Fadiga muscular é queixa inespecífica, presente em muitas doenças respiratórias e cardíacas, e não distingue asma de DPOC."
+          },
+          "b": {
+            "ok": false,
+            "t": "Tosse crônica é mais típica da DPOC (bronquite crônica). Na asma a tosse costuma ser episódica."
+          },
+          "c": {
+            "ok": false,
+            "t": "Tosse produtiva é marca da DPOC, com expectoração crônica. A asma tipicamente não causa escarro abundante."
+          },
+          "d": {
+            "ok": true,
+            "t": "Correta. Sibilos intermitentes, que variam no tempo e melhoram com broncodilatador, são característicos da asma. Na DPOC predominam dispneia aos esforços e obstrução fixa."
+          }
+        },
+        "p": "Tosse crônica com expectoração aponta DPOC; sibilo episódico aponta asma.",
+        "f": [
+          "Global Initiative for Asthma (GINA). Relatório para manejo e prevenção da asma",
+          "Global Initiative for Chronic Obstructive Lung Disease (GOLD). Relatório para diagnóstico, manejo e prevenção da DPOC"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "061c17f857"
+        }
+      }
     },
     {
       "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q8",
@@ -204,7 +399,34 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada II"
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "A questão cobra a classificação dos **anticolinérgicos inalatórios** pela duração de ação. O **ipratrópio** é de curta ação e o **tiotrópio** é de longa ação; ambos são antagonistas muscarínicos usados na asma e na DPOC.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Tiotrópio é anticolinérgico de longa ação, mas formoterol é um beta-2 agonista de longa ação, e não um anticolinérgico."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. Ipratrópio (curta ação) e tiotrópio (longa ação) são antimuscarínicos inalatórios, respectivamente de curta e de longa duração."
+          },
+          "c": {
+            "ok": false,
+            "t": "Umeclidínio é anticolinérgico de longa ação, mas escopolamina não é um broncodilatador inalatório de uso corrente. A dupla não segue a ordem pedida."
+          },
+          "d": {
+            "ok": false,
+            "t": "Ipratrópio é anticolinérgico de curta ação, mas montelucaste é antagonista de leucotrienos, e não anticolinérgico."
+          }
+        },
+        "p": "Formoterol e montelucaste aparecem como distratores por serem broncodilatador e antiasmático, mas não são anticolinérgicos.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "05e6ef7fb6"
+        }
+      }
     },
     {
       "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q9",
@@ -231,7 +453,34 @@
       "g": "b",
       "img": "img/s06-ci2b-q13.jpg",
       "a": "Clínica Integrada II",
-      "imgd": "Radiografia de tórax com velamento no hemitórax direito (derrame pleural)."
+      "imgd": "Radiografia de tórax com velamento no hemitórax direito (derrame pleural).",
+      "ia": {
+        "r": "A questão associa o **derrame pleural** (radiografia com velamento do hemitórax direito) a um achado do exame físico. No derrame, o líquido substitui o parênquima pulmonar na área acometida, o que produz **macicez à percussão**, com murmúrio vesicular e frêmito reduzidos.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Ruídos adventícios inspiratórios (estertores) sugerem doença parenquimatosa ou alveolar, como pneumonia ou edema, e não são típicos do derrame."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. O líquido pleural torna a percussão maciça sobre a área acometida, achado clássico do derrame."
+          },
+          "c": {
+            "ok": false,
+            "t": "O frêmito toracovocal diminui no derrame, porque o líquido transmite mal a vibração. Aumento sugere consolidação."
+          },
+          "d": {
+            "ok": false,
+            "t": "Turgência jugular aumentada não é achado típico do derrame pleural. Está mais associada a sobrecarga do coração direito ou a obstrução venosa."
+          }
+        },
+        "p": "Frêmito aumentado é achado de consolidação; no derrame ele está reduzido.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "ebbf57a172"
+        }
+      }
     },
     {
       "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q10",
@@ -256,7 +505,34 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada II"
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "A questão descreve **urgência miccional**: desejo súbito e intenso de urinar, difícil de adiar, que obriga a correr ao banheiro. É sintoma do trato urinário inferior, ligado à hiperatividade do detrusor, como na cistite.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Incontinência urinária é a perda involuntária de urina. Beatriz relata o desejo e o medo de perder, mas não a perda."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. Urgência miccional é o desejo súbito e incontrolável de urinar, a ponto de a paciente ter dificuldade em adiar a micção."
+          },
+          "c": {
+            "ok": false,
+            "t": "Hesitação miccional é dificuldade em iniciar a micção, típica de obstrução do colo vesical ou da próstata. Não é o que ela descreve."
+          },
+          "d": {
+            "ok": false,
+            "t": "Estranguria é micção dolorosa, em pequenas quantidades. Beatriz não relata dor ao urinar."
+          }
+        },
+        "p": "Urgência é desejo súbito; incontinência é perda. Beatriz relata o primeiro, não o segundo.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "0aac37d69b"
+        }
+      }
     },
     {
       "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q11",
@@ -281,7 +557,34 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada II"
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "A questão pede o agente mais comum da **cistite aguda não complicada**. A **Escherichia coli**, enterobactéria da flora intestinal, responde pela maioria dos casos. Sua sensibilidade a beta-lactâmicos é variável e vem caindo com a resistência crescente, então o que define a resposta é a frequência do agente.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Pseudomonas é causa rara de cistite não complicada, geralmente ligada a cateter ou internação, e costuma ser resistente a vários antibióticos."
+          },
+          "b": {
+            "ok": false,
+            "t": "Salmonella não é causa comum de infecção urinária. Relaciona-se a gastroenterite e febre entérica."
+          },
+          "c": {
+            "ok": false,
+            "t": "Klebsiella causa ITU, mas é menos frequente que E. coli no quadro não complicado, e é intrinsecamente resistente à ampicilina."
+          },
+          "d": {
+            "ok": true,
+            "t": "Correta. E. coli é o principal agente da cistite aguda não complicada."
+          }
+        },
+        "p": "A frequência de E. coli é o critério que define a resposta, não a sensibilidade a beta-lactâmicos.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "6cf06e395d"
+        }
+      }
     },
     {
       "id": "s06-clinica-integrada-ii-avaliacao-integrada-2-grupo-c1-2024-2.q12",
@@ -306,7 +609,34 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada II"
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "A questão pede os sintomas da **ITU não complicada**, isto é, a cistite. O quadro típico é de **sintomas do trato urinário inferior**: urgência urinária, polaciúria (micção frequente) e disúria (ardência ao urinar), sem febre nem dor lombar.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Febre, calafrios e dor abdominal sugerem infecção alta ou sistêmica, como pielonefrite, e não a cistite não complicada."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. Urgência, polaciúria e disúria são o quadro clássico da cistite."
+          },
+          "c": {
+            "ok": false,
+            "t": "Dor lombar, náusea e vômito são sinais de pielonefrite, ou seja, comprometimento do trato urinário superior."
+          },
+          "d": {
+            "ok": false,
+            "t": "Incontinência e hesitação não são sintomas típicos da cistite não complicada. Hematúria pode ocorrer, mas não é o quadro central."
+          }
+        },
+        "p": "Dor lombar e febre indicam via alta; a ITU não complicada é de vias baixas.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "4ea5ef964e"
+        }
+      }
     }
   ]
 }

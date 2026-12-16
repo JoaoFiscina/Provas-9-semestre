@@ -1,6 +1,15 @@
 {
- "version": "2026-12-15.6",
+ "version": "2026-12-16.1",
  "changes": [
+  {
+   "v": "2026-12-16.1",
+   "date": "16/12/2026",
+   "title": "Explicações por IA no 6º semestre",
+   "items": [],
+   "notes": [
+    "46 questões do 6º semestre ganharam a explicação por alternativa gerada por IA. Outras 3, de Raciocínio Clínico Baseado em Evidências, ficaram sem explicação porque a IA discordou do gabarito ou apontou problema."
+   ]
+  },
   {
    "v": "2026-12-15.6",
    "date": "15/12/2026",

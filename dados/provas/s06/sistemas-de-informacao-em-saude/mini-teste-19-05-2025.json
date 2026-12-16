@@ -1,155 +1,313 @@
 {
- "id": "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025",
- "semestre": "s06",
- "materia": "s06-sistemas-de-informacao-em-saude",
- "titulo": "Mini-teste 19/05/2025",
- "periodo": "2025.1",
- "ordem": 17,
- "questoes": [
-  {
-   "id": "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q1",
-   "n": 1,
-   "s": "Assinale a ordem correspondente:\n1 – Sistema de Informações de Nascidos Vivos (SINASC)\n2 – Sistema de Informação de Mortalidade (SIM)\n3 – Sistema de Informação de Agravos de Notificação (SINAN)\n4 – Sistema de Informações Hospitalares (SIH/SUS)\n\n( ) Responsável pela coleta, armazenamento e repasse das informações sobre os óbitos no país\n( ) Armazena e disponibiliza os dados sobre idade gestacional e tipo de parto\n( ) Alimentado por fichas específicas para cada agravo que consta na lista nacional de Notificação Compulsória de Doenças, Agravos e Eventos de Saúde Pública\n( ) Fornece os dados do denominador do indicador de mortalidade infantil\n( ) Sistema essencial para orientar as ações da vigilância epidemiológica\n( ) Permite identificar a duração das internações nos estabelecimentos públicos e conveniados ao SUS\n( ) Sistema consultado para extrair os dados sobre suicídio no Brasil e regiões",
-   "o": [
+  "id": "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025",
+  "semestre": "s06",
+  "materia": "s06-sistemas-de-informacao-em-saude",
+  "titulo": "Mini-teste 19/05/2025",
+  "periodo": "2025.1",
+  "ordem": 17,
+  "questoes": [
     {
-     "l": "a",
-     "t": "4, 3, 1, 2, 3, 4, 2"
+      "id": "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q1",
+      "n": 1,
+      "s": "Assinale a ordem correspondente:\n1 – Sistema de Informações de Nascidos Vivos (SINASC)\n2 – Sistema de Informação de Mortalidade (SIM)\n3 – Sistema de Informação de Agravos de Notificação (SINAN)\n4 – Sistema de Informações Hospitalares (SIH/SUS)\n\n( ) Responsável pela coleta, armazenamento e repasse das informações sobre os óbitos no país\n( ) Armazena e disponibiliza os dados sobre idade gestacional e tipo de parto\n( ) Alimentado por fichas específicas para cada agravo que consta na lista nacional de Notificação Compulsória de Doenças, Agravos e Eventos de Saúde Pública\n( ) Fornece os dados do denominador do indicador de mortalidade infantil\n( ) Sistema essencial para orientar as ações da vigilância epidemiológica\n( ) Permite identificar a duração das internações nos estabelecimentos públicos e conveniados ao SUS\n( ) Sistema consultado para extrair os dados sobre suicídio no Brasil e regiões",
+      "o": [
+        {
+          "l": "a",
+          "t": "4, 3, 1, 2, 3, 4, 2"
+        },
+        {
+          "l": "b",
+          "t": "2, 4, 3, 2, 4, 3, 1"
+        },
+        {
+          "l": "c",
+          "t": "2, 1, 3, 1, 3, 4, 2"
+        },
+        {
+          "l": "d",
+          "t": "2, 1, 3, 3, 2, 1, 4"
+        },
+        {
+          "l": "e",
+          "t": "1, 2, 3, 4, 4, 3, 1"
+        }
+      ],
+      "g": "c",
+      "a": "Sistemas de Informação em Saúde",
+      "ia": {
+        "r": "A questão associa cada sistema de informação em saúde à sua função. A ordem correta é 2, 1, 3, 1, 3, 4, 2: SIM para óbitos, SINASC para nascidos vivos, SINAN para notificações de agravos e SIH para internações.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Atribui os óbitos ao SIH (4), que trata de internações; a função é do SIM (2)."
+          },
+          "b": {
+            "ok": false,
+            "t": "Atribui idade gestacional e tipo de parto ao SIH e o denominador da mortalidade infantil ao SIM; o correto é o SINASC."
+          },
+          "c": {
+            "ok": true,
+            "t": "Ordem correta: SIM para óbitos, SINASC para idade gestacional, tipo de parto e denominador da mortalidade infantil, SINAN para notificações e vigilância, SIH para duração das internações e SIM para suicídio."
+          },
+          "d": {
+            "ok": false,
+            "t": "Erra o denominador (SINAN em vez de SINASC), a vigilância (SIM em vez de SINAN) e atribui o suicídio ao SIH."
+          },
+          "e": {
+            "ok": false,
+            "t": "Inverte a função do SIM e do SINASC na primeira posição e erra as demais."
+          }
+        },
+        "f": [
+          "Ministério da Saúde. Sistemas de Informação em Saúde (SIM, SINASC, SINAN, SIH/SUS)"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "79be2347e0"
+        }
+      }
     },
     {
-     "l": "b",
-     "t": "2, 4, 3, 2, 4, 3, 1"
+      "id": "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q2",
+      "n": 2,
+      "s": "Em 16 de maio de 2025, o Ministério da Agricultura confirmou a primeira infecção por Influenza H5N1 em uma ave de granja no Brasil (Rio Grande do Sul). Na mesma semana, também foi identificada a infecção em uma ave silvestre mantida em um zoológico, no mesmo estado. Leia as assertivas e, à luz do que foi discutido em sala de aula, marque a alternativa correta.\n\nI – A interconexão e interdependência de seres humanos, animais e meio ambiente evidenciam a necessidade de ações multissetoriais para uma resposta efetiva ao risco de espalhamento da gripe aviária no país;\nII – Reduzir a resistência antimicrobiana é um dos objetivos prioritários do Plano de Ação Conjunta do modelo de Uma Só Saúde publicado pela OMS;\nIII – O fato de apenas aves terem sido diagnosticadas com infecção por H5N1, até o momento, afasta o risco de uma emergência sanitária;\nIV – Embora comumente chamada de Influenza aviária, há registros de infecções em mamíferos, incluindo seres humanos, em outros países. A esse processo de adaptação genética do patógeno para a infecção de outras espécies dá-se o nome de spillover ou transbordamento.",
+      "o": [
+        {
+          "l": "a",
+          "t": "Apenas as assertivas II e IV são verdadeiras"
+        },
+        {
+          "l": "b",
+          "t": "Todas as assertivas são verdadeiras"
+        },
+        {
+          "l": "c",
+          "t": "Apenas as assertivas I, II e IV são verdadeiras"
+        },
+        {
+          "l": "d",
+          "t": "Apenas as assertivas I, II e III são verdadeiras"
+        },
+        {
+          "l": "e",
+          "t": "Apenas as assertivas I, II são verdadeiras"
+        }
+      ],
+      "g": "c",
+      "a": "Sistemas de Informação em Saúde",
+      "ia": {
+        "r": "A questão avalia a gripe aviária sob o enfoque Uma Só Saúde. São verdadeiras I, II e IV; a III é falsa, porque o diagnóstico restrito a aves não afasta o risco de emergência, já que o vírus circula em animais com potencial de transbordamento.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Exclui a assertiva II, que é verdadeira: a resistência antimicrobiana é um objetivo do Plano de Ação da Uma Só Saúde."
+          },
+          "b": {
+            "ok": false,
+            "t": "A assertiva III é falsa, pois o caso em aves não afasta o risco de emergência sanitária."
+          },
+          "c": {
+            "ok": true,
+            "t": "I, II e IV são verdadeiras: I reflete a interdependência entre saúde humana, animal e ambiental, II está no Plano de Ação da Uma Só Saúde, e IV descreve a infecção de mamíferos, inclusive humanos, com transbordamento (spillover) de uma espécie para outra."
+          },
+          "d": {
+            "ok": false,
+            "t": "Considera III verdadeira, mas a afirmação de que só aves infectadas afastam o risco é falsa."
+          },
+          "e": {
+            "ok": false,
+            "t": "Exclui a assertiva IV, que é verdadeira; o spillover é a passagem do patógeno para outra espécie, em que a adaptação do vírus costuma ser parte do processo."
+          }
+        },
+        "p": "A assertiva III parece plausível porque o caso foi em aves, mas o risco depende da circulação do vírus e do transbordamento.",
+        "f": [
+          "Organização Mundial da Saúde. Plano de Ação Conjunta Tripartite sobre Uma Só Saúde"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "5a75634a00"
+        }
+      }
     },
     {
-     "l": "c",
-     "t": "2, 1, 3, 1, 3, 4, 2"
+      "id": "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q3",
+      "n": 3,
+      "s": "Assinale a alternativa correta:\n\nI – É incorreto afirmar que o SIM e o SINASC são sistemas universais, uma vez que nem todas as unidades de saúde possuem prontuário eletrônico e é necessário o acesso à internet para a entrada dos dados coletados nas declarações de óbito e de nascidos vivos.\nII – O SINAN coleta informações das fichas de notificação dos agravos de notificação atendidos nos serviços do SUS (ou conveniados ao SUS). Dessa maneira, para estimar a provável incidência desses agravos na população, é importante considerarmos que a cobertura média do SUS é de aproximadamente 80% da população do país.\nIII – O SIH (Sistema de Informação Hospitalar) e o SISAB (Sistema de Informação em Saúde da Atenção Básica) são exemplos de que dados administrativos de saúde podem ser utilizados para estudos epidemiológicos.\nIV – O cuidado e rigor na coleta dos dados é fundamental, além de ser um compromisso ético de médicos/médicas ao preencher os dados das declarações que alimentam os sistemas de informação em saúde.",
+      "o": [
+        {
+          "l": "a",
+          "t": "Apenas a alternativa III está correta"
+        },
+        {
+          "l": "b",
+          "t": "Apenas as alternativas II e III estão corretas"
+        },
+        {
+          "l": "c",
+          "t": "Apenas as alternativas I e IV estão corretas"
+        },
+        {
+          "l": "d",
+          "t": "Apenas as alternativas III e IV estão corretas"
+        },
+        {
+          "l": "e",
+          "t": "Apenas a assertiva II está correta"
+        }
+      ],
+      "g": "d",
+      "a": "Sistemas de Informação em Saúde",
+      "ia": {
+        "r": "A questão avalia o uso e a qualidade dos dados dos sistemas de informação em saúde. São corretas III e IV: dados administrativos como SIH e SISAB servem a estudos epidemiológicos, e o rigor no preenchimento é um compromisso ético. I e II são falsas.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Considera só a III, mas a IV também é correta, pois o rigor no preenchimento é compromisso ético."
+          },
+          "b": {
+            "ok": false,
+            "t": "Inclui a II, que é falsa: um percentual genérico de cobertura do SUS não é o ajuste adequado para estimar incidência a partir de notificações."
+          },
+          "c": {
+            "ok": false,
+            "t": "Inclui a I, que é falsa: SIM e SINASC são considerados sistemas universais, e a informatização das unidades não define a universalidade."
+          },
+          "d": {
+            "ok": true,
+            "t": "III e IV são corretas: SIH e SISAB são exemplos de dados administrativos úteis em estudos, e o cuidado no preenchimento é ético."
+          },
+          "e": {
+            "ok": false,
+            "t": "Considera só a II, que é falsa, e deixa de lado III e IV, que são verdadeiras."
+          }
+        },
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "27ff64c2f7"
+        }
+      }
     },
     {
-     "l": "d",
-     "t": "2, 1, 3, 3, 2, 1, 4"
+      "id": "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q4",
+      "n": 7,
+      "s": "Analise os indicadores de saúde a seguir, que têm como base de divisão o número de habitantes do local:\nI. Mortalidade geral.\nII. Coeficiente de incidência\nIII. Mortalidade infantil.\nIV. Letalidade\nEstão corretas as alternativas",
+      "o": [
+        {
+          "l": "a",
+          "t": "I, II, III e IV."
+        },
+        {
+          "l": "b",
+          "t": "I e III, apenas."
+        },
+        {
+          "l": "c",
+          "t": "III e IV, apenas."
+        },
+        {
+          "l": "d",
+          "t": "I e II, apenas."
+        },
+        {
+          "l": "e",
+          "t": "I, II e IV, apenas."
+        }
+      ],
+      "g": "d",
+      "a": "Sistemas de Informação em Saúde",
+      "ia": {
+        "r": "A questão pede os indicadores cujo denominador é a população. A mortalidade geral (óbitos por população) e o coeficiente de incidência (casos novos por população) usam a população como base; a mortalidade infantil usa nascidos vivos e a letalidade usa casos, por isso as corretas são I e II.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Inclui III e IV, que não usam a população como denominador."
+          },
+          "b": {
+            "ok": false,
+            "t": "A mortalidade infantil usa nascidos vivos como denominador, não a população."
+          },
+          "c": {
+            "ok": false,
+            "t": "Nenhuma das duas usa população como denominador: a mortalidade infantil usa nascidos vivos e a letalidade usa casos."
+          },
+          "d": {
+            "ok": true,
+            "t": "I (mortalidade geral) e II (coeficiente de incidência) usam a população como denominador."
+          },
+          "e": {
+            "ok": false,
+            "t": "Inclui IV, a letalidade, que é a proporção de óbitos entre casos e não usa a população."
+          }
+        },
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "7d64e2c219"
+        }
+      }
     },
     {
-     "l": "e",
-     "t": "1, 2, 3, 4, 4, 3, 1"
+      "id": "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q5",
+      "n": 9,
+      "s": "Sobre a informação e os sistemas de informação em saúde, assinale a alternativa CORRETA",
+      "o": [
+        {
+          "l": "a",
+          "t": "As informações são a base para gerar dados."
+        },
+        {
+          "l": "b",
+          "t": "A informação é um importante recurso para subsidiar o processo de tomada de decisão, planejamento, execução e avaliação das ações desencadeadas."
+        },
+        {
+          "l": "c",
+          "t": "A Declaração de Óbito (DO) é utilizada em todo o território nacional, como documento base para investigar a mortalidade intra-hospitalar, como base para o Sistema de Informações Hospitalares (SIH)."
+        },
+        {
+          "l": "d",
+          "t": "O Sistema de Informações sobre Nascidos Vivos (SINASC) tem o objetivo de coletar dados sobre as doenças em todo o território nacional e fornecer informações sobre o adoecimento da população brasileira."
+        },
+        {
+          "l": "e",
+          "t": "O Sistema de Informações sobre Mortalidade (SIM) permite o cálculo de mortalidade geral, para o cálculo da mortalidade infantil, utilizamos o Sistema de Nascidos Vivos"
+        }
+      ],
+      "g": "b",
+      "a": "Sistemas de Informação em Saúde",
+      "ia": {
+        "r": "A questão testa o papel da informação em saúde e a finalidade dos principais sistemas de informação do SUS (SIM, SINASC, SIH). A alternativa **b** é a correta porque a informação, produzida a partir dos dados, subsidia a tomada de decisão, o planejamento, a execução e a avaliação das ações de saúde. As demais alternativas trocam conceitos ou atribuem a cada sistema uma finalidade que não é a sua.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A relação está invertida: os dados são a base para gerar informação, e não o contrário. A informação resulta do processamento e da análise dos dados."
+          },
+          "b": {
+            "ok": true,
+            "t": "A informação é um recurso central para decidir, planejar, executar e avaliar ações em saúde, que é exatamente o que a alternativa descreve."
+          },
+          "c": {
+            "ok": false,
+            "t": "A Declaração de Óbito serve para investigar a mortalidade em geral, não a intra-hospitalar, e não é a base do SIH. O SIH é alimentado pelas AIH de internações, não pela DO."
+          },
+          "d": {
+            "ok": false,
+            "t": "O SINASC registra nascidos vivos, e não doenças. Ele não tem o objetivo de informar sobre o adoecimento da população; isso cabe a outros sistemas, como os de notificação de agravos."
+          },
+          "e": {
+            "ok": false,
+            "t": "O SIM fornece os dados de óbitos para o cálculo da mortalidade, mas a mortalidade infantil usa os óbitos do SIM no numerador e os nascidos vivos do SINASC no denominador. A afirmação simplifica isso e atribui a cálculo ao SINASC uma função que ele não tem sozinho."
+          }
+        },
+        "p": "A alternativa b é a única que descreve corretamente uma função da informação; as demais misturam quais dados alimentam cada sistema.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "74959c1c8f"
+        }
+      }
     }
-   ],
-   "g": "c",
-   "a": "Sistemas de Informação em Saúde"
-  },
-  {
-   "id": "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q2",
-   "n": 2,
-   "s": "Em 16 de maio de 2025, o Ministério da Agricultura confirmou a primeira infecção por Influenza H5N1 em uma ave de granja no Brasil (Rio Grande do Sul). Na mesma semana, também foi identificada a infecção em uma ave silvestre mantida em um zoológico, no mesmo estado. Leia as assertivas e, à luz do que foi discutido em sala de aula, marque a alternativa correta.\n\nI – A interconexão e interdependência de seres humanos, animais e meio ambiente evidenciam a necessidade de ações multissetoriais para uma resposta efetiva ao risco de espalhamento da gripe aviária no país;\nII – Reduzir a resistência antimicrobiana é um dos objetivos prioritários do Plano de Ação Conjunta do modelo de Uma Só Saúde publicado pela OMS;\nIII – O fato de apenas aves terem sido diagnosticadas com infecção por H5N1, até o momento, afasta o risco de uma emergência sanitária;\nIV – Embora comumente chamada de Influenza aviária, há registros de infecções em mamíferos, incluindo seres humanos, em outros países. A esse processo de adaptação genética do patógeno para a infecção de outras espécies dá-se o nome de spillover ou transbordamento.",
-   "o": [
-    {
-     "l": "a",
-     "t": "Apenas as assertivas II e IV são verdadeiras"
-    },
-    {
-     "l": "b",
-     "t": "Todas as assertivas são verdadeiras"
-    },
-    {
-     "l": "c",
-     "t": "Apenas as assertivas I, II e IV são verdadeiras"
-    },
-    {
-     "l": "d",
-     "t": "Apenas as assertivas I, II e III são verdadeiras"
-    },
-    {
-     "l": "e",
-     "t": "Apenas as assertivas I, II são verdadeiras"
-    }
-   ],
-   "g": "c",
-   "a": "Sistemas de Informação em Saúde"
-  },
-  {
-   "id": "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q3",
-   "n": 3,
-   "s": "Assinale a alternativa correta:\n\nI – É incorreto afirmar que o SIM e o SINASC são sistemas universais, uma vez que nem todas as unidades de saúde possuem prontuário eletrônico e é necessário o acesso à internet para a entrada dos dados coletados nas declarações de óbito e de nascidos vivos.\nII – O SINAN coleta informações das fichas de notificação dos agravos de notificação atendidos nos serviços do SUS (ou conveniados ao SUS). Dessa maneira, para estimar a provável incidência desses agravos na população, é importante considerarmos que a cobertura média do SUS é de aproximadamente 80% da população do país.\nIII – O SIH (Sistema de Informação Hospitalar) e o SISAB (Sistema de Informação em Saúde da Atenção Básica) são exemplos de que dados administrativos de saúde podem ser utilizados para estudos epidemiológicos.\nIV – O cuidado e rigor na coleta dos dados é fundamental, além de ser um compromisso ético de médicos/médicas ao preencher os dados das declarações que alimentam os sistemas de informação em saúde.",
-   "o": [
-    {
-     "l": "a",
-     "t": "Apenas a alternativa III está correta"
-    },
-    {
-     "l": "b",
-     "t": "Apenas as alternativas II e III estão corretas"
-    },
-    {
-     "l": "c",
-     "t": "Apenas as alternativas I e IV estão corretas"
-    },
-    {
-     "l": "d",
-     "t": "Apenas as alternativas III e IV estão corretas"
-    },
-    {
-     "l": "e",
-     "t": "Apenas a assertiva II está correta"
-    }
-   ],
-   "g": "d",
-   "a": "Sistemas de Informação em Saúde"
-  },
-  {
-   "id": "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q4",
-   "n": 7,
-   "s": "Analise os indicadores de saúde a seguir, que têm como base de divisão o número de habitantes do local:\nI. Mortalidade geral.\nII. Coeficiente de incidência\nIII. Mortalidade infantil.\nIV. Letalidade\nEstão corretas as alternativas",
-   "o": [
-    {
-     "l": "a",
-     "t": "I, II, III e IV."
-    },
-    {
-     "l": "b",
-     "t": "I e III, apenas."
-    },
-    {
-     "l": "c",
-     "t": "III e IV, apenas."
-    },
-    {
-     "l": "d",
-     "t": "I e II, apenas."
-    },
-    {
-     "l": "e",
-     "t": "I, II e IV, apenas."
-    }
-   ],
-   "g": "d",
-   "a": "Sistemas de Informação em Saúde"
-  },
-  {
-   "id": "s06-sistemas-de-informacao-em-saude-mini-teste-19-05-2025.q5",
-   "n": 9,
-   "s": "Sobre a informação e os sistemas de informação em saúde, assinale a alternativa CORRETA",
-   "o": [
-    {
-     "l": "a",
-     "t": "As informações são a base para gerar dados."
-    },
-    {
-     "l": "b",
-     "t": "A informação é um importante recurso para subsidiar o processo de tomada de decisão, planejamento, execução e avaliação das ações desencadeadas."
-    },
-    {
-     "l": "c",
-     "t": "A Declaração de Óbito (DO) é utilizada em todo o território nacional, como documento base para investigar a mortalidade intra-hospitalar, como base para o Sistema de Informações Hospitalares (SIH)."
-    },
-    {
-     "l": "d",
-     "t": "O Sistema de Informações sobre Nascidos Vivos (SINASC) tem o objetivo de coletar dados sobre as doenças em todo o território nacional e fornecer informações sobre o adoecimento da população brasileira."
-    },
-    {
-     "l": "e",
-     "t": "O Sistema de Informações sobre Mortalidade (SIM) permite o cálculo de mortalidade geral, para o cálculo da mortalidade infantil, utilizamos o Sistema de Nascidos Vivos"
-    }
-   ],
-   "g": "b",
-   "a": "Sistemas de Informação em Saúde"
-  }
- ]
+  ]
 }

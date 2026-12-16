@@ -1,396 +1,696 @@
 {
- "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1",
- "semestre": "s06",
- "materia": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe",
- "titulo": "Avaliação 2025.1",
- "periodo": "2025.1",
- "ordem": 16,
- "questoes": [
-  {
-   "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q1",
-   "n": 1,
-   "s": "O objetivo de um estudo é avaliar se a exposição X causa o câncer Y. Considere que o estudo tem perfeita validade (ausência de viés). Qual destes é um resultado mais persuasivo no sentido da nulidade (efeito causal ausente ou desprezível)? (validade perfeita, portanto o foco é em precisão)",
-   "o": [
+  "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1",
+  "semestre": "s06",
+  "materia": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe",
+  "titulo": "Avaliação 2025.1",
+  "periodo": "2025.1",
+  "ordem": 16,
+  "questoes": [
     {
-     "l": "a",
-     "t": "Risco Relativo = 1,7 (95% IC = 0,9 – 2,0)"
+      "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q1",
+      "n": 1,
+      "s": "O objetivo de um estudo é avaliar se a exposição X causa o câncer Y. Considere que o estudo tem perfeita validade (ausência de viés). Qual destes é um resultado mais persuasivo no sentido da nulidade (efeito causal ausente ou desprezível)? (validade perfeita, portanto o foco é em precisão)",
+      "o": [
+        {
+          "l": "a",
+          "t": "Risco Relativo = 1,7 (95% IC = 0,9 – 2,0)"
+        },
+        {
+          "l": "b",
+          "t": "Risco Relativo = 1,1 (95% IC = 1,01 – 1,15)"
+        },
+        {
+          "l": "c",
+          "t": "Risco Relativo = 1,5 (95% IC = 1,1 – 2,0)"
+        },
+        {
+          "l": "d",
+          "t": "P = 0,50"
+        },
+        {
+          "l": "e",
+          "t": "P = 0,04"
+        }
+      ],
+      "g": "b",
+      "c": "O IC mais preciso sugere efeito ausente ou muito pequeno. É importante evitar a visão ingênua e dicotômica de se o IC envolve ou não a hipótese nula (RR = 1). O valor de P não avalia precisão diretamente.",
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)",
+      "ia": {
+        "r": "A questão pede o resultado mais persuasivo para **nulidade**, ou seja, uma estimativa precisa e próxima de 1. Com validade perfeita, o foco é a precisão, e o intervalo de confiança estreito e próximo do nulo é o mais informativo. O valor de P não mede precisão.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "RR 1,7 com IC 0,9 a 2,0 é impreciso, inclui o nulo e aponta para efeito grande. Não é persuasivo para nulidade."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. RR 1,1 com IC estreito (1,01 a 1,15) é uma estimativa muito precisa e pequena: se houver efeito, ele é desprezível."
+          },
+          "c": {
+            "ok": false,
+            "t": "RR 1,5 com IC 1,1 a 2,0 aponta efeito positivo e relevante. Não serve para argumentar nulidade."
+          },
+          "d": {
+            "ok": false,
+            "t": "P = 0,50 é compatível com ausência de efeito, mas P alto não prova nulidade e não mede precisão."
+          },
+          "e": {
+            "ok": false,
+            "t": "P = 0,04 indica resultado estatisticamente significativo, portanto contrário à nulidade. O valor de P não mede precisão."
+          }
+        },
+        "p": "O valor de P não mede precisão; é o intervalo de confiança que mostra isso.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "99042d0f89"
+        }
+      }
     },
     {
-     "l": "b",
-     "t": "Risco Relativo = 1,1 (95% IC = 1,01 – 1,15)"
+      "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q2",
+      "n": 2,
+      "s": "O objetivo de outro estudo é avaliar se o tratamento X reduz o desfecho Y. Considere que o estudo em questão tem perfeita validade (ausência de viés). Qual destes resultados mostra o resultado mais persuasivo no sentido da não nulidade (efeito protetor relevante)?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Risco Relativo = 0,50 (95% IC = 0,20 – 1,05)"
+        },
+        {
+          "l": "b",
+          "t": "Risco Relativo = 0,98 (95% IC = 0,97 – 0,98)"
+        },
+        {
+          "l": "c",
+          "t": "Risco Relativo = 1,5 (95% IC = 0,5 – 2,0)"
+        },
+        {
+          "l": "d",
+          "t": "P = 0,90"
+        },
+        {
+          "l": "e",
+          "t": "P = 0,01"
+        }
+      ],
+      "g": "a",
+      "c": "Os dados observados são mais compatíveis com um intervalo de hipóteses em que predomina claramente a proteção.",
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
     },
     {
-     "l": "c",
-     "t": "Risco Relativo = 1,5 (95% IC = 1,1 – 2,0)"
+      "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q3",
+      "n": 3,
+      "s": "Um estudo caso-controle tem o intuito de avaliar se a cannabis causa o câncer Y. O estudo identificou todos os casos de câncer Y na cidade Z a partir do Registro Nacional de Câncer. Depois, selecionou controles (sem câncer Y) aleatoriamente na mesma cidade. O país desta cidade tem um sistema universal de saúde com dados médicos de toda a população. A informação quanto ao uso prévio e regular de cannabis foi obtida do prontuário de atenção primária em casos e controles. Houve ajuste para um conjunto apropriado de variáveis de confusão. O estudo mostrou uma diferença de risco = 0,1 (95% IC = −0,4 a +0,6). Marque a alternativa correta em relação ao quanto este resultado é persuasivo (leia novamente as duas definições de estudo persuasivo).",
+      "o": [
+        {
+          "l": "a",
+          "t": "Este estudo não é persuasivo pois selecionou aleatoriamente controles da população fonte, o que pode gerar viés de seleção."
+        },
+        {
+          "l": "b",
+          "t": "O resultado desse estudo não é persuasivo devido ao viés de informação da exposição (subestimativa do uso regular de cannabis por constrangimento social) não diferencial em relação ao desfecho (subestimativa semelhante em casos e controles), o que pode gerar um viés no sentido de tornar nula uma associação que, na verdade, é positiva. Portanto, o resultado nulo pode ser explicado por esse viés."
+        },
+        {
+          "l": "c",
+          "t": "O resultado desse estudo é persuasivo, pois o viés de informação da exposição (subestimativa do uso regular de cannabis por constrangimento social) é diferencial em relação ao desfecho (casos relatam menos cannabis quando perguntados), o que pode gerar um viés no sentido de tornar positiva uma associação que, na verdade, é nula. Portanto, o resultado nulo não pode ser explicado por esse viés de informação da exposição."
+        },
+        {
+          "l": "d",
+          "t": "Um estudo caso-controle não pode ser persuasivo quanto à causa de uma doença. Para ser persuasivo, este estudo precisaria ser randomizado a fim de eliminar o efeito de confusão e seleção."
+        },
+        {
+          "l": "e",
+          "t": "Nenhuma das alternativas é correta."
+        }
+      ],
+      "g": "c",
+      "c": "A seleção aleatória previne viés de seleção. A exposição foi anotada no prontuário antes do desfecho, então o viés de informação seria não diferencial, e esse viés tende à nulidade (dilui a associação). Estudos caso-controle ou coortes com metodologia apropriada podem ser persuasivos para causalidade de doença.",
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
     },
     {
-     "l": "d",
-     "t": "P = 0,50"
+      "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q4",
+      "n": 4,
+      "s": "Um estudo de coorte observacional utilizou uma grande população de um sistema de saúde para avaliar se o anorexígeno A causa a doença cardiovascular Y. Sabe-se que o anorexígeno B não tem efeito no sistema cardiovascular. O estudo mostra que o risco relativo da droga A para a doença cardiovascular Y é 2,0 (95% IC = 1,3 – 2,5). Este estudo não possui viés de seleção ou viés de informação. Qual seria o desenho mais persuasivo para esse resultado não nulo?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Apenas ensaios clínicos podem ser persuasivos quanto ao efeito adverso de drogas."
+        },
+        {
+          "l": "b",
+          "t": "Comparação de obesos usuários da droga A versus obesos não usuários de droga anorexígena."
+        },
+        {
+          "l": "c",
+          "t": "Comparação de obesos usuários da droga A versus obesos usuários da droga B."
+        },
+        {
+          "l": "d",
+          "t": "Comparação de usuários obesos da droga A versus não obesos."
+        },
+        {
+          "l": "e",
+          "t": "Nenhuma das alternativas é correta."
+        }
+      ],
+      "g": "c",
+      "c": "Compara dois grupos com indicação do tratamento, que são mais semelhantes do que tratados versus não tratados (confusão por indicação).",
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)",
+      "ia": {
+        "r": "A questão pede o **desenho mais persuasivo** para avaliar o efeito cardiovascular de um medicamento. O melhor é o **comparador ativo**: comparar obesos usuários de A com obesos usuários de B, que tem indicação semelhante e não tem efeito cardiovascular. Assim se reduz a confusão por indicação.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Ensaios clínicos são o padrão para eficácia, mas estudos observacionais bem desenhados também podem ser persuasivos para efeito adverso, especialmente quando randomizar não é viável."
+          },
+          "b": {
+            "ok": false,
+            "t": "Comparar com não usuários de qualquer anorexígeno mistura confusão por indicação, pois obesos que tomam anorexígeno diferem dos que não tomam."
+          },
+          "c": {
+            "ok": true,
+            "t": "Correta. Os dois grupos têm a mesma indicação (obesidade) e usam medicamentos diferentes. Como B não tem efeito cardiovascular, a diferença é atribuível a A e a confusão por indicação fica reduzida."
+          },
+          "d": {
+            "ok": false,
+            "t": "Comparar obesos com não obesos introduz confusão pela própria obesidade, que é fator de risco cardiovascular."
+          },
+          "e": {
+            "ok": false,
+            "t": "A alternativa c é a correta, então esta não é."
+          }
+        },
+        "p": "Comparador ativo com a mesma indicação reduz a confusão por indicação.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "7bfa135fdf"
+        }
+      }
     },
     {
-     "l": "e",
-     "t": "P = 0,04"
+      "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q5",
+      "n": 6,
+      "s": "Um estudo de coorte fez uma seleção aleatória da população do estudo a partir de uma população-fonte bastante específica. Esta população-fonte tem uma distribuição de tipos causais (condenados, imunes, causais e protetivos) diferente da população-alvo. Não há viés de confusão ou de informação nesse estudo. O estudo mostra que o risco relativo da exposição X em relação ao desfecho Y é 2,0 (95% IC = 1,9 – 2,1). Marque a alternativa correta.",
+      "o": [
+        {
+          "l": "a",
+          "t": "O efeito da exposição observado no estudo é preciso e tem validade externa persuasiva."
+        },
+        {
+          "l": "b",
+          "t": "O efeito da exposição observado no estudo é preciso e tem validade interna persuasiva."
+        },
+        {
+          "l": "c",
+          "t": "O efeito da exposição observado no estudo é preciso e tem validades interna e externa persuasivas."
+        },
+        {
+          "l": "d",
+          "t": "O efeito da exposição observado no estudo é impreciso e tem validade interna e externa persuasiva."
+        },
+        {
+          "l": "e",
+          "t": "Nenhuma das alternativas."
+        }
+      ],
+      "g": "b",
+      "c": "Se a distribuição dos tipos causais é diferente entre a população do estudo e a população-alvo, há problema de validade externa. Viés de seleção impacta a validade interna: sendo a seleção aleatória, não houve viés de seleção. O estudo é muito preciso.",
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)",
+      "ia": {
+        "r": "A questão separa **validade interna**, **validade externa** e **precisão**. Sem viés de confusão, de informação ou de seleção (seleção aleatória), a validade interna é persuasiva e a estimativa é precisa. A distribuição diferente de tipos causais entre população-fonte e população-alvo compromete apenas a generalização.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Validade externa é a generalização. Como a população-fonte tem distribuição causal diferente da população-alvo, a validade externa não é persuasiva."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. Com seleção aleatória e sem confusão ou viés de informação, a estimativa é precisa (IC 1,9 a 2,1) e a validade interna é persuasiva."
+          },
+          "c": {
+            "ok": false,
+            "t": "A validade externa não é persuasiva, pois a população-fonte difere da população-alvo nos tipos causais."
+          },
+          "d": {
+            "ok": false,
+            "t": "IC 1,9 a 2,1 indica estimativa precisa, não imprecisa."
+          },
+          "e": {
+            "ok": false,
+            "t": "A alternativa b é a correta, então esta não é."
+          }
+        },
+        "p": "Seleção aleatória de uma população-fonte específica preserva a validade interna, mas não garante a externa.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "c6a9922872"
+        }
+      }
+    },
+    {
+      "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q6",
+      "n": 7,
+      "s": "Quanto a problemas de temporalidade, qual é a estratégia de seleção mais persuasiva em um estudo de coorte?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Comparar expostos e não expostos, sendo que a exposição deve ser iniciada antes do início do estudo (usuários prevalentes) para otimizar o tempo de exposição a ser comparado com não exposição."
+        },
+        {
+          "l": "b",
+          "t": "Selecionar expostos e não expostos, iniciar acompanhamento, mas só computar desfechos ocorridos um ano após o início do estudo."
+        },
+        {
+          "l": "c",
+          "t": "Selecionar expostos a partir do momento em que estes se tornaram expostos (novos usuários) e comparar com não expostos."
+        },
+        {
+          "l": "d",
+          "t": "Nenhuma das alternativas."
+        }
+      ],
+      "g": "c",
+      "c": "A seleção de exposição incidente é o ideal. Exposição antes do início do estudo seleciona sobreviventes à exposição (viés da exposição prevalente).",
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)",
+      "ia": {
+        "r": "A questão pede a estratégia de seleção que mais reduz viés em um estudo de coorte. Selecionar **novos usuários** (exposição incidente) garante que todos entrem no estudo no início da exposição, com a temporalidade correta entre exposição e desfecho.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Usuários prevalentes já passaram pelo período inicial de exposição e são selecionados por terem sobrevivido até o início do estudo, o que introduz viés da exposição prevalente."
+          },
+          "b": {
+            "ok": false,
+            "t": "Contar desfechos só após um ano cria uma janela arbitrária que descarta eventos precoces e não corrige o problema da temporalidade."
+          },
+          "c": {
+            "ok": true,
+            "t": "Ao selecionar quem está começando a exposição, a entrada no estudo coincide com o início do risco e o desfecho é posterior à exposição."
+          },
+          "d": {
+            "ok": false,
+            "t": "Há uma alternativa correta (c), então esta está errada."
+          }
+        },
+        "p": "Usuário prevalente parece conveniente por já estar exposto, mas traz viés de sobrevivência.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "06fea83d9d"
+        }
+      }
+    },
+    {
+      "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q7",
+      "n": 8,
+      "s": "Na decisão entre tratamento e não tratamento, qual é o processo de decisão mais persuasivo usando o modelo de pensamento da economia clínica?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Comparar lado a lado os benefícios e custos clínicos do tratamento."
+        },
+        {
+          "l": "b",
+          "t": "Avaliar o custo do tratamento e em seguida considerar se o benefício (evidências científicas, clínicas e pessoais) supera o custo."
+        },
+        {
+          "l": "c",
+          "t": "Valorar o benefício do tratamento (evidências científicas, clínicas e pessoais) e em seguida avaliar se o custo é compatível com o valor."
+        },
+        {
+          "l": "d",
+          "t": "Explicar ao paciente o custo, e se este concordar em assumir a responsabilidade pela decisão (risco), adotar o tratamento."
+        },
+        {
+          "l": "e",
+          "t": "Nenhuma das alternativas."
+        }
+      ],
+      "g": "c",
+      "c": "Estratégia de decisão econômica adequada: primeiro valorar o benefício, depois avaliar se o custo é compatível com esse valor.",
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)",
+      "ia": {
+        "r": "A questão testa o raciocínio de economia clínica. A sequência correta é valorar primeiro o benefício do tratamento (evidências científicas, clínicas e pessoais) e só depois avaliar se o custo é compatível com esse valor.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Comparar benefício e custo lado a lado não inclui a etapa de valorar o benefício antes de julgar o custo."
+          },
+          "b": {
+            "ok": false,
+            "t": "Começar pelo custo e depois checar se o benefício o supera inverte a ordem do modelo."
+          },
+          "c": {
+            "ok": true,
+            "t": "Descreve a sequência do modelo: valorar o benefício e, em seguida, verificar se o custo é compatível com esse valor."
+          },
+          "d": {
+            "ok": false,
+            "t": "Transfere a decisão ao paciente e assume o risco sem a análise de benefício e custo que o modelo exige."
+          },
+          "e": {
+            "ok": false,
+            "t": "Há uma alternativa correta (c)."
+          }
+        },
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "3b6fd6d386"
+        }
+      }
+    },
+    {
+      "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q8",
+      "n": 9,
+      "s": "Na decisão entre tratamento A versus tratamento B, qual é o processo de decisão mais persuasivo usando o modelo de pensamento da economia clínica?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Comparar em paralelo vantagens e desvantagens de cada opção, o que permite por um sistema de pontuação saber qual o mais vantajoso."
+        },
+        {
+          "l": "b",
+          "t": "Valorar separadamente o tratamento A e o tratamento B, tendo como referência o não tratamento; em seguida, avaliar o custo do tratamento A e do tratamento B; por fim, avaliar qual dos dois tratamentos tem melhor relação custo clínico-benefício clínico."
+        },
+        {
+          "l": "c",
+          "t": "Usar um sistema intuitivo alinhado à perspectiva do paciente, fazendo com que o bom senso prevaleça."
+        },
+        {
+          "l": "d",
+          "t": "Seguir a recomendação do guideline da especialidade."
+        },
+        {
+          "l": "e",
+          "t": "Nenhuma das alternativas."
+        }
+      ],
+      "g": "b",
+      "c": "Estratégia de decisão econômica adequada.",
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)",
+      "ia": {
+        "r": "A questão trata da escolha entre dois tratamentos. O modelo de economia clínica usa o não tratamento como referência, valora cada tratamento, avalia o custo de cada um e escolhe o de melhor relação custo-benefício clínico.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Comparar vantagens e desvantagens em paralelo por pontuação não usa o não tratamento como referência nem a relação custo-benefício clínico."
+          },
+          "b": {
+            "ok": true,
+            "t": "Descreve o processo do modelo: valorar A e B em relação ao não tratamento, avaliar o custo de cada um e comparar a relação custo-benefício clínico."
+          },
+          "c": {
+            "ok": false,
+            "t": "Bom senso e perspectiva intuitiva não substituem a valoração explícita de benefício e custo."
+          },
+          "d": {
+            "ok": false,
+            "t": "O guideline orienta a população, mas não substitui a comparação individual de custo e benefício entre as opções."
+          },
+          "e": {
+            "ok": false,
+            "t": "Há uma alternativa correta (b)."
+          }
+        },
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "8c3f692078"
+        }
+      }
+    },
+    {
+      "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q9",
+      "n": 10,
+      "s": "Qual a conduta mais persuasiva?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Conduta adotada em uma população predominantemente imune, e sem condenados."
+        },
+        {
+          "l": "b",
+          "t": "Conduta adotada em população predominantemente imune, com protetivos, sem tipos causais ou condenados."
+        },
+        {
+          "l": "c",
+          "t": "Conduta adotada em população predominantemente causal e condenada, sem tipos imunes e protetivos."
+        },
+        {
+          "l": "d",
+          "t": "Conduta adotada em população predominantemente protetiva, com poucos causais, e quase sem imunes e condenados."
+        },
+        {
+          "l": "e",
+          "t": "Nenhuma das alternativas."
+        }
+      ],
+      "g": "d",
+      "c": "Na população predominantemente protetiva a maioria se beneficia e a minoria se prejudica: efeito médio favorável. Em b, poucas pessoas são influenciadas pelo tratamento; em c, só há pessoas que terão o desfecho com ou sem a conduta.",
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)",
+      "ia": {
+        "r": "A questão trata da distribuição dos efeitos individuais de um tratamento. A conduta é mais persuasiva em população predominantemente protetiva, em que a maioria se beneficia e poucos são prejudicados, de modo que o efeito médio é favorável.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Em população predominantemente imune, o tratamento tem pouco ou nenhum efeito, pois essas pessoas não respondem a ele."
+          },
+          "b": {
+            "ok": false,
+            "t": "Mesmo com protetivos, a predominância de imunes deixa poucas pessoas influenciadas pelo tratamento."
+          },
+          "c": {
+            "ok": false,
+            "t": "Com predomínio de causais e condenados, quase não há ganho, porque só há pessoas que terão o desfecho com ou sem a conduta."
+          },
+          "d": {
+            "ok": true,
+            "t": "Com predomínio de protetivos, a maioria se beneficia e a minoria se prejudica, o que dá efeito médio favorável."
+          },
+          "e": {
+            "ok": false,
+            "t": "Há uma alternativa correta (d)."
+          }
+        },
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "bde6df3266"
+        }
+      }
+    },
+    {
+      "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q10",
+      "n": 11,
+      "s": "Qual o valor preditivo positivo mais persuasivo, porém com teste diagnóstico menos útil? (não é necessário fazer cálculo para esta questão)",
+      "o": [
+        {
+          "l": "a",
+          "t": "Probabilidade pré-teste de 50%, teste positivo cuja sensibilidade é 85% e especificidade 85%"
+        },
+        {
+          "l": "b",
+          "t": "Probabilidade pré-teste de 90%, teste positivo cuja sensibilidade é 80% e especificidade 80%"
+        },
+        {
+          "l": "c",
+          "t": "Probabilidade pré-teste de 30%, teste positivo cuja sensibilidade é 90% e especificidade 90%"
+        },
+        {
+          "l": "d",
+          "t": "Probabilidade pré-teste de 20%, teste positivo cuja sensibilidade é 90% e especificidade 90%"
+        },
+        {
+          "l": "e",
+          "t": "Nenhum valor preditivo persuasivo é inútil."
+        }
+      ],
+      "g": "b",
+      "c": "VPP alto, porém já sabíamos disso: um teste é mais útil quando a probabilidade pré-teste é intermediária.",
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)",
+      "ia": {
+        "r": "A questão pede o valor preditivo positivo mais alto, mas com teste menos útil. O VPP sobe com a probabilidade pré-teste, e um teste é mais útil quando a probabilidade pré-teste é intermediária, pois nos extremos ele pouco muda a decisão.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Pré-teste de 50% dá VPP razoável, mas não o mais alto entre as opções, e o teste é mais útil justamente nessa faixa intermediária."
+          },
+          "b": {
+            "ok": true,
+            "t": "Pré-teste de 90% gera o VPP mais alto, mas o teste acrescenta pouco, pois a probabilidade já era alta antes do resultado."
+          },
+          "c": {
+            "ok": false,
+            "t": "Pré-teste de 30% dá VPP intermediário, faixa em que o teste é útil."
+          },
+          "d": {
+            "ok": false,
+            "t": "Pré-teste de 20% dá o VPP mais baixo entre as opções, não atendendo ao critério de VPP persuasivo."
+          },
+          "e": {
+            "ok": false,
+            "t": "Há uma alternativa correta (b)."
+          }
+        },
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "c9cb7f5f7d"
+        }
+      }
+    },
+    {
+      "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q11",
+      "n": 12,
+      "s": "Um teste com sensibilidade de 90% e especificidade de 40% pode ter um resultado positivo ou negativo. Marque a alternativa correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Este teste é persuasivo se o resultado for negativo, mas não é persuasivo se o resultado for positivo."
+        },
+        {
+          "l": "b",
+          "t": "Este teste é persuasivo se o resultado for positivo, mas não é persuasivo se o resultado for negativo."
+        },
+        {
+          "l": "c",
+          "t": "Este teste não é persuasivo se o resultado for negativo, nem se for positivo."
+        },
+        {
+          "l": "d",
+          "t": "Este teste é persuasivo se o resultado for negativo ou positivo."
+        },
+        {
+          "l": "e",
+          "t": "Nenhuma das alternativas."
+        }
+      ],
+      "g": "c",
+      "c": "As razões de probabilidade positiva e negativa têm influência mínima na probabilidade de doença.",
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
+    },
+    {
+      "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q12",
+      "n": 13,
+      "s": "Associar tratamento A e tratamento B é uma conduta mais persuasiva se:",
+      "o": [
+        {
+          "l": "a",
+          "t": "O tratamento A modificar o efeito do tratamento B"
+        },
+        {
+          "l": "b",
+          "t": "O benefício do tratamento A for aditivo ao benefício do tratamento B"
+        },
+        {
+          "l": "c",
+          "t": "Houver interação causal positiva entre os efeitos benéficos do tratamento A e B"
+        },
+        {
+          "l": "d",
+          "t": "O tratamento A e B modificarem o efeito do tratamento C"
+        },
+        {
+          "l": "e",
+          "t": "Nenhuma das alternativas."
+        }
+      ],
+      "g": "c",
+      "c": "Interação causal = sinergismo (efeito mais do que aditivo).",
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)",
+      "ia": {
+        "r": "Associar dois tratamentos é mais persuasivo quando há interação causal positiva (sinergismo), ou seja, quando o efeito conjunto é maior do que a soma dos efeitos isolados. Uma simples soma de benefícios não justifica a associação além do que cada um já oferece.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Modificar o efeito de B não garante benefício, pois a alternativa não especifica o sentido positivo da interação."
+          },
+          "b": {
+            "ok": false,
+            "t": "Benefício aditivo é apenas soma simples, sem ganho adicional pela associação."
+          },
+          "c": {
+            "ok": true,
+            "t": "Interação positiva significa efeito conjunto maior que a soma dos efeitos individuais, o que torna a associação mais persuasiva."
+          },
+          "d": {
+            "ok": false,
+            "t": "Modificar o efeito de um terceiro tratamento não responde à questão sobre o benefício da associação A com B."
+          },
+          "e": {
+            "ok": false,
+            "t": "Há uma alternativa correta (c)."
+          }
+        },
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "718bff2d71"
+        }
+      }
+    },
+    {
+      "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q13",
+      "n": 14,
+      "s": "Considere que um tratamento com risco relativo de 0,70 (comparado ao placebo) para morte é usado em uma população com risco de morte de 20%. Marque a alternativa verdadeira.",
+      "o": [
+        {
+          "l": "a",
+          "t": "O NNT persuasivo indica que a maioria das pessoas que recebem o tratamento se beneficiam."
+        },
+        {
+          "l": "b",
+          "t": "Embora a maioria das pessoas que recebe o tratamento não se beneficie, caso o custo presente deste tratamento seja pequeno, o valor deste NNT de benefício futuro é persuasivo em prol da prescrição do tratamento."
+        },
+        {
+          "l": "c",
+          "t": "Mesmo que o custo seja baixo, o NNT deste tratamento não é persuasivo, pois a maioria não se beneficia."
+        },
+        {
+          "l": "d",
+          "t": "A cada 10 pessoas que recebem o tratamento, 3 têm suas vidas salvas."
+        },
+        {
+          "l": "e",
+          "t": "Nenhuma das alternativas é verdadeira."
+        }
+      ],
+      "g": "b",
+      "c": "NNT = 17. Embora a maioria não se beneficie, é assim que funcionam tratamentos que visam benefício futuro. Para morte, é considerado um bom NNT se não houver grande custo ao paciente.",
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)",
+      "ia": {
+        "r": "Com risco basal de 20% e RR de 0,70, o risco no tratamento cai para 14%, a redução absoluta é de 6 pontos e o NNT é de cerca de 17. A maioria dos tratados não se beneficia, mas o NNT pode ser persuasivo se o custo for baixo e o desfecho for grave, como a morte.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Um NNT de 17 significa que 1 em cada 17 tratados se beneficia, não a maioria."
+          },
+          "b": {
+            "ok": true,
+            "t": "Como a maioria não se beneficia, o NNT depende do custo: se o custo presente for baixo e o desfecho grave, o benefício futuro justifica a prescrição."
+          },
+          "c": {
+            "ok": false,
+            "t": "Ignora que, com custo baixo, um NNT moderado para morte pode ser persuasivo."
+          },
+          "d": {
+            "ok": false,
+            "t": "A redução absoluta é de 6%, então a cada 10 tratados cerca de 0,6 se beneficiaria, não 3."
+          },
+          "e": {
+            "ok": false,
+            "t": "Há uma alternativa correta (b)."
+          }
+        },
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "ea13115f07"
+        }
+      }
     }
-   ],
-   "g": "b",
-   "c": "O IC mais preciso sugere efeito ausente ou muito pequeno. É importante evitar a visão ingênua e dicotômica de se o IC envolve ou não a hipótese nula (RR = 1). O valor de P não avalia precisão diretamente.",
-   "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
-  },
-  {
-   "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q2",
-   "n": 2,
-   "s": "O objetivo de outro estudo é avaliar se o tratamento X reduz o desfecho Y. Considere que o estudo em questão tem perfeita validade (ausência de viés). Qual destes resultados mostra o resultado mais persuasivo no sentido da não nulidade (efeito protetor relevante)?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Risco Relativo = 0,50 (95% IC = 0,20 – 1,05)"
-    },
-    {
-     "l": "b",
-     "t": "Risco Relativo = 0,98 (95% IC = 0,97 – 0,98)"
-    },
-    {
-     "l": "c",
-     "t": "Risco Relativo = 1,5 (95% IC = 0,5 – 2,0)"
-    },
-    {
-     "l": "d",
-     "t": "P = 0,90"
-    },
-    {
-     "l": "e",
-     "t": "P = 0,01"
-    }
-   ],
-   "g": "a",
-   "c": "Os dados observados são mais compatíveis com um intervalo de hipóteses em que predomina claramente a proteção.",
-   "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
-  },
-  {
-   "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q3",
-   "n": 3,
-   "s": "Um estudo caso-controle tem o intuito de avaliar se a cannabis causa o câncer Y. O estudo identificou todos os casos de câncer Y na cidade Z a partir do Registro Nacional de Câncer. Depois, selecionou controles (sem câncer Y) aleatoriamente na mesma cidade. O país desta cidade tem um sistema universal de saúde com dados médicos de toda a população. A informação quanto ao uso prévio e regular de cannabis foi obtida do prontuário de atenção primária em casos e controles. Houve ajuste para um conjunto apropriado de variáveis de confusão. O estudo mostrou uma diferença de risco = 0,1 (95% IC = −0,4 a +0,6). Marque a alternativa correta em relação ao quanto este resultado é persuasivo (leia novamente as duas definições de estudo persuasivo).",
-   "o": [
-    {
-     "l": "a",
-     "t": "Este estudo não é persuasivo pois selecionou aleatoriamente controles da população fonte, o que pode gerar viés de seleção."
-    },
-    {
-     "l": "b",
-     "t": "O resultado desse estudo não é persuasivo devido ao viés de informação da exposição (subestimativa do uso regular de cannabis por constrangimento social) não diferencial em relação ao desfecho (subestimativa semelhante em casos e controles), o que pode gerar um viés no sentido de tornar nula uma associação que, na verdade, é positiva. Portanto, o resultado nulo pode ser explicado por esse viés."
-    },
-    {
-     "l": "c",
-     "t": "O resultado desse estudo é persuasivo, pois o viés de informação da exposição (subestimativa do uso regular de cannabis por constrangimento social) é diferencial em relação ao desfecho (casos relatam menos cannabis quando perguntados), o que pode gerar um viés no sentido de tornar positiva uma associação que, na verdade, é nula. Portanto, o resultado nulo não pode ser explicado por esse viés de informação da exposição."
-    },
-    {
-     "l": "d",
-     "t": "Um estudo caso-controle não pode ser persuasivo quanto à causa de uma doença. Para ser persuasivo, este estudo precisaria ser randomizado a fim de eliminar o efeito de confusão e seleção."
-    },
-    {
-     "l": "e",
-     "t": "Nenhuma das alternativas é correta."
-    }
-   ],
-   "g": "c",
-   "c": "A seleção aleatória previne viés de seleção. A exposição foi anotada no prontuário antes do desfecho, então o viés de informação seria não diferencial, e esse viés tende à nulidade (dilui a associação). Estudos caso-controle ou coortes com metodologia apropriada podem ser persuasivos para causalidade de doença.",
-   "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
-  },
-  {
-   "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q4",
-   "n": 4,
-   "s": "Um estudo de coorte observacional utilizou uma grande população de um sistema de saúde para avaliar se o anorexígeno A causa a doença cardiovascular Y. Sabe-se que o anorexígeno B não tem efeito no sistema cardiovascular. O estudo mostra que o risco relativo da droga A para a doença cardiovascular Y é 2,0 (95% IC = 1,3 – 2,5). Este estudo não possui viés de seleção ou viés de informação. Qual seria o desenho mais persuasivo para esse resultado não nulo?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Apenas ensaios clínicos podem ser persuasivos quanto ao efeito adverso de drogas."
-    },
-    {
-     "l": "b",
-     "t": "Comparação de obesos usuários da droga A versus obesos não usuários de droga anorexígena."
-    },
-    {
-     "l": "c",
-     "t": "Comparação de obesos usuários da droga A versus obesos usuários da droga B."
-    },
-    {
-     "l": "d",
-     "t": "Comparação de usuários obesos da droga A versus não obesos."
-    },
-    {
-     "l": "e",
-     "t": "Nenhuma das alternativas é correta."
-    }
-   ],
-   "g": "c",
-   "c": "Compara dois grupos com indicação do tratamento, que são mais semelhantes do que tratados versus não tratados (confusão por indicação).",
-   "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
-  },
-  {
-   "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q5",
-   "n": 6,
-   "s": "Um estudo de coorte fez uma seleção aleatória da população do estudo a partir de uma população-fonte bastante específica. Esta população-fonte tem uma distribuição de tipos causais (condenados, imunes, causais e protetivos) diferente da população-alvo. Não há viés de confusão ou de informação nesse estudo. O estudo mostra que o risco relativo da exposição X em relação ao desfecho Y é 2,0 (95% IC = 1,9 – 2,1). Marque a alternativa correta.",
-   "o": [
-    {
-     "l": "a",
-     "t": "O efeito da exposição observado no estudo é preciso e tem validade externa persuasiva."
-    },
-    {
-     "l": "b",
-     "t": "O efeito da exposição observado no estudo é preciso e tem validade interna persuasiva."
-    },
-    {
-     "l": "c",
-     "t": "O efeito da exposição observado no estudo é preciso e tem validades interna e externa persuasivas."
-    },
-    {
-     "l": "d",
-     "t": "O efeito da exposição observado no estudo é impreciso e tem validade interna e externa persuasiva."
-    },
-    {
-     "l": "e",
-     "t": "Nenhuma das alternativas."
-    }
-   ],
-   "g": "b",
-   "c": "Se a distribuição dos tipos causais é diferente entre a população do estudo e a população-alvo, há problema de validade externa. Viés de seleção impacta a validade interna: sendo a seleção aleatória, não houve viés de seleção. O estudo é muito preciso.",
-   "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
-  },
-  {
-   "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q6",
-   "n": 7,
-   "s": "Quanto a problemas de temporalidade, qual é a estratégia de seleção mais persuasiva em um estudo de coorte?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Comparar expostos e não expostos, sendo que a exposição deve ser iniciada antes do início do estudo (usuários prevalentes) para otimizar o tempo de exposição a ser comparado com não exposição."
-    },
-    {
-     "l": "b",
-     "t": "Selecionar expostos e não expostos, iniciar acompanhamento, mas só computar desfechos ocorridos um ano após o início do estudo."
-    },
-    {
-     "l": "c",
-     "t": "Selecionar expostos a partir do momento em que estes se tornaram expostos (novos usuários) e comparar com não expostos."
-    },
-    {
-     "l": "d",
-     "t": "Nenhuma das alternativas."
-    }
-   ],
-   "g": "c",
-   "c": "A seleção de exposição incidente é o ideal. Exposição antes do início do estudo seleciona sobreviventes à exposição (viés da exposição prevalente).",
-   "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
-  },
-  {
-   "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q7",
-   "n": 8,
-   "s": "Na decisão entre tratamento e não tratamento, qual é o processo de decisão mais persuasivo usando o modelo de pensamento da economia clínica?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Comparar lado a lado os benefícios e custos clínicos do tratamento."
-    },
-    {
-     "l": "b",
-     "t": "Avaliar o custo do tratamento e em seguida considerar se o benefício (evidências científicas, clínicas e pessoais) supera o custo."
-    },
-    {
-     "l": "c",
-     "t": "Valorar o benefício do tratamento (evidências científicas, clínicas e pessoais) e em seguida avaliar se o custo é compatível com o valor."
-    },
-    {
-     "l": "d",
-     "t": "Explicar ao paciente o custo, e se este concordar em assumir a responsabilidade pela decisão (risco), adotar o tratamento."
-    },
-    {
-     "l": "e",
-     "t": "Nenhuma das alternativas."
-    }
-   ],
-   "g": "c",
-   "c": "Estratégia de decisão econômica adequada: primeiro valorar o benefício, depois avaliar se o custo é compatível com esse valor.",
-   "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
-  },
-  {
-   "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q8",
-   "n": 9,
-   "s": "Na decisão entre tratamento A versus tratamento B, qual é o processo de decisão mais persuasivo usando o modelo de pensamento da economia clínica?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Comparar em paralelo vantagens e desvantagens de cada opção, o que permite por um sistema de pontuação saber qual o mais vantajoso."
-    },
-    {
-     "l": "b",
-     "t": "Valorar separadamente o tratamento A e o tratamento B, tendo como referência o não tratamento; em seguida, avaliar o custo do tratamento A e do tratamento B; por fim, avaliar qual dos dois tratamentos tem melhor relação custo clínico-benefício clínico."
-    },
-    {
-     "l": "c",
-     "t": "Usar um sistema intuitivo alinhado à perspectiva do paciente, fazendo com que o bom senso prevaleça."
-    },
-    {
-     "l": "d",
-     "t": "Seguir a recomendação do guideline da especialidade."
-    },
-    {
-     "l": "e",
-     "t": "Nenhuma das alternativas."
-    }
-   ],
-   "g": "b",
-   "c": "Estratégia de decisão econômica adequada.",
-   "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
-  },
-  {
-   "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q9",
-   "n": 10,
-   "s": "Qual a conduta mais persuasiva?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Conduta adotada em uma população predominantemente imune, e sem condenados."
-    },
-    {
-     "l": "b",
-     "t": "Conduta adotada em população predominantemente imune, com protetivos, sem tipos causais ou condenados."
-    },
-    {
-     "l": "c",
-     "t": "Conduta adotada em população predominantemente causal e condenada, sem tipos imunes e protetivos."
-    },
-    {
-     "l": "d",
-     "t": "Conduta adotada em população predominantemente protetiva, com poucos causais, e quase sem imunes e condenados."
-    },
-    {
-     "l": "e",
-     "t": "Nenhuma das alternativas."
-    }
-   ],
-   "g": "d",
-   "c": "Na população predominantemente protetiva a maioria se beneficia e a minoria se prejudica: efeito médio favorável. Em b, poucas pessoas são influenciadas pelo tratamento; em c, só há pessoas que terão o desfecho com ou sem a conduta.",
-   "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
-  },
-  {
-   "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q10",
-   "n": 11,
-   "s": "Qual o valor preditivo positivo mais persuasivo, porém com teste diagnóstico menos útil? (não é necessário fazer cálculo para esta questão)",
-   "o": [
-    {
-     "l": "a",
-     "t": "Probabilidade pré-teste de 50%, teste positivo cuja sensibilidade é 85% e especificidade 85%"
-    },
-    {
-     "l": "b",
-     "t": "Probabilidade pré-teste de 90%, teste positivo cuja sensibilidade é 80% e especificidade 80%"
-    },
-    {
-     "l": "c",
-     "t": "Probabilidade pré-teste de 30%, teste positivo cuja sensibilidade é 90% e especificidade 90%"
-    },
-    {
-     "l": "d",
-     "t": "Probabilidade pré-teste de 20%, teste positivo cuja sensibilidade é 90% e especificidade 90%"
-    },
-    {
-     "l": "e",
-     "t": "Nenhum valor preditivo persuasivo é inútil."
-    }
-   ],
-   "g": "b",
-   "c": "VPP alto, porém já sabíamos disso: um teste é mais útil quando a probabilidade pré-teste é intermediária.",
-   "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
-  },
-  {
-   "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q11",
-   "n": 12,
-   "s": "Um teste com sensibilidade de 90% e especificidade de 40% pode ter um resultado positivo ou negativo. Marque a alternativa correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Este teste é persuasivo se o resultado for negativo, mas não é persuasivo se o resultado for positivo."
-    },
-    {
-     "l": "b",
-     "t": "Este teste é persuasivo se o resultado for positivo, mas não é persuasivo se o resultado for negativo."
-    },
-    {
-     "l": "c",
-     "t": "Este teste não é persuasivo se o resultado for negativo, nem se for positivo."
-    },
-    {
-     "l": "d",
-     "t": "Este teste é persuasivo se o resultado for negativo ou positivo."
-    },
-    {
-     "l": "e",
-     "t": "Nenhuma das alternativas."
-    }
-   ],
-   "g": "c",
-   "c": "As razões de probabilidade positiva e negativa têm influência mínima na probabilidade de doença.",
-   "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
-  },
-  {
-   "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q12",
-   "n": 13,
-   "s": "Associar tratamento A e tratamento B é uma conduta mais persuasiva se:",
-   "o": [
-    {
-     "l": "a",
-     "t": "O tratamento A modificar o efeito do tratamento B"
-    },
-    {
-     "l": "b",
-     "t": "O benefício do tratamento A for aditivo ao benefício do tratamento B"
-    },
-    {
-     "l": "c",
-     "t": "Houver interação causal positiva entre os efeitos benéficos do tratamento A e B"
-    },
-    {
-     "l": "d",
-     "t": "O tratamento A e B modificarem o efeito do tratamento C"
-    },
-    {
-     "l": "e",
-     "t": "Nenhuma das alternativas."
-    }
-   ],
-   "g": "c",
-   "c": "Interação causal = sinergismo (efeito mais do que aditivo).",
-   "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
-  },
-  {
-   "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q13",
-   "n": 14,
-   "s": "Considere que um tratamento com risco relativo de 0,70 (comparado ao placebo) para morte é usado em uma população com risco de morte de 20%. Marque a alternativa verdadeira.",
-   "o": [
-    {
-     "l": "a",
-     "t": "O NNT persuasivo indica que a maioria das pessoas que recebem o tratamento se beneficiam."
-    },
-    {
-     "l": "b",
-     "t": "Embora a maioria das pessoas que recebe o tratamento não se beneficie, caso o custo presente deste tratamento seja pequeno, o valor deste NNT de benefício futuro é persuasivo em prol da prescrição do tratamento."
-    },
-    {
-     "l": "c",
-     "t": "Mesmo que o custo seja baixo, o NNT deste tratamento não é persuasivo, pois a maioria não se beneficia."
-    },
-    {
-     "l": "d",
-     "t": "A cada 10 pessoas que recebem o tratamento, 3 têm suas vidas salvas."
-    },
-    {
-     "l": "e",
-     "t": "Nenhuma das alternativas é verdadeira."
-    }
-   ],
-   "g": "b",
-   "c": "NNT = 17. Embora a maioria não se beneficie, é assim que funcionam tratamentos que visam benefício futuro. Para morte, é considerado um bom NNT se não houver grande custo ao paciente.",
-   "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
-  }
- ]
+  ]
 }

@@ -1,485 +1,1042 @@
 {
- "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1",
- "semestre": "s06",
- "materia": "s06-clinica-integrada-ii",
- "titulo": "2ª Avaliação Teórica 2025.1",
- "periodo": "2025.1",
- "ordem": 12,
- "questoes": [
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q1",
-   "n": 1,
-   "s": "Mariana, 40 anos, sem sintomas prévios, realizou exames laboratoriais durante sua consulta anual com a ginecologista. Os resultados mostraram glicemia elevada, levando à indicação de uma avaliação clínica. Considerando a possibilidade de diabetes mellitus, qual dos seguintes achados clínicos teria maior relevância para reforçar essa suspeita diagnóstica?",
-   "o": [
+  "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1",
+  "semestre": "s06",
+  "materia": "s06-clinica-integrada-ii",
+  "titulo": "2ª Avaliação Teórica 2025.1",
+  "periodo": "2025.1",
+  "ordem": 12,
+  "questoes": [
     {
-     "l": "a",
-     "t": "Pele e mucosas secas, sugerindo desidratação"
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q1",
+      "n": 1,
+      "s": "Mariana, 40 anos, sem sintomas prévios, realizou exames laboratoriais durante sua consulta anual com a ginecologista. Os resultados mostraram glicemia elevada, levando à indicação de uma avaliação clínica. Considerando a possibilidade de diabetes mellitus, qual dos seguintes achados clínicos teria maior relevância para reforçar essa suspeita diagnóstica?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Pele e mucosas secas, sugerindo desidratação"
+        },
+        {
+          "l": "b",
+          "t": "Hiperpigmentação aveludada em dobras cutâneas"
+        },
+        {
+          "l": "c",
+          "t": "Aumento significativo de peso"
+        },
+        {
+          "l": "d",
+          "t": "Hipertensão arterial associada"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "A questão pede o achado que mais reforça a suspeita de diabetes mellitus diante de glicemia elevada em paciente assintomática. A **acantose nigricans** (hiperpigmentação aveludada em dobras cutâneas) é um marcador clínico de resistência insulínica e hiperinsulinemia, que são a base fisiopatológica do diabetes tipo 2. Por isso é o achado mais relevante entre as opções. A resposta certa é a letra b.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Pele e mucosas secas sugerem desidratação, achado inespecífico que não aponta para resistência insulínica. Pode ocorrer na hiperglicemia descompensada, mas não é o dado mais útil para reforçar a suspeita numa paciente sem sintomas prévios."
+          },
+          "b": {
+            "ok": true,
+            "t": "A hiperpigmentação aveludada em dobras (acantose nigricans) é o sinal cutâneo mais associado à resistência insulínica, condição central do diabetes tipo 2, e por isso reforça a suspeita diagnóstica."
+          },
+          "c": {
+            "ok": false,
+            "t": "O aumento de peso é fator de risco para diabetes, mas é um dado geral e inespecífico, que não confirma nem reforça a suspeita de forma específica."
+          },
+          "d": {
+            "ok": false,
+            "t": "A hipertensão arterial é comorbidade frequente do diabetes e da síndrome metabólica, mas não é achado específico da doença e não reforça diretamente a suspeita de diabetes mellitus."
+          }
+        },
+        "p": "A acantose nigricans é marcador de resistência insulínica, não de hiperglicemia em si.",
+        "f": [
+          "Sociedade Brasileira de Diabetes. Diretrizes da Sociedade Brasileira de Diabetes."
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "d88a94fe7b"
+        }
+      }
     },
     {
-     "l": "b",
-     "t": "Hiperpigmentação aveludada em dobras cutâneas"
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q2",
+      "n": 2,
+      "s": "Mulher 50 anos procura a Unidade de Saúde com queixas de sede intensa e aumento do volume urinário nas últimas semanas. Relata também cansaço e perda de peso não intencional. Ao exame, a glicemia capilar é de 218 mg/dL. A equipe levanta hipótese diagnóstica de diabetes mellitus em fase de descompensação clínica.\nQual é o principal mecanismo fisiopatológico que justifica os sintomas referidos?",
+      "o": [
+        {
+          "l": "a",
+          "t": "A cetonemia gera vasoconstrição e oligúria reflexa"
+        },
+        {
+          "l": "b",
+          "t": "Glicosúria induz diurese osmótica e leva à desidratação"
+        },
+        {
+          "l": "c",
+          "t": "A insulina elevada provoca retenção renal de glicose"
+        },
+        {
+          "l": "d",
+          "t": "Hiperglicemia reduz liberação central de vasopressina"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Sede intensa, aumento do volume urinário, cansaço e perda de peso com glicemia de 218 mg/dL indicam diabetes descompensado. Quando a glicose plasmática ultrapassa o limiar de reabsorção tubular, parte dela é eliminada na urina (**glicosúria**). A glicose na urina arrasta água por osmose, o que gera **diurese osmótica** e leva à desidratação. A resposta certa é a letra b.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A cetonemia não causa vasoconstrição nem oligúria reflexa. A poliúria do quadro decorre da glicosúria, e a cetose, quando presente, não explica a sede e a diurese descritas."
+          },
+          "b": {
+            "ok": true,
+            "t": "A glicose que excede o limiar renal aparece na urina e carrega água consigo, gerando diurese osmótica. A perda de líquido explica poliúria, sede intensa e desidratação."
+          },
+          "c": {
+            "ok": false,
+            "t": "Não há retenção renal de glicose: ao contrário, a glicose é eliminada pela urina quando a glicemia ultrapassa o limiar renal. A insulina elevada não gera esse mecanismo."
+          },
+          "d": {
+            "ok": false,
+            "t": "A hiperglicemia não reduz a liberação de vasopressina. A poliúria da descompensação é osmótica, não causada por queda do hormônio antidiurético."
+          }
+        },
+        "p": "Sede e poliúria são consequências da glicosúria, não de falta de vasopressina.",
+        "f": [
+          "Sociedade Brasileira de Diabetes. Diretrizes da Sociedade Brasileira de Diabetes."
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "afc82fd93f"
+        }
+      }
     },
     {
-     "l": "c",
-     "t": "Aumento significativo de peso"
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q3",
+      "n": 3,
+      "s": "D. Maria tem 55 anos, vem a consulta no ADAB por elevação de glicemia (200mg/dL). Ela não costuma fazer exames com regularidade. Nega queixas oculares, e você fica em dúvida se teria indicação para solicitar consulta ao oftalmologista. Como relação a esse tema qual a conduta mais adequada?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Solicitar consulta oftalmológica nesse primeiro momento"
+        },
+        {
+          "l": "b",
+          "t": "Melhor aguardar o resultado da HB glicada antes de solicitar"
+        },
+        {
+          "l": "c",
+          "t": "Solicitar consulta oftalmológica caso o controle glicêmico não seja efetivo"
+        },
+        {
+          "l": "d",
+          "t": "Aguardar o aparecimento de sintomas oftalmológicos"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Pessoas com diabetes têm risco de retinopatia diabética, que pode já estar presente no diagnóstico e costuma ser assintomática nas fases iniciais. Por isso a avaliação oftalmológica deve ser solicitada logo que o diagnóstico é feito, sem depender de queixas ou do controle glicêmico. A resposta certa é a letra a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Recomenda-se exame oftalmológico ou fundoscopia no momento do diagnóstico de diabetes, porque a retinopatia pode estar presente sem sintomas. Aguardar queixas ou controle glicêmico adia um rastreio que deve ser precoce."
+          },
+          "b": {
+            "ok": false,
+            "t": "A HbA1c avalia o controle glicêmico ao longo de meses e não serve de critério para adiar o rastreio oftalmológico, que deve ocorrer no diagnóstico."
+          },
+          "c": {
+            "ok": false,
+            "t": "Condicionar o encaminhamento ao mau controle glicêmico está errado. O risco de retinopatia começa no diagnóstico, independentemente de a glicemia estar controlada."
+          },
+          "d": {
+            "ok": false,
+            "t": "Esperar sintomas é conduta incorreta, porque a retinopatia diabética costuma ser silenciosa nas fases iniciais. O rastreio precisa ser feito antes do aparecimento de queixas."
+          }
+        },
+        "p": "Ausência de queixas oculares não exclui retinopatia: ela costuma ser silenciosa no início.",
+        "f": [
+          "Sociedade Brasileira de Diabetes. Diretrizes da Sociedade Brasileira de Diabetes.",
+          "American Diabetes Association. Standards of Care in Diabetes."
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "f9787937b2"
+        }
+      }
     },
     {
-     "l": "d",
-     "t": "Hipertensão arterial associada"
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q4",
+      "n": 4,
+      "s": "O Sr. Luiz tem 75 anos, diz que tem problema na próstata. Nos últimos meses vinha apresentando queixas urinárias, desde o dia anterior não consegue urinar. Hipertenso bem controlado há 5 anos, já tinha uma consulta de rotina marcada. No atendimento refere dor intensa em hipogástrio. PA = 160/90 mmHg.\nCom os dados apresentados, qual dos diagnósticos abaixo é o mais provável?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Emergência hipertensiva"
+        },
+        {
+          "l": "b",
+          "t": "Pseudocrise hipertensiva"
+        },
+        {
+          "l": "c",
+          "t": "Urgência hipertensiva"
+        },
+        {
+          "l": "d",
+          "t": "Hipertensão secundária"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Homem de 75 anos com queixa urinária, incapacidade de urinar desde o dia anterior e dor em hipogástrio, em hipertenso bem controlado, tem PA de 160/90 mmHg. Esse valor está abaixo dos limiares de urgência e não há descrição de lesão aguda de órgão-alvo. A elevação da pressão é causada pela dor, o que caracteriza **pseudocrise hipertensiva**. A resposta certa é a letra b.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Emergência hipertensiva exige PA muito elevada com lesão aguda de órgão-alvo, como encefalopatia, infarto ou insuficiência cardíaca aguda. Nada disso é descrito, e 160/90 mmHg não caracteriza esse quadro."
+          },
+          "b": {
+            "ok": true,
+            "t": "Pseudocrise é elevação transitória da PA desencadeada por dor, ansiedade ou estresse, sem lesão de órgão-alvo. Aqui a dor intensa da retenção urinária explica a elevação, que tende a normalizar quando a causa é tratada."
+          },
+          "c": {
+            "ok": false,
+            "t": "Urgência hipertensiva é PA muito elevada sem lesão aguda de órgão-alvo, em geral acima de 180/110 mmHg. A PA de 160/90 mmHg não atinge esse patamar, e a dor explica a elevação."
+          },
+          "d": {
+            "ok": false,
+            "t": "Hipertensão secundária é uma categoria etiológica de hipertensão crônica e não descreve a situação aguda do caso. Nenhum dado do enunciado aponta causa secundária."
+          }
+        },
+        "p": "A retenção urinária é a condição que exige conduta imediata; a PA elevada é consequência da dor.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Hipertensão Arterial."
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "2b99b45c48"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q5",
+      "n": 5,
+      "s": "Dona Neide, 63 anos, realizou três aferições de pressão arterial em consultório, todas com valores entre 142/88 mmHg e 146/92 mmHg. Por apresentar ansiedade durante as consultas, o médico solicitou Monitorização Ambulatorial da Pressão Arterial (MAPA – 24h).\nQual dos achados a seguir na MAPA é diagnóstico de hipertensão arterial?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Valor de PA isolado noturno ≥ 140/90 mmHg"
+        },
+        {
+          "l": "b",
+          "t": "Média da PA diurna ≥ 120/70 mmHg"
+        },
+        {
+          "l": "c",
+          "t": "Queda da PA noturna inferior a 10%"
+        },
+        {
+          "l": "d",
+          "t": "Média da PA 24h ≥ 130/80 mmHg"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Com PA elevada em consultório e suspeita de efeito de avental branco por ansiedade, a MAPA de 24 horas confirma ou afasta o diagnóstico pela **média** das medidas ao longo do dia e da noite. Pela diretriz brasileira, a média de 24 horas igual ou acima de 130/80 mmHg define hipertensão. A resposta certa é a letra d.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Um valor isolado noturno não é critério diagnóstico. A MAPA usa médias, e um pico pontual não define hipertensão."
+          },
+          "b": {
+            "ok": false,
+            "t": "O limiar diurno para hipertensão na MAPA é média igual ou acima de 135/85 mmHg. Os 120/70 mmHg citados não são o critério diagnóstico da média diurna."
+          },
+          "c": {
+            "ok": false,
+            "t": "Queda noturna inferior a 10% indica descenso noturno reduzido, que é marcador de risco cardiovascular, mas não é critério diagnóstico de hipertensão."
+          },
+          "d": {
+            "ok": true,
+            "t": "Média de 24 horas igual ou acima de 130/80 mmHg é o critério diagnóstico de hipertensão na MAPA, segundo a diretriz brasileira."
+          }
+        },
+        "p": "O critério é a média de 24 horas; valores isolados ou o padrão de queda noturna não definem o diagnóstico.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Hipertensão Arterial."
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "fdc52bebfc"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q6",
+      "n": 6,
+      "s": "Joana tem 40 anos, queixa-se de dor retroesternal há 2 semanas. São episódios de dor retroesternal com irradiação para dorso, constrictiva, de intensidade 8 em escala de 1 a 10. A dor costuma aparecer durante a noite e não é desencadeada por esforços físicos. Refere sensação de queimação epigástrica e retroesternal também. Costuma fazer atividades físicas regulares e corridas sem queixas. Nega outros sintomas. Dentre as opções abaixo, qual o diagnóstico mais provável dos episódios de dor?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Osteocondrite"
+        },
+        {
+          "l": "b",
+          "t": "Pericardite"
+        },
+        {
+          "l": "c",
+          "t": "Angina noturna"
+        },
+        {
+          "l": "d",
+          "t": "Espasmo esofágico"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Dor retroesternal em aperto, intensa, noturna, sem relação com esforço, que irradia para o dorso e vem junto de queimação epigástrica, sugere origem esofágica. O **espasmo esofágico** causa dor torácica com essas características e frequentemente coexiste com refluxo. A corrida sem queixas também afasta a dor de esforço. A resposta certa é a letra d.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Osteocondrite (costocondrite) gera dor que piora com movimento e palpação da parede torácica. O caso não descreve esse padrão."
+          },
+          "b": {
+            "ok": false,
+            "t": "Pericardite costuma causar dor pleurítica que melhora ao sentar e inclinar o tronco para frente, com atrito pericárdico. Nada disso é descrito."
+          },
+          "c": {
+            "ok": false,
+            "t": "Angina costuma ser desencadeada por esforço, estresse ou frio e alivia com repouso ou nitrato. A dor noturna, sem relação com esforço e com queimação associada, favorece causa esofágica."
+          },
+          "d": {
+            "ok": true,
+            "t": "O espasmo esofágico causa dor retroesternal em aperto, intensa, que pode irradiar para o dorso e ocorrer à noite, sem relação com esforço. Frequentemente vem junto de sintomas de refluxo."
+          }
+        },
+        "p": "Dor torácica sem relação com esforço favorece causa esofágica, mas a causa cardíaca deve ser excluída antes de firmar o diagnóstico.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "75427a6c0f"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q7",
+      "n": 7,
+      "s": "Em pacientes com suspeita diagnóstica de insuficiência cardíaca (IC) a ausculta cardíaca pode sugerir a causa da IC. Supondo que você identifique sopro, melhor audível com o diafragma do estetoscópio, holossitólico, em platô, iniciando em conjunto com a primeira bulha, indo até a segunda bulha, que não se altera com a inspiração profunda. Qual seria a causa mais provável desse caso de IC?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Estenose mitral"
+        },
+        {
+          "l": "b",
+          "t": "Insuficiência aórtica"
+        },
+        {
+          "l": "c",
+          "t": "Insuficiência mitral"
+        },
+        {
+          "l": "d",
+          "t": "Estenose aórtica"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Sopro holossistólico em platô, que começa com a primeira bulha, vai até a segunda e não varia com a inspiração, é típico de **insuficiência mitral**. O sangue reflui do ventrículo esquerdo para o átrio esquerdo durante toda a sístole. Na insuficiência mitral o sopro é mais intenso no ápice e irradia para a axila. A resposta certa é a letra c.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Estenose mitral produz sopro diastólico em ruflar, com estalido de abertura, e não holossistólico em platô."
+          },
+          "b": {
+            "ok": false,
+            "t": "Insuficiência aórtica produz sopro diastólico em decrescendo, na borda esternal esquerda. Não é sistólico."
+          },
+          "c": {
+            "ok": true,
+            "t": "Insuficiência mitral produz sopro holossistólico em platô, que ocupa toda a sístole sem variar com a inspiração, compatível com o quadro descrito."
+          },
+          "d": {
+            "ok": false,
+            "t": "Estenose aórtica produz sopro sistólico em crescendo-decrescendo, que não ocupa toda a sístole e é mais audível na base."
+          }
+        },
+        "p": "Sopro holossistólico em platô indica regurgitação, não estenose: a forma do sopro define a valvopatia.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Insuficiência Cardíaca."
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "86bb04dbe5"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q8",
+      "n": 8,
+      "s": "Em consulta ambulatorial, uma paciente de 36 anos conta história de “crises de enxaqueca” há muitos anos, caracterizada por dor intensa, associada a náusea e fotofobia que ocorriam cerca de uma vez por mês. Agora refere piora progressiva do padrão das cefaleias nos últimos quatro meses. Relata que vem sentindo dor de cabeça praticamente diária, de intensidade variável, que melhora parcialmente com o uso de analgésicos comuns. Ao ser questionada, informa que tem feito uso de dipirona e paracetamol “quase todos os dias”, muitas vezes mais de uma vez ao dia.",
+      "o": [
+        {
+          "l": "a",
+          "t": "Trombose venosa cerebral"
+        },
+        {
+          "l": "b",
+          "t": "Cefaleia por uso excessivo de medicação"
+        },
+        {
+          "l": "c",
+          "t": "Cefaleia tensional crônica"
+        },
+        {
+          "l": "d",
+          "t": "Enxaqueca hemiplégica"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Paciente com enxaqueca de longa data passou a ter cefaleia quase diária nos últimos quatro meses, com uso frequente de dipirona e paracetamol, e melhora apenas parcial. Esse padrão, com uso de analgésicos simples em grande frequência por mais de três meses, define **cefaleia por uso excessivo de medicação**. A resposta certa é a letra b.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Trombose venosa cerebral causa cefaleia de início agudo ou subagudo, com sinais focais, convulsões ou alteração de consciência. O caso não descreve esses achados, e o uso de analgésicos explica a mudança de padrão."
+          },
+          "b": {
+            "ok": true,
+            "t": "Uso de analgésicos simples em quase todos os dias, por mais de três meses, causa cefaleia diária ou quase diária, e a melhora parcial com novas doses reforça o ciclo."
+          },
+          "c": {
+            "ok": false,
+            "t": "Cefaleia tensional crônica é diagnosticada na ausência de outra causa, e o caso traz o uso excessivo de analgésicos como explicação mais direta da piora."
+          },
+          "d": {
+            "ok": false,
+            "t": "Enxaqueca hemiplégica é subtipo com aura motora, e a paciente não descreve aura nem fraqueza. A piora com uso excessivo de analgésicos é o dado central."
+          }
+        },
+        "p": "Cefaleia quase diária que melhora com analgésico em uso frequente sugere cefaleia por uso excessivo, mesmo com enxaqueca prévia.",
+        "f": [
+          "International Headache Society. Classificação Internacional das Cefaleias."
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "17a160c40f"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q9",
+      "n": 9,
+      "s": "Sra. Carla, 52 anos, procura atendimento por apresentar dores articulares nas articulações interfalangeanas proximais e metacarpofalangeanas, punhos e joelhos há cerca de dois meses. Relata rigidez matinal que dura em torno de uma hora, melhorando ao longo do dia. Nega febre, perda de peso ou manifestações cutâneas. Ao exame físico, observa-se edema discreto e sensibilidade à palpação em pequenas articulações das mãos e punhos, com limitação leve de movimento. Não há sinais de flogose intensa. Exames laboratoriais mostram: hemograma normal, VHS e PCR discretamente elevadas, fator reumatoide positivo e anti-CCP positivo.\nConsiderando o quadro clínico, qual é o diagnóstico mais provável?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Artrite reumatoide"
+        },
+        {
+          "l": "b",
+          "t": "Lúpus eritematoso sistêmico"
+        },
+        {
+          "l": "c",
+          "t": "Artrose"
+        },
+        {
+          "l": "d",
+          "t": "Artrite reativa"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Poliartrite de pequenas articulações das mãos e punhos, com rigidez matinal de cerca de uma hora, em mulher de 52 anos, com fator reumatoide e anti-CCP positivos, indica **artrite reumatoide**. O anti-CCP tem alta especificidade para a doença e, junto com o padrão articular, sustenta o diagnóstico. A resposta certa é a letra a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A artrite reumatoide cursa com poliartrite inflamatória de pequenas articulações, rigidez matinal prolongada e positividade de fator reumatoide e anti-CCP, compatível com o quadro."
+          },
+          "b": {
+            "ok": false,
+            "t": "O lúpus costuma ter manifestações como rash malar, fotossensibilidade, acometimento renal e autoanticorpos como FAN e anti-DNA. O caso não descreve esses achados, e o anti-CCP não é marcador do lúpus."
+          },
+          "c": {
+            "ok": false,
+            "t": "A artrose tem rigidez matinal curta, em geral menor que 30 minutos, dor ao uso e acometimento de interfalangeanas distais, e não é soropositiva."
+          },
+          "d": {
+            "ok": false,
+            "t": "A artrite reativa segue infecção prévia, costuma ser assimétrica e soronegativa. Não há dados desse contexto, e os anticorpos positivos favorecem AR."
+          }
+        },
+        "p": "Anti-CCP tem alta especificidade para AR; a positividade combinada ao padrão articular fecha o diagnóstico.",
+        "f": [
+          "ACR/EULAR. Critérios de classificação para artrite reumatoide."
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "2151debcf9"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q10",
+      "n": 10,
+      "s": "Seu Antônio, 60 anos, foi diagnosticado com hipertensão arterial estágio 1. É sedentário, com IMC de 28 kg/m² e nega outras comorbidades. Na consulta, questiona se precisa iniciar medicação imediatamente ou se mudanças no estilo de vida poderiam ajudar. A equipe propõe estratégias não farmacológicas, incluindo atividade física regular.\nQual tipo de atividade física demonstrou maior impacto na redução da pressão arterial, segundo as diretrizes atuais?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Atividades de baixa intensidade como ioga e pilates"
+        },
+        {
+          "l": "b",
+          "t": "Exercício aeróbico moderado regular, como caminhada rápida"
+        },
+        {
+          "l": "c",
+          "t": "Alongamento diário com exercícios respiratórios"
+        },
+        {
+          "l": "d",
+          "t": "Musculação leve apenas em membros superiores"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Na hipertensão de estágio 1, as mudanças de estilo de vida são a primeira medida, e a atividade física tem papel central. Entre as opções, o **exercício aeróbico** de intensidade moderada e regular é o que tem maior evidência de redução da pressão arterial. A resposta certa é a letra b.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Ioga e pilates são atividades de baixa intensidade e têm efeito modesto sobre a PA. Podem ajudar, mas não são as de maior impacto entre as opções."
+          },
+          "b": {
+            "ok": true,
+            "t": "Exercício aeróbico moderado e regular, como caminhada rápida, é o componente da atividade física com maior evidência de redução da PA, segundo as diretrizes."
+          },
+          "c": {
+            "ok": false,
+            "t": "Alongamento e exercícios respiratórios têm efeito pequeno ou inconsistente sobre a pressão arterial e não são a opção de maior impacto."
+          },
+          "d": {
+            "ok": false,
+            "t": "Musculação leve apenas em membros superiores é treino resistido localizado, de intensidade baixa e sem o componente aeróbico que mais reduz a PA."
+          }
+        },
+        "p": "Caminhada rápida regular vale mais que atividades leves: importam a intensidade moderada e a regularidade.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Hipertensão Arterial."
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "99b2a18df3"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q11",
+      "n": 11,
+      "s": "Sobre os inibidores de SGLT-2, marque a verdadeira:",
+      "o": [
+        {
+          "l": "a",
+          "t": "O uso de inibidores de SGLT-2 está associado à redução da progressão da nefropatia diabética, independentemente do controle glicêmico, devido à redução da pressão intraglomerular e à diminuição da hipertrofia tubular."
+        },
+        {
+          "l": "b",
+          "t": "Os inibidores de SGLT-2 têm um efeito diurético significativo, que pode levar à hipocalemia e à necessidade de monitoramento frequente dos eletrólitos."
+        },
+        {
+          "l": "c",
+          "t": "Os inibidores de SGLT-2 aumentam a reabsorção de sódio nos túbulos renais, resultando em benefícios em pacientes coronariopatas."
+        },
+        {
+          "l": "d",
+          "t": "Os inibidores de SGLT-2 são contraindicados em pacientes com taxa de filtração glomerular abaixo de 45mL/minuto pois podem causar acidose metabólica e desidratação."
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Os inibidores de SGLT-2 têm benefício renal e cardiovascular comprovado, além do efeito glicêmico. A proteção renal, inclusive em nefropatia diabética, ocorre independentemente do controle glicêmico, sobretudo pela redução da pressão intraglomerular. A opção verdadeira é a letra a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A redução da progressão da nefropatia diabética pelos SGLT-2 é independente da glicemia, principalmente pela redução da pressão intraglomerular. O componente sobre hipertrofia tubular é menos consolidado, mas a afirmação principal está correta."
+          },
+          "b": {
+            "ok": false,
+            "t": "Os SGLT-2 têm efeito natriurético e diurético leve, mas não causam hipocalemia como efeito típico. O monitoramento de eletrólitos não é a característica que define o grupo."
+          },
+          "c": {
+            "ok": false,
+            "t": "Os SGLT-2 reduzem, e não aumentam, a reabsorção de sódio no túbulo proximal. O benefício cardiovascular não decorre de aumento da reabsorção de sódio."
+          },
+          "d": {
+            "ok": false,
+            "t": "A taxa de filtração glomerular de 45 não é contraindicação para SGLT-2, que têm indicação renal mesmo com função reduzida. Acidose metabólica e desidratação exigem cuidado, mas não formam contraindicação por esse limiar."
+          }
+        },
+        "p": "Glicemia controlada não elimina o benefício renal dos SGLT-2: o efeito no rim é independente da glicose.",
+        "f": [
+          "Sociedade Brasileira de Diabetes. Diretrizes da Sociedade Brasileira de Diabetes."
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "95b7364aba"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q12",
+      "n": 13,
+      "s": "Os análogos de GLP-1 (peptídeo semelhante ao glucagon tipo 1) são uma classe de medicamentos utilizados no tratamento do diabetes tipo 2. Eles mimetizam a ação do GLP-1 endógeno, promovendo a secreção de insulina e inibindo a secreção de glucagon. Considerando os efeitos e o mecanismo de ação dos análogos de GLP-1, qual das seguintes afirmações é verdadeira?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Os análogos de GLP-1 têm um efeito hipoglicemiante significativo, mas não apresentam risco de hipoglicemia, mesmo quando usados em combinação com insulina."
+        },
+        {
+          "l": "b",
+          "t": "Os análogos de GLP-1 podem ser associados aos inibidores de DPP-IV para promover melhor controle glicêmico."
+        },
+        {
+          "l": "c",
+          "t": "Os análogos de GLP-1 promovem a saciedade e podem levar à perda de peso, o que é um benefício adicional no tratamento do diabetes tipo 2."
+        },
+        {
+          "l": "d",
+          "t": "Os análogos de GLP-1 aumentam a motilidade gastrointestinal, o que pode levar a um aumento na absorção de glicose."
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Os análogos de GLP-1 agem sobre o apetite e o esvaziamento gástrico, e a saciedade resulta em perda de peso. Esse efeito é um benefício adicional no tratamento do diabetes tipo 2, sobretudo em pacientes com obesidade. A afirmação verdadeira é a letra c.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Os análogos de GLP-1 têm risco baixo de hipoglicemia quando usados isoladamente, mas o risco aumenta com insulina ou sulfonilureias. Afirmar que não há risco com insulina está errado."
+          },
+          "b": {
+            "ok": false,
+            "t": "Associar análogo de GLP-1 a inibidor de DPP-4 não é recomendado: ambos atuam na via das incretinas e a combinação não traz benefício adicional."
+          },
+          "c": {
+            "ok": true,
+            "t": "Os análogos de GLP-1 reduzem o apetite, retardam o esvaziamento gástrico e promovem saciedade, o que leva à perda de peso. Esse efeito é benefício adicional no diabetes tipo 2."
+          },
+          "d": {
+            "ok": false,
+            "t": "Os análogos de GLP-1 retardam, e não aumentam, o esvaziamento gástrico. Esse efeito contribui para a saciedade e reduz a velocidade de absorção de glicose."
+          }
+        },
+        "p": "A combinação de GLP-1 com DPP-4 não é recomendada, e o risco de hipoglicemia aumenta com insulina.",
+        "f": [
+          "Sociedade Brasileira de Diabetes. Diretrizes da Sociedade Brasileira de Diabetes."
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "7b73fe2fa2"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q13",
+      "n": 14,
+      "s": "Um paciente masculino de 58 anos, portador de obesidade, sem diagnóstico prévio de diabetes apresenta-se à emergência com sintomas de hiperglicemia, incluindo poliúria, polidipsia e fadiga. Após avaliação, a glicemia capilar é de 350 mg/dL. O médico decide iniciar o tratamento com insulina para controlar a glicemia do paciente. Após 10 dias de internamento, o paciente recebe alta em uso de insulina e hipoglicemiantes orais. Sobre o manejo deste paciente, marque a verdadeira:",
+      "o": [
+        {
+          "l": "a",
+          "t": "A insulina pode ser utilizada em combinação com metformina para melhorar o controle glicêmico, especialmente em pacientes com hiperglicemia significativa."
+        },
+        {
+          "l": "b",
+          "t": "A associação de inibidor de DPP-IV é contra-indicada em virtude do uso de insulina."
+        },
+        {
+          "l": "c",
+          "t": "Caso seja mantida insulina, uma boa opção é associação de insulina glargina com insulina NPH duas vezes ao dia."
+        },
+        {
+          "l": "d",
+          "t": "A insulina não deve ser mantida após a alta hospitalar, pois tem baixa eficácia em pacientes portadores de diabetes tipo 2 recém diagnosticados."
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "O paciente tem diabetes tipo 2 descompensado (glicemia de 350 mg/dL) e recebe alta em **insulina associada a hipoglicemiantes orais**. O que se testa é a combinação de terapias: a insulina pode ser associada à **metformina**, que é mantida como base do tratamento, para melhor controle glicêmico.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Correta. Insulina e metformina podem ser associadas; a metformina segue como base e a insulina ajuda a controlar a hiperglicemia importante."
+          },
+          "b": {
+            "ok": false,
+            "t": "Falsa. Inibidores de DPP-4 podem ser usados com insulina; não há contraindicação nesse caso."
+          },
+          "c": {
+            "ok": false,
+            "t": "Falsa. Glargina com NPH duas vezes ao dia duplica a ação basal e aumenta o risco de hipoglicemia; não é o esquema de escolha."
+          },
+          "d": {
+            "ok": false,
+            "t": "Falsa. A insulina tem boa eficácia na hiperglicemia importante, inclusive no diabetes tipo 2 recém-diagnosticado. Manter ou não após a alta depende da evolução, não de baixa eficácia."
+          }
+        },
+        "p": "A dúvida do caso é o esquema, não a eficácia da insulina.",
+        "f": [
+          "American Diabetes Association. Standards of Care in Diabetes"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "3562bc02cf"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q14",
+      "n": 15,
+      "s": "Um paciente de 65 anos, do sexo masculino, com histórico de hipertensão arterial e diabetes tipo 2, apresenta-se à clínica com sinais de nefropatia diabética. Os exames laboratoriais mostram uma taxa de filtração glomerular (TFG) de 45 mL/min e proteinúria significativa. O médico decide iniciar o tratamento com um inibidor da enzima conversora de angiotensina (IECA) para controlar a hipertensão e proteger a função renal.\n\nConsiderando o tratamento do paciente com um IECA, qual das seguintes afirmações é verdadeira em relação ao uso deste medicamento em pacientes com hipertensão e nefropatia?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Os IECA podem causar uma redução na proteinúria e retardar a progressão da nefropatia diabética, independentemente do controle da pressão arterial."
+        },
+        {
+          "l": "b",
+          "t": "O uso de IECA em pacientes nefropatas não apresenta risco de efeitos adversos, pois são bem tolerados em todas as faixas de função renal."
+        },
+        {
+          "l": "c",
+          "t": "Os IECA devem ser usados exclusivamente em combinação com diuréticos para garantir a eficácia no controle da pressão arterial em pacientes com nefropatia."
+        },
+        {
+          "l": "d",
+          "t": "Os IECA são contraindicados em pacientes com TFG abaixo de 30 mL/min devido ao risco elevado de hipercalemia e agravamento da função renal."
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Paciente com hipertensão e nefropatia diabética (TFG de 45 mL/min e proteinúria) em uso de IECA. O que se testa é o efeito renoprotetor do IECA, que reduz a proteinúria e retarda a progressão da doença, e seus riscos, como hipercalemia e piora da função renal.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Correta. Os IECA reduzem a proteinúria e retardam a progressão da nefropatia diabética; parte desse efeito antiproteinúrico ocorre além da queda da pressão arterial."
+          },
+          "b": {
+            "ok": false,
+            "t": "Falsa. IECA têm riscos reais: hipercalemia, piora da função renal e hipotensão. Exigem monitorização de potássio e creatinina."
+          },
+          "c": {
+            "ok": false,
+            "t": "Falsa. IECA têm eficácia anti-hipertensiva por si; associar diurético é uma opção, não uma exigência."
+          },
+          "d": {
+            "ok": false,
+            "t": "Falsa. IECA não são contraindicados de forma absoluta com TFG abaixo de 30 mL/min; exigem ajuste de dose e monitorização cuidadosa."
+          }
+        },
+        "p": "Função renal reduzida não elimina o risco de hipercalemia; exige monitorização.",
+        "f": [
+          "KDIGO (Kidney Disease: Improving Global Outcomes). Diretriz de manejo da doença renal crônica"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "007da9731b"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q15",
+      "n": 16,
+      "s": "Um paciente de 62 anos, do sexo masculino, com histórico de doença arterial coronariana (DAC) e angina estável, apresenta-se à clínica com queixas de dor torácica durante esforços físicos. Vem em uso de antiagregante plaquetário, estatina e inibidor de ECA. SobreOs nitratos não têm utilidade neste paciente pois são eficazes apenas no tratamento da angina instável e não têm efeito na angina estável. o tratamento deste paciente, marque a verdadeira:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Os bloqueadores de canal de cálcio não diidropiridínicos, como a diltiazem e o verapamil, são eficazes na redução da frequência cardíaca e na diminuição da contratilidade miocárdica, o que ajuda a reduzir a demanda de oxigênio do miocárdio, sendo drogas de primeira linha nesse caso"
+        },
+        {
+          "l": "b",
+          "t": "Os nitratos atuam principalmente como vasodilatadores venosos, reduzindo o retorno venoso e a pré-carga, o que diminui a demanda de oxigênio do miocárdio."
+        },
+        {
+          "l": "c",
+          "t": "A trimetazidina pode ser utilizada visto que atua como um vasodilatador, aumentando o fluxo sanguíneo coronariano e, assim, aliviando a dor anginosa"
+        },
+        {
+          "l": "d",
+          "t": "Os nitratos não têm utilidade neste paciente pois são eficazes apenas no tratamento da angina instável e não têm efeito na angina estável."
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Paciente com doença arterial coronariana e angina estável, já em antiagregante, estatina e IECA. O que se testa é o papel dos antianginosos: os **nitratos atuam principalmente como venodilatadores**, reduzindo pré-carga e demanda de oxigênio do miocárdio, e são eficazes na angina estável.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Falsa. Bloqueadores de canal de cálcio não diidropiridínicos são antianginosos úteis, mas não são a primeira linha: os betabloqueadores ocupam esse lugar na angina estável."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. Os nitratos dilatam sobretudo as veias, reduzem o retorno venoso e a pré-carga, diminuindo o consumo de oxigênio do miocárdio."
+          },
+          "c": {
+            "ok": false,
+            "t": "Falsa. A trimetazidina é um agente metabólico que melhora o uso de glicose pelo miocárdio; não é vasodilatador nem tem essa ação hemodinâmica."
+          },
+          "d": {
+            "ok": false,
+            "t": "Falsa. Os nitratos são eficazes na angina estável para alívio dos sintomas; não se restringem à angina instável."
+          }
+        },
+        "p": "Betabloqueadores são a base na angina estável; não diidropiridínicos são alternativa ou associação.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "a9ba96ce7b"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q16",
+      "n": 17,
+      "s": "Paciente feminina, 68 anos, hipertensa e com insuficiência cardíaca congestiva (ICC) estágio III (NYHA), vem em uso de enalapril (inividor de ECA), carvedilol (beta-bloqueador), dapagliflozina (inibidor de SGLT-2), furosemida e espironolactona. Vem para consulta trazendo exames: Sódio sérico 138 mEq/L (VR: 135-145), potássio 3,0 mEq/L (VR: 3,5-5,0), Creatinina: 1,3 mg/dL (VR: 0,8-1,3). Sobre o caso, marque a verdadeira:",
+      "o": [
+        {
+          "l": "a",
+          "t": "A hipocalemia se deve à associação de inibidor de ECA à furosemida."
+        },
+        {
+          "l": "b",
+          "t": "A hipocalemia se deve provavelmente à associação da espironolactona, que atua no túbulo contorcido distal"
+        },
+        {
+          "l": "c",
+          "t": "A hipocalemia é explicada provavelmente pelo aumento da excreção de potássio promovida pela furosemida"
+        },
+        {
+          "l": "d",
+          "t": "A furosemida inibe a bomba Na+/K+/2Cl- no ducto coletor, levando à perda excessiva de Na+, K+ e Cl-, além de magnésio"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Paciente com ICC em uso de furosemida, espironolactona, IECA, betabloqueador e iSGLT-2, com potássio de 3,0 mEq/L. O que se testa é a causa da hipocalemia: a **furosemida**, diurético de alça, aumenta a oferta de sódio ao túbulo distal e a excreção urinária de potássio.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Falsa. IECA tendem a elevar o potássio, e não a reduzi-lo; não explicam a hipocalemia."
+          },
+          "b": {
+            "ok": false,
+            "t": "Falsa. A espironolactona é poupadora de potássio e atua no túbulo coletor; tende a causar hipercalemia."
+          },
+          "c": {
+            "ok": true,
+            "t": "Correta. A furosemida aumenta a excreção de potássio e é a causa mais provável da hipocalemia nesse caso."
+          },
+          "d": {
+            "ok": false,
+            "t": "Falsa. A furosemida inibe o cotransportador Na+/K+/2Cl- na alça ascendente espessa de Henle, e não no ducto coletor. A perda de magnésio existe, mas o erro está no local de ação."
+          }
+        },
+        "p": "Diurético de alça causa hipocalemia; IECA e espironolactona tendem a elevar o potássio.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "44406ca73e"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q17",
+      "n": 18,
+      "s": "Sobre os anti-hipertensivos, marque a assertiva verdadeira:",
+      "o": [
+        {
+          "l": "a",
+          "t": "O broncoespasmo associado aos beta-bloqueadores se deve ao bloqueio dos receptores beta2"
+        },
+        {
+          "l": "b",
+          "t": "O carvedilol é um beta-bloqueador seletivo que tem efeito alfa bloqueador periférico"
+        },
+        {
+          "l": "c",
+          "t": "Os inibidores de ECA ao serem associados aos vasodilatadores diretos, reduzem a retenção hídrica"
+        },
+        {
+          "l": "d",
+          "t": "O nebivolol é um beta-bloqueador não seletivo associado a risco aumentado de disfunção erétil quando comparado aos demais de sua classe"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "O que se testa é o mecanismo do broncoespasmo associado aos betabloqueadores e o perfil de seletividade de carvedilol e nebivolol. A alternativa correta descreve o bloqueio dos receptores beta2 nas vias aéreas.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Correta. O broncoespasmo se deve ao bloqueio dos receptores beta2 das vias aéreas, que normalmente promovem broncodilatação."
+          },
+          "b": {
+            "ok": false,
+            "t": "Falsa. O carvedilol é não seletivo e tem bloqueio alfa1 periférico; não é betabloqueador seletivo."
+          },
+          "c": {
+            "ok": false,
+            "t": "Falsa. A associação com vasodilatadores diretos não reduz a retenção hídrica; a vasodilatação direta pode desencadear retenção reflexa de sódio e água."
+          },
+          "d": {
+            "ok": false,
+            "t": "Falsa. O nebivolol é betabloqueador seletivo para beta1 e não tem risco de disfunção erétil aumentado em relação à sua classe."
+          }
+        },
+        "p": "Carvedilol não é seletivo, ao contrário do nebivolol.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "1fcf78e4eb"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q18",
+      "n": 19,
+      "s": "Paciente sexo masculino, 64 anos, com histórico de hipertensão arterial, chega ao pronto-socorro com queixa de dor e edema progressivo em membro inferior esquerdo há 4 dias. Relata imobilização prolongada após viagem aérea de 8 horas há 2 semanas. Ao exame físico: edema assimétrico +3, dor à palpação e sinal de Homans positivo. Após diagnóstico de trombose venosa profunda e elaboração do plano terapêutico, marque a verdadeira.",
+      "o": [
+        {
+          "l": "a",
+          "t": "A dabigatrana pode ser utilizada, com monitorização de tempo de protrombina"
+        },
+        {
+          "l": "b",
+          "t": "O rivaroxabano, por ser inibidor direto da trombina, pode ser utilizado"
+        },
+        {
+          "l": "c",
+          "t": "A varfarina é uma possibilidade terapêutica"
+        },
+        {
+          "l": "d",
+          "t": "AAS associado a clopidogrel é a terapia de escolha"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "Trombose venosa profunda em membro inferior, com imobilização prolongada e viagem aérea recente. O que se testa é a escolha do anticoagulante: a **varfarina** é uma possibilidade terapêutica, enquanto antiagregantes não são o tratamento da TVP.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Falsa. A dabigatrana não é monitorada pelo tempo de protrombina; esse exame acompanha a varfarina."
+          },
+          "b": {
+            "ok": false,
+            "t": "Falsa. O rivaroxabana é inibidor do fator Xa, e não inibidor direto da trombina (papel da dabigatrana)."
+          },
+          "c": {
+            "ok": true,
+            "t": "Correta. A varfarina é uma opção de anticoagulação para TVP, com monitorização pelo INR."
+          },
+          "d": {
+            "ok": false,
+            "t": "Falsa. Antiagregantes não são o tratamento da TVP; a terapia é anticoagulante."
+          }
+        },
+        "p": "Rivaroxabana inibe o fator Xa; quem inibe diretamente a trombina é a dabigatrana.",
+        "f": [
+          "American College of Chest Physicians (CHEST). Antithrombotic Therapy for VTE Disease"
+        ],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "dd2e856dba"
+        }
+      }
+    },
+    {
+      "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q19",
+      "n": 20,
+      "s": "Sobre os hipolipemiantes, marque a verdadeira:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Os sequestradores de ácidos biliares levam a diminuição da síntese de receptores de LDL"
+        },
+        {
+          "l": "b",
+          "t": "Fibratos aumentam a expressão da lipoproteína lipase"
+        },
+        {
+          "l": "c",
+          "t": "Niacina aumenta a lipólise no tecido adiposo"
+        },
+        {
+          "l": "d",
+          "t": "Estatinas promovem aumento do mevalonato"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada II",
+      "ia": {
+        "r": "O que se testa é o mecanismo dos hipolipemiantes. Os **fibratos** aumentam a expressão da lipoproteína lipase, favorecendo a hidrólise de triglicerídeos; os demais grupos agem em outros pontos do metabolismo lipídico.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Falsa. Os sequestradores de ácidos biliares reduzem o colesterol hepático e aumentam a síntese de receptores de LDL."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta. Os fibratos ativam o PPAR-alfa, que aumenta a expressão da lipoproteína lipase."
+          },
+          "c": {
+            "ok": false,
+            "t": "Falsa. A niacina reduz a lipólise no tecido adiposo, diminuindo a liberação de ácidos graxos para o fígado."
+          },
+          "d": {
+            "ok": false,
+            "t": "Falsa. As estatinas inibem a HMG-CoA redutase, o que reduz a produção de mevalonato."
+          }
+        },
+        "p": "Estatinas reduzem o mevalonato e a niacina reduz a lipólise: é fácil inverter as duas.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-16",
+          "h": "532704ff7e"
+        }
+      }
     }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q2",
-   "n": 2,
-   "s": "Mulher 50 anos procura a Unidade de Saúde com queixas de sede intensa e aumento do volume urinário nas últimas semanas. Relata também cansaço e perda de peso não intencional. Ao exame, a glicemia capilar é de 218 mg/dL. A equipe levanta hipótese diagnóstica de diabetes mellitus em fase de descompensação clínica.\nQual é o principal mecanismo fisiopatológico que justifica os sintomas referidos?",
-   "o": [
-    {
-     "l": "a",
-     "t": "A cetonemia gera vasoconstrição e oligúria reflexa"
-    },
-    {
-     "l": "b",
-     "t": "Glicosúria induz diurese osmótica e leva à desidratação"
-    },
-    {
-     "l": "c",
-     "t": "A insulina elevada provoca retenção renal de glicose"
-    },
-    {
-     "l": "d",
-     "t": "Hiperglicemia reduz liberação central de vasopressina"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q3",
-   "n": 3,
-   "s": "D. Maria tem 55 anos, vem a consulta no ADAB por elevação de glicemia (200mg/dL). Ela não costuma fazer exames com regularidade. Nega queixas oculares, e você fica em dúvida se teria indicação para solicitar consulta ao oftalmologista. Como relação a esse tema qual a conduta mais adequada?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Solicitar consulta oftalmológica nesse primeiro momento"
-    },
-    {
-     "l": "b",
-     "t": "Melhor aguardar o resultado da HB glicada antes de solicitar"
-    },
-    {
-     "l": "c",
-     "t": "Solicitar consulta oftalmológica caso o controle glicêmico não seja efetivo"
-    },
-    {
-     "l": "d",
-     "t": "Aguardar o aparecimento de sintomas oftalmológicos"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q4",
-   "n": 4,
-   "s": "O Sr. Luiz tem 75 anos, diz que tem problema na próstata. Nos últimos meses vinha apresentando queixas urinárias, desde o dia anterior não consegue urinar. Hipertenso bem controlado há 5 anos, já tinha uma consulta de rotina marcada. No atendimento refere dor intensa em hipogástrio. PA = 160/90 mmHg.\nCom os dados apresentados, qual dos diagnósticos abaixo é o mais provável?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Emergência hipertensiva"
-    },
-    {
-     "l": "b",
-     "t": "Pseudocrise hipertensiva"
-    },
-    {
-     "l": "c",
-     "t": "Urgência hipertensiva"
-    },
-    {
-     "l": "d",
-     "t": "Hipertensão secundária"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q5",
-   "n": 5,
-   "s": "Dona Neide, 63 anos, realizou três aferições de pressão arterial em consultório, todas com valores entre 142/88 mmHg e 146/92 mmHg. Por apresentar ansiedade durante as consultas, o médico solicitou Monitorização Ambulatorial da Pressão Arterial (MAPA – 24h).\nQual dos achados a seguir na MAPA é diagnóstico de hipertensão arterial?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Valor de PA isolado noturno ≥ 140/90 mmHg"
-    },
-    {
-     "l": "b",
-     "t": "Média da PA diurna ≥ 120/70 mmHg"
-    },
-    {
-     "l": "c",
-     "t": "Queda da PA noturna inferior a 10%"
-    },
-    {
-     "l": "d",
-     "t": "Média da PA 24h ≥ 130/80 mmHg"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q6",
-   "n": 6,
-   "s": "Joana tem 40 anos, queixa-se de dor retroesternal há 2 semanas. São episódios de dor retroesternal com irradiação para dorso, constrictiva, de intensidade 8 em escala de 1 a 10. A dor costuma aparecer durante a noite e não é desencadeada por esforços físicos. Refere sensação de queimação epigástrica e retroesternal também. Costuma fazer atividades físicas regulares e corridas sem queixas. Nega outros sintomas. Dentre as opções abaixo, qual o diagnóstico mais provável dos episódios de dor?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Osteocondrite"
-    },
-    {
-     "l": "b",
-     "t": "Pericardite"
-    },
-    {
-     "l": "c",
-     "t": "Angina noturna"
-    },
-    {
-     "l": "d",
-     "t": "Espasmo esofágico"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q7",
-   "n": 7,
-   "s": "Em pacientes com suspeita diagnóstica de insuficiência cardíaca (IC) a ausculta cardíaca pode sugerir a causa da IC. Supondo que você identifique sopro, melhor audível com o diafragma do estetoscópio, holossitólico, em platô, iniciando em conjunto com a primeira bulha, indo até a segunda bulha, que não se altera com a inspiração profunda. Qual seria a causa mais provável desse caso de IC?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Estenose mitral"
-    },
-    {
-     "l": "b",
-     "t": "Insuficiência aórtica"
-    },
-    {
-     "l": "c",
-     "t": "Insuficiência mitral"
-    },
-    {
-     "l": "d",
-     "t": "Estenose aórtica"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q8",
-   "n": 8,
-   "s": "Em consulta ambulatorial, uma paciente de 36 anos conta história de “crises de enxaqueca” há muitos anos, caracterizada por dor intensa, associada a náusea e fotofobia que ocorriam cerca de uma vez por mês. Agora refere piora progressiva do padrão das cefaleias nos últimos quatro meses. Relata que vem sentindo dor de cabeça praticamente diária, de intensidade variável, que melhora parcialmente com o uso de analgésicos comuns. Ao ser questionada, informa que tem feito uso de dipirona e paracetamol “quase todos os dias”, muitas vezes mais de uma vez ao dia.",
-   "o": [
-    {
-     "l": "a",
-     "t": "Trombose venosa cerebral"
-    },
-    {
-     "l": "b",
-     "t": "Cefaleia por uso excessivo de medicação"
-    },
-    {
-     "l": "c",
-     "t": "Cefaleia tensional crônica"
-    },
-    {
-     "l": "d",
-     "t": "Enxaqueca hemiplégica"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q9",
-   "n": 9,
-   "s": "Sra. Carla, 52 anos, procura atendimento por apresentar dores articulares nas articulações interfalangeanas proximais e metacarpofalangeanas, punhos e joelhos há cerca de dois meses. Relata rigidez matinal que dura em torno de uma hora, melhorando ao longo do dia. Nega febre, perda de peso ou manifestações cutâneas. Ao exame físico, observa-se edema discreto e sensibilidade à palpação em pequenas articulações das mãos e punhos, com limitação leve de movimento. Não há sinais de flogose intensa. Exames laboratoriais mostram: hemograma normal, VHS e PCR discretamente elevadas, fator reumatoide positivo e anti-CCP positivo.\nConsiderando o quadro clínico, qual é o diagnóstico mais provável?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Artrite reumatoide"
-    },
-    {
-     "l": "b",
-     "t": "Lúpus eritematoso sistêmico"
-    },
-    {
-     "l": "c",
-     "t": "Artrose"
-    },
-    {
-     "l": "d",
-     "t": "Artrite reativa"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q10",
-   "n": 10,
-   "s": "Seu Antônio, 60 anos, foi diagnosticado com hipertensão arterial estágio 1. É sedentário, com IMC de 28 kg/m² e nega outras comorbidades. Na consulta, questiona se precisa iniciar medicação imediatamente ou se mudanças no estilo de vida poderiam ajudar. A equipe propõe estratégias não farmacológicas, incluindo atividade física regular.\nQual tipo de atividade física demonstrou maior impacto na redução da pressão arterial, segundo as diretrizes atuais?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Atividades de baixa intensidade como ioga e pilates"
-    },
-    {
-     "l": "b",
-     "t": "Exercício aeróbico moderado regular, como caminhada rápida"
-    },
-    {
-     "l": "c",
-     "t": "Alongamento diário com exercícios respiratórios"
-    },
-    {
-     "l": "d",
-     "t": "Musculação leve apenas em membros superiores"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q11",
-   "n": 11,
-   "s": "Sobre os inibidores de SGLT-2, marque a verdadeira:",
-   "o": [
-    {
-     "l": "a",
-     "t": "O uso de inibidores de SGLT-2 está associado à redução da progressão da nefropatia diabética, independentemente do controle glicêmico, devido à redução da pressão intraglomerular e à diminuição da hipertrofia tubular."
-    },
-    {
-     "l": "b",
-     "t": "Os inibidores de SGLT-2 têm um efeito diurético significativo, que pode levar à hipocalemia e à necessidade de monitoramento frequente dos eletrólitos."
-    },
-    {
-     "l": "c",
-     "t": "Os inibidores de SGLT-2 aumentam a reabsorção de sódio nos túbulos renais, resultando em benefícios em pacientes coronariopatas."
-    },
-    {
-     "l": "d",
-     "t": "Os inibidores de SGLT-2 são contraindicados em pacientes com taxa de filtração glomerular abaixo de 45mL/minuto pois podem causar acidose metabólica e desidratação."
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q12",
-   "n": 13,
-   "s": "Os análogos de GLP-1 (peptídeo semelhante ao glucagon tipo 1) são uma classe de medicamentos utilizados no tratamento do diabetes tipo 2. Eles mimetizam a ação do GLP-1 endógeno, promovendo a secreção de insulina e inibindo a secreção de glucagon. Considerando os efeitos e o mecanismo de ação dos análogos de GLP-1, qual das seguintes afirmações é verdadeira?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Os análogos de GLP-1 têm um efeito hipoglicemiante significativo, mas não apresentam risco de hipoglicemia, mesmo quando usados em combinação com insulina."
-    },
-    {
-     "l": "b",
-     "t": "Os análogos de GLP-1 podem ser associados aos inibidores de DPP-IV para promover melhor controle glicêmico."
-    },
-    {
-     "l": "c",
-     "t": "Os análogos de GLP-1 promovem a saciedade e podem levar à perda de peso, o que é um benefício adicional no tratamento do diabetes tipo 2."
-    },
-    {
-     "l": "d",
-     "t": "Os análogos de GLP-1 aumentam a motilidade gastrointestinal, o que pode levar a um aumento na absorção de glicose."
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q13",
-   "n": 14,
-   "s": "Um paciente masculino de 58 anos, portador de obesidade, sem diagnóstico prévio de diabetes apresenta-se à emergência com sintomas de hiperglicemia, incluindo poliúria, polidipsia e fadiga. Após avaliação, a glicemia capilar é de 350 mg/dL. O médico decide iniciar o tratamento com insulina para controlar a glicemia do paciente. Após 10 dias de internamento, o paciente recebe alta em uso de insulina e hipoglicemiantes orais. Sobre o manejo deste paciente, marque a verdadeira:",
-   "o": [
-    {
-     "l": "a",
-     "t": "A insulina pode ser utilizada em combinação com metformina para melhorar o controle glicêmico, especialmente em pacientes com hiperglicemia significativa."
-    },
-    {
-     "l": "b",
-     "t": "A associação de inibidor de DPP-IV é contra-indicada em virtude do uso de insulina."
-    },
-    {
-     "l": "c",
-     "t": "Caso seja mantida insulina, uma boa opção é associação de insulina glargina com insulina NPH duas vezes ao dia."
-    },
-    {
-     "l": "d",
-     "t": "A insulina não deve ser mantida após a alta hospitalar, pois tem baixa eficácia em pacientes portadores de diabetes tipo 2 recém diagnosticados."
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q14",
-   "n": 15,
-   "s": "Um paciente de 65 anos, do sexo masculino, com histórico de hipertensão arterial e diabetes tipo 2, apresenta-se à clínica com sinais de nefropatia diabética. Os exames laboratoriais mostram uma taxa de filtração glomerular (TFG) de 45 mL/min e proteinúria significativa. O médico decide iniciar o tratamento com um inibidor da enzima conversora de angiotensina (IECA) para controlar a hipertensão e proteger a função renal.\n\nConsiderando o tratamento do paciente com um IECA, qual das seguintes afirmações é verdadeira em relação ao uso deste medicamento em pacientes com hipertensão e nefropatia?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Os IECA podem causar uma redução na proteinúria e retardar a progressão da nefropatia diabética, independentemente do controle da pressão arterial."
-    },
-    {
-     "l": "b",
-     "t": "O uso de IECA em pacientes nefropatas não apresenta risco de efeitos adversos, pois são bem tolerados em todas as faixas de função renal."
-    },
-    {
-     "l": "c",
-     "t": "Os IECA devem ser usados exclusivamente em combinação com diuréticos para garantir a eficácia no controle da pressão arterial em pacientes com nefropatia."
-    },
-    {
-     "l": "d",
-     "t": "Os IECA são contraindicados em pacientes com TFG abaixo de 30 mL/min devido ao risco elevado de hipercalemia e agravamento da função renal."
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q15",
-   "n": 16,
-   "s": "Um paciente de 62 anos, do sexo masculino, com histórico de doença arterial coronariana (DAC) e angina estável, apresenta-se à clínica com queixas de dor torácica durante esforços físicos. Vem em uso de antiagregante plaquetário, estatina e inibidor de ECA. SobreOs nitratos não têm utilidade neste paciente pois são eficazes apenas no tratamento da angina instável e não têm efeito na angina estável. o tratamento deste paciente, marque a verdadeira:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Os bloqueadores de canal de cálcio não diidropiridínicos, como a diltiazem e o verapamil, são eficazes na redução da frequência cardíaca e na diminuição da contratilidade miocárdica, o que ajuda a reduzir a demanda de oxigênio do miocárdio, sendo drogas de primeira linha nesse caso"
-    },
-    {
-     "l": "b",
-     "t": "Os nitratos atuam principalmente como vasodilatadores venosos, reduzindo o retorno venoso e a pré-carga, o que diminui a demanda de oxigênio do miocárdio."
-    },
-    {
-     "l": "c",
-     "t": "A trimetazidina pode ser utilizada visto que atua como um vasodilatador, aumentando o fluxo sanguíneo coronariano e, assim, aliviando a dor anginosa"
-    },
-    {
-     "l": "d",
-     "t": "Os nitratos não têm utilidade neste paciente pois são eficazes apenas no tratamento da angina instável e não têm efeito na angina estável."
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q16",
-   "n": 17,
-   "s": "Paciente feminina, 68 anos, hipertensa e com insuficiência cardíaca congestiva (ICC) estágio III (NYHA), vem em uso de enalapril (inividor de ECA), carvedilol (beta-bloqueador), dapagliflozina (inibidor de SGLT-2), furosemida e espironolactona. Vem para consulta trazendo exames: Sódio sérico 138 mEq/L (VR: 135-145), potássio 3,0 mEq/L (VR: 3,5-5,0), Creatinina: 1,3 mg/dL (VR: 0,8-1,3). Sobre o caso, marque a verdadeira:",
-   "o": [
-    {
-     "l": "a",
-     "t": "A hipocalemia se deve à associação de inibidor de ECA à furosemida."
-    },
-    {
-     "l": "b",
-     "t": "A hipocalemia se deve provavelmente à associação da espironolactona, que atua no túbulo contorcido distal"
-    },
-    {
-     "l": "c",
-     "t": "A hipocalemia é explicada provavelmente pelo aumento da excreção de potássio promovida pela furosemida"
-    },
-    {
-     "l": "d",
-     "t": "A furosemida inibe a bomba Na+/K+/2Cl- no ducto coletor, levando à perda excessiva de Na+, K+ e Cl-, além de magnésio"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q17",
-   "n": 18,
-   "s": "Sobre os anti-hipertensivos, marque a assertiva verdadeira:",
-   "o": [
-    {
-     "l": "a",
-     "t": "O broncoespasmo associado aos beta-bloqueadores se deve ao bloqueio dos receptores beta2"
-    },
-    {
-     "l": "b",
-     "t": "O carvedilol é um beta-bloqueador seletivo que tem efeito alfa bloqueador periférico"
-    },
-    {
-     "l": "c",
-     "t": "Os inibidores de ECA ao serem associados aos vasodilatadores diretos, reduzem a retenção hídrica"
-    },
-    {
-     "l": "d",
-     "t": "O nebivolol é um beta-bloqueador não seletivo associado a risco aumentado de disfunção erétil quando comparado aos demais de sua classe"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q18",
-   "n": 19,
-   "s": "Paciente sexo masculino, 64 anos, com histórico de hipertensão arterial, chega ao pronto-socorro com queixa de dor e edema progressivo em membro inferior esquerdo há 4 dias. Relata imobilização prolongada após viagem aérea de 8 horas há 2 semanas. Ao exame físico: edema assimétrico +3, dor à palpação e sinal de Homans positivo. Após diagnóstico de trombose venosa profunda e elaboração do plano terapêutico, marque a verdadeira.",
-   "o": [
-    {
-     "l": "a",
-     "t": "A dabigatrana pode ser utilizada, com monitorização de tempo de protrombina"
-    },
-    {
-     "l": "b",
-     "t": "O rivaroxabano, por ser inibidor direto da trombina, pode ser utilizado"
-    },
-    {
-     "l": "c",
-     "t": "A varfarina é uma possibilidade terapêutica"
-    },
-    {
-     "l": "d",
-     "t": "AAS associado a clopidogrel é a terapia de escolha"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada II"
-  },
-  {
-   "id": "s06-clinica-integrada-ii-2-avaliacao-teorica-2025-1.q19",
-   "n": 20,
-   "s": "Sobre os hipolipemiantes, marque a verdadeira:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Os sequestradores de ácidos biliares levam a diminuição da síntese de receptores de LDL"
-    },
-    {
-     "l": "b",
-     "t": "Fibratos aumentam a expressão da lipoproteína lipase"
-    },
-    {
-     "l": "c",
-     "t": "Niacina aumenta a lipólise no tecido adiposo"
-    },
-    {
-     "l": "d",
-     "t": "Estatinas promovem aumento do mevalonato"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada II"
-  }
- ]
+  ]
 }
