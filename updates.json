@@ -1,6 +1,15 @@
 {
- "version": "2026-12-16.3",
+ "version": "2026-12-16.4",
  "changes": [
+  {
+   "v": "2026-12-16.4",
+   "date": "16/12/2026",
+   "title": "Explicações por IA no 4º semestre",
+   "items": [],
+   "notes": [
+    "As 29 questões de Biofunção (4º semestre) ganharam a explicação por alternativa gerada por IA. A IA concordou com o gabarito oficial em todas."
+   ]
+  },
   {
    "v": "2026-12-16.3",
    "date": "16/12/2026",

@@ -31,7 +31,35 @@
       "g": "d",
       "img": "img/s04-bio-q1.jpg",
       "a": "Biofunção",
-      "imgd": "Quatro traçados de eletrocardiograma (alternativas a, b, c, d, de cima para baixo)."
+      "imgd": "Quatro traçados de eletrocardiograma (alternativas a, b, c, d, de cima para baixo).",
+      "ia": {
+        "r": "A questão pede o traçado compatível com a arritmia suspeita pelo pulso irregular e de intensidade variável. O quadro é de **fibrilação atrial**: ritmo irregularmente irregular, sem ondas P identificáveis e com ondas f no lugar delas. O traçado D mostra intervalos RR totalmente irregulares e ausência de onda P, o que caracteriza a fibrilação.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Ritmo regular com QRS estreitos e frequência alta, sem variação entre os batimentos; não explica o pulso irregular."
+          },
+          "b": {
+            "ok": false,
+            "t": "Traçado com ondas P presentes e intervalos PR regulares, compatível com ritmo sinusal ou arritmia com condução organizada, não com fibrilação."
+          },
+          "c": {
+            "ok": false,
+            "t": "Traçado com contrações prematuras e intervalos que se repetem em padrão, sugerindo extrassístoles ou bigeminismo, e não a irregularidade caótica da fibrilação."
+          },
+          "d": {
+            "ok": true,
+            "t": "Intervalos RR irregulares, sem ondas P definidas e com linha de base fibrilatória: achado típico da fibrilação atrial, que explica o pulso irregular e de intensidade variável."
+          }
+        },
+        "p": "Pulso irregular não basta: a fibrilação atrial é irregularmente irregular e não tem ondas P, enquanto extrassístoles têm padrão mais organizado.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "2f92a5c531"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q2",
@@ -56,7 +84,35 @@
         }
       ],
       "g": "d",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "A pericardite aguda costuma causar **dor torácica pleurítica**, que piora com a inspiração profunda, a tosse e o decúbito dorsal, e melhora ao sentar e inclinar o tronco para a frente. Por isso a alternativa correta é a que descreve alívio com a inclinação anterior do tórax.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Na pericardite a dor piora com a inspiração profunda, que é um dos achados típicos, em vez de melhorar."
+          },
+          "b": {
+            "ok": false,
+            "t": "Dor em queimação sugere mais origem digestiva, como refluxo ou esofágica, e não é a característica que orienta o diagnóstico de pericardite."
+          },
+          "c": {
+            "ok": false,
+            "t": "Dor desencadeada pelo esforço e aliviada pelo repouso é o padrão de angina, de origem isquêmica, e não de pericardite."
+          },
+          "d": {
+            "ok": true,
+            "t": "A inclinação do tronco para a frente alivia a dor da pericardite, por reduzir o contato do pericárdio inflamado com a parede torácica; é achado clássico da semiologia."
+          }
+        },
+        "p": "Pericardite: a dor piora deitado e na inspiração, e melhora sentado e inclinado para a frente. Angina é o oposto, desencadeada por esforço.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "213cceacd1"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q3",
@@ -81,7 +137,35 @@
         }
       ],
       "g": "b",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "Hemiparesia esquerda completa com predomínio braquiofacial e **desvio conjugado do olhar para a direita** aponta para uma lesão do **hemisfério direito no córtex frontal**, onde fica o campo ocular frontal. Na lesão destrutiva do campo frontal, os olhos se desviam para o lado da lesão, e o paciente olha para a direita.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Lesão capsular causa hemiparesia completa, mas sem desvio conjugado do olhar, pois a cápsula interna não contém o centro de comando do olhar."
+          },
+          "b": {
+            "ok": true,
+            "t": "O lobo frontal direito contém o campo ocular frontal, cuja lesão desvia o olhar para o lado lesado. Com a hemiparesia à esquerda, a topografia é coerente."
+          },
+          "c": {
+            "ok": false,
+            "t": "Lesão mesencefálica causaria hemiparesia contralateral com sinais de comprometimento de nervos cranianos ipsilaterais, o que não está descrito."
+          },
+          "d": {
+            "ok": false,
+            "t": "Lesão pontina causaria hemiparesia contralateral com sinais de paralisia de nervos cranianos e possível desvio do olhar para o lado oposto, o que não é o quadro descrito."
+          }
+        },
+        "p": "Desvio do olhar em hemiparesia: a lesão cortical frontal faz o olhar olhar para o lado da lesão; a lesão de tronco encefálico faz o olhar desviar para o lado oposto.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "65cadd60b9"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q4",
@@ -106,7 +190,35 @@
         }
       ],
       "g": "c",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "Dismetria, disdiadococinesia e decomposição do movimento sem alteração de força e reflexos são sinais **cerebelares**, de origem na via cerebelar ipsilateral. Como o déficit está no lado esquerdo do corpo, a lesão deve estar no **hemisfério cerebelar esquerdo**.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O lobo parietal provoca déficits sensitivos, de atenção e de praxia, sem dismetria nem decomposição do movimento típica de cerebelo."
+          },
+          "b": {
+            "ok": false,
+            "t": "O hemisfério cerebelar direito produz os sinais no lado direito do corpo, e a questão descreve o lado esquerdo."
+          },
+          "c": {
+            "ok": true,
+            "t": "Dismetria, disdiadococinesia e decomposição do movimento ipsilaterais ao lado afetado são sinais cerebelares, e o hemisfério cerebelar esquerdo controla o hemicorpo esquerdo."
+          },
+          "d": {
+            "ok": false,
+            "t": "Lesão frontal causa déficit de força (paresia) e não os sinais de incoordenação cerebelar com força e reflexos preservados."
+          }
+        },
+        "p": "Cerebelo: a lesão causa sinais ipsilaterais e sem perda de força. Se houver paresia, pense em via piramidal, não em cerebelo.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "152b494749"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q5",
@@ -131,7 +243,35 @@
         }
       ],
       "g": "c",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "Um som logo após a segunda bulha, ausculta no ápice com campânula, que não varia com a respiração, em criança de 12 anos, corresponde à **terceira bulha fisiológica (B3)**. Ela é comum em jovens e ocorre no início do enchimento ventricular rápido.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A quarta bulha ocorre antes da primeira, na sístole atrial, e não logo após a segunda."
+          },
+          "b": {
+            "ok": false,
+            "t": "Desdobramento da primeira bulha não é um achado descrito pela questão, que fala de um som após a segunda bulha."
+          },
+          "c": {
+            "ok": true,
+            "t": "B3 é um som diastólico precoce, auscultado no ápice com a campânula, em crianças e jovens sem doença cardíaca, e não varia com a respiração."
+          },
+          "d": {
+            "ok": false,
+            "t": "O desdobramento fisiológico da segunda bulha varia com a respiração, o que contraria o enunciado."
+          }
+        },
+        "p": "B3 fisiológica: jovem, logo após B2, campânula, não varia com a respiração. Desdobramento de B2 varia com a respiração.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "4636166b2d"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q6",
@@ -160,7 +300,39 @@
         }
       ],
       "g": "b",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "No **pneumotórax** à direita, o ar entre a pleura e o pulmão aparece na radiografia como uma área de **hipertransparência** à direita, sem trama vascular, e o mediastino é empurrado para o lado contrário, ou seja, para a esquerda. Por isso a alternativa correta descreve hipertransparência com desvio do mediastino para a esquerda.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Hipertransparência é correta, mas o desvio do mediastino para a direita é o oposto do esperado, pois o ar empurra o mediastino para o lado contralateral."
+          },
+          "b": {
+            "ok": true,
+            "t": "Hipertransparência à direita com mediastino desviado para a esquerda é o achado clássico do pneumotórax à direita, em que o ar comprime o pulmão e desloca as estruturas mediastinais."
+          },
+          "c": {
+            "ok": false,
+            "t": "Hipotransparência indica consolidação, derrame ou massa, e não ar pleural."
+          },
+          "d": {
+            "ok": false,
+            "t": "Hipotransparência não corresponde ao pneumotórax, e o desvio para a esquerda é correto apenas no segundo achado."
+          },
+          "e": {
+            "ok": false,
+            "t": "Mediastino fixo não é compatível com pneumotórax, em que há desvio pela pressão do ar, principalmente em casos compressivos."
+          }
+        },
+        "p": "Pneumotórax: hipertransparência do lado afetado e mediastino desviado para o lado oposto. Desvio para o mesmo lado indica perda de volume, como na atelectasia.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "99d300fa60"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q7",
@@ -185,7 +357,35 @@
         }
       ],
       "g": "d",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "Lesão de **metade esquerda da medula cervical (hemisecção, síndrome de Brown-Séquard)** causa, do lado lesado e abaixo do nível, perda da sensibilidade proprioceptiva (anartrestesia) e vibratória (apalestesia), além de déficit motor espástico ipsilateral. A alternativa correta descreve esse achado sensitivo ipsilateral no membro inferior esquerdo.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Anestesia térmica e dolorosa ocorre do lado oposto ao da lesão, e não no mesmo lado."
+          },
+          "b": {
+            "ok": false,
+            "t": "Tetraplegia exige lesão bilateral ou muito extensa; uma hemisecção causa hemiparesia ipsilateral espástica."
+          },
+          "c": {
+            "ok": false,
+            "t": "Sinal de Babinski é do lado da lesão, portanto à esquerda, e não à direita."
+          },
+          "d": {
+            "ok": true,
+            "t": "A perda da sensibilidade vibratória e proprioceptiva ocorre do mesmo lado da lesão, abaixo do nível, portanto no membro inferior esquerdo."
+          }
+        },
+        "p": "Brown-Séquard: do lado da lesão, perde-se tato discriminativo, vibração e posição; do lado oposto, perde-se dor e temperatura.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "cf7ae6b6a1"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q8",
@@ -212,7 +412,35 @@
       "g": "b",
       "img": "img/s04-bio-q8.jpg",
       "a": "Biofunção",
-      "imgd": "Gráfico da curva de dissociação da oxihemoglobina (saturação de hemoglobina × PO2)."
+      "imgd": "Gráfico da curva de dissociação da oxihemoglobina (saturação de hemoglobina × PO2).",
+      "ia": {
+        "r": "A curva de dissociação da oxi-hemoglobina mostra saturação de cerca de **98% com PO2 alveolar de 100 mmHg**, nível em que quase toda a hemoglobina está ligada ao oxigênio. Essa é a alternativa correta, e a curva também mostra que a saturação é cerca de 75% em PO2 de 40 mmHg, na célula em repouso.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Na célula em repouso a saturação venosa é cerca de 75%, ou seja, só cerca de 25% do oxigênio foi liberado aos tecidos; a reserva ainda ligada à hemoglobina é de cerca de 75%, e não de 10%."
+          },
+          "b": {
+            "ok": true,
+            "t": "Com PO2 de 100 mmHg a saturação fica próxima de 98%, como se vê na curva. A parte sobre não haver dispneia é uma afirmação fisiológica adicional, mas o valor de saturação está correto."
+          },
+          "c": {
+            "ok": false,
+            "t": "Na curva, a queda de 60 para 40 mmHg reduz mais a saturação do que a queda de 80 para 60 mmHg, justamente por ser a parte íngreme da curva."
+          },
+          "d": {
+            "ok": false,
+            "t": "Com a elevação da PO2 a saturação aumenta, e não diminui; a curva é ascendente."
+          }
+        },
+        "p": "Na curva, a parte íngreme (PO2 abaixo de 60) é onde pequenas quedas de PO2 liberam muito O2 para os tecidos.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "9e0eb44a21"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q9",
@@ -237,7 +465,35 @@
         }
       ],
       "g": "c",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "Hemiparesia direita completa e desproporcional, com predomínio braquiofacial, reflexos exaltados e sinal de Babinski do mesmo lado, caracteriza **síndrome do neurônio motor superior (via piramidal) no hemicorpo direito**. O quadro é consistente com lesão do hemisfério esquerdo, mas a resposta pede a síndrome motora.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Síndrome vascular é uma etiologia, e não a síndrome motora que o enunciado pede; ela não diz o lado nem o neurônio afetado."
+          },
+          "b": {
+            "ok": false,
+            "t": "Neurônio motor inferior causa hipotonia, arreflexia e fasciculações, o que não corresponde aos reflexos exaltados e ao Babinski."
+          },
+          "c": {
+            "ok": true,
+            "t": "Reflexos exaltados, Babinski e paresia com predomínio braquiofacial, no lado direito, definem a síndrome do neurônio motor superior no hemicorpo direito."
+          },
+          "d": {
+            "ok": false,
+            "t": "Síndrome neoplásica é uma etiologia possível, mas não é a síndrome que o enunciado pede; a questão pede o quadro motor."
+          }
+        },
+        "p": "Lesão de neurônio motor superior: espasticidade, reflexos exaltados e Babinski. Neurônio motor inferior: arreflexia e hipotonia.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "48c258b5d0"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q10",
@@ -262,7 +518,35 @@
         }
       ],
       "g": "a",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "Fala não fluente, com dificuldade de nomeação e de repetição, mas compreensão preservada e capacidade de executar comandos, indica **afasia de Broca**, por lesão do **lobo frontal esquerdo** (área de Broca). A compreensão preservada separa esse quadro da afasia de Wernicke, de origem temporal.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A área de Broca, no lobo frontal esquerdo, controla a produção da fala. A lesão causa fala não fluente com compreensão relativamente preservada, como descrito."
+          },
+          "b": {
+            "ok": false,
+            "t": "Lesão temporal esquerda causa afasia de Wernicke, com fala fluente sem sentido e compreensão prejudicada."
+          },
+          "c": {
+            "ok": false,
+            "t": "Lesão pontina não causa afasia de expressão nem de compreensão; o quadro seria de disartria ou paresia."
+          },
+          "d": {
+            "ok": false,
+            "t": "Lesão parietal esquerda causa alterações de leitura, escrita e cálculo, mais do que fala não fluente com compreensão preservada."
+          }
+        },
+        "p": "Broca: fala não fluente, compreensão preservada. Wernicke: fala fluente, compreensão ruim.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "4071efe277"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q11",
@@ -287,7 +571,35 @@
         }
       ],
       "g": "b",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "A estimulação cerebral profunda na doença de Parkinson age sobre os núcleos da base. A estimulação de alta frequência do **núcleo subtalâmico** inibe sua atividade excessiva, o que reduz a hiperatividade da via indireta e melhora o tremor, a rigidez e a bradicinesia. Por isso a alternativa correta é a inibição do núcleo subtalâmico.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O tálamo não é o alvo principal da estimulação no Parkinson; a inibição dele não corrige a hiperatividade dos núcleos da base."
+          },
+          "b": {
+            "ok": true,
+            "t": "O núcleo subtalâmico é o principal alvo da estimulação de alta frequência no Parkinson; a inibição dele reduz a hiperatividade da via indireta, melhorando os sintomas motores."
+          },
+          "c": {
+            "ok": false,
+            "t": "A inibição do globo pálido externo não é a estratégia usual, pois ele já tem atividade reduzida e não é o alvo primário."
+          },
+          "d": {
+            "ok": false,
+            "t": "Estimular o globo pálido interno aumentaria a inibição do tálamo, o que piora a bradicinesia, e não é a estratégia descrita."
+          }
+        },
+        "p": "Na prática, o alvo mais usado no Parkinson é o núcleo subtalâmico ou o globo pálido interno, ambos com alta frequência, e o efeito varia conforme o alvo.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "79d1b82c4c"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q12",
@@ -312,7 +624,35 @@
         }
       ],
       "g": "d",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "Amnésia global transitória se manifesta com incapacidade de fixar e evocar fatos recentes, com perguntas repetidas e memória imediata preservada. Como a memória de fixação e evocação de eventos recentes depende do **hipocampo**, a alternativa correta é a de memória de longo prazo com lesão hipocampal.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Memória de trabalho depende de áreas pré-frontais e não da área de Broca, que é de linguagem; a memória imediata de 7 dígitos estava preservada."
+          },
+          "b": {
+            "ok": false,
+            "t": "Memória de curto prazo ligada ao pré-frontal não explica a falha de evocação de fatos recentes com lesão do hipocampo."
+          },
+          "c": {
+            "ok": false,
+            "t": "Memória de procedimento depende do estriado e não é afetada na amnésia global transitória, que preserva habilidades motoras."
+          },
+          "d": {
+            "ok": true,
+            "t": "A falha de fixação e evocação de eventos recentes com memória imediata preservada aponta para o hipocampo, responsável pela consolidação da memória declarativa de longo prazo."
+          }
+        },
+        "p": "Amnésia global transitória: memória imediata preservada (dígitos), mas incapacidade de fixar e recordar fatos recentes, por disfunção hipocampal.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "83dddeaf55"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q13",
@@ -341,7 +681,39 @@
         }
       ],
       "g": "c",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "A questão testa três definições básicas da mecânica respiratória: **complacência** (distensibilidade do pulmão para uma variação de pressão), **volume corrente** (ar movimentado em uma respiração normal) e **capacidade vital** (soma de VRI, volume corrente e VRE). As três afirmativas são verdadeiras, então a sequência é V - V - V.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A primeira afirmativa é F na sequência indicada, mas a definição de complacência é verdadeira, e a terceira também é verdadeira."
+          },
+          "b": {
+            "ok": false,
+            "t": "A terceira afirmativa é verdadeira: capacidade vital é a soma de VRI, volume corrente e VRE, e não é falsa."
+          },
+          "c": {
+            "ok": true,
+            "t": "As três definições estão corretas: complacência é a distensibilidade pulmonar, volume corrente é o ar de uma respiração normal e capacidade vital é a soma de VRI, VC e VRE."
+          },
+          "d": {
+            "ok": false,
+            "t": "A segunda afirmativa é verdadeira, pois volume corrente é o ar movimentado em uma respiração normal."
+          },
+          "e": {
+            "ok": false,
+            "t": "As três afirmativas são verdadeiras; nenhuma é falsa."
+          }
+        },
+        "p": "Capacidade vital inclui VRI, VC e VRE. Capacidade pulmonar total inclui ainda o volume residual.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "51cb34d902"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q14",
@@ -366,7 +738,35 @@
         }
       ],
       "g": "a",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "O reflexo patelar é monossináptico. A percussão do tendão estira o músculo quadríceps e ativa os **fusos neuromusculares**, que são receptores de estiramento. A informação chega à medula pela via aferente Ia, e o motoneurônio alfa do mesmo músculo responde com contração.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "O estiramento do fuso neuromuscular dispara a aferência Ia, que faz sinapse direta com o motoneurônio alfa do próprio músculo, desencadeando a contração."
+          },
+          "b": {
+            "ok": false,
+            "t": "O órgão tendinoso de Golgi responde à tensão e causa inibição (reflexo miotático inverso), o que é o oposto da contração do reflexo patelar."
+          },
+          "c": {
+            "ok": false,
+            "t": "O reflexo miotático inverso é mediado pelo órgão tendinoso de Golgi e produz relaxamento, não a contração observada."
+          },
+          "d": {
+            "ok": false,
+            "t": "Fibras finas e pouco mielinizadas (C) transmitem dor e temperatura, e não o estímulo proprioceptivo do reflexo patelar."
+          }
+        },
+        "p": "Reflexo patelar: fuso neuromuscular e fibra Ia (monossináptico). Golgi e miotático inverso produzem inibição.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "8f55c5e69c"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q15",
@@ -391,7 +791,35 @@
         }
       ],
       "g": "b",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "Em estresse intenso, como na reação de luta ou fuga, o organismo ativa o **sistema de analgesia endógena**. A substância cinzenta periaquedutal, no mesencéfalo, participa da ativação de vias descendentes inibitórias que liberam opioides endógenos e reduzem a percepção de dor.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Febre não é um mecanismo analgésico reconhecido; o aumento de temperatura não explica a ausência de dor nessa situação."
+          },
+          "b": {
+            "ok": true,
+            "t": "A substância cinzenta periaquedutal ativa vias descendentes que liberam opioides endógenos e inibem a transmissão da dor, explicando a analgesia de estresse."
+          },
+          "c": {
+            "ok": false,
+            "t": "A teoria da comporta explica a modulação da dor na medula, por fibras grossas, e não é o mecanismo central da analgesia de luta ou fuga."
+          },
+          "d": {
+            "ok": false,
+            "t": "A adrenalina participa da resposta de estresse, mas não é o mecanismo neurofisiológico principal de analgesia descrito para essa situação."
+          }
+        },
+        "p": "Analgesia de estresse: substância cinzenta periaquedutal e opioides endógenos. Teoria da comporta explica modulação medular, não a analgesia de estresse.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "58d4fc7600"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q16",
@@ -420,7 +848,39 @@
         }
       ],
       "g": "c",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "A DPOC causa **limitação ao fluxo aéreo**, com aumento da resistência das vias aéreas e dificuldade de esvaziar o pulmão. O padrão ventilatório é **obstrutivo**, com redução de VEF1 e da relação VEF1/CVF. Restrição não é o padrão primário da DPOC, e a alternativa correta é obstrutivo.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Distúrbio restritivo reduz a capacidade pulmonar por doença do parênquima ou da parede torácica, e não é o padrão da DPOC."
+          },
+          "b": {
+            "ok": false,
+            "t": "Misto só ocorre se houver também restrição associada, o que não é descrito no enunciado."
+          },
+          "c": {
+            "ok": true,
+            "t": "A DPOC é doença obstrutiva, com limitação do fluxo aéreo e redução de VEF1/CVF. O padrão espirométrico esperado é obstrutivo."
+          },
+          "d": {
+            "ok": false,
+            "t": "NDA significa nenhuma das alternativas e não é uma resposta válida, pois a DPOC tem padrão obstrutivo."
+          },
+          "e": {
+            "ok": false,
+            "t": "Obstrutivo e restritivo juntos não é o padrão típico; a restrição não é característica da DPOC simples."
+          }
+        },
+        "p": "DPOC: espirometria com VEF1/CVF reduzido e padrão obstrutivo. Restrição sugere fibrose ou doença de parede.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "d801815e7f"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q17",
@@ -445,7 +905,35 @@
         }
       ],
       "g": "a",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "O potencial de ação rápido das células de trabalho (átrio e ventrículo) e do sistema His-Purkinje depende da entrada rápida de **sódio** pelos canais rápidos de Na+, que despolarizam a membrana na fase 0.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A entrada rápida de Na+ pelos canais rápidos causa a despolarização da fase 0 do potencial de ação rápido."
+          },
+          "b": {
+            "ok": false,
+            "t": "O cálcio é o íon da fase 2 (platô) e da despolarização do nó sinusal e do nó AV, que têm potencial de ação lento."
+          },
+          "c": {
+            "ok": false,
+            "t": "O potássio sai da célula e causa repolarização, e não a despolarização inicial."
+          },
+          "d": {
+            "ok": false,
+            "t": "O cloreto tem papel secundário e não é o responsável pela despolarização rápida."
+          }
+        },
+        "p": "Potencial rápido (átrio, ventrículo, His-Purkinje): fase 0 por Na+. Nó SA e nó AV: despolarização lenta por Ca2+.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "3ebc3b846f"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q18",
@@ -474,7 +962,39 @@
         }
       ],
       "g": "e",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "A via energética predominante depende da intensidade e da duração do esforço. Esforços muito curtos e intensos, como o saque do tênis (cerca de 4 segundos), usam o **ATP muscular** armazenado, e essa é a alternativa correta. As demais atribuem a via aeróbia ou o ATP-CP/lático a esforços que não correspondem à duração e intensidade descritas.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Os 800 metros são predominantemente anaeróbios lácticos, com esforço intenso e duração de cerca de 1 a 2 minutos, e não de baixa intensidade."
+          },
+          "b": {
+            "ok": false,
+            "t": "O salto em altura usa principalmente o ATP-CP, com esforço muito breve e intenso, e não o sistema aeróbio."
+          },
+          "c": {
+            "ok": false,
+            "t": "O arremesso de peso usa o ATP-CP, com esforço de poucos segundos, e não tem longa duração."
+          },
+          "d": {
+            "ok": false,
+            "t": "A maratona é predominantemente aeróbia, com longa duração, e não ATP-CP de curta duração."
+          },
+          "e": {
+            "ok": true,
+            "t": "O saque do tênis é um gesto de alta intensidade e duração de poucos segundos, em que o ATP muscular basta para a demanda."
+          }
+        },
+        "p": "Quanto mais curto e intenso o esforço, mais o ATP muscular e o ATP-CP predominam; quanto mais longo, mais o sistema aeróbio.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "9b4ae118b5"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q19",
@@ -499,7 +1019,35 @@
         }
       ],
       "g": "a",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "O **nó sinoatrial** tem a maior frequência de despolarização espontânea do coração, por isso é o marcapasso primário, com frequência de cerca de 60 a 100 bpm. Os demais tecidos do sistema de condução são marcapassos subsidiários, que só assumem o ritmo se o nó SA falhar.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "O nó SA tem a maior frequência intrínseca de disparo e comanda o ritmo cardíaco normal, sendo o marcapasso primário."
+          },
+          "b": {
+            "ok": false,
+            "t": "As fibras de Purkinje têm frequência intrínseca baixa e são marcapasso de escape, e não o marcapasso primário."
+          },
+          "c": {
+            "ok": false,
+            "t": "O feixe de His transmite o impulso aos ventrículos, mas não gera o ritmo normal."
+          },
+          "d": {
+            "ok": false,
+            "t": "O nó AV tem frequência intrínseca menor que a do nó SA e atua como marcapasso de escape."
+          }
+        },
+        "p": "Marcapasso primário: nó SA. AV, His e Purkinje são marcapassos de escape, em ordem decrescente de frequência.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "283c317e83"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q20",
@@ -524,7 +1072,35 @@
         }
       ],
       "g": "d",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "Eliminação de sangue vermelho vivo pelo ânus, em grande quantidade e sem fezes, com repercussão hemodinâmica (lipotimia e sudorese), é descrita pelo termo **enterorragia**, que designa sangramento intestinal eliminado pelo ânus. Os demais termos não se aplicam: melena é sangue digerido e escuro, e hematêmese é vômito com sangue.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Melena é fezes escuras, pretas e pegajosas por sangue digerido, geralmente de origem alta, e não sangue vermelho vivo."
+          },
+          "b": {
+            "ok": false,
+            "t": "Hematêmese é vômito com sangue, e o enunciado descreve eliminação pelo ânus."
+          },
+          "c": {
+            "ok": false,
+            "t": "Hematoquezia é sangue vivo eliminado pelo ânus, geralmente misturado às fezes; o enunciado especifica 'sem fezes', o que favorece enterorragia nos textos de semiologia."
+          },
+          "d": {
+            "ok": true,
+            "t": "Enterorragia é a eliminação de sangue vivo pelo ânus, sem fezes, de origem intestinal, como descrito no caso."
+          }
+        },
+        "p": "Hematoquezia (sangue vivo misturado às fezes) x enterorragia (sangue vivo pelo ânus, sem fezes). Melena é sangue digerido, escuro.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "8cc1b10ce5"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q21",
@@ -549,7 +1125,35 @@
         }
       ],
       "g": "c",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "O **nó AV** recebe o impulso do átrio e o retarda por cerca de 0,1 segundo antes de transmiti-lo aos ventrículos. Esse atraso permite que os átrios completem o enchimento ventricular antes da contração dos ventrículos.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O nó AV não acelera o sinal; ele faz o contrário, atrasando a condução."
+          },
+          "b": {
+            "ok": false,
+            "t": "O início da contração atrial é feito pelo nó SA, e não pelo nó AV."
+          },
+          "c": {
+            "ok": true,
+            "t": "O nó AV atrasa a condução do impulso dos átrios para os ventrículos, o que permite o enchimento ventricular completo."
+          },
+          "d": {
+            "ok": false,
+            "t": "O início da contração ventricular depende do feixe de His e das fibras de Purkinje, e não é função primária do nó AV."
+          }
+        },
+        "p": "Atraso fisiológico do nó AV: essencial para o enchimento ventricular antes da sístole. Se acelerado, há risco de contrações fora de sincronia.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "10f4eaac27"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q22",
@@ -576,7 +1180,35 @@
       "g": "b",
       "img": "img/s04-bio-q23.jpg",
       "a": "Biofunção",
-      "imgd": "Alça pressão-volume do ventrículo esquerdo com os pontos A, B, C e D."
+      "imgd": "Alça pressão-volume do ventrículo esquerdo com os pontos A, B, C e D.",
+      "ia": {
+        "r": "No diagrama pressão-volume do ventrículo esquerdo, o trecho D-A é uma **queda de pressão com volume constante em cerca de 50 mL**, após a ejeção e antes do enchimento. Esse segmento vertical corresponde ao **relaxamento isovolumétrico**, em que as valvas estão fechadas e a pressão cai até abrir a valva mitral.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A fase de ejeção é o trecho C-D, em que o volume cai de cerca de 150 para 50 mL com pressão alta."
+          },
+          "b": {
+            "ok": true,
+            "t": "No trecho D-A o volume permanece constante em cerca de 50 mL e a pressão cai, porque as valvas estão fechadas: é o relaxamento isovolumétrico."
+          },
+          "c": {
+            "ok": false,
+            "t": "A contração isovolumétrica é o trecho B-C, em que o volume fica em cerca de 150 mL e a pressão sobe."
+          },
+          "d": {
+            "ok": false,
+            "t": "O enchimento ventricular é o trecho A-B, em que o volume aumenta de 50 para 150 mL."
+          }
+        },
+        "p": "Diagrama PV: B-C contração isovolumétrica, C-D ejeção, D-A relaxamento isovolumétrico, A-B enchimento.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "d61ee55655"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q23",
@@ -601,7 +1233,35 @@
         }
       ],
       "g": "b",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "Odinofagia e febre em jovem, sem dispneia, tosse ou dor torácica, com amígdalas aumentadas e hiperemiadas, sugerem **amigdalite aguda**, em geral viral ou bacteriana. Não há dado de laringe nem de faringe difusa, e o quadro é agudo, então a alternativa correta é amigdalite aguda.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Laringite aguda cursa com rouquidão e disfonia, e o enunciado não descreve esses sintomas."
+          },
+          "b": {
+            "ok": true,
+            "t": "Odinofagia, febre e amígdalas hiperemiadas e aumentadas por dois dias são o quadro típico de amigdalite aguda."
+          },
+          "c": {
+            "ok": false,
+            "t": "Amigdalite crônica tem evolução longa, com amígdalas atróficas ou criptas com secreção, e não quadro agudo de dois dias."
+          },
+          "d": {
+            "ok": false,
+            "t": "Faringite aguda envolve a faringe de forma mais difusa, e o enunciado destaca as amígdalas como o achado principal."
+          }
+        },
+        "p": "Amigdalite aguda: febre, odinofagia e amígdalas aumentadas e hiperemiadas. Faringite é mais difusa na orofaringe.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "2d195f296c"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q24",
@@ -626,7 +1286,35 @@
         }
       ],
       "g": "a",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "No potencial de ação cardíaco, a **fase 3** é a repolarização rápida, em que os canais de potássio retificadores (IK) são ativados e o K+ sai da célula, levando o potencial de volta ao valor de repouso.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A fase 3 é a repolarização rápida, causada pela saída de K+ pelos canais retificadores, que devolve o potencial ao repouso."
+          },
+          "b": {
+            "ok": false,
+            "t": "A fase 1 é a repolarização inicial rápida e parcial, causada pela inativação do Na+ e pela saída transitória de K+."
+          },
+          "c": {
+            "ok": false,
+            "t": "A fase 0 é a despolarização rápida por entrada de Na+, e não a repolarização."
+          },
+          "d": {
+            "ok": false,
+            "t": "A fase 2 é o platô, em que a entrada de Ca2+ mantém o potencial despolarizado, e não é repolarização rápida."
+          }
+        },
+        "p": "Fases do potencial cardíaco: 0 despolarização (Na+), 1 repolarização inicial, 2 platô (Ca2+), 3 repolarização rápida (K+), 4 repouso.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "1065bb85b5"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q25",
@@ -651,7 +1339,35 @@
         }
       ],
       "g": "b",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "No exercício, o sistema **ATP-CP** fornece energia imediata pela quebra da fosfocreatina, que ressintetiza ATP rapidamente. Esse sistema domina em esforços de alta intensidade e curta duração, por isso a alternativa correta é a que descreve a quebra da creatina-fosfato nessa situação.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Os carboidratos são a principal fonte energética em boa parte do exercício, especialmente em intensidades moderadas e altas."
+          },
+          "b": {
+            "ok": true,
+            "t": "O sistema ATP-CP gera ATP pela quebra da creatina-fosfato, de forma rápida e sem oxigênio, para esforços intensos e curtos."
+          },
+          "c": {
+            "ok": false,
+            "t": "O sistema aeróbio depende de oxigênio na mitocôndria; na ausência de oxigênio ele não funciona, e os substratos não vêm do próprio músculo de forma isolada."
+          },
+          "d": {
+            "ok": false,
+            "t": "O sistema ATP-CP tem reserva pequena e se esgota em segundos, por isso não sustenta atividades de longa duração."
+          }
+        },
+        "p": "ATP-CP: alta potência, baixa capacidade, duração de poucos segundos. Aeróbio: baixa potência, alta capacidade, depende de O2.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "7c1acec244"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q26",
@@ -676,7 +1392,35 @@
         }
       ],
       "g": "c",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "O complexo QRS representa a **despolarização ventricular**, que é a ativação elétrica dos ventrículos pelo sistema de condução (feixe de His e ramos). A despolarização atrial aparece na onda P, e a repolarização ventricular, na onda T.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A repolarização ventricular corresponde à onda T, e não ao complexo QRS."
+          },
+          "b": {
+            "ok": false,
+            "t": "A despolarização atrial corresponde à onda P, que precede o complexo QRS."
+          },
+          "c": {
+            "ok": true,
+            "t": "O complexo QRS reflete a despolarização ventricular, ativação elétrica dos ventrículos que precede a contração."
+          },
+          "d": {
+            "ok": false,
+            "t": "A repolarização atrial é pouco visível no ECG e fica escondida no complexo QRS, mas não é o que o complexo representa."
+          }
+        },
+        "p": "ECG: P = despolarização atrial; QRS = despolarização ventricular; T = repolarização ventricular.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "6943055567"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q27",
@@ -703,7 +1447,35 @@
       "g": "b",
       "img": "img/s04-bio-q28.jpg",
       "a": "Biofunção",
-      "imgd": "Fonocardiograma esquemático: B1, sopro e B2."
+      "imgd": "Fonocardiograma esquemático: B1, sopro e B2.",
+      "ia": {
+        "r": "Sopro sistólico no segundo espaço intercostal direito, com forma de losango (crescendo-decrescendo) e que não varia com a inspiração, é o padrão da **estenose aórtica**. A localização e a forma do sopro são os dados que orientam o diagnóstico, mesmo com a história de febre reumática.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A estenose mitral produz ruído diastólico em foco mitral, com estalido de abertura, e não sopro sistólico no segundo espaço direito."
+          },
+          "b": {
+            "ok": true,
+            "t": "O sopro sistólico crescendo-decrescendo no segundo espaço direito, sem variação com a inspiração, é o achado típico da estenose aórtica, como mostra o fonocardiograma."
+          },
+          "c": {
+            "ok": false,
+            "t": "A insuficiência mitral produz sopro holossistólico em ponta, de tom constante, sem a forma em losango do traçado."
+          },
+          "d": {
+            "ok": false,
+            "t": "A insuficiência aórtica produz sopro diastólico protodiastólico, e não sistólico como o do traçado."
+          }
+        },
+        "p": "Sopro sistólico 2º EID direito em losango: estenose aórtica. Apesar da febre reumática, a localização e a forma apontam para a valva aórtica.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "6d1dd2c8f9"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q28",
@@ -732,7 +1504,39 @@
         }
       ],
       "g": "c",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "No enfisema por deficiência de alfa-1-antitripsina, a destruição do parênquima atinge mais as **bases pulmonares**. O fluxo sanguíneo é maior nas regiões inferiores por efeito da gravidade, então a perfusão (Q) é maior nas bases. Como a ventilação é relativamente menor, a relação V/Q cai e a lesão se concentra ali.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A ventilação também é maior nas bases, mas o que explica o predomínio da lesão é a perfusão, que é maior nessa região, e não a ventilação isolada."
+          },
+          "b": {
+            "ok": false,
+            "t": "A alternativa é NDA, mas a resposta pode ser deduzida pela relação V/Q e pelo efeito da gravidade."
+          },
+          "c": {
+            "ok": true,
+            "t": "O fluxo sanguíneo é maior nas bases pulmonares por efeito da gravidade, e a perfusão alta favorece lesões nessas regiões em doenças como o enfisema por deficiência de alfa-1-antitripsina."
+          },
+          "d": {
+            "ok": false,
+            "t": "A perfusão é menor nos ápices, e não nas bases; a afirmação inverte o gradiente gravitacional."
+          },
+          "e": {
+            "ok": false,
+            "t": "Não há igualdade entre V e Q nas bases: a perfusão é maior, e por isso a relação V/Q é menor."
+          }
+        },
+        "p": "Gradiente gravitacional: Q é maior nas bases (e V também, mas em menor proporção). Enfisema por alfa-1 afeta mais as bases.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "6fe07c75d0"
+        }
+      }
     },
     {
       "id": "s04-biofuncao-avaliacao-integrada-fisio-semio-2024-1.q29",
@@ -757,7 +1561,35 @@
         }
       ],
       "g": "d",
-      "a": "Biofunção"
+      "a": "Biofunção",
+      "ia": {
+        "r": "A respiração envolve a ventilação, a difusão e a perfusão. A inspiração é um processo **ativo**, pois a contração do diafragma e dos músculos intercostais aumenta o volume torácico e move os pulmões e a parede do tórax. Por isso a alternativa correta é a da inspiração ativa.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O ar da atmosfera chega aos alvéolos pela ventilação, e não pela difusão; a difusão ocorre entre o alvéolo e o capilar."
+          },
+          "b": {
+            "ok": false,
+            "t": "Oxigênio do alvéolo para o sangue e CO2 do sangue para o alvéolo é difusão, e não perfusão; perfusão é o fluxo sanguíneo."
+          },
+          "c": {
+            "ok": false,
+            "t": "Sangue venoso chega aos capilares alveolares pela perfusão, e não pela ventilação, que é a entrada de ar."
+          },
+          "d": {
+            "ok": true,
+            "t": "A inspiração é ativa porque a contração do diafragma e dos intercostais expande a caixa torácica e os pulmões; a expiração em repouso é passiva."
+          }
+        },
+        "p": "Ventilação: ar até o alveolo. Difusão: troca alvéolo-capilar. Perfusão: fluxo sanguíneo capilar. Inspiração é ativa; expiração em repouso é passiva.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "e44b4261b8"
+        }
+      }
     }
   ]
 }
