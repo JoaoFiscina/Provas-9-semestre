@@ -185,7 +185,34 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "O paciente tem **cirrose** por hepatite C não tratada, com ascite, telangiectasias, ginecomastia e eritema palmar. A ascite indica **falência hepática** e, ao mesmo tempo, **hipertensão portal**, por isso a resposta é a a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A ascite na cirrose indica falência hepática e hipertensão portal, que é a alteração fisiopatológica central."
+          },
+          "b": {
+            "ok": false,
+            "t": "Errada: o semicírculo de Skoda é um sinal de ascite, mas de volume moderado a grande. Para ascite discreta usam-se manobras como a da poça (decúbito genupeitoral)."
+          },
+          "c": {
+            "ok": false,
+            "t": "Errada: o sinal do piparote (onda líquida) indica ascite de grande volume, e não de volume moderado."
+          },
+          "d": {
+            "ok": false,
+            "t": "Ascite não indica peritonite bacteriana. A peritonite bacteriana é diagnosticada pela paracentese."
+          }
+        },
+        "p": "Ascite na cirrose não é sinônimo de peritonite bacteriana.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "322708cb52"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av2.q5",
@@ -418,7 +445,34 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A questão testa a leitura do exame abdominal em paciente com aumento de volume abdominal, icterícia discreta e hepatimetria de 6 cm. A **macicez no espaço de Traube**, com baço não palpável, sugere esplenomegalia percutória, e essa é a afirmação verdadeira entre as opções. Semicírculo de Skoda e ascite são achados do mesmo exame.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Espaço de Traube ocupado (macicez) com baço não palpável sugere esplenomegalia, que pode ser detectada só pela percussão."
+          },
+          "b": {
+            "ok": false,
+            "t": "Errada: icterícia discreta com ascite e fígado de tamanho normal ou reduzido sugere hepatopatia crônica, não colestase extra-hepática."
+          },
+          "c": {
+            "ok": false,
+            "t": "Errada: ascite, icterícia e hepatimetria diminuída ou normal com fígado não palpável sugerem hepatopatia crônica, como a cirrose; a alternativa nega essa hipótese sem base."
+          },
+          "d": {
+            "ok": false,
+            "t": "O semicírculo de Skoda indica ascite (líquido livre), mas não define sozinho ascite de grande volume."
+          }
+        },
+        "p": "Macicez em Traube com baço não palpável sugere esplenomegalia: o baço pode aumentar sem ser palpável.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "ca58e5cf2f"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av2.q10",

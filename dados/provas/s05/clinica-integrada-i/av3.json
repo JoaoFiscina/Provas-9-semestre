@@ -601,7 +601,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Mulher idosa, vegana, com fraqueza, confusão e palidez, com suspeita de **anemia megaloblástica**. O gabarito oficial aponta a combinação de **folato baixo, vitamina B12 baixa e neutrófilos hipersegmentados**. Na dieta vegana o déficit mais importante é o de B12.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Deficiência de fator intrínseco é causa de anemia megaloblástica, mas o exame de confirmação envolve B12 e folato, não ferro."
+          },
+          "b": {
+            "ok": false,
+            "t": "Macro-ovalócitos são achado do esfregaço, mas a ferritina alta não define anemia megaloblástica."
+          },
+          "c": {
+            "ok": false,
+            "t": "Errada: a ferritina baixa indicaria deficiência de ferro associada, que não confirma anemia megaloblástica; o gabarito exige os níveis baixos de B12 e de folato."
+          },
+          "d": {
+            "ok": true,
+            "t": "Folato baixo, B12 baixa e neutrófilos hipersegmentados confirmam anemia megaloblástica; na dieta vegana, a B12 é o principal déficit."
+          }
+        },
+        "p": "Ferritina não faz parte da confirmação da anemia megaloblástica; ela é avaliada para excluir deficiência de ferro associada.",
+        "alerta": "O gabarito oficial é **d**, e a explicação o segue. Uma ressalva: na deficiência isolada de B12 (o caso típico da dieta vegana), o folato costuma estar normal ou até elevado, então exigir folato baixo é uma simplificação da questão. Mesmo assim, a **d** é a menos incorreta das alternativas.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "e11871faf3"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av3.q13",
@@ -735,7 +763,35 @@
       ],
       "g": "b",
       "a": "Clínica Integrada I",
-      "dup": "s05-clinica-integrada-i-av3.q14"
+      "dup": "s05-clinica-integrada-i-av3.q14",
+      "ia": {
+        "r": "Questão sobre **injúria renal aguda (IRA)**. A correta é a **b**: define a IRA como perda abrupta da função renal, com retenção de escórias nitrogenadas e desregulação do volume e dos eletrólitos, e cita corretamente os três níveis de gravidade do critério RIFLE (risco, injúria e insuficiência).",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Errada: o sedimento urinário ajuda a orientar a causa, mas não tem alta especificidade para defini-la."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta: definição clássica de IRA e níveis de gravidade do RIFLE (risco, injúria e failure)."
+          },
+          "c": {
+            "ok": false,
+            "t": "Errada: na IRA predominam hipercalemia, acidose metabólica, hiperfosfatemia e hipocalcemia; hipofosfatemia não é o achado comum."
+          },
+          "d": {
+            "ok": false,
+            "t": "Errada: a definição da IRA depende da creatinina sérica e do débito urinário, não dos níveis de ureia."
+          }
+        },
+        "p": "Hipofosfatemia não é o distúrbio comum da IRA: o fósforo sobe quando a filtração cai.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "212ced8768"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av3.q16",

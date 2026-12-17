@@ -448,7 +448,34 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Com escore de Wells de **baixa probabilidade**, a investigação inicial recomendada para TEP é o **dosagem de D-dímero**. Se ele for negativo, a probabilidade de TEP é muito baixa e o exame de imagem pode ser evitado.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A cintilografia ventilação-perfusão é alternativa de imagem quando a angio-TC não pode ser feita. Não é o primeiro passo com Wells baixo."
+          },
+          "b": {
+            "ok": true,
+            "t": "Com probabilidade baixa, o D-dímero negativo exclui TEP com alta segurança. Se for positivo, avança-se para a angio-TC."
+          },
+          "c": {
+            "ok": false,
+            "t": "A angio-TC é indicada diretamente quando a probabilidade pré-teste é alta, ou depois de um D-dímero positivo. Com Wells baixo, pedir imagem logo de início expõe a paciente a radiação e contraste sem necessidade."
+          },
+          "d": {
+            "ok": false,
+            "t": "Ecocardiograma, troponina e BNP não fecham o diagnóstico de TEP. Esses exames avaliam repercussão e gravidade."
+          }
+        },
+        "p": "A pegadinha é pedir imagem logo de início; com Wells baixo, o primeiro passo é o D-dímero.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "b262985ebf"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q10",
@@ -1461,7 +1488,35 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "O escore de Wells parte de fatores de risco para tromboembolismo venoso. O gabarito oficial considera de risco os casos **I, II, III e V**: cirurgia com neoplasia e internação (I), anticoncepcional com longos períodos sentada (II), miocardiopatia chagásica com arritmia, que causa estase e favorece trombose (III) e sepse com internação prolongada em CTI (V). Só o caso IV (pirose e regurgitação) não tem relação com TEP.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Correta: I, II, III e V reúnem fatores de risco (neoplasia e cirurgia, anticoncepcional e sedentarismo, insuficiência cardíaca com arritmia, sepse com internação prolongada)."
+          },
+          "b": {
+            "ok": false,
+            "t": "Errada: inclui o caso IV (doença do refluxo), que não é fator de risco para TEP."
+          },
+          "c": {
+            "ok": false,
+            "t": "Errada: inclui o caso IV e deixa de fora o caso I, que reúne neoplasia, cirurgia e internação."
+          },
+          "d": {
+            "ok": false,
+            "t": "Errada: deixa de fora o caso V, de sepse com internação prolongada em CTI, que é fator de risco para TEP."
+          }
+        },
+        "p": "Pirose e regurgitação não entram na avaliação de risco para TEP.",
+        "alerta": "A alternativa a inclui o item III, que descreve fibrilação atrial com Chagas. A fibrilação atrial causa embolia sistêmica, de origem arterial, e não TEP, que é venoso. Pelos itens que de fato se relacionam a TEP (I, II e V), nenhuma alternativa fica correta; a a é a mais próxima.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "a9d40b420a"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q30",

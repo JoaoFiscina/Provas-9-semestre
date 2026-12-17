@@ -508,7 +508,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Sobre fatores de risco e tipos de AVE. A alternativa correta trata dos **aneurismas de Charcot-Bouchard**, microaneurismas de pequenas artérias perfurantes ligados à hipertensão, que são causa importante de hemorragia intraparenquimatosa.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A fibrilação atrial causa embolia cardioembólica, que é importante, mas não é a causa mais frequente de AVE isquêmico."
+          },
+          "b": {
+            "ok": false,
+            "t": "O uso de anticoncepcional combinado é fator de risco para AVE isquêmico, sobretudo associado a tabagismo, hipertensão ou idade avançada."
+          },
+          "c": {
+            "ok": false,
+            "t": "Errada: a anticoagulação não está indicada em todo AVE. No AVE hemorrágico ela é contraindicada na fase aguda (e deve ser revertida se o paciente já a usa), e no isquêmico depende da causa e do momento."
+          },
+          "d": {
+            "ok": true,
+            "t": "Os microaneurismas de Charcot-Bouchard acometem pequenas artérias perfurantes, se associam à hipertensão e são causa importante de hemorragia intraparenquimatosa."
+          }
+        },
+        "p": "Anticoagulação não é indicada em todo AVE; no hemorrágico é contraindicada na fase aguda.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "d6a1072d5e"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q11",
@@ -1542,7 +1570,35 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Sobre manobras do exame neurológico. A alternativa correta descreve o **sinal da roda denteada** na hipertonia, típico de rigidez do parkinsonismo, com resistência interrompida ao estiramento muscular.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A relação está invertida: a hiperreflexia é do neurônio motor superior (lesão piramidal), e a hiporreflexia ou arreflexia é do neurônio motor inferior."
+          },
+          "b": {
+            "ok": true,
+            "t": "A roda denteada é a rigidez com resistência em trancos, típica do parkinsonismo, e descreve bem o achado."
+          },
+          "c": {
+            "ok": false,
+            "t": "Errada: o sinal de Babinski (extensão do hálux) é patológico em adultos, mas é fisiológico em lactentes e crianças pequenas, por imaturidade da mielinização do trato corticoespinhal. Por isso não é \"sempre\" patológico."
+          },
+          "d": {
+            "ok": false,
+            "t": "Errada: a flexão do hálux é a resposta cutaneoplantar normal. O sinal de Babinski é a **extensão** (dorsiflexão) do hálux, e a descrição da alternativa o inverte."
+          }
+        },
+        "p": "Resposta plantar normal é flexão do hálux; Babinski é extensão, sinal de lesão piramidal em adultos.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "38afd59c6c"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q31",

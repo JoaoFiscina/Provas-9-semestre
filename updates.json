@@ -1,6 +1,15 @@
 {
- "version": "2026-12-16.5",
+ "version": "2026-12-16.6",
  "changes": [
+  {
+   "v": "2026-12-16.6",
+   "date": "16/12/2026",
+   "title": "Últimas explicações por IA do 5º e 6º semestres",
+   "items": [],
+   "notes": [
+    "9 questões que estavam sem explicação (8 do 5º semestre e 1 do 6º) ganharam a explicação por IA, depois de corrigidos os erros que a revisão tinha apontado. Agora todas as questões do 3º ao 7º semestre têm explicação."
+   ]
+  },
   {
    "v": "2026-12-16.5",
    "date": "16/12/2026",

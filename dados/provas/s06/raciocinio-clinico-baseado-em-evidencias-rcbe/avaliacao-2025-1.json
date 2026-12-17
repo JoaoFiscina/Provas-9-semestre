@@ -95,7 +95,38 @@
       ],
       "g": "a",
       "c": "Os dados observados são mais compatíveis com um intervalo de hipóteses em que predomina claramente a proteção.",
-      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)",
+      "ia": {
+        "r": "A questão pede o resultado mais persuasivo no sentido da **não nulidade** (efeito protetor relevante), supondo estudo sem viés. Segundo a correção, os dados observados são mais compatíveis com um intervalo de hipóteses em que **predomina claramente a proteção**. Entre as opções, o **RR de 0,50** tem a maior magnitude protetora.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Resposta do gabarito. RR 0,50 é o efeito protetor mais expressivo entre as opções. O IC vai até 1,05, então a precisão é menor do que o ideal; ainda assim é a opção que melhor expressa proteção relevante."
+          },
+          "b": {
+            "ok": false,
+            "t": "RR 0,98 com IC 0,97 a 0,98 é muito preciso, mas o efeito é trivial. Serve para argumentar nulidade quase total, não efeito protetor relevante."
+          },
+          "c": {
+            "ok": false,
+            "t": "RR 1,5 com IC 0,5 a 2,0 é impreciso, inclui o nulo e aponta para dano, não para proteção."
+          },
+          "d": {
+            "ok": false,
+            "t": "P = 0,90 é compatível com ausência de efeito e não sustenta proteção."
+          },
+          "e": {
+            "ok": false,
+            "t": "P = 0,01 indica significância, mas não diz a direção nem a magnitude do efeito e não mede precisão."
+          }
+        },
+        "p": "Um IC largo (0,20 a 1,05) mostra imprecisão, mas a maior parte das hipóteses compatíveis está do lado da proteção.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "2ab4688954"
+        }
+      }
     },
     {
       "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q3",
