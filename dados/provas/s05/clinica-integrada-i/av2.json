@@ -1,860 +1,1643 @@
 {
- "id": "s05-clinica-integrada-i-av2",
- "semestre": "s05",
- "materia": "s05-clinica-integrada-i",
- "titulo": "AV2",
- "periodo": "2023.2",
- "ordem": 9,
- "questoes": [
-  {
-   "id": "s05-clinica-integrada-i-av2.q1",
-   "n": 1,
-   "s": "Paciente de 23 anos, feminina, foi atendida com queixas de desconforto em hipocôndrio direito, tipo peso, de início há 3 semanas, após as refeições. Observou olhos amarelados e urina escura. Refere hipocolia fecal. Refere uso de chás e tem história de acampamento há 20 dias. Ao exame físico paciente bom estado geral, ictérica ++/4+, mucosas coradas AR e ACV- sem alterações. Abdomen doloroso em hipocôndrio direito, hepatimetria de 12cm, fígado palpável a 3cm do RCD, elástico, doloroso à palpação. Espaço de Traube livre. Sem outros achados.\nI- A presença de colúria indica presença de bilirrubina indireta na urina\nII- A hipocolia fecal significa obstrução ao fluxo biliar\nIII- O fígado doloroso indica distensão da capsula de Glisson\nIV- O espaço de Traube livre afasta a possibilidade de esplenomegalia",
-   "o": [
+  "id": "s05-clinica-integrada-i-av2",
+  "semestre": "s05",
+  "materia": "s05-clinica-integrada-i",
+  "titulo": "AV2",
+  "periodo": "2023.2",
+  "ordem": 9,
+  "questoes": [
     {
-     "l": "a",
-     "t": "Apenas I, II e III são verdadeiras"
+      "id": "s05-clinica-integrada-i-av2.q1",
+      "n": 1,
+      "s": "Paciente de 23 anos, feminina, foi atendida com queixas de desconforto em hipocôndrio direito, tipo peso, de início há 3 semanas, após as refeições. Observou olhos amarelados e urina escura. Refere hipocolia fecal. Refere uso de chás e tem história de acampamento há 20 dias. Ao exame físico paciente bom estado geral, ictérica ++/4+, mucosas coradas AR e ACV- sem alterações. Abdomen doloroso em hipocôndrio direito, hepatimetria de 12cm, fígado palpável a 3cm do RCD, elástico, doloroso à palpação. Espaço de Traube livre. Sem outros achados.\nI- A presença de colúria indica presença de bilirrubina indireta na urina\nII- A hipocolia fecal significa obstrução ao fluxo biliar\nIII- O fígado doloroso indica distensão da capsula de Glisson\nIV- O espaço de Traube livre afasta a possibilidade de esplenomegalia",
+      "o": [
+        {
+          "l": "a",
+          "t": "Apenas I, II e III são verdadeiras"
+        },
+        {
+          "l": "b",
+          "t": "Apenas II e IV são verdadeiras"
+        },
+        {
+          "l": "c",
+          "t": "Apenas II, III e IV são verdadeiras"
+        },
+        {
+          "l": "d",
+          "t": "Todas são verdadeiras"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "O quadro é de **icterícia obstrutiva** com colúria, hipocolia fecal e fígado doloroso e aumentado após acampamento e uso de chás. As afirmações verdadeiras são II (hipocolia indica obstrução do fluxo biliar), III (fígado doloroso por distensão da cápsula de Glisson) e IV (Traube livre afasta esplenomegalia). A I é falsa, pois a colúria indica bilirrubina direta, e não indireta. A resposta correta é a c.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Inclui a I, falsa: a colúria indica bilirrubina conjugada, que é solúvel e passa para a urina."
+          },
+          "b": {
+            "ok": false,
+            "t": "Exclui a III, que é verdadeira: o fígado doloroso indica distensão da cápsula de Glisson."
+          },
+          "c": {
+            "ok": true,
+            "t": "II, III e IV são verdadeiras. Hipocolia indica obstrução biliar, a dor hepática vem da distensão da cápsula, e o Traube livre afasta esplenomegalia."
+          },
+          "d": {
+            "ok": false,
+            "t": "Inclui a I, que é falsa, pois a colúria é de bilirrubina direta."
+          }
+        },
+        "p": "Colúria é bilirrubina direta; bilirrubina indireta não aparece na urina.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "6e937d213f"
+        }
+      }
     },
     {
-     "l": "b",
-     "t": "Apenas II e IV são verdadeiras"
+      "id": "s05-clinica-integrada-i-av2.q2",
+      "n": 2,
+      "s": "Paciente 28 anos, com história de diarréia há 4 horas, iniciada cerca de 3h após alimentação suspeita numa lanchonete. Amigo que estava com ele apresentou o mesmo quadro clínico.\nI- No interrogatório sistemático a presença de febre reforça a possibilidade de causa infecciosa\nII- A presença de sangue vivo indica possibilidade de neoplasia de colon\nIII- O agente etiologico mais provável é estafilococos\nIV- Ao exame físico espera-se encontrar dor à descompressão do abdomen\nMarque a alternativa correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "I, III e IV são verdadeiras"
+        },
+        {
+          "l": "b",
+          "t": "Apenas III é verdadeira"
+        },
+        {
+          "l": "c",
+          "t": "I e III são verdadeiras"
+        },
+        {
+          "l": "d",
+          "t": "I e II são verdadeiras"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Diarreia aguda de início rápido, após refeição suspeita, com caso semelhante em outra pessoa, sugere **intoxicação alimentar** por **Staphylococcus aureus**, cuja toxina preformada causa sintomas em 1 a 6 horas. A febre reforça a causa infecciosa (I), e o agente provável é o estafilococo (III). A resposta correta é a c.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Inclui a IV, falsa: na intoxicação estafilocócica a dor é em cólica, sem sinais de irritação peritoneal."
+          },
+          "b": {
+            "ok": false,
+            "t": "Exclui a I, que é verdadeira: a febre reforça a possibilidade de causa infecciosa."
+          },
+          "c": {
+            "ok": true,
+            "t": "I (febre reforça causa infecciosa) e III (estafilococo, pela toxina preformada) são verdadeiras."
+          },
+          "d": {
+            "ok": false,
+            "t": "Inclui a II, falsa: sangue vivo não é achado desse quadro agudo e não indica neoplasia."
+          }
+        },
+        "p": "Intoxicação alimentar por estafilococo tem início em horas, após a refeição, e não exige descompressão dolorosa.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "c66ba34789"
+        }
+      }
     },
     {
-     "l": "c",
-     "t": "Apenas II, III e IV são verdadeiras"
+      "id": "s05-clinica-integrada-i-av2.q3",
+      "n": 3,
+      "s": "Paciente 36 anos, feminina, procurou atendimento devido a episódios frequentes de diarreia há 8 meses, cerca de 8 a 10 dej/dia, fezes líquidas, pouco volume e com tenesmo, às vezes apresenta episódios de enterorragia. Refere perda de 8 Kg no período. Marque a alternativa correta.",
+      "o": [
+        {
+          "l": "a",
+          "t": "Trata-se de diarréia inflamatória, tipo baixa"
+        },
+        {
+          "l": "b",
+          "t": "Trata-se de diarréia motora, tipo baixa"
+        },
+        {
+          "l": "c",
+          "t": "Trata-se de diarréia secretória tipo baixa"
+        },
+        {
+          "l": "d",
+          "t": "Trata-se de diarréia disabsortiva, tipo alta"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Diarreia crônica com pequeno volume, tenesmo, enterorragia e perda de peso sugere **diarreia inflamatória de origem baixa**, como retocolite ulcerativa ou doença de Crohn. Por isso a resposta é a a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Tenesmo, enterorragia, pequeno volume e emagrecimento indicam diarreia inflamatória de origem baixa."
+          },
+          "b": {
+            "ok": false,
+            "t": "Diarreia motora não tem sangue nem perda de peso; o quadro descrito é inflamatório."
+          },
+          "c": {
+            "ok": false,
+            "t": "Diarreia secretória tem volume grande e não causa tenesmo nem enterorragia."
+          },
+          "d": {
+            "ok": false,
+            "t": "Diarreia disabsortiva de origem alta cursa com fezes volumosas e gordurosas, sem tenesmo."
+          }
+        },
+        "p": "Tenesmo e sangue nas fezes indicam origem baixa.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "3be58f6e9f"
+        }
+      }
     },
     {
-     "l": "d",
-     "t": "Todas são verdadeiras"
+      "id": "s05-clinica-integrada-i-av2.q4",
+      "n": 4,
+      "s": "Paciente de 62 anos, sexo masculino, procura serviço de emergência devido aumento de volume abdominal. Referia ser portador de hepatite C há 20 anos, mas nunca havia feito tratamento. Exame físico: emagrecido, regular estado geral, ictérico (+/4). FC: 98 bpm, PA: 100X60 mmHg. Tórax e aparelho respiratório: presença de ginecomastia bilateral e telangiectasias em dorso, murmúrio vesicular bem distribuído, com creptos discretos em bases. Aparelho cardiovascular sem alterações. Abdome: globoso, com circulação colateral visível em parede, hepatimetria de 5 cm em linha média clavicular, sinal do piparote positivo. Extremidades: edema de membros inferiores (+/4) até joelhos. Eritema palmar bilateral e diminuição de pilificação em pernas.\nMarque a alternativa correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "A ascite indica além de falência hepática possibilidade de hipertensão portal"
+        },
+        {
+          "l": "b",
+          "t": "Para avaliar ascite discreta utiliza-se a semi-círculo de Skoda"
+        },
+        {
+          "l": "c",
+          "t": "Na avaliação da ascite, o sinal do piparote indica ascite de volume moderado"
+        },
+        {
+          "l": "d",
+          "t": "A presença de ascite indica que existe peritonite bacteriana"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q5",
+      "n": 5,
+      "s": "GFT, 18 anos, apresentou quadro de poliartralgia migratória há 4 anos, com duração de 2 semanas, tendo evoluído com 03 episódios de recidivas do mesmo quadro. Há 03 meses vem cursando com dispneia aos esforços físicos habituais e rajas de sangue no escarro. Ao exame do aparelho cardiovascular foi encontrado sopro diastólico IV/VI no foco mitral.\nComo você explica a presença de hemoptise nesse paciente?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Estenose aórtica"
+        },
+        {
+          "l": "b",
+          "t": "Tromboembolismo pulmonar"
+        },
+        {
+          "l": "c",
+          "t": "Tuberculose pulmonar"
+        },
+        {
+          "l": "d",
+          "t": "Estenose mitral"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Poliartralgia migratória recorrente em jovem, com sopro diastólico em foco mitral e dispneia, sugere **estenose mitral reumática**. A hemoptise decorre da congestão venosa pulmonar, que pode romper veias brônquicas dilatadas. Por isso a resposta é a d.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Estenose aórtica causa sopro sistólico, não diastólico em foco mitral, e não explica hemoptise."
+          },
+          "b": {
+            "ok": false,
+            "t": "Tromboembolismo pulmonar não explica o sopro diastólico nem a história de poliartralgia recorrente."
+          },
+          "c": {
+            "ok": false,
+            "t": "Não há dado no enunciado que sugira tuberculose, como febre ou perda de peso."
+          },
+          "d": {
+            "ok": true,
+            "t": "A estenose mitral aumenta a pressão venosa pulmonar, e a congestão rompe veias brônquicas, causando hemoptise."
+          }
+        },
+        "p": "Hemoptise na estenose mitral vem da congestão pulmonar, e não de infecção.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "1dfaa274d4"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q6",
+      "n": 6,
+      "s": "Paciente de 50 anos de idade, sexo masculino, apresenta quadro de diarreia há cerca de 04 meses, em média 10 dejeções ao dia, pequeno volume de fezes nas dejeções, com tenesmo e muco, sem restos alimentares. Afebril durante todo o período.\nBaseado no quadro apresentado acima, analise as afirmações a seguir:\nI. As características da diarreia sugerem origem no trato intestinal baixo.\nII. A diarreia apresentada pode ser classificada como crônica.\nIII. A provável etiologia para o quadro é intoxicação alimentar.\nIV. O quadro sugere diarreia alta de provável etiologia infecciosa bacteriana.\nÉ correto o que se afirma em:",
+      "o": [
+        {
+          "l": "a",
+          "t": "I e II"
+        },
+        {
+          "l": "b",
+          "t": "I e IV"
+        },
+        {
+          "l": "c",
+          "t": "II e III"
+        },
+        {
+          "l": "d",
+          "t": "I, II e III"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Diarreia crônica (há quatro meses) com pequeno volume, tenesmo e muco sugere **origem baixa**. As afirmações corretas são I (origem baixa) e II (diarreia crônica), e a resposta é a a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "I e II estão corretas: tenesmo e pequeno volume indicam origem baixa, e a duração de mais de quatro semanas caracteriza diarreia crônica."
+          },
+          "b": {
+            "ok": false,
+            "t": "A IV está errada: o quadro crônico, com tenesmo e muco, não é de origem alta nem tipicamente infecciosa bacteriana."
+          },
+          "c": {
+            "ok": false,
+            "t": "A III está errada: intoxicação alimentar é aguda e não explica quatro meses de sintomas."
+          },
+          "d": {
+            "ok": false,
+            "t": "A III está errada, pois intoxicação alimentar é aguda e não se encaixa no quadro crônico."
+          }
+        },
+        "p": "Intoxicação alimentar é diarreia aguda; quatro meses excluem esse diagnóstico.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "bffa52b9eb"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q7",
+      "n": 7,
+      "s": "Paciente de 50 anos de idade, sexo masculino, apresenta quadro de diarreia há cerca de 04 meses, em média 10 dejeções ao dia, pequeno volume de fezes nas dejeções, com tenesmo e muco, sem restos alimentares. Afebril durante todo o período.\nBaseado no quadro apresentado acima, analise as afirmações a seguir:\nI. As características da diarreia sugerem origem no trato intestinal baixo.\nII. A diarreia apresentada pode ser classificada como crônica.\nIII. Após avaliação laboratorial, é importante a realização de colonoscopia\nIV. A retossigmoidoscopia é o exame de escolha, por ser menos invasivo\nÉ correto o que se afirma em:",
+      "o": [
+        {
+          "l": "a",
+          "t": "I, II e III"
+        },
+        {
+          "l": "b",
+          "t": "I e II"
+        },
+        {
+          "l": "c",
+          "t": "Apenas I"
+        },
+        {
+          "l": "d",
+          "t": "II e III"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Na diarreia crônica de origem baixa, com muco e tenesmo, a investigação inclui **colonoscopia** após os exames laboratoriais, pois permite ver todo o cólon e obter biópsias. São corretas I, II e III, e a resposta é a a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "I (origem baixa), II (diarreia crônica) e III (colonoscopia após exames laboratoriais) estão corretas."
+          },
+          "b": {
+            "ok": false,
+            "t": "Exclui a III, que é correta: após os exames laboratoriais, a colonoscopia é indicada."
+          },
+          "c": {
+            "ok": false,
+            "t": "Exclui a II e a III, que são corretas."
+          },
+          "d": {
+            "ok": false,
+            "t": "Exclui a I, que é correta: as características indicam origem baixa."
+          }
+        },
+        "p": "A retossigmoidoscopia examina só o cólon distal; a colonoscopia é mais completa.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "28e21268fa"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q8",
+      "n": 8,
+      "s": "Uma jovem de 15 anos procura um serviço médico com relato de que há 10 dias vem cursando com diarreia líquida, diversos episódios ao dia, além de dor abdominal. Quanto à duração da diarreia, podemos afirmar que se trata de diarreia:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Superaguda"
+        },
+        {
+          "l": "b",
+          "t": "Persistente"
+        },
+        {
+          "l": "c",
+          "t": "Crônica"
+        },
+        {
+          "l": "d",
+          "t": "Aguda"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Diarreia com dez dias de duração é **aguda**, que vai até 14 dias. Diarreia superaguda dura algumas horas, a persistente vai de 14 a 30 dias, e a crônica passa de 30 dias. Por isso a resposta é a d.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Superaguda dura algumas horas, e não dez dias."
+          },
+          "b": {
+            "ok": false,
+            "t": "Persistente vai de 14 a 30 dias. Dez dias ficam abaixo desse limite."
+          },
+          "c": {
+            "ok": false,
+            "t": "Crônica passa de 30 dias. Dez dias é um período menor."
+          },
+          "d": {
+            "ok": true,
+            "t": "Diarreia aguda dura até 14 dias, e dez dias se enquadram nessa classificação."
+          }
+        },
+        "p": "Os limites de tempo são: superaguda horas, aguda até 14 dias, persistente 14 a 30, crônica acima de 30.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "f1b2571e97"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q9",
+      "n": 9,
+      "s": "Paciente do sexo feminino, 45 anos, comparece a consulta clínica queixando-se de aumento do volume abdominal há 2 meses, piorando há 1 semana. Ao exame, notava-se: TA: 110X70mmHg, P- 100bpm, icterícia discreta, semi-círculo de Skoda presente, hepatimetria de 6 cm, espaço de Traube ocupado. Fígado e baço não palpáveis. Marque a alternativa verdadeira:",
+      "o": [
+        {
+          "l": "a",
+          "t": "A paciente tem esplenomegalia"
+        },
+        {
+          "l": "b",
+          "t": "A presença de icterícia sugere colestase extra-hepática"
+        },
+        {
+          "l": "c",
+          "t": "Diante desse quadro clínico não temos condições de dizer que a paciente tem doença crônica do fígado"
+        },
+        {
+          "l": "d",
+          "t": "A presença de semi círculo de Skoda sugere ascite de grande volume"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q10",
+      "n": 10,
+      "s": "Paciente 52 anos, vem sendo acompanhado no ambulatório de hepatologia com diagnóstico de cirrose hepática por doença gordurosa não alcoólica do fígado. Familiar informa que há 3 dias o paciente vem com alteração do ciclo sono-vigília e períodos de agressividade. O mesmo vinha em uso de diurético (espironolactona 100mg e furosemida 40mg) por conta de ascite de grande volume. Ao exame: PA: 110X80mmHg, P- 80bpm presença de flapping, mucosas úmidas, anictéricas, AR- MV bem distribuído, sem ruídos adventícios, ACV- BRNF Abdomen- ascite volumosa, dificultando a palpação de vísceras\nMarque a alternativa mais provável para justificar a descompensação do paciente:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Desidratação pelo uso de diuréticos"
+        },
+        {
+          "l": "b",
+          "t": "Hemorragia digestiva alta"
+        },
+        {
+          "l": "c",
+          "t": "Gastroenterite infecciosa"
+        },
+        {
+          "l": "d",
+          "t": "Infecção do líquido ascítico"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Paciente cirrótico com ascite volumosa e encefalopatia hepática (alteração do sono-vigília, agressividade, flapping). Descompensações da cirrose têm gatilhos clássicos: infecção, sangramento digestivo, distúrbios hidroeletrolíticos e uso de diuréticos. Entre as opções, a **infecção do líquido ascítico** é a causa mais provável.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Diuréticos podem causar desidratação e alterações eletrolíticas que precipitam encefalopatia, mas o enunciado traz mucosas úmidas e PA preservada, sem sinais de depleção volêmica."
+          },
+          "b": {
+            "ok": false,
+            "t": "Sangramento digestivo alto também precipita encefalopatia, mas o caso não relata hematêmese, melena nem queda pressórica."
+          },
+          "c": {
+            "ok": false,
+            "t": "Gastroenterite não é o gatilho esperado: o enunciado não descreve diarreia nem vômitos."
+          },
+          "d": {
+            "ok": true,
+            "t": "A infecção do líquido ascítico (peritonite bacteriana espontânea) é causa clássica de descompensação em paciente com ascite volumosa e encefalopatia; deve ser investigada com paracentese diagnóstica."
+          }
+        },
+        "p": "Encefalopatia em cirrótico com ascite exige pesquisar infecção do líquido ascítico, mesmo sem dor abdominal.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "7777c86268"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q11",
+      "n": 11,
+      "s": "GFT, 18 anos, apresentou quadro de poliartralgia migratória há 4 anos, com duração de 2 semanas, tendo evoluído com 03 episódios de recidivas do mesmo quadro. Há 03 meses vem cursando com dispneia aos esforços físicos habituais e rajas de sangue no escarro. Ao exame do aparelho cardiovascular foi encontrado sopro diastólico IV/VI no foco mitral.\nQual outro sinal pode ser encontrado no exame cardiovascular desse paciente, associado a este sopro descrito?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Fibrilação atrial"
+        },
+        {
+          "l": "b",
+          "t": "Frêmito no rebordo esternal"
+        },
+        {
+          "l": "c",
+          "t": "Hipofonese de B1"
+        },
+        {
+          "l": "d",
+          "t": "Atrito pericárdico"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q12",
+      "n": 12,
+      "s": "Uma mulher de 35 anos procura o médico porque há cerca de 4 meses vem notando perda de peso não intencional, insônia e tremores nas mãos. Nos últimos 2 meses também passou a apresentar aumento do número de evacuações diárias, com fezes pastosas, sem muco ou sangue, com discreta urgência defecatória.\nAo exame físico apresentava PA: 120 x 80 mmHg, PR: 104 bpm.\nPresença de exoftalmia e hiperreflexia em tendões patelar e aquileu, bilateralmente. Restante sem alterações.\nConsiderando o mais provável diagnóstico clínico dessa paciente, podemos afirmar que sua diarreia tem a seguinte fisiopatologia:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Disabsortiva"
+        },
+        {
+          "l": "b",
+          "t": "Inflamatória"
+        },
+        {
+          "l": "c",
+          "t": "Osmótica"
+        },
+        {
+          "l": "d",
+          "t": "Hipermotilidade"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Mulher com sinais de hipertireoidismo (exoftalmia, tremor, insônia, perda de peso, taquicardia e hiperreflexia), compatível com doença de Graves. A diarreia do hipertireoidismo resulta de **hipermotilidade intestinal**, com fezes pastosas, sem sangue ou muco.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Diarreia disabsortiva é própria de má absorção (doença celíaca, pancreatite); não é o mecanismo do hipertireoidismo."
+          },
+          "b": {
+            "ok": false,
+            "t": "Diarreia inflamatória cursa com muco, sangue, urgência e febre; o enunciado não descreve esses achados."
+          },
+          "c": {
+            "ok": false,
+            "t": "Diarreia osmótica decorre de substâncias não absorvidas e cessa em jejum; não é o caso."
+          },
+          "d": {
+            "ok": true,
+            "t": "O hipertireoidismo acelera o peristaltismo, levando a fezes pastosas e frequentes, sem sangue ou muco."
+          }
+        },
+        "p": "Diarreia pastosa com perda de peso e taquicardia sugere hipertireoidismo, não doença intestinal.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "3fb563e594"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q13",
+      "n": 13,
+      "s": "Álvaro, 19 anos, pardo, estudante. Procurou médico por conta de estar apresentando dispneia aos esforços, escarros hemáticos e tosse. Refere ter tido vários episódios de amigdalite na infância e \"artrite\". Ao exame, o médico identificou um sopro cardíaco em foco mitral, sem frêmito e alterações no ECO e no RX de tórax.\nQual a razão fisiopatológica deste paciente apresentar escarros hemáticos?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Insuficiência tricúspide e hipertensão pulmonar"
+        },
+        {
+          "l": "b",
+          "t": "Estenose mitral e transudação de capilares pulmonares"
+        },
+        {
+          "l": "c",
+          "t": "Embolia pulmonar e infarto pulmonar"
+        },
+        {
+          "l": "d",
+          "t": "Insuficiência mitral e congestão pulmonar"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Jovem com febre reumática prévia (amigdalites de repetição e artrite) e estenose mitral. O **escarro hemático** decorre da hipertensão venosa pulmonar: a pressão elevada no átrio esquerdo e nas veias pulmonares causa transudação e ruptura de pequenos vasos, com extravasamento de sangue para a via aérea.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Hipertensão pulmonar pode existir na estenose mitral avançada, mas o escarro hemático vem da congestão venosa pulmonar, não da insuficiência tricúspide."
+          },
+          "b": {
+            "ok": true,
+            "t": "A estenose mitral eleva a pressão venocapilar pulmonar; a transudação e a ruptura de capilares e pequenos vasos explicam a hemoptise."
+          },
+          "c": {
+            "ok": false,
+            "t": "Embolia e infarto pulmonar causam hemoptise, mas o enunciado não traz trombose nem quadro agudo; a causa cardíaca é mais provável."
+          },
+          "d": {
+            "ok": false,
+            "t": "Insuficiência mitral produz sopro sistólico, e o caso é de estenose (sopro diastólico)."
+          }
+        },
+        "p": "Hemoptise na estenose mitral vem da congestão venosa pulmonar, não de embolia.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "9625daf26a"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q14",
+      "n": 14,
+      "s": "Álvaro, 19 anos, pardo, estudante. Procurou médico por conta de estar apresentando dispneia aos esforços, escarros hemáticos e tosse. Refere ter tido vários episódios de amigdalite na infância e \"artrite\". Ao exame, o médico identificou um sopro cardíaco em foco mitral, sem frêmito e alterações no ECO e no RX de tórax.",
+      "o": [
+        {
+          "l": "a",
+          "t": "Insuficiência cardíaca direita"
+        },
+        {
+          "l": "b",
+          "t": "Tuberculose pulmonar"
+        },
+        {
+          "l": "c",
+          "t": "Cardiopatia reumática"
+        },
+        {
+          "l": "d",
+          "t": "Artrite reumatoide"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Amigdalites de repetição, artrite migratória na infância e sopro mitral em adulto jovem sugerem **cardiopatia reumática**, complicação valvar da febre reumática, que explica a estenose mitral, a dispneia e a hemoptise.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Insuficiência cardíaca direita é consequência tardia da estenose mitral; a lesão inicial é do lado esquerdo."
+          },
+          "b": {
+            "ok": false,
+            "t": "Tuberculose pulmonar cursa com febre, perda de peso e tosse prolongada; o enunciado não traz esses achados e o sopro aponta para valvopatia."
+          },
+          "c": {
+            "ok": true,
+            "t": "Amigdalites prévias, artrite migratória e sopro mitral em jovem são a apresentação da cardiopatia reumática."
+          },
+          "d": {
+            "ok": false,
+            "t": "Artrite reumatoide é poliarticular e simétrica, de pequenas articulações, e não se associa a amigdalite de repetição e sopro mitral."
+          }
+        },
+        "p": "Artrite migratória de grandes articulações após amigdalite sugere febre reumática, não artrite reumatoide.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "bd40cf61c6"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q15",
+      "n": 15,
+      "s": "Álvaro, 19 anos, pardo, estudante. Procurou médico por conta de estar apresentando dispneia aos esforços, escarros hemáticos e tosse. Refere ter tido vários episódios de amigdalite na infância e \"artrite\". Ao exame, o médico identificou um sopro cardíaco em foco mitral, sem frêmito e alterações no ECO e no RX de tórax.\nDe acordo com sua suspeita principal, quais seriam as possíveis características deste sopro em válvula mitral, entre as assertivas abaixo?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Diastólico, III/VI, sem irradiação"
+        },
+        {
+          "l": "b",
+          "t": "Diastólico V/VI, com irradiação"
+        },
+        {
+          "l": "c",
+          "t": "Sistólico, IV/VI, sem irradiação"
+        },
+        {
+          "l": "d",
+          "t": "Sistólico, III/VI, sem irradiação"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Na suspeita de **estenose mitral** reumática, o sopro típico é diastólico, de baixa frequência (rumble) e intensidade moderada, sem irradiação. Sopros sistólicos no foco mitral são de insuficiência mitral.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Sopro diastólico, de intensidade moderada, sem irradiação, é a apresentação típica da estenose mitral."
+          },
+          "b": {
+            "ok": false,
+            "t": "Sopro diastólico V/VI com irradiação é mais intenso e irradiado do que o típico da estenose mitral."
+          },
+          "c": {
+            "ok": false,
+            "t": "Sopro sistólico é característico de insuficiência mitral, não de estenose."
+          },
+          "d": {
+            "ok": false,
+            "t": "Sopro sistólico III/VI descreve insuficiência mitral; o caso é de estenose."
+          }
+        },
+        "p": "Sopro no foco mitral diastólico indica estenose; sistólico indica insuficiência.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "50631cfd78"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q16",
+      "n": 16,
+      "s": "Paciente masculina, 73 anos. Procurou médico por exacerbação da dispneia com piora durante o sono, apresentando ortopneia e dispneia paroxística noturna há 06 meses, mas com piora há 72 horas. Passado de IAM há 01 ano e vem apresentando dispneia aos esforços e edema de membros inferiores desde então. Ao exame: TA: 110x70mmHg. Ausculta cardíaca: ritmo cardíaco irregular e sopro sistólico (3+/6) em foco mitral sem irradiação. Ausculta pulmonar: murmúrio vesicular bem distribuído, mas com crépitos em terços inferiores dos hemitóraces. Membros inferiores: edema (1+/4) e pulsos simétricos. Exame neurológico não evidenciou alteração de nervos cranianos; força, sensibilidade e tônus simétricos com equilíbrio preservado.\nQual a causa mais provável do sopro cardíaco?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Insuficiência aórtica"
+        },
+        {
+          "l": "b",
+          "t": "Estenose mitral"
+        },
+        {
+          "l": "c",
+          "t": "Estenose aórtica"
+        },
+        {
+          "l": "d",
+          "t": "Insuficiência mitral"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Idoso após infarto do miocárdio com insuficiência cardíaca (dispneia paroxística noturna, ortopneia, crépitos e edema) e sopro sistólico no foco mitral. O mais provável é **insuficiência mitral isquêmica**, por disfunção do aparelho subvalvar (músculo papilar) após o infarto.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Insuficiência aórtica gera sopro diastólico em foco aórtico, não sopro sistólico no foco mitral."
+          },
+          "b": {
+            "ok": false,
+            "t": "Estenose mitral gera sopro diastólico, não sistólico."
+          },
+          "c": {
+            "ok": false,
+            "t": "Estenose aórtica gera sopro sistólico em foco aórtico, irradiado para as carótidas, não no foco mitral."
+          },
+          "d": {
+            "ok": true,
+            "t": "Sopro sistólico no foco mitral após infarto é a insuficiência mitral isquêmica, por disfunção do músculo papilar."
+          }
+        },
+        "p": "Sopro sistólico no foco mitral após infarto sugere insuficiência mitral, não estenose.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "e1c60b6e62"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q17",
+      "n": 17,
+      "s": "Maria, 17 anos, branca, estudante, comparece a consulta com queixas de dispneia aos esforços habituais há 2 meses acompanhada de tosse seca. Refere ter tido vários episódios de amigdalite na infância e artrite em joelhos e tornozelos. Ao exame, o médico identificou bulhas arrítmicas sem ritmo de base com variação de amplitude e sopro cardíaco em foco mitral, sem frêmito.\nDe acordo com sua suspeita principal, quais seriam as possíveis características deste sopro em válvula mitral, entre as assertivas abaixo?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Sistólico, IV/VI, sem irradiação"
+        },
+        {
+          "l": "b",
+          "t": "Sistólico, III/VI, sem irradiação"
+        },
+        {
+          "l": "c",
+          "t": "Diastólico V/VI, com irradiação"
+        },
+        {
+          "l": "d",
+          "t": "Diastólico, III/VI, sem irradiação"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Adolescente com história compatível com febre reumática (amigdalites e artrite de joelhos e tornozelos) e dispneia com tosse. Os achados sugerem **estenose mitral**, com sopro diastólico em foco mitral sem irradiação, e as bulhas arrítmicas sugerem fibrilação atrial.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Sopro sistólico IV/VI sem irradiação sugere insuficiência mitral; o sopro do caso é diastólico."
+          },
+          "b": {
+            "ok": false,
+            "t": "Sopro sistólico III/VI é de insuficiência mitral, não de estenose."
+          },
+          "c": {
+            "ok": false,
+            "t": "Sopro diastólico V/VI com irradiação é mais intenso e irradiado do que o típico da estenose mitral."
+          },
+          "d": {
+            "ok": true,
+            "t": "Sopro diastólico, III/VI, sem irradiação, no foco mitral é a apresentação típica da estenose mitral."
+          }
+        },
+        "p": "Sopro no foco mitral pode ser sistólico (insuficiência) ou diastólico (estenose); a história reumática e o ritmo irregular apontam para estenose.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "f3cbd3c582"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q18",
+      "n": 18,
+      "s": "Uma jovem de 16 anos procura o médico com diarreia há 1 ano. Refere que apresenta fezes volumosas, claras, com poucas dejeções ao dia, com restos alimentares, sem sangue. Nesse período apresentou perda de peso acentuada, de mais de 20 quilos (cerca de 30% do seu peso original).\nEntre as possibilidades diagnósticas para esse caso, qual das alternativas abaixo podemos considerar?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Doença celíaca"
+        },
+        {
+          "l": "b",
+          "t": "Colite isquêmica"
+        },
+        {
+          "l": "c",
+          "t": "Amebíase"
+        },
+        {
+          "l": "d",
+          "t": "Retocolite ulcerativa"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Jovem de 16 anos com diarreia de um ano, fezes volumosas e claras, com restos alimentares, e perda de peso de cerca de 30%: quadro de **síndrome de má absorção**. Entre as opções, a doença celíaca é a que melhor explica esse padrão.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A doença celíaca causa má absorção com esteatorreia e perda de peso, compatível com fezes volumosas, claras e com restos alimentares."
+          },
+          "b": {
+            "ok": false,
+            "t": "Colite isquêmica é de início súbito, mais comum em idosos, com dor e sangramento retal; não causa diarreia crônica com esteatorreia em jovem."
+          },
+          "c": {
+            "ok": false,
+            "t": "Amebíase causa disenteria aguda, com sangue e muco; não explica fezes claras por um ano."
+          },
+          "d": {
+            "ok": false,
+            "t": "Retocolite ulcerativa causa diarreia com sangue, muco e urgência; as fezes do caso não têm essas características."
+          }
+        },
+        "p": "Fezes volumosas, claras e com restos alimentares indicam má absorção; sangue e muco apontam para colite.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "12312ccb2c"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q19",
+      "n": 19,
+      "s": "Paciente 36 anos, feminina, comparece ao ambulatório com queixas de dispneia aos médios esforços e palpitações há 2 meses. Sabe ser portadora de cardiopatia reumática e não vinha em acompanhamento regular. À ausculta cardíaca você observou bulhas arrítmicas e um sopro diastólico em ruflar no foco mitral que reduzia com a inspiração e exacerbava com a expiração. Como você interpreta esse sopro?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Estenose mitral"
+        },
+        {
+          "l": "b",
+          "t": "Estenose pulmonar"
+        },
+        {
+          "l": "c",
+          "t": "Insuficiência mitral"
+        },
+        {
+          "l": "d",
+          "t": "Estenose aórtica"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Mulher com cardiopatia reumática conhecida, dispneia e palpitações, com bulhas arrítmicas e sopro diastólico em ruflar no foco mitral: **estenose mitral**. Sopros de lesões do lado esquerdo tendem a aumentar na expiração, o que reforça o diagnóstico.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Sopro diastólico em ruflar no foco mitral, com história reumática e bulhas arrítmicas, é estenose mitral; sopros esquerdos se intensificam na expiração."
+          },
+          "b": {
+            "ok": false,
+            "t": "Estenose pulmonar é lesão do lado direito, com sopro sistólico que aumenta na inspiração."
+          },
+          "c": {
+            "ok": false,
+            "t": "Insuficiência mitral gera sopro sistólico no foco mitral, não diastólico."
+          },
+          "d": {
+            "ok": false,
+            "t": "Estenose aórtica gera sopro sistólico no foco aórtico, irradiado para as carótidas."
+          }
+        },
+        "p": "Sopro diastólico no foco mitral é estenose; insuficiência mitral é sistólica.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "24255476cb"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q20",
+      "n": 20,
+      "s": "Na diarreia aguda causada por infecção gastrointestinal, com número elevado de evacuações líquidas e com possibilidade de desidratação. Qual seria o mecanismo fisiopatológico provável?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Motor"
+        },
+        {
+          "l": "b",
+          "t": "Exsudativo"
+        },
+        {
+          "l": "c",
+          "t": "Secretor"
+        },
+        {
+          "l": "d",
+          "t": "Osmótico"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Diarreia aguda infecciosa, com grande número de evacuações líquidas e risco de desidratação. O mecanismo típico é o **secretor**: enterotoxinas bacterianas estimulam a secreção de água e eletrólitos para a luz intestinal, e a diarreia persiste mesmo em jejum.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Mecanismo motor (hipermotilidade) explica diarreia de hipertireoidismo ou síndrome do intestino irritável, não a infecção aguda predominantemente secretora."
+          },
+          "b": {
+            "ok": false,
+            "t": "Mecanismo exsudativo ocorre com inflamação e perda de proteínas e sangue, típico de colite; o caso é de fezes líquidas sem essas características."
+          },
+          "c": {
+            "ok": true,
+            "t": "Enterotoxinas bacterianas estimulam a secreção de água e eletrólitos, que persiste em jejum e leva à desidratação."
+          },
+          "d": {
+            "ok": false,
+            "t": "Diarreia osmótica decorre de substâncias não absorvidas e cessa em jejum, o que não ocorre na infecção aguda."
+          }
+        },
+        "p": "Na diarreia secretora a perda persiste em jejum; na osmótica, para.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "81a61cec8e"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q21",
+      "n": 21,
+      "s": "Paciente do sexo feminino, 31 anos, queixando-se de diarreia nos últimos 2 meses, cerca de 2 a 3dej/dia, mais frequentes ao acordar, com urgência evacuatória, seguida de sensação de alívio. Nega presença de sangue ou muco nas fezes. Apetite preservado. Nega comorbidades ou perda de peso. Marque a alternativa correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Trata-se de diarréia disabsortiva, tipo alta por doença celíaca"
+        },
+        {
+          "l": "b",
+          "t": "Trata-se de diarréia motora, sugestivo de síndrome do intestino irritável pela ausência de sinais de alarme"
+        },
+        {
+          "l": "c",
+          "t": "Trata-se de diarreia alta, secretora, logo devemos pensar em Giardíase"
+        },
+        {
+          "l": "d",
+          "t": "Trata-se de diarréia secretória, tipo baixa, por Entamoeba histolytica"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Mulher de 31 anos com diarreia de 2 meses, com urgência ao acordar seguida de alívio, sem sangue, muco, perda de peso ou comorbidades. O quadro sugere **diarreia motora** (hipermotilidade) em contexto de **síndrome do intestino irritável**, pela ausência de sinais de alarme.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Doença celíaca como diarreia disabsortiva costuma vir com perda de peso, fezes volumosas e sinais de má absorção; o caso não os traz."
+          },
+          "b": {
+            "ok": true,
+            "t": "Diarreia relacionada ao alívio com a evacuação, sem sinais de alarme, em paciente jovem, é compatível com SII com predomínio de diarreia."
+          },
+          "c": {
+            "ok": false,
+            "t": "Giardíase cursa com fezes volumosas, flatulência e má absorção, não com urgência isolada e sem perda de peso."
+          },
+          "d": {
+            "ok": false,
+            "t": "Amebíase é causa de diarreia com sangue e muco; o caso nega sangue e muco."
+          }
+        },
+        "p": "Diarreia com urgência e alívio após evacuação, sem sinais de alarme, sugere SII, e não doença orgânica.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "3ef4dbfa3d"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q22",
+      "n": 22,
+      "s": "Paciente 56 anos, portador de miocardiopatia crônica chagásica diagnosticada há 20 anos, comparece a consulta com quadro de dispneia aos esforços habituais e palpitações. Tem edema em mmii até joelhos. Ao realizar o exame físico você identificou terceira bulha. Em relação a fisiopatologia, marque a alternativa correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Representa pré-carga elevada por sobrecarga de volume"
+        },
+        {
+          "l": "b",
+          "t": "Pacientes com fibrilação atrial nunca podem apresentar a terceira bulha"
+        },
+        {
+          "l": "c",
+          "t": "É um som meso-tele diastólico"
+        },
+        {
+          "l": "d",
+          "t": "Está presente exclusivamente na IC com fração de ejeção reduzida"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Paciente com miocardiopatia chagásica, dispneia, palpitações, edema até joelhos e **terceira bulha**. A B3 é um som protodiastólico, que reflete enchimento rápido do ventrículo sobrecarregado por volume (pré-carga elevada), típico de insuficiência cardíaca descompensada.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A B3 reflete enchimento ventricular rápido em ventrículo sobrecarregado por volume, ou seja, pré-carga elevada."
+          },
+          "b": {
+            "ok": false,
+            "t": "A B3 pode ocorrer na fibrilação atrial; a ausência de contração atrial não a exclui."
+          },
+          "c": {
+            "ok": false,
+            "t": "B3 é protodiastólica, no início da diástole; o som meso-telediastólico é a B4 e outro achado."
+          },
+          "d": {
+            "ok": false,
+            "t": "B3 também ocorre em outras condições com sobrecarga de volume, não só na IC com fração de ejeção reduzida."
+          }
+        },
+        "p": "B3 é protodiastólica; B4 é telediastólica (pré-sistólica).",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "c51536b8c1"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q23",
+      "n": 23,
+      "s": "Paciente masculino, internado com ascite de grande volume e circulação colateral visível em abdome. O sintomas tiveram início há 2 meses e foram piorando progressivamente há 15 dias. Há 1 ano teve um episódio de hematêmese. Tem história de uso de álcool há 20 anos, 1/2L de aguardente/dia. Em relação as alterações fisiopatológicas que podem ser encontradas nesse paciente\nI- A circulação colateral no abdômen desenvolve-se por aumento da pressão no sistema porta\nII- O paciente deve ter hiperaldosteronismo primário\nIII- Na anamnese deverá ser questionado uso de drogas e tatuagens\nIV- A hematêmese neste paciente deve indicar ruptura de varizes de esôfago\nMarque a alternativa Verdadeira .",
+      "o": [
+        {
+          "l": "a",
+          "t": "Apenas I, II e III são verdadeiras"
+        },
+        {
+          "l": "b",
+          "t": "Apenas III e IV são verdadeiras"
+        },
+        {
+          "l": "c",
+          "t": "Apenas II, III e IV são verdadeiras"
+        },
+        {
+          "l": "d",
+          "t": "Apenas I, III e IV são verdadeiras"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Homem com cirrose por álcool (ascite de grande volume, circulação colateral e hematêmese prévia). A **circulação colateral** surge pela hipertensão portal; o hiperaldosteronismo é **secundário** (não primário); e a anamnese deve incluir uso de drogas e tatuagens, pelo risco de hepatites virais. A hematêmese, nesse contexto, aponta para ruptura de varizes esofágicas como hipótese principal.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Afirmativa III é verdadeira, mas a II está incorreta, e a alternativa exige apenas I, II e III."
+          },
+          "b": {
+            "ok": false,
+            "t": "Inclui III e IV, mas deixa de fora a I, que é verdadeira: as colaterais se formam pela hipertensão portal."
+          },
+          "c": {
+            "ok": false,
+            "t": "Inclui a II, que é falsa: o hiperaldosteronismo é secundário à disfunção hepática e à hipovolemia efetiva, não primário."
+          },
+          "d": {
+            "ok": true,
+            "t": "I (colaterais por hipertensão portal), III (rastreio de drogas e tatuagens) e IV (hematêmese em cirrótico sugere varizes, embora úlcera e gastrite existam) são verdadeiras."
+          }
+        },
+        "p": "Hiperaldosteronismo na cirrose é secundário, não primário.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "ad4240dbcd"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q24",
+      "n": 24,
+      "s": "Um senhor de 61 anos procura um serviço médico com relato de diarreia com muco e sangue, em pequeno volume, há 4 dias. Refere cólica intestinal, difusa, intensa e 3 episódios de febre, não aferida. No dia anterior ao início dos sintomas refere ter se alimentado de comidas \"pesadas\" (feijoada) em grande quantidade. Seu filho teve quadro semelhante ao seu, porém mais leve e que se resolveu em 1 dia.\nConsiderando o quadro clínico desse paciente, podemos sugerir que se trate de uma diarreia com a seguinte fisiopatologia:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Química"
+        },
+        {
+          "l": "b",
+          "t": "Motora"
+        },
+        {
+          "l": "c",
+          "t": "Inflamatória"
+        },
+        {
+          "l": "d",
+          "t": "Osmótica"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Idoso com diarreia com muco e sangue, cólica difusa, febre e contexto de comida pesada, com familiar com quadro semelhante. Diarreia com **sangue, muco e febre** indica **processo inflamatório**, geralmente infeccioso invasivo (por exemplo, Shigella, Campylobacter ou Salmonella).",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Diarreia química decorre de irritantes ou substâncias tóxicas, sem febre nem sangue."
+          },
+          "b": {
+            "ok": false,
+            "t": "Diarreia motora cursa sem sangue, muco ou febre, em geral com dor e alteração do trânsito."
+          },
+          "c": {
+            "ok": true,
+            "t": "Sangue, muco, febre e cólica indicam lesão da mucosa com inflamação, típica da diarreia inflamatória."
+          },
+          "d": {
+            "ok": false,
+            "t": "Diarreia osmótica é líquida, sem sangue ou febre, e cessa em jejum."
+          }
+        },
+        "p": "Diarreia com sangue e muco em paciente febril indica inflamação, não osmótica.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "b0a242c47d"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q25",
+      "n": 25,
+      "s": "Paciente 56 anos, masculino, procedente de Castro Alves - Ba.\nComparece a consulta com queixas de dispneia progressiva há 20 anos, piorando nos últimos 6 meses quando passou a cursar com edema em membros inferiores e palpitações. Ao exame: PA- 110X70mmHg, pulso 98bpm, arrítmico, com amplitude variável. Estase de jugulares a 45o. ACV- ictus cordis palpável no 6o. espaço intercostal esquerdo, em linha axilar anterior, não impulsivo, difuso. Bulhas arrítmicas (sem ritmo de base), taquicárdicas, SS grau III/VI em foco mitral. Abd- hepatomegalia dolorosa. Extremidades: edema em mmii até joelhos, com cacifo.\nEm relação a etiologia provável dessa IC, marque a correta",
+      "o": [
+        {
+          "l": "a",
+          "t": "Trata-se de miocardiopatia isquêmica e devemos pesquisar passado de IAM"
+        },
+        {
+          "l": "b",
+          "t": "Trata-se de miocardiopatia hipertrófica e podemos pensar em hipertensiva"
+        },
+        {
+          "l": "c",
+          "t": "Trata-se de miocardiopatia dilatada, e podemos pensar em etiologia chagásica"
+        },
+        {
+          "l": "d",
+          "t": "Trata-se de miocardiopatia dilatada e podemos pensar em etiologia idiopática"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Paciente de 56 anos, de Castro Alves (BA), com insuficiência cardíaca, cardiomegalia (ictus deslocado), arritmia com bulhas arrítmicas e sopro mitral por dilatação ventricular. O quadro sugere **miocardiopatia dilatada**, e a procedência em área endêmica torna a **etiologia chagásica** a mais provável entre as opções.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Miocardiopatia isquêmica não é a melhor hipótese sem história de IAM; o quadro dilatado e a procedência orientam para Chagas."
+          },
+          "b": {
+            "ok": false,
+            "t": "Miocardiopatia hipertrófica cursa com ventrículo espessado e ictus geralmente não dilatado; o caso é dilatado."
+          },
+          "c": {
+            "ok": true,
+            "t": "Dilatação ventricular com arritmia, em paciente de área endêmica, é compatível com miocardiopatia chagásica dilatada."
+          },
+          "d": {
+            "ok": false,
+            "t": "Miocardiopatia dilatada idiopática é diagnóstico de exclusão; a procedência em área endêmica torna Chagas a principal hipótese."
+          }
+        },
+        "p": "Em área endêmica, miocardiopatia dilatada com arritmia deve levar a pensar em Chagas.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "7768e46344"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q26",
+      "n": 26,
+      "s": "Paciente 52 anos, vem sendo acompanhado no ambulatório de hepatologia com diagnóstico de cirrose hepática por doença gordurosa não alcoólica do fígado. Familiar informa que há 3 dias o paciente vem com alteração do ciclo sono-vigília e períodos de agressividade. O mesmo vinha em uso de diurético (espironolactona 100mg e furosemida 40mg) por conta de ascite de grande volume. Ao exame: PA: 110X80mmHg PR-80bpm presença de flapping, mucosas úmidas, anictéricas, AR- MV bem distribuído, sem ruídos adventícios, ACV- Bulhas rítmicas e normofonéticas, Abdomen- ascite volumosa, dificultando a palpação de vísceras.\nMarque a alternativa mais provável para justificar a descompensação do paciente:\nI- O uso de diuréticos pode levar a descompensação deste paciente por alteração eletrolítica e desidratação\nII- Mesmo sem apresentar hematêmese ou melena o paciente pode estar apresentando hemorragia digestiva alta, pois grande volume de sangue pode ficar retido no colon\nIII- Mesmo sem febre o paciente pode estar com peritonite bacteriana, pois está com evidências de descompensação\nIV- Deve-se pesquisar carcinoma hepatocelular pois é mais prevalente em pacientes hepatopatas",
+      "o": [
+        {
+          "l": "a",
+          "t": "Apenas I e IV são verdadeiras"
+        },
+        {
+          "l": "b",
+          "t": "Apenas I e II são verdadeiras"
+        },
+        {
+          "l": "c",
+          "t": "Apenas I, III e IV são verdadeiras"
+        },
+        {
+          "l": "d",
+          "t": "Todas são verdadeiras"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q27",
+      "n": 27,
+      "s": "Paciente 52 anos, vem sendo acompanhado no ambulatório de hepatologia com diagnóstico de cirrose hepática por doença gordurosa não alcoólica do fígado. Familiar informa que há 3 dias o paciente vem com alteração do ciclo sono-vigília e períodos de agressividade. O mesmo vinha em uso de diurético (espironolactona 100mg e furosemida 40mg) por conta de ascite de grande volume. Ao exame: PA: 110X80mmHg P-80bpm presença de flapping, mucosas úmidas, anictéricas, AR- MV bem distribuído, sem ruídos adventícios, ACV- BRNF Abdomen- ascite volumosa, dificultando a palpação de vísceras.\nI- É uma complicação frequente em pacientes com cirrose avançada\nII- Como indica falência hepática, sua fisiopatologia é apenas por diminuição da síntese de albumina pelo hepatócito\nIII- À medida que a doença progride, ocorre aumento da excreção de água livre, resultando em hiponatremia\nIV- Ocorre vasodilatação esplâncnica e alteração da permeabilidade intestinal, o que pode resultar em translocação bacteriana\nEm relação a fisiopatologia da ascite marque a alternativa correta:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Apenas I e IV são verdadeiros"
+        },
+        {
+          "l": "b",
+          "t": "Apenas I, II e IV são verdadeiras"
+        },
+        {
+          "l": "c",
+          "t": "Apenas I, III e IV são verdadeiras"
+        },
+        {
+          "l": "d",
+          "t": "Todas são verdadeiras"
+        }
+      ],
+      "g": "a",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Ascite na cirrose é **multifatorial**: hipertensão portal, vasodilatação esplâncnica com retenção renal de sódio e água, e hipoalbuminemia como fator contribuinte. A afirmação de que a fisiopatologia se deve apenas à queda da albumina está errada, e a alteração da hiponatremia decorre de menor excreção de água livre, não de maior.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "I (complicação frequente da cirrose avançada) e IV (vasodilatação esplâncnica e translocação bacteriana) são verdadeiras."
+          },
+          "b": {
+            "ok": false,
+            "t": "II é falsa: a fisiopatologia da ascite é multifatorial, não só pela queda de albumina."
+          },
+          "c": {
+            "ok": false,
+            "t": "III é falsa: a hiponatremia resulta de menor excreção de água livre, por ação do ADH, e não de maior excreção."
+          },
+          "d": {
+            "ok": false,
+            "t": "II e III são falsas, então não é verdade que todas sejam verdadeiras."
+          }
+        },
+        "p": "Ascite na cirrose é multifatorial; hiponatremia decorre de menor excreção de água livre.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "c71270d467"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q28",
+      "n": 28,
+      "s": "Augusto, (Jovem) de 25 anos, sexo masculino pardo, estudante. Procurou médico por conta de dispneia aos esforços, escarros hemáticos, tosse e também referiu poliartrite migratória. Refere ter tido vários episódios de amigdalite na infância, mas nunca fez profilaxia com antibiótico. Ao exame, o médico identificou um sopro holossistólico em foco mitral, grau V/VI, com irradiação para axila.\nQual a lesão valvular correspondente a esse sopro?",
+      "o": [
+        {
+          "l": "a",
+          "t": "Estenose mitral"
+        },
+        {
+          "l": "b",
+          "t": "Estenose aórtica"
+        },
+        {
+          "l": "c",
+          "t": "Insuficiência mitral"
+        },
+        {
+          "l": "d",
+          "t": "Insuficiência aórtica"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Jovem com febre reumática prévia (amigdalites sem profilaxia e poliartrite migratória), dispneia e escarro hemático, com **sopro holossistólico** no foco mitral irradiado para a axila. Esse padrão corresponde a **insuficiência mitral**.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Estenose mitral gera sopro diastólico, não holossistólico."
+          },
+          "b": {
+            "ok": false,
+            "t": "Estenose aórtica gera sopro sistólico em foco aórtico, irradiado para as carótidas."
+          },
+          "c": {
+            "ok": true,
+            "t": "Sopro holossistólico no foco mitral irradiado para a axila é a insuficiência mitral."
+          },
+          "d": {
+            "ok": false,
+            "t": "Insuficiência aórtica gera sopro diastólico em foco aórtico."
+          }
+        },
+        "p": "Holossistólico no foco mitral com irradiação para a axila é insuficiência mitral.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "6385c6996b"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q29",
+      "n": 29,
+      "s": "Paciente 52 anos, vem sendo acompanhado no ambulatório de hepatologia com diagnóstico de cirrose hepática por doença gordurosa não alcoólica do fígado. O mesmo vinha em uso de diurético (espironolactona 100mg e furosemida 40mg) por conta de ascite de grande volume. Vem referindo epistaxis e urina de coloração mais escura. Ao exame: PA: 110X80mmHg P-80bpm presença de flapping, mucosas descoradas +++/IV, ictéricas ++/4+, AR- MV bem distribuído, sem ruídos adventícios, ACV- BRNFAbdomen- ascite volumosa, dificultando a palpação de vísceras.\nDiante das proposições abaixo, marque a alternativa correta:\nI- Deve estar ocorrendo alteração dos fatores de coagulação por deficiência de síntese hepática\nII- A bilirrubina não conjugada deve estar bem aumentada pois está ocorrendo hemólise e o paciente apresenta colúria\nIII- Há evidências clínicas de que está ocorrendo colestase intra-hepática\nIV- O paciente tem anemia por provável deficiência de ácido fólico e ferro",
+      "o": [
+        {
+          "l": "a",
+          "t": "Todas são corretas"
+        },
+        {
+          "l": "b",
+          "t": "Apenas I, II e III são corretas"
+        },
+        {
+          "l": "c",
+          "t": "Apenas I, III e IV são corretas"
+        },
+        {
+          "l": "d",
+          "t": "Apenas II, III e IV são corretas"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Cirrótico com epistaxe, icterícia, palidez e colúria. Os achados sugerem **alteração de síntese hepática** (fatores de coagulação), **icterícia por bilirrubina conjugada** (colúria) e **anemia multifatorial**. A afirmação II está errada, porque a colúria indica bilirrubina conjugada, que não aparece na urina quando é não conjugada.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "II é incorreta: a colúria indica bilirrubina conjugada; a hemólise eleva a não conjugada, que não aparece na urina."
+          },
+          "b": {
+            "ok": false,
+            "t": "Inclui a II, que é incorreta."
+          },
+          "c": {
+            "ok": true,
+            "t": "I (fatores de coagulação por síntese hepática reduzida), III (icterícia com colúria sugere colestase intra-hepática) e IV (anemia multifatorial, com possível deficiência de ferro e folato) são corretas."
+          },
+          "d": {
+            "ok": false,
+            "t": "Inclui a II, que é incorreta, e deixa de fora a I, que é correta."
+          }
+        },
+        "p": "Colúria indica bilirrubina conjugada; hemólise aumenta a não conjugada, que não aparece na urina.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "1ef4b22ec6"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q30",
+      "n": 30,
+      "s": "Paciente de 62 anos, sexo masculino, procura serviço de emergência devido aumento de volume abdominal. Referia ser portador de hepatite C há 20 anos, mas nunca havia feito tratamento. Exame físico: emagrecido, regular estado geral, ictérico (+/4). FC: 98 bpm, PA: 100X60 mmHg. Tórax e aparelho respiratório: presença de ginecomastia bilateral e telangiectasias em tronco, murmúrio vesicular bem distribuído, com creptos discretos em bases. Aparelho cardiovascular sem alterações. Abdome: globoso, com circulação colateral visível em parede, hepatimetria de 5 cm em linha média clavicular, sinal do piparote positivo. Extremidades: edema de membros inferiores (+/4) até joelhos. Eritema palmar bilateral e diminuição de pilificação em pernas.\nConsiderando o caso clínico descrito, assinale a alternativa que representa estigmas de insuficiência hepatocelular crônica apresentados pelo paciente.",
+      "o": [
+        {
+          "l": "a",
+          "t": "Hipotensão, hepatimetria reduzida, telangiectasias, redução da pilificação"
+        },
+        {
+          "l": "b",
+          "t": "Ginecomastia, telangiectasias, redução da pilificação, eritema palmar"
+        },
+        {
+          "l": "c",
+          "t": "Eritema palmar, hipotensão, ginecomastia, edema de membros inferiores"
+        },
+        {
+          "l": "d",
+          "t": "Redução da pilificação, icterícia, edema de membros inferiores, circulação colateral"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Paciente com hepatite C não tratada, emagrecido e ictérico, com ascite e sinais de hepatopatia crônica avançada. **Estigmas de insuficiência hepatocelular** incluem ginecomastia (alteração hormonal), telangiectasias, redução da pilificação e eritema palmar, presentes no caso.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Hipotensão é achado, não estigma; hepatimetria reduzida e hipotensão não compõem o conjunto de estigmas apresentados."
+          },
+          "b": {
+            "ok": true,
+            "t": "Ginecomastia, telangiectasias, redução da pilificação e eritema palmar são estigmas clássicos de insuficiência hepatocelular crônica."
+          },
+          "c": {
+            "ok": false,
+            "t": "Hipotensão e edema são achados, mas não são estigmas hepatocelulares; ginecomastia e eritema palmar estão citados, sem a pilificação e as telangiectasias."
+          },
+          "d": {
+            "ok": false,
+            "t": "Icterícia, edema e circulação colateral são sinais de complicação, não estigmas da hepatopatia crônica."
+          }
+        },
+        "p": "Estigmas são sinais de cirrose; icterícia, edema e colaterais são complicações.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "e52ed9ecd8"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q31",
+      "n": 31,
+      "s": "Uma criança de 6 anos é levada ao médico por apresentar há 2 meses quadro de diarreia volumosa, com fezes claras, sem sangue ou muco, acompanhadas de muita flatulência. Os pais informam que seu irmão de 4 anos também apresenta quadro semelhante. Considerando que possa se tratar de um quadro infeccioso/parasitário, marque a alternativa diagnóstica mais provável, com o provável local do comprometimento:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Amebíase/\nAmebíase/ Diarréia do intestino delgado"
+        },
+        {
+          "l": "b",
+          "t": "Vibrio cholerae/ Diarréia do intestino delgado"
+        },
+        {
+          "l": "c",
+          "t": "Giardíase/ Diarreia do intestino delgado"
+        },
+        {
+          "l": "d",
+          "t": "Infecção por rotavírus/ Diarreia do intestino grosso"
+        }
+      ],
+      "g": "c",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Criança de 6 anos com diarreia crônica de fezes claras e volumosas, flatulência e irmão com quadro semelhante, sem sangue ou muco. O quadro é compatível com **giardíase**, que compromete o **intestino delgado** e causa má absorção.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Amebíase compromete o intestino grosso e causa disenteria, com sangue e muco."
+          },
+          "b": {
+            "ok": false,
+            "t": "Cólera é de início agudo, com diarreia aquosa volumosa e desidratação, sem quadro crônico de 2 meses."
+          },
+          "c": {
+            "ok": true,
+            "t": "Giardíase causa diarreia crônica com flatulência, fezes claras e má absorção no intestino delgado, com acometimento familiar frequente."
+          },
+          "d": {
+            "ok": false,
+            "t": "Rotavírus acomete o intestino delgado e é de curta duração, com início agudo, não quadro de 2 meses."
+          }
+        },
+        "p": "Diarreia crônica com flatulência e fezes claras em criança sugere giardíase.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "99149b50d1"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q32",
+      "n": 32,
+      "s": "Paciente 17 anos, feminina, cursando há 15 dias com quadro de dor abdominal tipo cólica, principalmente em fossa ilíaca direita, acompanhada de diarréia, cerca de 8 a 10 dejeções/ dia, pouco volume e há dois dias observou muco e sangue nas fezes. Nega perda de peso. Ao exame: bom estado geral, mucosas coradas, sem outras alterações. Abd- dor à palpação em abdomen inferior.\nMarque a opção correta em relação aos exames que você solicitaria neste momento:",
+      "o": [
+        {
+          "l": "a",
+          "t": "Hemograma, coprocultura e retossigmoidoscopia"
+        },
+        {
+          "l": "b",
+          "t": "Hemograma e coprocultura"
+        },
+        {
+          "l": "c",
+          "t": "Hemograma, colonoscopia"
+        },
+        {
+          "l": "d",
+          "t": "Hemograma, Parasitológico de fezes"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I"
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q33",
+      "n": 33,
+      "s": "Dona Maria, 47 anos, natural de Cachoeira e residente de Salvador há 03 anos, dá entrada na emergência com quadro de dispneia em repouso há 24 horas, ortopneia e edema de MMII. A paciente refere que tem dispneia aos esforços há 02 anos, mas que vem piorando nos últimos 06 meses. Refere ser diabética há 08 anos. Nega etilismo e tabagismo. Ao exame: dispneica, afebril. TA= 90/60mmHg, FC: 110bpm, arrítmico, FR: 26irpm. Pescoço: estase de jugulares. ACV: Presença de B3; sopro sistólico III/VI em foco mitral. AR: Crépitos difusos bilateralmente. Abd: ruídos hidroaéreos presentes, hepatomegalia dolorosa.\nDe acordo com a classificação da NYHA, em qual classe funcional a paciente se encaixa?",
+      "o": [
+        {
+          "l": "a",
+          "t": "III"
+        },
+        {
+          "l": "b",
+          "t": "II"
+        },
+        {
+          "l": "c",
+          "t": "I"
+        },
+        {
+          "l": "d",
+          "t": "IV"
+        }
+      ],
+      "g": "d",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Paciente com dispneia em repouso, ortopneia, edema e estase jugular, em insuficiência cardíaca descompensada. Pela classificação da NYHA, a **dispneia em repouso** define a **classe IV**, que é a de maior gravidade.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Classe III é de limitação importante com dispneia a pequenos esforços, sem sintomas em repouso; o caso tem dispneia em repouso."
+          },
+          "b": {
+            "ok": false,
+            "t": "Classe II tem sintomas a esforços habituais, com conforto ao repouso; o caso não se enquadra."
+          },
+          "c": {
+            "ok": false,
+            "t": "Classe I não tem limitação nem sintomas nos esforços habituais; o caso é grave."
+          },
+          "d": {
+            "ok": true,
+            "t": "Dispneia em repouso e sintomas com qualquer atividade definem a classe IV da NYHA."
+          }
+        },
+        "p": "Sintoma em repouso define NYHA IV, independentemente da história de esforço.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "c28e681672"
+        }
+      }
+    },
+    {
+      "id": "s05-clinica-integrada-i-av2.q34",
+      "n": 34,
+      "s": "Paciente 60 anos, masculino, com diagnóstico de cirrose hepática por vírus C, com ascite de grande volume, com relato de que há +/- 24 horas vem cursando com sonolência, voz arrastada, respondendo às solicitações verbais, icterícia e flapping. Tem hepatimetria de 8 cm e espaço de Traube ocupado. Feito suspeita diagnóstica de encefalopatia hepática.\nI- Deve-se pesquisar peritonite bacteriana espontânea como causa de descompensação da hepatopatia\nII- Deverá ser feito US para confirmar a presença de líquido ascítico\nIII- Deverá ser pesquisado carcinoma hepatocelular pois o paciente é grupo de risco\nIV- Não podemos dizer que o paciente tem hipertensão portal pois não teve hemorragia digestiva",
+      "o": [
+        {
+          "l": "a",
+          "t": "Apenas II e III são corretas"
+        },
+        {
+          "l": "b",
+          "t": "Apenas I e III são corretas"
+        },
+        {
+          "l": "c",
+          "t": "Todas são corretas"
+        },
+        {
+          "l": "d",
+          "t": "Apenas I, II e IV são corretas"
+        }
+      ],
+      "g": "b",
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Cirrótico por hepatite C com ascite volumosa e encefalopatia hepática (sonolência, flapping, icterícia). Deve-se pesquisar **peritonite bacteriana espontânea** como gatilho e investigar **carcinoma hepatocelular**, pois cirróticos são grupo de risco. A afirmação de que não há hipertensão portal está errada, porque a ascite e a esplenomegalia indicam hipertensão portal sem necessidade de hemorragia.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A afirmação I também é verdadeira e precisa estar na resposta."
+          },
+          "b": {
+            "ok": true,
+            "t": "I (pesquisar PBE como gatilho) e III (rastrear carcinoma hepatocelular no cirrótico) são corretas; II e IV são incorretas."
+          },
+          "c": {
+            "ok": false,
+            "t": "A II é incorreta: a ascite já está presente no exame, e a ultrassonografia serve para guiar a paracentese, não para confirmar a ascite."
+          },
+          "d": {
+            "ok": false,
+            "t": "A IV é incorreta, porque a ascite e o baço aumentado indicam hipertensão portal, mesmo sem hemorragia digestiva."
+          }
+        },
+        "p": "Ascite já presente no exame não precisa de US para ser confirmada; a ultrassonografia guia a paracentese.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "e7100f3e31"
+        }
+      }
     }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q2",
-   "n": 2,
-   "s": "Paciente 28 anos, com história de diarréia há 4 horas, iniciada cerca de 3h após alimentação suspeita numa lanchonete. Amigo que estava com ele apresentou o mesmo quadro clínico.\nI- No interrogatório sistemático a presença de febre reforça a possibilidade de causa infecciosa\nII- A presença de sangue vivo indica possibilidade de neoplasia de colon\nIII- O agente etiologico mais provável é estafilococos\nIV- Ao exame físico espera-se encontrar dor à descompressão do abdomen\nMarque a alternativa correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "I, III e IV são verdadeiras"
-    },
-    {
-     "l": "b",
-     "t": "Apenas III é verdadeira"
-    },
-    {
-     "l": "c",
-     "t": "I e III são verdadeiras"
-    },
-    {
-     "l": "d",
-     "t": "I e II são verdadeiras"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q3",
-   "n": 3,
-   "s": "Paciente 36 anos, feminina, procurou atendimento devido a episódios frequentes de diarreia há 8 meses, cerca de 8 a 10 dej/dia, fezes líquidas, pouco volume e com tenesmo, às vezes apresenta episódios de enterorragia. Refere perda de 8 Kg no período. Marque a alternativa correta.",
-   "o": [
-    {
-     "l": "a",
-     "t": "Trata-se de diarréia inflamatória, tipo baixa"
-    },
-    {
-     "l": "b",
-     "t": "Trata-se de diarréia motora, tipo baixa"
-    },
-    {
-     "l": "c",
-     "t": "Trata-se de diarréia secretória tipo baixa"
-    },
-    {
-     "l": "d",
-     "t": "Trata-se de diarréia disabsortiva, tipo alta"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q4",
-   "n": 4,
-   "s": "Paciente de 62 anos, sexo masculino, procura serviço de emergência devido aumento de volume abdominal. Referia ser portador de hepatite C há 20 anos, mas nunca havia feito tratamento. Exame físico: emagrecido, regular estado geral, ictérico (+/4). FC: 98 bpm, PA: 100X60 mmHg. Tórax e aparelho respiratório: presença de ginecomastia bilateral e telangiectasias em dorso, murmúrio vesicular bem distribuído, com creptos discretos em bases. Aparelho cardiovascular sem alterações. Abdome: globoso, com circulação colateral visível em parede, hepatimetria de 5 cm em linha média clavicular, sinal do piparote positivo. Extremidades: edema de membros inferiores (+/4) até joelhos. Eritema palmar bilateral e diminuição de pilificação em pernas.\nMarque a alternativa correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "A ascite indica além de falência hepática possibilidade de hipertensão portal"
-    },
-    {
-     "l": "b",
-     "t": "Para avaliar ascite discreta utiliza-se a semi-círculo de Skoda"
-    },
-    {
-     "l": "c",
-     "t": "Na avaliação da ascite, o sinal do piparote indica ascite de volume moderado"
-    },
-    {
-     "l": "d",
-     "t": "A presença de ascite indica que existe peritonite bacteriana"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q5",
-   "n": 5,
-   "s": "GFT, 18 anos, apresentou quadro de poliartralgia migratória há 4 anos, com duração de 2 semanas, tendo evoluído com 03 episódios de recidivas do mesmo quadro. Há 03 meses vem cursando com dispneia aos esforços físicos habituais e rajas de sangue no escarro. Ao exame do aparelho cardiovascular foi encontrado sopro diastólico IV/VI no foco mitral.\nComo você explica a presença de hemoptise nesse paciente?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Estenose aórtica"
-    },
-    {
-     "l": "b",
-     "t": "Tromboembolismo pulmonar"
-    },
-    {
-     "l": "c",
-     "t": "Tuberculose pulmonar"
-    },
-    {
-     "l": "d",
-     "t": "Estenose mitral"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q6",
-   "n": 6,
-   "s": "Paciente de 50 anos de idade, sexo masculino, apresenta quadro de diarreia há cerca de 04 meses, em média 10 dejeções ao dia, pequeno volume de fezes nas dejeções, com tenesmo e muco, sem restos alimentares. Afebril durante todo o período.\nBaseado no quadro apresentado acima, analise as afirmações a seguir:\nI. As características da diarreia sugerem origem no trato intestinal baixo.\nII. A diarreia apresentada pode ser classificada como crônica.\nIII. A provável etiologia para o quadro é intoxicação alimentar.\nIV. O quadro sugere diarreia alta de provável etiologia infecciosa bacteriana.\nÉ correto o que se afirma em:",
-   "o": [
-    {
-     "l": "a",
-     "t": "I e II"
-    },
-    {
-     "l": "b",
-     "t": "I e IV"
-    },
-    {
-     "l": "c",
-     "t": "II e III"
-    },
-    {
-     "l": "d",
-     "t": "I, II e III"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q7",
-   "n": 7,
-   "s": "Paciente de 50 anos de idade, sexo masculino, apresenta quadro de diarreia há cerca de 04 meses, em média 10 dejeções ao dia, pequeno volume de fezes nas dejeções, com tenesmo e muco, sem restos alimentares. Afebril durante todo o período.\nBaseado no quadro apresentado acima, analise as afirmações a seguir:\nI. As características da diarreia sugerem origem no trato intestinal baixo.\nII. A diarreia apresentada pode ser classificada como crônica.\nIII. Após avaliação laboratorial, é importante a realização de colonoscopia\nIV. A retossigmoidoscopia é o exame de escolha, por ser menos invasivo\nÉ correto o que se afirma em:",
-   "o": [
-    {
-     "l": "a",
-     "t": "I, II e III"
-    },
-    {
-     "l": "b",
-     "t": "I e II"
-    },
-    {
-     "l": "c",
-     "t": "Apenas I"
-    },
-    {
-     "l": "d",
-     "t": "II e III"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q8",
-   "n": 8,
-   "s": "Uma jovem de 15 anos procura um serviço médico com relato de que há 10 dias vem cursando com diarreia líquida, diversos episódios ao dia, além de dor abdominal. Quanto à duração da diarreia, podemos afirmar que se trata de diarreia:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Superaguda"
-    },
-    {
-     "l": "b",
-     "t": "Persistente"
-    },
-    {
-     "l": "c",
-     "t": "Crônica"
-    },
-    {
-     "l": "d",
-     "t": "Aguda"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q9",
-   "n": 9,
-   "s": "Paciente do sexo feminino, 45 anos, comparece a consulta clínica queixando-se de aumento do volume abdominal há 2 meses, piorando há 1 semana. Ao exame, notava-se: TA: 110X70mmHg, P- 100bpm, icterícia discreta, semi-círculo de Skoda presente, hepatimetria de 6 cm, espaço de Traube ocupado. Fígado e baço não palpáveis. Marque a alternativa verdadeira:",
-   "o": [
-    {
-     "l": "a",
-     "t": "A paciente tem esplenomegalia"
-    },
-    {
-     "l": "b",
-     "t": "A presença de icterícia sugere colestase extra-hepática"
-    },
-    {
-     "l": "c",
-     "t": "Diante desse quadro clínico não temos condições de dizer que a paciente tem doença crônica do fígado"
-    },
-    {
-     "l": "d",
-     "t": "A presença de semi círculo de Skoda sugere ascite de grande volume"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q10",
-   "n": 10,
-   "s": "Paciente 52 anos, vem sendo acompanhado no ambulatório de hepatologia com diagnóstico de cirrose hepática por doença gordurosa não alcoólica do fígado. Familiar informa que há 3 dias o paciente vem com alteração do ciclo sono-vigília e períodos de agressividade. O mesmo vinha em uso de diurético (espironolactona 100mg e furosemida 40mg) por conta de ascite de grande volume. Ao exame: PA: 110X80mmHg, P- 80bpm presença de flapping, mucosas úmidas, anictéricas, AR- MV bem distribuído, sem ruídos adventícios, ACV- BRNF Abdomen- ascite volumosa, dificultando a palpação de vísceras\nMarque a alternativa mais provável para justificar a descompensação do paciente:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Desidratação pelo uso de diuréticos"
-    },
-    {
-     "l": "b",
-     "t": "Hemorragia digestiva alta"
-    },
-    {
-     "l": "c",
-     "t": "Gastroenterite infecciosa"
-    },
-    {
-     "l": "d",
-     "t": "Infecção do líquido ascítico"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q11",
-   "n": 11,
-   "s": "GFT, 18 anos, apresentou quadro de poliartralgia migratória há 4 anos, com duração de 2 semanas, tendo evoluído com 03 episódios de recidivas do mesmo quadro. Há 03 meses vem cursando com dispneia aos esforços físicos habituais e rajas de sangue no escarro. Ao exame do aparelho cardiovascular foi encontrado sopro diastólico IV/VI no foco mitral.\nQual outro sinal pode ser encontrado no exame cardiovascular desse paciente, associado a este sopro descrito?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Fibrilação atrial"
-    },
-    {
-     "l": "b",
-     "t": "Frêmito no rebordo esternal"
-    },
-    {
-     "l": "c",
-     "t": "Hipofonese de B1"
-    },
-    {
-     "l": "d",
-     "t": "Atrito pericárdico"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q12",
-   "n": 12,
-   "s": "Uma mulher de 35 anos procura o médico porque há cerca de 4 meses vem notando perda de peso não intencional, insônia e tremores nas mãos. Nos últimos 2 meses também passou a apresentar aumento do número de evacuações diárias, com fezes pastosas, sem muco ou sangue, com discreta urgência defecatória.\nAo exame físico apresentava PA: 120 x 80 mmHg, PR: 104 bpm.\nPresença de exoftalmia e hiperreflexia em tendões patelar e aquileu, bilateralmente. Restante sem alterações.\nConsiderando o mais provável diagnóstico clínico dessa paciente, podemos afirmar que sua diarreia tem a seguinte fisiopatologia:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Disabsortiva"
-    },
-    {
-     "l": "b",
-     "t": "Inflamatória"
-    },
-    {
-     "l": "c",
-     "t": "Osmótica"
-    },
-    {
-     "l": "d",
-     "t": "Hipermotilidade"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q13",
-   "n": 13,
-   "s": "Álvaro, 19 anos, pardo, estudante. Procurou médico por conta de estar apresentando dispneia aos esforços, escarros hemáticos e tosse. Refere ter tido vários episódios de amigdalite na infância e \"artrite\". Ao exame, o médico identificou um sopro cardíaco em foco mitral, sem frêmito e alterações no ECO e no RX de tórax.\nQual a razão fisiopatológica deste paciente apresentar escarros hemáticos?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Insuficiência tricúspide e hipertensão pulmonar"
-    },
-    {
-     "l": "b",
-     "t": "Estenose mitral e transudação de capilares pulmonares"
-    },
-    {
-     "l": "c",
-     "t": "Embolia pulmonar e infarto pulmonar"
-    },
-    {
-     "l": "d",
-     "t": "Insuficiência mitral e congestão pulmonar"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q14",
-   "n": 14,
-   "s": "Álvaro, 19 anos, pardo, estudante. Procurou médico por conta de estar apresentando dispneia aos esforços, escarros hemáticos e tosse. Refere ter tido vários episódios de amigdalite na infância e \"artrite\". Ao exame, o médico identificou um sopro cardíaco em foco mitral, sem frêmito e alterações no ECO e no RX de tórax.",
-   "o": [
-    {
-     "l": "a",
-     "t": "Insuficiência cardíaca direita"
-    },
-    {
-     "l": "b",
-     "t": "Tuberculose pulmonar"
-    },
-    {
-     "l": "c",
-     "t": "Cardiopatia reumática"
-    },
-    {
-     "l": "d",
-     "t": "Artrite reumatoide"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q15",
-   "n": 15,
-   "s": "Álvaro, 19 anos, pardo, estudante. Procurou médico por conta de estar apresentando dispneia aos esforços, escarros hemáticos e tosse. Refere ter tido vários episódios de amigdalite na infância e \"artrite\". Ao exame, o médico identificou um sopro cardíaco em foco mitral, sem frêmito e alterações no ECO e no RX de tórax.\nDe acordo com sua suspeita principal, quais seriam as possíveis características deste sopro em válvula mitral, entre as assertivas abaixo?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Diastólico, III/VI, sem irradiação"
-    },
-    {
-     "l": "b",
-     "t": "Diastólico V/VI, com irradiação"
-    },
-    {
-     "l": "c",
-     "t": "Sistólico, IV/VI, sem irradiação"
-    },
-    {
-     "l": "d",
-     "t": "Sistólico, III/VI, sem irradiação"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q16",
-   "n": 16,
-   "s": "Paciente masculina, 73 anos. Procurou médico por exacerbação da dispneia com piora durante o sono, apresentando ortopneia e dispneia paroxística noturna há 06 meses, mas com piora há 72 horas. Passado de IAM há 01 ano e vem apresentando dispneia aos esforços e edema de membros inferiores desde então. Ao exame: TA: 110x70mmHg. Ausculta cardíaca: ritmo cardíaco irregular e sopro sistólico (3+/6) em foco mitral sem irradiação. Ausculta pulmonar: murmúrio vesicular bem distribuído, mas com crépitos em terços inferiores dos hemitóraces. Membros inferiores: edema (1+/4) e pulsos simétricos. Exame neurológico não evidenciou alteração de nervos cranianos; força, sensibilidade e tônus simétricos com equilíbrio preservado.\nQual a causa mais provável do sopro cardíaco?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Insuficiência aórtica"
-    },
-    {
-     "l": "b",
-     "t": "Estenose mitral"
-    },
-    {
-     "l": "c",
-     "t": "Estenose aórtica"
-    },
-    {
-     "l": "d",
-     "t": "Insuficiência mitral"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q17",
-   "n": 17,
-   "s": "Maria, 17 anos, branca, estudante, comparece a consulta com queixas de dispneia aos esforços habituais há 2 meses acompanhada de tosse seca. Refere ter tido vários episódios de amigdalite na infância e artrite em joelhos e tornozelos. Ao exame, o médico identificou bulhas arrítmicas sem ritmo de base com variação de amplitude e sopro cardíaco em foco mitral, sem frêmito.\nDe acordo com sua suspeita principal, quais seriam as possíveis características deste sopro em válvula mitral, entre as assertivas abaixo?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Sistólico, IV/VI, sem irradiação"
-    },
-    {
-     "l": "b",
-     "t": "Sistólico, III/VI, sem irradiação"
-    },
-    {
-     "l": "c",
-     "t": "Diastólico V/VI, com irradiação"
-    },
-    {
-     "l": "d",
-     "t": "Diastólico, III/VI, sem irradiação"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q18",
-   "n": 18,
-   "s": "Uma jovem de 16 anos procura o médico com diarreia há 1 ano. Refere que apresenta fezes volumosas, claras, com poucas dejeções ao dia, com restos alimentares, sem sangue. Nesse período apresentou perda de peso acentuada, de mais de 20 quilos (cerca de 30% do seu peso original).\nEntre as possibilidades diagnósticas para esse caso, qual das alternativas abaixo podemos considerar?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Doença celíaca"
-    },
-    {
-     "l": "b",
-     "t": "Colite isquêmica"
-    },
-    {
-     "l": "c",
-     "t": "Amebíase"
-    },
-    {
-     "l": "d",
-     "t": "Retocolite ulcerativa"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q19",
-   "n": 19,
-   "s": "Paciente 36 anos, feminina, comparece ao ambulatório com queixas de dispneia aos médios esforços e palpitações há 2 meses. Sabe ser portadora de cardiopatia reumática e não vinha em acompanhamento regular. À ausculta cardíaca você observou bulhas arrítmicas e um sopro diastólico em ruflar no foco mitral que reduzia com a inspiração e exacerbava com a expiração. Como você interpreta esse sopro?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Estenose mitral"
-    },
-    {
-     "l": "b",
-     "t": "Estenose pulmonar"
-    },
-    {
-     "l": "c",
-     "t": "Insuficiência mitral"
-    },
-    {
-     "l": "d",
-     "t": "Estenose aórtica"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q20",
-   "n": 20,
-   "s": "Na diarreia aguda causada por infecção gastrointestinal, com número elevado de evacuações líquidas e com possibilidade de desidratação. Qual seria o mecanismo fisiopatológico provável?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Motor"
-    },
-    {
-     "l": "b",
-     "t": "Exsudativo"
-    },
-    {
-     "l": "c",
-     "t": "Secretor"
-    },
-    {
-     "l": "d",
-     "t": "Osmótico"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q21",
-   "n": 21,
-   "s": "Paciente do sexo feminino, 31 anos, queixando-se de diarreia nos últimos 2 meses, cerca de 2 a 3dej/dia, mais frequentes ao acordar, com urgência evacuatória, seguida de sensação de alívio. Nega presença de sangue ou muco nas fezes. Apetite preservado. Nega comorbidades ou perda de peso. Marque a alternativa correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Trata-se de diarréia disabsortiva, tipo alta por doença celíaca"
-    },
-    {
-     "l": "b",
-     "t": "Trata-se de diarréia motora, sugestivo de síndrome do intestino irritável pela ausência de sinais de alarme"
-    },
-    {
-     "l": "c",
-     "t": "Trata-se de diarreia alta, secretora, logo devemos pensar em Giardíase"
-    },
-    {
-     "l": "d",
-     "t": "Trata-se de diarréia secretória, tipo baixa, por Entamoeba histolytica"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q22",
-   "n": 22,
-   "s": "Paciente 56 anos, portador de miocardiopatia crônica chagásica diagnosticada há 20 anos, comparece a consulta com quadro de dispneia aos esforços habituais e palpitações. Tem edema em mmii até joelhos. Ao realizar o exame físico você identificou terceira bulha. Em relação a fisiopatologia, marque a alternativa correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Representa pré-carga elevada por sobrecarga de volume"
-    },
-    {
-     "l": "b",
-     "t": "Pacientes com fibrilação atrial nunca podem apresentar a terceira bulha"
-    },
-    {
-     "l": "c",
-     "t": "É um som meso-tele diastólico"
-    },
-    {
-     "l": "d",
-     "t": "Está presente exclusivamente na IC com fração de ejeção reduzida"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q23",
-   "n": 23,
-   "s": "Paciente masculino, internado com ascite de grande volume e circulação colateral visível em abdome. O sintomas tiveram início há 2 meses e foram piorando progressivamente há 15 dias. Há 1 ano teve um episódio de hematêmese. Tem história de uso de álcool há 20 anos, 1/2L de aguardente/dia. Em relação as alterações fisiopatológicas que podem ser encontradas nesse paciente\nI- A circulação colateral no abdômen desenvolve-se por aumento da pressão no sistema porta\nII- O paciente deve ter hiperaldosteronismo primário\nIII- Na anamnese deverá ser questionado uso de drogas e tatuagens\nIV- A hematêmese neste paciente deve indicar ruptura de varizes de esôfago\nMarque a alternativa Verdadeira .",
-   "o": [
-    {
-     "l": "a",
-     "t": "Apenas I, II e III são verdadeiras"
-    },
-    {
-     "l": "b",
-     "t": "Apenas III e IV são verdadeiras"
-    },
-    {
-     "l": "c",
-     "t": "Apenas II, III e IV são verdadeiras"
-    },
-    {
-     "l": "d",
-     "t": "Apenas I, III e IV são verdadeiras"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q24",
-   "n": 24,
-   "s": "Um senhor de 61 anos procura um serviço médico com relato de diarreia com muco e sangue, em pequeno volume, há 4 dias. Refere cólica intestinal, difusa, intensa e 3 episódios de febre, não aferida. No dia anterior ao início dos sintomas refere ter se alimentado de comidas \"pesadas\" (feijoada) em grande quantidade. Seu filho teve quadro semelhante ao seu, porém mais leve e que se resolveu em 1 dia.\nConsiderando o quadro clínico desse paciente, podemos sugerir que se trate de uma diarreia com a seguinte fisiopatologia:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Química"
-    },
-    {
-     "l": "b",
-     "t": "Motora"
-    },
-    {
-     "l": "c",
-     "t": "Inflamatória"
-    },
-    {
-     "l": "d",
-     "t": "Osmótica"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q25",
-   "n": 25,
-   "s": "Paciente 56 anos, masculino, procedente de Castro Alves - Ba.\nComparece a consulta com queixas de dispneia progressiva há 20 anos, piorando nos últimos 6 meses quando passou a cursar com edema em membros inferiores e palpitações. Ao exame: PA- 110X70mmHg, pulso 98bpm, arrítmico, com amplitude variável. Estase de jugulares a 45o. ACV- ictus cordis palpável no 6o. espaço intercostal esquerdo, em linha axilar anterior, não impulsivo, difuso. Bulhas arrítmicas (sem ritmo de base), taquicárdicas, SS grau III/VI em foco mitral. Abd- hepatomegalia dolorosa. Extremidades: edema em mmii até joelhos, com cacifo.\nEm relação a etiologia provável dessa IC, marque a correta",
-   "o": [
-    {
-     "l": "a",
-     "t": "Trata-se de miocardiopatia isquêmica e devemos pesquisar passado de IAM"
-    },
-    {
-     "l": "b",
-     "t": "Trata-se de miocardiopatia hipertrófica e podemos pensar em hipertensiva"
-    },
-    {
-     "l": "c",
-     "t": "Trata-se de miocardiopatia dilatada, e podemos pensar em etiologia chagásica"
-    },
-    {
-     "l": "d",
-     "t": "Trata-se de miocardiopatia dilatada e podemos pensar em etiologia idiopática"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q26",
-   "n": 26,
-   "s": "Paciente 52 anos, vem sendo acompanhado no ambulatório de hepatologia com diagnóstico de cirrose hepática por doença gordurosa não alcoólica do fígado. Familiar informa que há 3 dias o paciente vem com alteração do ciclo sono-vigília e períodos de agressividade. O mesmo vinha em uso de diurético (espironolactona 100mg e furosemida 40mg) por conta de ascite de grande volume. Ao exame: PA: 110X80mmHg PR-80bpm presença de flapping, mucosas úmidas, anictéricas, AR- MV bem distribuído, sem ruídos adventícios, ACV- Bulhas rítmicas e normofonéticas, Abdomen- ascite volumosa, dificultando a palpação de vísceras.\nMarque a alternativa mais provável para justificar a descompensação do paciente:\nI- O uso de diuréticos pode levar a descompensação deste paciente por alteração eletrolítica e desidratação\nII- Mesmo sem apresentar hematêmese ou melena o paciente pode estar apresentando hemorragia digestiva alta, pois grande volume de sangue pode ficar retido no colon\nIII- Mesmo sem febre o paciente pode estar com peritonite bacteriana, pois está com evidências de descompensação\nIV- Deve-se pesquisar carcinoma hepatocelular pois é mais prevalente em pacientes hepatopatas",
-   "o": [
-    {
-     "l": "a",
-     "t": "Apenas I e IV são verdadeiras"
-    },
-    {
-     "l": "b",
-     "t": "Apenas I e II são verdadeiras"
-    },
-    {
-     "l": "c",
-     "t": "Apenas I, III e IV são verdadeiras"
-    },
-    {
-     "l": "d",
-     "t": "Todas são verdadeiras"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q27",
-   "n": 27,
-   "s": "Paciente 52 anos, vem sendo acompanhado no ambulatório de hepatologia com diagnóstico de cirrose hepática por doença gordurosa não alcoólica do fígado. Familiar informa que há 3 dias o paciente vem com alteração do ciclo sono-vigília e períodos de agressividade. O mesmo vinha em uso de diurético (espironolactona 100mg e furosemida 40mg) por conta de ascite de grande volume. Ao exame: PA: 110X80mmHg P-80bpm presença de flapping, mucosas úmidas, anictéricas, AR- MV bem distribuído, sem ruídos adventícios, ACV- BRNF Abdomen- ascite volumosa, dificultando a palpação de vísceras.\nI- É uma complicação frequente em pacientes com cirrose avançada\nII- Como indica falência hepática, sua fisiopatologia é apenas por diminuição da síntese de albumina pelo hepatócito\nIII- À medida que a doença progride, ocorre aumento da excreção de água livre, resultando em hiponatremia\nIV- Ocorre vasodilatação esplâncnica e alteração da permeabilidade intestinal, o que pode resultar em translocação bacteriana\nEm relação a fisiopatologia da ascite marque a alternativa correta:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Apenas I e IV são verdadeiros"
-    },
-    {
-     "l": "b",
-     "t": "Apenas I, II e IV são verdadeiras"
-    },
-    {
-     "l": "c",
-     "t": "Apenas I, III e IV são verdadeiras"
-    },
-    {
-     "l": "d",
-     "t": "Todas são verdadeiras"
-    }
-   ],
-   "g": "a",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q28",
-   "n": 28,
-   "s": "Augusto, (Jovem) de 25 anos, sexo masculino pardo, estudante. Procurou médico por conta de dispneia aos esforços, escarros hemáticos, tosse e também referiu poliartrite migratória. Refere ter tido vários episódios de amigdalite na infância, mas nunca fez profilaxia com antibiótico. Ao exame, o médico identificou um sopro holossistólico em foco mitral, grau V/VI, com irradiação para axila.\nQual a lesão valvular correspondente a esse sopro?",
-   "o": [
-    {
-     "l": "a",
-     "t": "Estenose mitral"
-    },
-    {
-     "l": "b",
-     "t": "Estenose aórtica"
-    },
-    {
-     "l": "c",
-     "t": "Insuficiência mitral"
-    },
-    {
-     "l": "d",
-     "t": "Insuficiência aórtica"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q29",
-   "n": 29,
-   "s": "Paciente 52 anos, vem sendo acompanhado no ambulatório de hepatologia com diagnóstico de cirrose hepática por doença gordurosa não alcoólica do fígado. O mesmo vinha em uso de diurético (espironolactona 100mg e furosemida 40mg) por conta de ascite de grande volume. Vem referindo epistaxis e urina de coloração mais escura. Ao exame: PA: 110X80mmHg P-80bpm presença de flapping, mucosas descoradas +++/IV, ictéricas ++/4+, AR- MV bem distribuído, sem ruídos adventícios, ACV- BRNFAbdomen- ascite volumosa, dificultando a palpação de vísceras.\nDiante das proposições abaixo, marque a alternativa correta:\nI- Deve estar ocorrendo alteração dos fatores de coagulação por deficiência de síntese hepática\nII- A bilirrubina não conjugada deve estar bem aumentada pois está ocorrendo hemólise e o paciente apresenta colúria\nIII- Há evidências clínicas de que está ocorrendo colestase intra-hepática\nIV- O paciente tem anemia por provável deficiência de ácido fólico e ferro",
-   "o": [
-    {
-     "l": "a",
-     "t": "Todas são corretas"
-    },
-    {
-     "l": "b",
-     "t": "Apenas I, II e III são corretas"
-    },
-    {
-     "l": "c",
-     "t": "Apenas I, III e IV são corretas"
-    },
-    {
-     "l": "d",
-     "t": "Apenas II, III e IV são corretas"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q30",
-   "n": 30,
-   "s": "Paciente de 62 anos, sexo masculino, procura serviço de emergência devido aumento de volume abdominal. Referia ser portador de hepatite C há 20 anos, mas nunca havia feito tratamento. Exame físico: emagrecido, regular estado geral, ictérico (+/4). FC: 98 bpm, PA: 100X60 mmHg. Tórax e aparelho respiratório: presença de ginecomastia bilateral e telangiectasias em tronco, murmúrio vesicular bem distribuído, com creptos discretos em bases. Aparelho cardiovascular sem alterações. Abdome: globoso, com circulação colateral visível em parede, hepatimetria de 5 cm em linha média clavicular, sinal do piparote positivo. Extremidades: edema de membros inferiores (+/4) até joelhos. Eritema palmar bilateral e diminuição de pilificação em pernas.\nConsiderando o caso clínico descrito, assinale a alternativa que representa estigmas de insuficiência hepatocelular crônica apresentados pelo paciente.",
-   "o": [
-    {
-     "l": "a",
-     "t": "Hipotensão, hepatimetria reduzida, telangiectasias, redução da pilificação"
-    },
-    {
-     "l": "b",
-     "t": "Ginecomastia, telangiectasias, redução da pilificação, eritema palmar"
-    },
-    {
-     "l": "c",
-     "t": "Eritema palmar, hipotensão, ginecomastia, edema de membros inferiores"
-    },
-    {
-     "l": "d",
-     "t": "Redução da pilificação, icterícia, edema de membros inferiores, circulação colateral"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q31",
-   "n": 31,
-   "s": "Uma criança de 6 anos é levada ao médico por apresentar há 2 meses quadro de diarreia volumosa, com fezes claras, sem sangue ou muco, acompanhadas de muita flatulência. Os pais informam que seu irmão de 4 anos também apresenta quadro semelhante. Considerando que possa se tratar de um quadro infeccioso/parasitário, marque a alternativa diagnóstica mais provável, com o provável local do comprometimento:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Amebíase/\nAmebíase/ Diarréia do intestino delgado"
-    },
-    {
-     "l": "b",
-     "t": "Vibrio cholerae/ Diarréia do intestino delgado"
-    },
-    {
-     "l": "c",
-     "t": "Giardíase/ Diarreia do intestino delgado"
-    },
-    {
-     "l": "d",
-     "t": "Infecção por rotavírus/ Diarreia do intestino grosso"
-    }
-   ],
-   "g": "c",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q32",
-   "n": 32,
-   "s": "Paciente 17 anos, feminina, cursando há 15 dias com quadro de dor abdominal tipo cólica, principalmente em fossa ilíaca direita, acompanhada de diarréia, cerca de 8 a 10 dejeções/ dia, pouco volume e há dois dias observou muco e sangue nas fezes. Nega perda de peso. Ao exame: bom estado geral, mucosas coradas, sem outras alterações. Abd- dor à palpação em abdomen inferior.\nMarque a opção correta em relação aos exames que você solicitaria neste momento:",
-   "o": [
-    {
-     "l": "a",
-     "t": "Hemograma, coprocultura e retossigmoidoscopia"
-    },
-    {
-     "l": "b",
-     "t": "Hemograma e coprocultura"
-    },
-    {
-     "l": "c",
-     "t": "Hemograma, colonoscopia"
-    },
-    {
-     "l": "d",
-     "t": "Hemograma, Parasitológico de fezes"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q33",
-   "n": 33,
-   "s": "Dona Maria, 47 anos, natural de Cachoeira e residente de Salvador há 03 anos, dá entrada na emergência com quadro de dispneia em repouso há 24 horas, ortopneia e edema de MMII. A paciente refere que tem dispneia aos esforços há 02 anos, mas que vem piorando nos últimos 06 meses. Refere ser diabética há 08 anos. Nega etilismo e tabagismo. Ao exame: dispneica, afebril. TA= 90/60mmHg, FC: 110bpm, arrítmico, FR: 26irpm. Pescoço: estase de jugulares. ACV: Presença de B3; sopro sistólico III/VI em foco mitral. AR: Crépitos difusos bilateralmente. Abd: ruídos hidroaéreos presentes, hepatomegalia dolorosa.\nDe acordo com a classificação da NYHA, em qual classe funcional a paciente se encaixa?",
-   "o": [
-    {
-     "l": "a",
-     "t": "III"
-    },
-    {
-     "l": "b",
-     "t": "II"
-    },
-    {
-     "l": "c",
-     "t": "I"
-    },
-    {
-     "l": "d",
-     "t": "IV"
-    }
-   ],
-   "g": "d",
-   "a": "Clínica Integrada I"
-  },
-  {
-   "id": "s05-clinica-integrada-i-av2.q34",
-   "n": 34,
-   "s": "Paciente 60 anos, masculino, com diagnóstico de cirrose hepática por vírus C, com ascite de grande volume, com relato de que há +/- 24 horas vem cursando com sonolência, voz arrastada, respondendo às solicitações verbais, icterícia e flapping. Tem hepatimetria de 8 cm e espaço de Traube ocupado. Feito suspeita diagnóstica de encefalopatia hepática.\nI- Deve-se pesquisar peritonite bacteriana espontânea como causa de descompensação da hepatopatia\nII- Deverá ser feito US para confirmar a presença de líquido ascítico\nIII- Deverá ser pesquisado carcinoma hepatocelular pois o paciente é grupo de risco\nIV- Não podemos dizer que o paciente tem hipertensão portal pois não teve hemorragia digestiva",
-   "o": [
-    {
-     "l": "a",
-     "t": "Apenas II e III são corretas"
-    },
-    {
-     "l": "b",
-     "t": "Apenas I e III são corretas"
-    },
-    {
-     "l": "c",
-     "t": "Todas são corretas"
-    },
-    {
-     "l": "d",
-     "t": "Apenas I, II e IV são corretas"
-    }
-   ],
-   "g": "b",
-   "a": "Clínica Integrada I"
-  }
- ]
+  ]
 }

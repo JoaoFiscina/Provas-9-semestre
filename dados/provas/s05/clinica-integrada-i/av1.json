@@ -29,7 +29,34 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A questão testa o padrão espirométrico da **DPOC**, que é de **obstrução ao fluxo aéreo**: o VEF1 cai e a relação VEF1/CVF fica abaixo de 0,7, enquanto a CVF pode estar preservada ou reduzida. Por isso a alternativa certa é a d.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Na DPOC o volume residual costuma estar aumentado (aprisionamento aéreo), e não reduzido. A relação VEF1/CVF reduzida está certa, mas o erro está no VR."
+          },
+          "b": {
+            "ok": false,
+            "t": "Se o VEF1 cai com relação VEF1/CVF acima de 0,7, o padrão não é obstrutivo. Na DPOC a relação diminui, não aumenta."
+          },
+          "c": {
+            "ok": false,
+            "t": "O VEF1 não aumenta na DPOC; ele está reduzido. A CVF também pode estar reduzida, mas o aumento do VEF1 torna a alternativa incorreta."
+          },
+          "d": {
+            "ok": true,
+            "t": "Redução do VEF1 e da relação VEF1/CVF abaixo de 0,7 é o padrão obstrutivo característico da DPOC, confirmado pela espirometria pós-broncodilatador."
+          }
+        },
+        "p": "A pegadinha está em inverter a relação VEF1/CVF ou em tratar a redução do VR como achado da DPOC.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "910f762f76"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q2",
@@ -54,7 +81,34 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A questão pede a alternativa mais correta sobre o diagnóstico da **DPOC**. O diagnóstico é feito pela **espirometria**, com redução do VEF1 e da relação VEF1/CVF, o que torna a alternativa d a correta.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A radiografia de tórax ajuda a excluir outras causas, mas não confirma a DPOC. O exame que define o diagnóstico é a espirometria."
+          },
+          "b": {
+            "ok": false,
+            "t": "Na DPOC a relação VEF1/CVF cai. Dizer que ela aumenta inverte o achado obstrutivo."
+          },
+          "c": {
+            "ok": false,
+            "t": "Linhas B de Kerley são sinal de congestão do septo interlobular, típico de insuficiência cardíaca, e não da DPOC."
+          },
+          "d": {
+            "ok": true,
+            "t": "A redução do VEF1 e da relação VEF1/CVF é o achado espirométrico central para o diagnóstico de obstrução persistente na DPOC."
+          }
+        },
+        "p": "Não confundir a espirometria, que confirma o diagnóstico, com a radiografia, que apenas apoia o quadro.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "c93c961308"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q3",
@@ -79,7 +133,34 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A questão pede a causa imediata de morte de maior prevalência entre as opções, associada a imobilidade, obesidade e tabagismo. Entre as alternativas, o **tromboembolismo pulmonar** é o que se relaciona a esses fatores de risco para tromboembolismo venoso, por isso a resposta é a d.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A sepse pulmonar pode ser causa de morte em idosos, mas não se associa diretamente a imobilidade, obesidade e tabagismo como fatores de risco."
+          },
+          "b": {
+            "ok": false,
+            "t": "A síndrome coronariana aguda tem fatores de risco em comum com o tabagismo e a obesidade, mas não é o desfecho mais ligado à imobilidade."
+          },
+          "c": {
+            "ok": false,
+            "t": "Embolia gordurosa está ligada a fraturas de ossos longos, não aos fatores de risco citados."
+          },
+          "d": {
+            "ok": true,
+            "t": "Imobilidade, obesidade e tabagismo são fatores de risco para trombose venosa profunda e para TEP, que é a causa imediata de morte mais compatível com o enunciado."
+          }
+        },
+        "p": "O enunciado é vago: a associação é com fatores de risco para tromboembolismo, não com a síndrome de queda em si.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "bfa00445ac"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q4",
@@ -104,7 +185,34 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A paciente tem sinais de **insuficiência cardíaca descompensada**, com B3, sopro mitral e arritmia. O exame de imagem que completa a investigação é o **ecocardiograma bidimensional com Doppler**, que avalia função ventricular, valvas e pressões, por isso a resposta é a b.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A cineangiocoronariografia é invasiva e avalia principalmente a coronária. Não é o primeiro exame para caracterizar a insuficiência cardíaca nesse quadro."
+          },
+          "b": {
+            "ok": true,
+            "t": "O ecocardiograma com Doppler define a fração de ejeção, a etiologia e a repercussão valvar, como o sopro mitral, e é o exame de imagem de escolha na insuficiência cardíaca."
+          },
+          "c": {
+            "ok": false,
+            "t": "O duplex de carótidas investiga doença carotídea e não explica o quadro de insuficiência cardíaca."
+          },
+          "d": {
+            "ok": false,
+            "t": "A tomografia com contraste avalia o parênquima pulmonar e os vasos, mas não caracteriza a função cardíaca nem as valvas."
+          }
+        },
+        "p": "Na IC o exame de escolha é o ecocardiograma, não a tomografia nem a angiografia.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "0fb49eda9f"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q5",
@@ -131,7 +239,34 @@
       "g": "a",
       "img": "img/s05-av1-dpoc.jpg",
       "a": "Clínica Integrada I",
-      "imgd": "Radiografia de tórax em PA e perfil de paciente com DPOC avançada."
+      "imgd": "Radiografia de tórax em PA e perfil de paciente com DPOC avançada.",
+      "ia": {
+        "r": "A radiografia mostra **hiperinsuflação pulmonar**, com cúpulas diafragmáticas achatadas (retificadas) e aumento do diâmetro anteroposterior do tórax no perfil, achados típicos da DPOC avançada. A alternativa correta é a a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Hiperinsuflação, retificação das cúpulas diafragmáticas e aumento do diâmetro anteroposterior são os achados característicos da DPOC avançada, todos visíveis nas duas incidências."
+          },
+          "b": {
+            "ok": false,
+            "t": "Cefalização e linhas B de Kerley são achados de congestão pulmonar por insuficiência cardíaca, e não da DPOC."
+          },
+          "c": {
+            "ok": false,
+            "t": "A cefalização da trama vascular indica redistribuição do fluxo por congestão venosa, típica de insuficiência cardíaca. Não é achado característico da DPOC."
+          },
+          "d": {
+            "ok": false,
+            "t": "Infiltrado em asa de borboleta é edema alveolar, achado de congestão aguda, e não da DPOC."
+          }
+        },
+        "p": "Cefalização e Kerley B são de insuficiência cardíaca, e não de DPOC, mesmo que ambas tenham hiperinsuflação.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "ff6573b41a"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q6",
@@ -156,7 +291,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A questão testa a classificação da **insuficiência cardíaca**. Ela pode ser descrita pela fração de ejeção, pela classe funcional da NYHA e pelo estágio evolutivo da doença, o que torna a alternativa d a correta.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Anamnese e exame físico são pouco específicos na IC, então a afirmação é verdadeira. A questão pede, porém, a alternativa mais completa, que é a d."
+          },
+          "b": {
+            "ok": false,
+            "t": "O diagnóstico é clínico e pode ser apoiado por exames como o BNP e o ecocardiograma. Não depende apenas de exames laboratoriais."
+          },
+          "c": {
+            "ok": false,
+            "t": "Desvio do ictus e aumento do índice cardiotorácico não ocorrem em todos os casos. O termo “em todos” torna a alternativa incorreta."
+          },
+          "d": {
+            "ok": true,
+            "t": "A IC é classificada pela fração de ejeção, pela classe funcional NYHA e pelo estágio evolutivo, como descrito na alternativa."
+          }
+        },
+        "p": "Cuidado com termos absolutos como “todos os casos” e “apenas após”.",
+        "alerta": "A alternativa a também é verdadeira: na IC, anamnese e exame físico são pouco específicos. Por isso a questão admite duas corretas (a e d), e o gabarito d é a opção mais completa.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "17e33c61b8"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q7",
@@ -181,7 +344,34 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Os **critérios maiores de Framingham** para insuficiência cardíaca incluem dispneia paroxística noturna, distensão jugular, estertores, cardiomegalia, edema agudo de pulmão e terceira bulha (B3). A alternativa d reúne B3, cardiomegalia e dispneia paroxística noturna, todos critérios maiores.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Dor torácica ventilatório-dependente não é critério de Framingham. A distensão jugular e a dispneia paroxística noturna são maiores, mas a dor torácica invalida a alternativa."
+          },
+          "b": {
+            "ok": false,
+            "t": "Edema de tornozelo bilateral é critério menor, não maior. A cianose também não é critério maior."
+          },
+          "c": {
+            "ok": false,
+            "t": "Edema de tornozelo e arritmias são critérios menores ou não pertencem aos critérios de Framingham."
+          },
+          "d": {
+            "ok": true,
+            "t": "B3, cardiomegalia e dispneia paroxística noturna são critérios maiores de Framingham."
+          }
+        },
+        "p": "Edema de tornozelo é critério menor; a distensão jugular conta como maior, mas sem o ângulo de 45 graus.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "a8f44e94c4"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q8",
@@ -206,7 +396,34 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "As **linhas B de Kerley** são espessamentos dos septos interlobulares causados por congestão e dilatação dos vasos linfáticos pulmonares, típicos da congestão pulmonar na insuficiência ventricular esquerda. Por isso a resposta correta é a a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "As linhas B de Kerley refletem congestão dos septos interlobulares, por dilatação dos linfáticos e aumento da pressão venosa pulmonar."
+          },
+          "b": {
+            "ok": false,
+            "t": "Edema de parede brônquica não gera linhas B de Kerley. Esse achado corresponde a espessamento peribrônquico, que é outro padrão radiológico."
+          },
+          "c": {
+            "ok": false,
+            "t": "Cefalização é a redistribuição do fluxo para os ápices pulmonares, e não corresponde às linhas B de Kerley."
+          },
+          "d": {
+            "ok": false,
+            "t": "Congestão alveolar gera opacidades alveolares, e não as linhas B, que são septais e finas."
+          }
+        },
+        "p": "Kerley B é septal (interlobular), enquanto o edema alveolar tem aspecto de opacidade confluente.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "59cfda2f88"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q9",
@@ -252,7 +469,30 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A **crepitação pulmonar** em bases decorre de congestão venosa pulmonar, que é consequência da **insuficiência ventricular esquerda**. A **hepatomegalia dolorosa** e a macicez móvel decorrem de congestão venosa sistêmica, que é consequência da **insuficiência ventricular direita**. A alternativa correta é a c.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Crepitações não são causadas pela insuficiência direita, pois o congestionamento pulmonar vem do lado esquerdo do coração."
+          },
+          "b": {
+            "ok": false,
+            "t": "A hepatomegalia dolorosa é causada pela congestão venosa sistêmica da insuficiência direita, e não da esquerda."
+          },
+          "c": {
+            "ok": true,
+            "t": "Crepitações vêm da congestão pulmonar pela insuficiência ventricular esquerda, e a hepatomegalia dolorosa vem da congestão venosa sistêmica pela insuficiência ventricular direita."
+          }
+        },
+        "p": "Pulmão congesta por falha do VE; fígado e ascite congestionam por falha do VD.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "21af1e8b9b"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q11",
@@ -277,7 +517,34 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A paciente tem insuficiência cardíaca descompensada com sinais de congestão pulmonar e sistêmica. O plano de imagem adequado é a **radiografia de tórax** e o **ecocardiograma transtorácico bidimensional**, que avaliam a função ventricular e as valvas sem necessidade de método invasivo, por isso a resposta é a d.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Angio-RM não é exame de primeira linha para a investigação inicial da insuficiência cardíaca, e a radiografia, sozinha, não define a função."
+          },
+          "b": {
+            "ok": false,
+            "t": "Angio-TC expõe o paciente a contraste e radiação e não avalia a função ventricular como o ecocardiograma."
+          },
+          "c": {
+            "ok": false,
+            "t": "O ecocardiograma transesofágico é invasivo e reservado para casos em que o transtorácico não é suficiente, como avaliar próteses ou endocardite."
+          },
+          "d": {
+            "ok": true,
+            "t": "Radiografia de tórax e ecocardiograma transtorácico são os exames de imagem iniciais na investigação da insuficiência cardíaca, por avaliar função e valvas sem invasão."
+          }
+        },
+        "p": "O exame inicial na IC é o transtorácico; o transesofágico é reservado para casos específicos.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "4d6d14ded4"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q12",
@@ -302,7 +569,34 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A paciente tem quadro compatível com **TEP**, com cirurgia recente, dor pleurítica, hemoptise, taquicardia e sinais de TVP. Entre as opções, a **angiotomografia pulmonar** é o exame de maior sensibilidade e especificidade para o diagnóstico, por isso a resposta é a b.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Troponina e BNP são marcadores de gravidade e prognóstico, não confirmam o diagnóstico de TEP."
+          },
+          "b": {
+            "ok": true,
+            "t": "A angiotomografia pulmonar é o padrão para confirmar TEP, com alta sensibilidade e especificidade, e visualiza o trombo nas artérias pulmonares."
+          },
+          "c": {
+            "ok": false,
+            "t": "Radiografia e ecocardiograma não confirmam TEP. O ecocardiograma pode sugerir sobrecarga de VD, mas não fecha o diagnóstico."
+          },
+          "d": {
+            "ok": false,
+            "t": "ECG e ecocardiograma avaliam repercussão e não substituem a imagem para confirmar TEP."
+          }
+        },
+        "p": "Marcadores de lesão e ecocardiograma sugerem gravidade; o diagnóstico de TEP é feito por angio-TC.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "cb81e77ed4"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q13",
@@ -327,7 +621,34 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "O caso é de **tromboembolismo venoso** após cirurgia recente, com edema de panturrilha e suspeita de TVP. A questão pede a fisiopatologia, e a alternativa correta lembra os fatores de risco clássicos: **imobilidade** e a **tríade de Virchow** (estase venosa, lesão endotelial e hipercoagulabilidade).",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Imobilidade e a tríade de Virchow são os fatores de risco fisiopatológicos da TVP, e a cirurgia recente e a imobilidade pós-operatória se encaixam nessa tríade."
+          },
+          "b": {
+            "ok": false,
+            "t": "Hipertensão e tabagismo são fatores de risco cardiovascular, mas não explicam a formação de trombo venoso nesse caso."
+          },
+          "c": {
+            "ok": false,
+            "t": "Não há dado no enunciado que sugira coagulopatia. A presença de trombo se explica pelo contexto pós-operatório."
+          },
+          "d": {
+            "ok": false,
+            "t": "O IMC de 30 é um fator de risco, mas não é a causa do trombo. Dizer que ele foi a causa exclusiva é uma atribuição incorreta."
+          }
+        },
+        "p": "Fatores de risco não são causa única; a alternativa correta cita o mecanismo, e não um fator isolado.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "7cc4842881"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q14",
@@ -352,7 +673,34 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A **hiperfonese da segunda bulha** em foco pulmonar indica **hipertensão pulmonar**, e a hipoxemia do quadro é atribuída ao **efeito shunt**, o que torna a alternativa c a melhor opção entre as apresentadas.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Tamponamento cardíaco e pneumotórax não explicam a hiperfonese de P2 nem a hipoxemia desse quadro."
+          },
+          "b": {
+            "ok": false,
+            "t": "Hipertensão arterial sistêmica afeta a bulha aórtica, em foco aórtico, e não o foco pulmonar. A ICC também não é o achado do caso."
+          },
+          "c": {
+            "ok": true,
+            "t": "A hiperfonese de P2 em foco pulmonar traduz hipertensão pulmonar, e a hipoxemia é atribuída ao efeito shunt, como indicado pelo enunciado."
+          },
+          "d": {
+            "ok": false,
+            "t": "Edema pulmonar e congestão são de insuficiência ventricular esquerda, sem relação com a P2 acentuada do caso."
+          }
+        },
+        "p": "Na embolia pulmonar a hipoxemia se deve principalmente ao desequilíbrio V/Q; o shunt é um mecanismo complementar.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "63a699b259"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q15",
@@ -379,7 +727,34 @@
       "g": "d",
       "img": "img/s05-av1-jrs.jpg",
       "a": "Clínica Integrada I",
-      "imgd": "Radiografia de tórax com atelectasia total do pulmão esquerdo."
+      "imgd": "Radiografia de tórax com atelectasia total do pulmão esquerdo.",
+      "ia": {
+        "r": "O paciente tem perda de peso, hemoptise e atelectasia total do pulmão esquerdo em tabagista de 45 maços-ano, com piora recente. O plano diagnóstico é **broncoscopia**, para avaliar a via aérea e obter biópsia, e **TC de tórax**, para estadiar e caracterizar a lesão, por isso a resposta é a d.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Gasometria não define a causa da atelectasia nem a lesão. Sem broncoscopia e TC, o diagnóstico fica incompleto."
+          },
+          "b": {
+            "ok": false,
+            "t": "Gasometria avalia trocas gasosas, e não a causa da atelectasia. A TC é útil, mas falta o exame endoscópico."
+          },
+          "c": {
+            "ok": false,
+            "t": "Baciloscopia pode ser solicitada se houver suspeita de tuberculose, mas o quadro de perda de peso com atelectasia obstrutiva pede investigação de neoplasia."
+          },
+          "d": {
+            "ok": true,
+            "t": "A broncoscopia permite visualizar obstrução endobrônquica e coletar biópsia, e a TC de tórax caracteriza a lesão e o estadiamento."
+          }
+        },
+        "p": "Atelectasia total em tabagista com perda de peso exige pensar em obstrução central, e não apenas em infecção.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "6d50715e29"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q16",
@@ -406,7 +781,34 @@
       "g": "a",
       "img": "img/s05-av1-jrs.jpg",
       "a": "Clínica Integrada I",
-      "imgd": "Radiografia de tórax com atelectasia total do pulmão esquerdo."
+      "imgd": "Radiografia de tórax com atelectasia total do pulmão esquerdo.",
+      "ia": {
+        "r": "O paciente é tabagista, com perda de peso de 7 kg, hemoptise e atelectasia total do pulmão esquerdo, que não aparecia seis meses antes. A suspeita mais provável é **neoplasia de pulmão**, por isso a resposta é a a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Tabagismo intenso, perda de peso, hemoptise e atelectasia progressiva compõem o quadro clássico de neoplasia pulmonar obstrutiva."
+          },
+          "b": {
+            "ok": false,
+            "t": "Pneumonia pneumocócica tem início agudo, com febre, e não explica perda de peso de 7 kg em dois meses nem atelectasia total."
+          },
+          "c": {
+            "ok": false,
+            "t": "Pneumotórax hipertensivo causa colapso pulmonar agudo com desvio mediastinal e instabilidade, e não o quadro de dois meses."
+          },
+          "d": {
+            "ok": false,
+            "t": "Tuberculose é possível em caso de perda de peso, mas a atelectasia total de instalação progressiva e o tabagismo intenso favorecem neoplasia."
+          }
+        },
+        "p": "Perda de peso e hemoptise em tabagista acima de 40 maços-ano são sinais de alerta para câncer de pulmão.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "a62994b089"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q17",
@@ -431,7 +833,34 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "O **ECG** é o exame de triagem que identifica sinais de cardiopatia estrutural, como **hipertrofia de ventrículo esquerdo**, e de alterações elétricas associadas. Por isso a alternativa a é a mais correta entre as opções.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "O ECG detecta sinais indiretos de hipertrofia de VE e de alterações associadas a cardiopatia estrutural, sendo exame acessível na avaliação da IC."
+          },
+          "b": {
+            "ok": false,
+            "t": "Distúrbios de condução são avaliados pelo ECG, e não pela ressonância, que é usada para estrutura e tecido."
+          },
+          "c": {
+            "ok": false,
+            "t": "A cintilografia miocárdica avalia perfusão e função ventricular, mas o volume cardíaco é avaliado principalmente pelo ecocardiograma ou pela ressonância."
+          },
+          "d": {
+            "ok": false,
+            "t": "A fibrilação atrial é diagnosticada pelo ECG, e não pelo ecocardiograma, que é complementar."
+          }
+        },
+        "p": "Fibrose miocárdica fica mais bem caracterizada pela ressonância com gadolínio, e não pelo ECG; a alternativa a é a melhor das opções.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "0e3ddfac32"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q18",
@@ -456,7 +885,34 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A questão pede as afirmações corretas sobre a DPOC. São verdadeiras **II** (inflamação com edema e hipersecreção), **IV** (gasometria com hipoxemia e hipercarbia nos estágios avançados, podendo ser normal no início) e **V** (espirometria como exame principal). A alternativa correta é a b.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A afirmação III está errada: o diagnóstico exige espirometria, e não apenas quadro clínico."
+          },
+          "b": {
+            "ok": true,
+            "t": "II, IV e V são verdadeiras. A I é falsa porque a obstrução na DPOC não é totalmente reversível, e a III é falsa porque o diagnóstico exige espirometria."
+          },
+          "c": {
+            "ok": false,
+            "t": "A afirmação I é falsa, pois a limitação ao fluxo aéreo na DPOC não é totalmente reversível ao broncodilatador."
+          },
+          "d": {
+            "ok": false,
+            "t": "A I e a IV são afirmações incorretas nesse contexto. A I contradiz a irreversibilidade e a IV é verdadeira."
+          }
+        },
+        "p": "Limitação do fluxo na DPOC é persistente; a reversibilidade total é característica da asma.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "ebb5406010"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q19",
@@ -481,7 +937,34 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A questão exige identificar as afirmações verdadeiras sobre a fisiopatologia da DPOC. São verdadeiras **II** (inflamação com edema e hipersecreção), **III** (desequilíbrio protease/antiprotease com destruição alveolar e perda da retração elástica) e **IV** (hipoxemia e hipercarbia nos estágios tardios). A alternativa correta é a c.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A I é falsa, pois a limitação do fluxo na DPOC não é totalmente reversível, e a V é falsa, pois o tabagismo não é o único agente."
+          },
+          "b": {
+            "ok": false,
+            "t": "A I é falsa, pois a limitação não é totalmente reversível. A V também é falsa, por haver outros agentes inalatórios além do cigarro."
+          },
+          "c": {
+            "ok": true,
+            "t": "II, III e IV são verdadeiras. A I é falsa por ser irreversível, e a V é falsa porque outros agentes, como a poluição e a exposição ocupacional, também causam a doença."
+          },
+          "d": {
+            "ok": false,
+            "t": "A I é falsa e a IV está correta, mas a II também é verdadeira e foi excluída indevidamente."
+          }
+        },
+        "p": "Atenção ao absoluto: “único desencadeador” torna a afirmação V falsa.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "1471c1e3f4"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q20",
@@ -506,7 +989,34 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "O quadro é de **febre reumática**, com poliartrite migratória, amigdalite prévia e sopro diastólico em foco mitral. A base fisiopatológica da fibrilação atrial é a **estenose mitral**, que causa dilatação do átrio esquerdo e predispõe à arritmia, por isso a resposta é a b.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A estenose tricúspide é rara e não causa sopro diastólico em foco mitral, nem está ligada ao quadro reumático do caso."
+          },
+          "b": {
+            "ok": true,
+            "t": "A estenose mitral reumática, com sopro diastólico em foco mitral, causa dilatação do átrio esquerdo e predispõe à fibrilação atrial."
+          },
+          "c": {
+            "ok": false,
+            "t": "Insuficiência mitral produz sopro sistólico, e não diastólico. Por isso não corresponde ao achado do caso."
+          },
+          "d": {
+            "ok": false,
+            "t": "Insuficiência tricúspide produz sopro sistólico em foco tricúspide, sem relação com o sopro diastólico mitral descrito."
+          }
+        },
+        "p": "Sopro diastólico em foco mitral indica estenose mitral; sopro sistólico indica insuficiência.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "e521556698"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q21",
@@ -531,7 +1041,34 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "O quadro sugere **febre reumática**, e o diagnóstico é confirmado pelos critérios de **Jones**, que exigem **dois critérios maiores** ou um maior e dois menores, com evidência de infecção estreptocócica prévia. Por isso a resposta é a a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A escala de Jones é a usada para febre reumática, e dois critérios maiores, como poliartrite e cardite, confirmam o diagnóstico com evidência de infecção estreptocócica."
+          },
+          "b": {
+            "ok": false,
+            "t": "Um maior e um menor não bastam pela escala de Jones, que exige um maior e dois menores ou dois maiores."
+          },
+          "c": {
+            "ok": false,
+            "t": "Framingham é usado para insuficiência cardíaca, e não para febre reumática."
+          },
+          "d": {
+            "ok": false,
+            "t": "Framingham é a escala errada para o quadro, mesmo com dois critérios maiores."
+          }
+        },
+        "p": "Jones é para febre reumática; Framingham é para insuficiência cardíaca.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "a9c4692dc1"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q22",
@@ -556,7 +1093,34 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "O escore de **Wells** para probabilidade pré-teste de TEP inclui sinais de TVP, cirurgia ou imobilização recente, hemoptise, neoplasia ativa, frequência cardíaca acima de 100 e diagnóstico alternativo menos provável. **HAS, DM e tabagismo** não entram no escore, por isso a resposta é a d.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Sinais de TVP e ausência de diagnóstico alternativo mais provável fazem parte do escore de Wells."
+          },
+          "b": {
+            "ok": false,
+            "t": "Imobilização ou cirurgia nas últimas quatro semanas fazem parte do escore de Wells."
+          },
+          "c": {
+            "ok": false,
+            "t": "Hemoptise e neoplasia ativa fazem parte do escore de Wells."
+          },
+          "d": {
+            "ok": true,
+            "t": "HAS, DM e tabagismo não são itens do escore de Wells, que se baseia em dados clínicos específicos de TEP."
+          }
+        },
+        "p": "Fatores de risco cardiovasculares clássicos não entram no escore de Wells.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "f877be0465"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q23",
@@ -581,7 +1145,34 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A questão pede o raciocínio diagnóstico sobre probabilidade diferente de TEP. A alternativa correta é a c, porque **síncope, hipotensão, cianose e hipoxemia** indicam TEP grave, com envolvimento maciço e risco imediato, o que muda a conduta.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A gasometria costuma mostrar hipoxemia e, em muitos casos, hipocapnia. A afirmação de que ela raramente altera o CO2 é incorreta."
+          },
+          "b": {
+            "ok": false,
+            "t": "A radiografia de tórax é útil para excluir outras causas de dor e dispneia, e não é de pouca valia."
+          },
+          "c": {
+            "ok": true,
+            "t": "Síncope, hipotensão, cianose e hipoxemia sugerem TEP de envolvimento maciço, quadro grave que exige conduta imediata."
+          },
+          "d": {
+            "ok": false,
+            "t": "O diagnóstico de TEP não é clínico isolado: exige a identificação do evento com exame de imagem ou dosagem, conforme a probabilidade."
+          }
+        },
+        "p": "Quadro instável muda a conduta: a probabilidade alta pede ação antes de exame confirmatório.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "1bbd7d42a1"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q24",
@@ -631,7 +1222,34 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A questão pede os indicadores que sugerem **DPOC** na história clínica. Tosse crônica com dispneia, exposição a fatores de risco (tabagismo, poeira ocupacional, fumaça de lenha) e tabagismo com tosse crônica são sugestivos. Dispneia isolada, sem tosse nem exposição, não basta, por isso a resposta é a a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Dispneia com tosse crônica, exposição a fatores de risco e tabagismo com tosse crônica são indicadores clínicos da DPOC."
+          },
+          "b": {
+            "ok": false,
+            "t": "Dispneia isolada, sem tosse crônica, não é indicador específico de DPOC, pois aparece em muitas outras doenças."
+          },
+          "c": {
+            "ok": false,
+            "t": "A alternativa deixa de fora a exposição a fatores de risco, que é um dos principais indicadores de DPOC."
+          },
+          "d": {
+            "ok": false,
+            "t": "Dispneia isolada não é indicador suficiente, e a alternativa omite a tosse crônica, que é um dos sinais principais."
+          }
+        },
+        "p": "Dispneia isolada não é indicador de DPOC; é preciso tosse crônica ou exposição a fatores de risco.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "fc4a3d6f46"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q26",
@@ -656,7 +1274,34 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A dor à dorsiflexão do pé é o **sinal de Homans**, descrito na trombose venosa profunda de membros inferiores. A resposta correta é a d.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Sinal de Dumphy é a dor à tosse no abdome, associada a peritonite, e não ao exame do membro inferior."
+          },
+          "b": {
+            "ok": false,
+            "t": "Sinal de Kallás não é descrito como manobra de dorsiflexão do pé para TVP."
+          },
+          "c": {
+            "ok": false,
+            "t": "Sinal de Murphy é a dor à palpação do hipocôndrio direito na colecistite, e não no membro inferior."
+          },
+          "d": {
+            "ok": true,
+            "t": "O sinal de Homans é a dor na panturrilha à dorsiflexão do pé, sugestiva de TVP, embora tenha baixa sensibilidade e especificidade."
+          }
+        },
+        "p": "Homans é um sinal pouco sensível para TVP; ele não substitui exame de imagem.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "b8c72f02b3"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q27",
@@ -681,7 +1326,34 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A paciente tem dispneia e dor torácica de início súbito, com fatores de risco como o uso de anticoncepcional. Pelo escore de Wells, a probabilidade é **baixa**, e a investigação inicial adequada é o **dosagem de D-dímero**. Se o resultado for positivo, avança-se para a angio-TC, por isso a resposta é a a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Com Wells baixo, o D-dímero é o primeiro exame; se negativo, afasta TEP com segurança."
+          },
+          "b": {
+            "ok": false,
+            "t": "Probabilidade alta não se aplica com os dados do caso. A cintilografia não é o primeiro passo com probabilidade baixa."
+          },
+          "c": {
+            "ok": false,
+            "t": "Ecocardiograma, troponina e BNP não fecham o diagnóstico de TEP nessa probabilidade."
+          },
+          "d": {
+            "ok": false,
+            "t": "Angio-TC direta é indicada com probabilidade alta ou D-dímero positivo, e não com probabilidade baixa."
+          }
+        },
+        "p": "O uso de anticoncepcional é fator de risco, mas não entra no escore de Wells. A frequência cardíaca não foi informada.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "acd8bdad8a"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q28",
@@ -706,7 +1378,34 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A tosse crônica tem como base comum o **envolvimento inflamatório das vias aéreas**, presente nas principais causas, como DPOC, asma e bronquite crônica. Por isso a resposta correta é a c.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Tosse aguda não é alerta típico para tuberculose. Tuberculose pulmonar se associa à tosse crônica, com mais de duas a três semanas."
+          },
+          "b": {
+            "ok": false,
+            "t": "A tosse tem componente reflexo, mas o controle voluntário é limitado e não é o mais importante."
+          },
+          "c": {
+            "ok": true,
+            "t": "As principais causas de tosse crônica compartilham a inflamação das vias aéreas, o que explica o mecanismo comum."
+          },
+          "d": {
+            "ok": false,
+            "t": "Os receptores da tosse estão nas vias aéreas, e a tosse da pneumonia decorre de inflamação, e não de receptores eferentes."
+          }
+        },
+        "p": "Tosse crônica é aquela com mais de oito semanas; a inflamação das vias aéreas é o elo comum.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "0fa21018ab"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q29",
@@ -756,7 +1455,34 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "O enfisema é avaliado pela história, exame físico e radiografia, com **hipertransparência** e **retificação das cúpulas frênicas**. A espirometria mostra distúrbio obstrutivo, e não restritivo, e a resposta ao broncodilatador costuma ser pequena ou ausente. Por isso são corretas I e III, e a resposta é a b.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "II está errada: a espirometria mostra distúrbio obstrutivo, e não restritivo."
+          },
+          "b": {
+            "ok": true,
+            "t": "I (história e exame são a base) e III (hipertransparência e retificação das cúpulas) estão corretas. II e IV estão erradas."
+          },
+          "c": {
+            "ok": false,
+            "t": "IV está errada: no enfisema o VEF1 costuma não melhorar de forma significativa após broncodilatador."
+          },
+          "d": {
+            "ok": false,
+            "t": "II e IV estão erradas, pois a espirometria é obstrutiva e a resposta ao broncodilatador é pequena no enfisema."
+          }
+        },
+        "p": "Enfisema é obstrutivo e pouco reversível; distúrbio restritivo não é o padrão.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "6a4b9e4978"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q31",
@@ -808,7 +1534,34 @@
       "g": "a",
       "img": "img/s05-av1-rx-icc.jpg",
       "a": "Clínica Integrada I",
-      "imgd": "Radiografia de tórax com cardiomegalia e congestão pulmonar."
+      "imgd": "Radiografia de tórax com cardiomegalia e congestão pulmonar.",
+      "ia": {
+        "r": "A radiografia mostra **cardiomegalia** e **congestão pulmonar** com opacidades perihilares e espessamento septal, compatíveis com insuficiência cardíaca. Dessa forma, são corretas I (alteração ventilação/perfusão com hipoxemia), II (linhas B de Kerley e borramento hilar) e III (broncoespasmo reflexo), por isso a resposta é a a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "I, II e III são corretas: a incompatibilidade V/Q causa hipoxemia, o padrão septal e o borramento hilar são típicos de congestão, e o broncoespasmo reflexo ocorre na chamada asma cardíaca."
+          },
+          "b": {
+            "ok": false,
+            "t": "A IV está errada: escarro rosa espumoso é achado clínico possível no edema agudo, mas não é esperado apenas por achados radiológicos."
+          },
+          "c": {
+            "ok": false,
+            "t": "A III é correta, pois o broncoespasmo reflexo ocorre na congestão. Excluí-la torna a alternativa incompleta."
+          },
+          "d": {
+            "ok": false,
+            "t": "A II é correta, pois linhas B de Kerley e borramento hilar são achados típicos da congestão radiológica."
+          }
+        },
+        "p": "Escarro rosa espumoso é achado clínico, e não radiológico; não se deduz só pela radiografia.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "7f995cb975"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q33",
@@ -833,7 +1586,34 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A questão pede a alternativa correta sobre o diagnóstico de TEP agudo. A síncope, a hipotensão, a cianose e a hipoxemia indicam TEP de envolvimento maciço, quadro grave que exige conduta imediata. Por isso a resposta é a d.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O diagnóstico de TEP exige identificar o evento, por imagem ou marcadores, e não é apenas clínico."
+          },
+          "b": {
+            "ok": false,
+            "t": "O D-dímero tem alta sensibilidade, mas baixa especificidade. Por isso um valor alto não confirma o diagnóstico."
+          },
+          "c": {
+            "ok": false,
+            "t": "A radiografia costuma ser normal, mas pode mostrar achados sugestivos, como atelectasia ou derrame. Não é de pouca valia."
+          },
+          "d": {
+            "ok": true,
+            "t": "Síncope, hipotensão, cianose e hipoxemia sugerem TEP maciço, quadro de instabilidade que exige conduta imediata."
+          }
+        },
+        "p": "D-dímero tem alta sensibilidade e baixa especificidade; positivo não confirma TEP.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "219b427306"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q34",
@@ -858,7 +1638,34 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A paciente tem insuficiência cardíaca por cardiopatia hipertensiva, com congestão pulmonar e sistêmica. Os itens corretos são **I** (B3 com hipertrofia e enchimento ventricular alterado), **III** (sopro mitral por insuficiência mitral funcional) e **V** (hepatomegalia dolorosa por congestão passiva). A alternativa correta é a a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "I, III e V estão corretas: a B3 ocorre com ventrículo sobrecarregado; a insuficiência mitral funcional explica o sopro; e a hepatomegalia dolorosa é congestão venosa passiva."
+          },
+          "b": {
+            "ok": false,
+            "t": "II está errada: a estase jugular é sinal de insuficiência ventricular direita, e não esquerda. IV também está errada, pois crepitações indicam congestão alveolar, e não espessamento brônquico."
+          },
+          "c": {
+            "ok": false,
+            "t": "II e IV estão erradas, pelos mesmos motivos: jugular é sinal de VD e crepitações são de congestão alveolar."
+          },
+          "d": {
+            "ok": false,
+            "t": "II está errada, pois a estase jugular é de origem direita, e a IV também está errada."
+          }
+        },
+        "p": "Estase jugular é sinal de insuficiência direita; crepitações não são espessamento de brônquios.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "edb1d32c14"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q35",
@@ -883,7 +1690,34 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "O paciente tem **IC com FEVE de 29%**, dilatação das quatro câmaras e fibrilação atrial, com descompensação recente. A fibrilação atrial pode ter contribuído para a piora, por perda da contração atrial e taquicardia. A alternativa correta é a b.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Dilatação das quatro câmaras e hipocinesia difusa indicam miocardiopatia dilatada. Esses achados não definem cardiopatia hipertensiva."
+          },
+          "b": {
+            "ok": true,
+            "t": "A fibrilação atrial com taquicardia pode descompensar a IC, pois reduz o enchimento ventricular e aumenta a demanda."
+          },
+          "c": {
+            "ok": false,
+            "t": "Dispneia aos pequenos esforços é classe III da NYHA. Classe IV corresponde a sintomas em repouso."
+          },
+          "d": {
+            "ok": false,
+            "t": "FEVE de 29% é reduzida, e não preservada. A IC com FEVE preservada teria FEVE acima de 50%."
+          }
+        },
+        "p": "FEVE de 29% é IC com FEVE reduzida; dispneia aos pequenos esforços é NYHA III.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "4ff79afb28"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q36",
@@ -908,7 +1742,34 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A DPOC é um **distúrbio ventilatório obstrutivo** com inflamação brônquica crônica, causada principalmente pelo tabagismo. A alternativa correta é a a.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A DPOC é um distúrbio ventilatório obstrutivo, com inflamação brônquica crônica e destruição alveolar, causada principalmente pelo tabagismo."
+          },
+          "b": {
+            "ok": false,
+            "t": "A DPOC não é restritiva, e a liberação de histamina não é o mecanismo central da doença."
+          },
+          "c": {
+            "ok": false,
+            "t": "A histamina não é o mecanismo central da DPOC, que é inflamatório com destruição alveolar."
+          },
+          "d": {
+            "ok": false,
+            "t": "A DPOC não é mista na definição clássica, e a histamina não é o mecanismo central."
+          }
+        },
+        "p": "Histamina é mecanismo de asma, e não da DPOC; a DPOC é obstrutiva e inflamatória.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "e0e052e38b"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q37",
@@ -933,7 +1794,34 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A paciente tem **insuficiência cardíaca descompensada** com fibrilação atrial e sopro sistólico em foco mitral. O sopro é causado pela **insuficiência mitral funcional**, decorrente da dilatação do ventrículo e do anel valvar, por isso a resposta é a d.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A hepatomegalia dolorosa é congestão venosa passiva do fígado, e não isquemia do parênquima."
+          },
+          "b": {
+            "ok": false,
+            "t": "Os crépitos têm origem cardiogênica, por congestão pulmonar. Não há febre nem dado que indique pneumonia pneumocócica."
+          },
+          "c": {
+            "ok": false,
+            "t": "Macicez móvel indica presença de líquido, mas não define volume de grande porte pelo exame do enunciado."
+          },
+          "d": {
+            "ok": true,
+            "t": "O sopro sistólico em foco mitral decorre da insuficiência mitral funcional, causada pela dilatação do VE e do anel mitral."
+          }
+        },
+        "p": "Hepatomegalia dolorosa é congestão, e não isquemia; o sopro mitral aqui é funcional, não reumático.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "db2fde8f58"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q38",
@@ -958,7 +1846,34 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "No TEP, os achados do exame físico variam, e os **crépitos pulmonares** são o achado mais associado entre as opções, por atelectasia ou infarto pulmonar decorrentes da embolia. Choque circulatório é sinal de gravidade, mas não é o achado mais frequente.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A hiperfonese de B2 pode ocorrer na hipertensão pulmonar aguda do TEP, mas é menos frequente que os crépitos entre as opções."
+          },
+          "b": {
+            "ok": false,
+            "t": "B4 se relaciona a ventrículo com complacência reduzida, e não é achado típico do TEP."
+          },
+          "c": {
+            "ok": true,
+            "t": "Crépitos pulmonares se associam ao TEP por atelectasia ou infarto pulmonar, sendo o achado mais frequente entre as opções."
+          },
+          "d": {
+            "ok": false,
+            "t": "Choque circulatório indica TEP maciço, mas é achado de gravidade, e não o mais frequente."
+          }
+        },
+        "p": "Taquicardia e taquipneia são os achados mais comuns no TEP, mas não estavam entre as opções.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "a0d9c06f84"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q39",
@@ -983,7 +1898,34 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A questão avalia a fisiopatologia da DPOC. São verdadeiras **II** (perda da retração elástica e aumento da resistência das vias aéreas), **IV** (distúrbio V/Q por causas em vias aéreas, parênquima e vasculatura) e **V** (hipoxemia que evolui para hipercarbia). A alternativa correta é a b.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Inclui a I, falsa, pois a DPOC tem destruição do parênquima (enfisema), e não apenas inflamação das vias periféricas."
+          },
+          "b": {
+            "ok": true,
+            "t": "II, IV e V são verdadeiras. A I é falsa porque há destruição do parênquima, e a III é falsa porque a hipoxemia com hipercarbia é tardia, e não esperada em todos os casos."
+          },
+          "c": {
+            "ok": false,
+            "t": "Inclui a I, que é falsa, pois a DPOC tem destruição do parênquima no enfisema."
+          },
+          "d": {
+            "ok": false,
+            "t": "Inclui a III, que é falsa: alterações gasométricas com hipoxemia e hipercarbia são tardias, e não esperadas no início da doença."
+          }
+        },
+        "p": "Hipoxemia com hipercarbia é achado tardio; a destruição alveolar é parte da DPOC.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "31bf841748"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q40",
@@ -1008,7 +1950,35 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A IC é classificada pela **fração de ejeção** (preservada, intermediária e reduzida), pela classe funcional da NYHA e pelo estágio evolutivo da doença. A alternativa c reúne esses três critérios, por isso é a correta.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Anamnese e exame físico são pouco específicos na IC, então a afirmação é verdadeira. A questão pede, porém, a alternativa mais completa, que é a c."
+          },
+          "b": {
+            "ok": false,
+            "t": "Exames laboratoriais não são indispensáveis: o diagnóstico é clínico e apoiado por BNP e ecocardiograma."
+          },
+          "c": {
+            "ok": true,
+            "t": "A IC é classificada pela fração de ejeção, pela classe NYHA e pelo estágio evolutivo, como descrito na alternativa."
+          },
+          "d": {
+            "ok": false,
+            "t": "Desvio do ictus e aumento do índice cardiotorácico não ocorrem em todos os casos. O termo absoluto torna a alternativa incorreta."
+          }
+        },
+        "p": "Cuidado com termos absolutos como “todos os casos” e “apenas após”.",
+        "alerta": "A alternativa a também é verdadeira: na IC, anamnese e exame físico são pouco específicos. Por isso a questão admite duas corretas (a e c), e o gabarito c é a opção mais completa.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "e21d5b0cee"
+        }
+      }
     }
   ]
 }

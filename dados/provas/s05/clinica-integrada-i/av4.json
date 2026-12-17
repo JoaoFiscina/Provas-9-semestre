@@ -29,7 +29,34 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Homem de 56 anos com dificuldade de equilíbrio e de tarefas finas, e **dismetria** ao exame. A dismetria é achado de **disfunção cerebelar**, e as lesões cerebelares são a causa mais comum desse sinal, com marcha e coordenação alteradas.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A dismetria pode aparecer em alterações sensitivas, mas o exame da coordenação a diferencia; a alternativa é falsa como conclusão."
+          },
+          "b": {
+            "ok": true,
+            "t": "Dismetria é sinal típico de lesão cerebelar, com alteração da coordenação e da marcha."
+          },
+          "c": {
+            "ok": false,
+            "t": "Parkinson causa bradicinesia e rigidez, não dismetria; a alternativa, no entanto, não é a correta."
+          },
+          "d": {
+            "ok": false,
+            "t": "Lesões isquêmicas, toxinas e infecções podem afetar o cerebelo, mas a conclusão mais específica do enunciado é a lesão cerebelar."
+          }
+        },
+        "p": "Dismetria aponta para o cerebelo; sinais sensitivos são avaliados à parte.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "f1418f94c0"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q2",
@@ -54,7 +81,34 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Lesão elementar elevada, com menos de 1 cm e conteúdo seroso, é a **vesícula**. Bolha tem mais de 1 cm, e vegetação é lesão proliferativa de superfície.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Vegetação é lesão proliferativa, com superfície irregular, e não tem conteúdo seroso."
+          },
+          "b": {
+            "ok": false,
+            "t": "Flictena é termo usado para bolha ou vesícula, mas a definição mais precisa de lesão menor que 1 cm com conteúdo seroso é vesícula."
+          },
+          "c": {
+            "ok": true,
+            "t": "Vesícula é elevação menor que 1 cm com conteúdo seroso."
+          },
+          "d": {
+            "ok": false,
+            "t": "Bolha é elevação maior que 1 cm com conteúdo seroso; o tamanho do caso é menor."
+          }
+        },
+        "p": "Vesícula é menor que 1 cm; bolha é maior que 1 cm.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "5bb17dad3d"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q3",
@@ -79,7 +133,35 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Testa a definição de **vertigem** e a diferença entre as alterações do equilíbrio estático (ataxia, desequilíbrio labiríntico, perda proprioceptiva). A vertigem é a sensação subjetiva de rodar, ou de o ambiente girar, e pode vir ou não com sintomas neurovegetativos.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Ataxia que persiste de olhos abertos e sem vertigem aponta mais para comprometimento cerebelar. Na perda proprioceptiva o desequilíbrio piora de olhos fechados, porque a visão compensa a falta de propriocepção."
+          },
+          "b": {
+            "ok": false,
+            "t": "A descrição mistura características incompatíveis: início rápido com inclinação lenta na mesma frase. O quadro labiríntico típico cursa com vertigem, e não apenas com inclinação de pequena amplitude."
+          },
+          "c": {
+            "ok": true,
+            "t": "Definição correta de vertigem: sensação subjetiva de rotação do indivíduo ou do ambiente, que pode ou não vir acompanhada de náuseas, vômitos, sudorese e palidez."
+          },
+          "d": {
+            "ok": false,
+            "t": "A propriocepção prejudicada pode ser parcialmente compensada pela visão e pelo sistema vestibular. Por isso o paciente com perda proprioceptiva piora sobretudo de olhos fechados."
+          }
+        },
+        "p": "Ataxia que piora de olhos fechados sugere perda proprioceptiva; a que persiste de olhos abertos sugere cerebelo.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "62c9104b3f"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q4",
@@ -104,7 +186,35 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Testa a **manobra de Romberg**, que avalia a dependência da visão para manter o equilíbrio e ajuda a localizar a lesão (proprioceptiva, vestibular ou cerebelar). A alternativa correta descreve o padrão de queda de cada sistema acometido.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Na alteração somatossensorial a instabilidade aparece logo após fechar os olhos, e não de forma tardia. A queda também não ocorre em todas as direções, pois costuma não ter lado preferencial."
+          },
+          "b": {
+            "ok": true,
+            "t": "Descreve os padrões de queda por sistema: nas afecções centrais a queda costuma ser para frente ou para trás; na via proprioceptiva não há lado preferencial; e na cerebelopatia o paciente tende a alargar a base de apoio. O detalhe da base é simplificado, mas o conjunto está correto."
+          },
+          "c": {
+            "ok": false,
+            "t": "O Romberg avalia equilíbrio estático, e não dinâmico. É um teste curto, e não de um minuto de duração."
+          },
+          "d": {
+            "ok": false,
+            "t": "Romberg positivo, com piora rápida de olhos fechados, sugere perda proprioceptiva (ataxia sensitiva), e não origem vestibular. O sistema vestibular depende do labirinto, não da propriocepção."
+          }
+        },
+        "p": "Romberg positivo indica alteração proprioceptiva, e não vestibular.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "187b3067de"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q5",
@@ -131,7 +241,35 @@
       "g": "a",
       "img": "img/s05-av4-tc-cranio.jpg",
       "a": "Clínica Integrada I",
-      "imgd": "Tomografia de crânio sem contraste com hiperdensidade nas cisternas e sulcos."
+      "imgd": "Tomografia de crânio sem contraste com hiperdensidade nas cisternas e sulcos.",
+      "ia": {
+        "r": "Rebaixamento do sensório, crise convulsiva, rigidez de nuca e tomografia com **hiperdensidade nas cisternas e sulcos** indicam hemorragia subaracnóidea. Para investigar a causa, em geral aneurisma, o próximo exame invasivo é a **arteriografia cerebral**.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A arteriografia cerebral (angiografia digital) é o padrão para identificar aneurisma como causa de hemorragia subaracnóidea e para planejar o tratamento."
+          },
+          "b": {
+            "ok": false,
+            "t": "A cineangiocoronariografia avalia as artérias coronárias e não investiga hemorragia intracraniana."
+          },
+          "c": {
+            "ok": false,
+            "t": "A arteriografia pulmonar investiga tromboembolismo pulmonar e não se relaciona ao quadro neurológico."
+          },
+          "d": {
+            "ok": false,
+            "t": "A cintilografia renal avalia a função e a perfusão dos rins e não ajuda a investigar um quadro neurológico agudo."
+          }
+        },
+        "p": "Com sangue nas cisternas na tomografia, o passo seguinte é angiografia cerebral, e não investigação renal ou coronária.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "3b893e0145"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q6",
@@ -156,7 +294,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A piora do sensório, a insuficiência respiratória e a anisocoria, em paciente com hemorragia subaracnóidea, são explicadas por **edema cerebral** com aumento da pressão intracraniana. A compressão do tronco encefálico compromete o controle respiratório e o nível de consciência.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A hipertensão é fator de risco para o sangramento, mas não explica a piora aguda do sensório com compressão do tronco que o caso descreve."
+          },
+          "b": {
+            "ok": false,
+            "t": "A uremia pode alterar o sensório, mas não explica as lesões intracranianas nem a anisocoria, que é achado de lesão neurológica focal ou de herniação."
+          },
+          "c": {
+            "ok": false,
+            "t": "A vasculite pode causar lesões neurológicas, mas o achado de sangue nas cisternas e sulcos aponta para hemorragia, e não para inflamação de vasos."
+          },
+          "d": {
+            "ok": true,
+            "t": "O edema cerebral com aumento da pressão intracraniana explica a piora do sensório, a anisocoria e a depressão respiratória por compressão do tronco encefálico."
+          }
+        },
+        "p": "Anisocoria com rebaixamento e depressão respiratória sugere herniação e aumento da pressão intracraniana.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "785e4da52b"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q7",
@@ -181,7 +347,35 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Lesão enegrecida, de bordas irregulares e crescimento rápido no leito ungueal sugere **melanoma subungueal (acral)**. Entre as opções, a única ligada à exposição solar é a correta, embora em melanoma acral essa relação seja mais fraca que no melanoma cutâneo comum.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Queimaduras solares, sobretudo na infância, são fator de risco para melanoma. No caso acral a associação é menor, mas é a única opção plausível entre as listadas."
+          },
+          "b": {
+            "ok": false,
+            "t": "Anti-histamínicos não são fator de risco reconhecido para melanoma."
+          },
+          "c": {
+            "ok": false,
+            "t": "Cicatrizes hipertróficas são uma resposta cicatricial e não aumentam o risco de tumor pigmentado."
+          },
+          "d": {
+            "ok": false,
+            "t": "Infecções de pele de repetição não são fator de risco reconhecido para melanoma."
+          }
+        },
+        "p": "Melanoma acral (palmas, plantas e unhas) não segue o mesmo padrão de risco solar do melanoma da pele exposta.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "98af055a8c"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q8",
@@ -206,7 +400,35 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Dificuldade de equilíbrio e de tarefas finas, como escovar os dentes e colocar objetos empilhados, sugere alteração de marcha, coordenação ou força. O **diabetes mellitus** pode causar neuropatia periférica, que altera a marcha e o equilíbrio, e por isso a avaliação da marcha faz parte do exame.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "O DM pode causar polineuropatia periférica, sobretudo sensitiva, com marcha instável e perda de equilíbrio."
+          },
+          "b": {
+            "ok": false,
+            "t": "Lesões medulares frequentemente causam distúrbio de marcha, conforme o nível e o tipo da lesão."
+          },
+          "c": {
+            "ok": false,
+            "t": "A marcha ebriosa (base alargada e instável) é típica de comprometimento cerebelar ou vermiano, e não do lobo frontal."
+          },
+          "d": {
+            "ok": false,
+            "t": "Na perda sensitiva a marcha piora de olhos fechados, e não de olhos abertos, porque a visão compensa a falta de propriocepção."
+          }
+        },
+        "p": "Na perda proprioceptiva a piora é de olhos fechados; de olhos abertos a visão compensa.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "37801db455"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q9",
@@ -233,7 +455,35 @@
       "g": "d",
       "img": "img/s05-av4-tc-cranio.jpg",
       "a": "Clínica Integrada I",
-      "imgd": "Tomografia de crânio sem contraste com hiperdensidade nas cisternas e sulcos."
+      "imgd": "Tomografia de crânio sem contraste com hiperdensidade nas cisternas e sulcos.",
+      "ia": {
+        "r": "Rebaixamento do sensório, convulsão, rigidez de nuca e tomografia com **hiperdensidade nas cisternas e sulcos** indicam **hemorragia subaracnóidea**, em geral por ruptura de aneurisma. O sangue no espaço subaracnóideo aparece como hiperdensidade na tomografia sem contraste.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Tumor com sangramento intraparenquimatoso produz massa hemorrágica no parênquima. A tomografia descrita mostra sangue nas cisternas e sulcos, padrão subaracnóideo."
+          },
+          "b": {
+            "ok": false,
+            "t": "O AVC isquêmico não produz hiperdensidade nas cisternas; na tomografia aparece como área hipodensa, e não com o padrão de sangue descrito."
+          },
+          "c": {
+            "ok": false,
+            "t": "A meningite viral não produz sangue no espaço subaracnóideo na tomografia; o diagnóstico é feito por líquor com pleocitose."
+          },
+          "d": {
+            "ok": true,
+            "t": "O sangue nas cisternas e sulcos, com rigidez de nuca e rebaixamento, é o padrão da hemorragia subaracnóidea, em geral por ruptura de aneurisma."
+          }
+        },
+        "p": "Hiperdensidade nas cisternas na tomografia sem contraste é sangue subaracnóideo até prova em contrário.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "d54a059d32"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q10",
@@ -285,7 +535,35 @@
       "g": "a",
       "img": "img/s05-av4-melanoma.jpg",
       "a": "Clínica Integrada I",
-      "imgd": "Lesão pigmentada escura, de bordas irregulares e coloração heterogênea."
+      "imgd": "Lesão pigmentada escura, de bordas irregulares e coloração heterogênea.",
+      "ia": {
+        "r": "O **melanoma** é o tumor de pele com maior mortalidade. A imagem mostra lesão pigmentada escura, de bordas irregulares e coloração heterogênea, padrão que levanta suspeita de melanoma e pede biópsia.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "O melanoma responde pela maior parte das mortes por câncer de pele, mesmo sendo menos frequente que os carcinomas basocelular e espinocelular."
+          },
+          "b": {
+            "ok": false,
+            "t": "O prognóstico do melanoma depende da espessura (índice de Breslow), da ulceração e do estadiamento. Exérese completa não garante prognóstico excelente em lesões espessas."
+          },
+          "c": {
+            "ok": false,
+            "t": "Metástases de melanoma não são raras e podem ser à distância (pulmão, fígado, cérebro, pele e linfonodos), e não apenas loco-regionais."
+          },
+          "d": {
+            "ok": false,
+            "t": "O melanoma também ocorre em áreas protegidas do sol, como palmas, plantas, leito ungueal e mucosas."
+          }
+        },
+        "p": "O melanoma acral (palmas, plantas e unhas) ocorre em áreas pouco expostas ao sol.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "4d933c11e3"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q12",
@@ -310,7 +588,35 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Idoso com hipertensão, diabetes e fibrilação atrial, com rebaixamento do sensório, **hemiplegia à esquerda** e desvio de comissura, sugere **AVC**. A fibrilação atrial é causa provável por embolia cardíaca. A tomografia é necessária para diferenciar isquemia de hemorragia.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Crise hipertensiva pode causar cefaleia e alteração do sensório, mas não explica déficit motor focal com desvio de comissura."
+          },
+          "b": {
+            "ok": true,
+            "t": "O AVC explica o déficit focal e o rebaixamento; a fibrilação atrial é a causa provável por embolia."
+          },
+          "c": {
+            "ok": false,
+            "t": "A cetoacidose causa respiração de Kussmaul, e não Cheyne-Stokes, e não causa hemiplegia."
+          },
+          "d": {
+            "ok": false,
+            "t": "Síncope ou arritmia não causam déficit motor focal com desvio de comissura."
+          }
+        },
+        "p": "Hemiplegia com desvio de comissura é sinal de lesão cerebral, e não de descompensação metabólica ou arritmia.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "a7dfab24cb"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q13",
@@ -335,7 +641,35 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Lesão ulcerada e sangrante sobre cicatriz no lábio inferior, em paciente tabagista, transplantado renal e com exposição solar prolongada, sugere **carcinoma espinocelular (CEC)**. Esses fatores aumentam muito o risco de CEC, que é o tumor de pele mais frequente nesses pacientes.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A prevenção do câncer de pele inclui fotoproteção contínua, e não apenas evitar o eritema. O protetor solar reduz o risco de câncer, e não só o envelhecimento precoce."
+          },
+          "b": {
+            "ok": true,
+            "t": "O CEC está associado à exposição UV crônica, ao tabagismo, à imunossupressão do transplante e ao crescimento rápido com sangramento e ulceração. Lesões sobre cicatriz crônica também favorecem o CEC."
+          },
+          "c": {
+            "ok": false,
+            "t": "O carcinoma basocelular é menos frequente em transplantados; nesses pacientes o CEC é o tumor de pele mais comum."
+          },
+          "d": {
+            "ok": false,
+            "t": "A ceratose actínica pode evoluir para CEC, e não para melanoma nodular."
+          }
+        },
+        "p": "Lesão em lábio de paciente imunossuprimido e tabagista é CEC até prova em contrário.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "ddb24c7084"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q14",
@@ -360,7 +694,35 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Cefaleia de início súbito e intensa, rebaixamento de consciência e hemiparesia em paciente hipertenso sugerem **AVC hemorrágico**. A pressão de 145 x 90 mmHg não caracteriza crise hipertensiva.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O AVC isquêmico costuma não ter cefaleia intensa de início súbito; esse achado é mais típico de sangramento."
+          },
+          "b": {
+            "ok": false,
+            "t": "A cefaleia vascular (como a enxaqueca) não causa hemiparesia nem rebaixamento de consciência."
+          },
+          "c": {
+            "ok": true,
+            "t": "Cefaleia súbita com rebaixamento e déficit focal indica sangramento intracraniano até prova em contrário."
+          },
+          "d": {
+            "ok": false,
+            "t": "A crise hipertensiva exige pressão muito elevada, em geral acima de 180 x 120 mmHg, e não causa hemiparesia por si."
+          }
+        },
+        "p": "Cefaleia súbita com déficit neurológico é sangramento até prova em contrário; pressão normal não exclui.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "cc501044cc"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q15",
@@ -385,7 +747,35 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Lesão ulcerada e friável, com telangiectasias, em área fotoexposta, em paciente com exposição solar intensa e ceratose actínica prévia, sugere **carcinoma basocelular**. É o câncer de pele não melanoma mais frequente e costuma crescer localmente, com baixo risco de metástase.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A hanseníase causa manchas com perda de sensibilidade, e não ulceração friável com telangiectasias em área exposta."
+          },
+          "b": {
+            "ok": false,
+            "t": "O melanoma é pigmentado, com assimetria e bordas irregulares; a lesão ulcerada e friável com telangiectasias não é o padrão típico."
+          },
+          "c": {
+            "ok": true,
+            "t": "O carcinoma basocelular se apresenta como lesão ulcerada, com telangiectasias e bordas perladas, em área exposta ao sol. A ceratose actínica prévia e a exposição solar intensa são fatores de risco."
+          },
+          "d": {
+            "ok": false,
+            "t": "O linfoma cutâneo forma placas, nódulos ou lesões infiltrativas e não se associa à exposição solar nem à ceratose actínica."
+          }
+        },
+        "p": "Ulcera em área exposta ao sol, com ceratose actínica prévia, é carcinoma basocelular até prova em contrário.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "e02c3b27c1"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q16",
@@ -410,7 +800,35 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A **vitropressão** (pressão com lâmina de vidro) separa lesões que empalidecem das que não empalidecem. O eritema empalidece porque resulta de vasodilatação, enquanto lesões hemorrágicas e de pigmento persistem.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A petéquia é hemorragia puntiforme no tecido; o sangue extravasado não some com a pressão."
+          },
+          "b": {
+            "ok": false,
+            "t": "A hipercromia é aumento de pigmento e não muda com a vitropressão."
+          },
+          "c": {
+            "ok": true,
+            "t": "O eritema é causado por vasodilatação, que cede à pressão; ao soltar, a cor volta. Essa resposta o diferencia das lesões hemorrágicas."
+          },
+          "d": {
+            "ok": false,
+            "t": "A equimose é extravasamento de sangue no tecido e não desaparece à vitropressão."
+          }
+        },
+        "p": "Lesão hemorrágica (petéquia, equimose) não empalidece; eritema empalidece.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "e78ce5cf55"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q17",
@@ -435,7 +853,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "As alterações do equilíbrio têm causas variadas. A alternativa correta reúne duas delas: deficiência de **vitaminas do complexo B** (como B12 e B1), que pode causar ataxia, e processos **autoimunes**, que podem atingir nervos, medula e cerebelo.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Alterações isquêmicas podem causar desequilíbrio, por exemplo em AVC de tronco ou cerebelo. Não se restringem à motilidade."
+          },
+          "b": {
+            "ok": false,
+            "t": "A neurotoxoplasmose, sobretudo em imunossuprimidos, pode causar ataxia e alteração do equilíbrio; não é excluída como causa."
+          },
+          "c": {
+            "ok": false,
+            "t": "O equilíbrio depende de labirinto, cerebelo, vias proprioceptivas e medula; as alterações não são apenas cocleares."
+          },
+          "d": {
+            "ok": true,
+            "t": "A deficiência de vitaminas do complexo B (como a B12, que compromete as colunas posteriores) e as doenças autoimunes podem causar alteração do equilíbrio."
+          }
+        },
+        "p": "Ataxia de causa sensitiva pode vir de deficiência de B12 e de doença autoimune.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "0cbd768b0c"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q18",
@@ -460,7 +906,35 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "O melanoma se identifica por critérios como assimetria, bordas irregulares, **coloração heterogênea**, diâmetro maior que 6 mm e evolução. A coloração escurecida e heterogênea é um dos achados característicos.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Base eritematosa e prurido são mais típicos de lesões inflamatórias ou dermatites do que de melanoma."
+          },
+          "b": {
+            "ok": false,
+            "t": "Pilificação e descamação não são critérios de melanoma."
+          },
+          "c": {
+            "ok": true,
+            "t": "A coloração escurecida e heterogênea, com variação de tons, é um dos critérios clínicos do melanoma (regra ABCDE)."
+          },
+          "d": {
+            "ok": false,
+            "t": "Bordas elevadas e bem delimitadas são mais típicas de lesões benignas. O melanoma tem bordas irregulares e mal delimitadas."
+          }
+        },
+        "p": "Regra ABCDE: assimetria, bordas irregulares, cor heterogênea, diâmetro maior que 6 mm e evolução.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "baea038b47"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q19",
@@ -485,7 +959,35 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A **liquenificação** é espessamento da pele com acentuação dos sulcos, resultado de coçar e atritar a região de forma repetida. Aparece em dermatites crônicas com prurido, que pioram com o calor.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A liquenificação é espessa e apresenta acentuação dos sulcos cutâneos, aspecto típico de lesão crônica por coçadura."
+          },
+          "b": {
+            "ok": false,
+            "t": "Lesão crostosa com descamação sugere dermatite crostosa ou impetiginização, e não liquenificação."
+          },
+          "c": {
+            "ok": false,
+            "t": "Descamação com pústulas sugere lesão pustulosa ou infecciosa, e não liquenificação."
+          },
+          "d": {
+            "ok": false,
+            "t": "Eritema com pápulas é aspecto de lesão aguda, como urticária ou dermatite aguda, e não de liquenificação."
+          }
+        },
+        "p": "Liquenificação é lesão crônica por coçadura, e não de inflamação aguda.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "6120d8bc36"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q20",
@@ -510,7 +1012,35 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Para avaliar ataxia apendicular, usam-se provas de coordenação, como a **prova índex-nariz** e a **calcanhar-joelho**. Essas provas detectam dismetria e incoordenação, sinais de disfunção cerebelar.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A prova índex-nariz e a calcanhar-joelho avaliam coordenação e dismetria, e são os testes de ataxia apendicular do exame."
+          },
+          "b": {
+            "ok": false,
+            "t": "Convergência e abdução do olhar testam a motilidade ocular (nervos III e VI), e não a ataxia."
+          },
+          "c": {
+            "ok": false,
+            "t": "Os reflexos patelar e bicipital testam o arco reflexo e não avaliam coordenação."
+          },
+          "d": {
+            "ok": false,
+            "t": "O reflexo de Babinski testa a via piramidal e não avalia coordenação."
+          }
+        },
+        "p": "Índex-nariz e calcanhar-joelho avaliam coordenação, e não força.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "0165685cd7"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q21",
@@ -535,7 +1065,35 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Idade avançada e pele clara (fototipos baixos) são fatores de risco centrais para **câncer de pele não melanoma**, sobretudo carcinoma basocelular, somados à exposição solar cumulativa. A alternativa correta reúne esses dois fatores.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A losartana não é fator de risco bem estabelecido para câncer de pele não melanoma."
+          },
+          "b": {
+            "ok": false,
+            "t": "Neoplasia de colo uterino tratada não é fator de risco para câncer de pele não melanoma."
+          },
+          "c": {
+            "ok": true,
+            "t": "Idade avançada e pele clara, com menor proteção à radiação ultravioleta, são fatores de risco bem estabelecidos."
+          },
+          "d": {
+            "ok": false,
+            "t": "Dermatite de contato é inflamação e não aumenta o risco de câncer de pele não melanoma."
+          }
+        },
+        "p": "Idade e pele clara são fatores de risco centrais para câncer de pele não melanoma.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "c521b36cc2"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q22",
@@ -560,7 +1118,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Idoso com hemiplegia, desvio de comissura e rebaixamento de consciência, com suspeita de AVC. Na primeira avaliação, a **tomografia de crânio sem contraste** é o exame inicial, pois diferencia rapidamente hemorragia de isquemia e está disponível na urgência.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A tomografia com contraste não é o exame inicial; o contraste não ajuda a diferenciar hemorragia de isquemia e pode atrasar o exame."
+          },
+          "b": {
+            "ok": false,
+            "t": "A ressonância magnética é útil, mas não é o exame inicial na urgência, pelo maior tempo e menor disponibilidade."
+          },
+          "c": {
+            "ok": false,
+            "t": "O duplex de carótidas avalia estenose carotídea, mas não diferencia hemorragia de isquemia e não é o exame inicial."
+          },
+          "d": {
+            "ok": true,
+            "t": "A tomografia sem contraste é o exame inicial no AVC agudo, porque diferencia hemorragia de isquemia e orienta a conduta."
+          }
+        },
+        "p": "Na suspeita de AVC agudo, a TC sem contraste vem primeiro; o contraste não é necessário para o diagnóstico inicial.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "d7bef1691b"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q23",
@@ -585,7 +1171,35 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Mancha avermelhada difusa e pruriginosa, com febre, é uma erupção cutânea generalizada chamada de **exantema**. É o termo geral para erupções de pele de causa viral, como o sarampo.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Urticária é lesão elevada, pruriginosa e transitória, que muda de lugar, e não é uma mancha difusa com febre."
+          },
+          "b": {
+            "ok": true,
+            "t": "Exantema é o termo para erupções cutâneas generalizadas, como as do sarampo."
+          },
+          "c": {
+            "ok": false,
+            "t": "Petéquia é pequena lesão hemorrágica que não empalidece à vitropressão, e não é a lesão do sarampo."
+          },
+          "d": {
+            "ok": false,
+            "t": "Enantema é lesão de mucosa, como as manchas de Koplik no sarampo, e não de pele."
+          }
+        },
+        "p": "Exantema é erupção de pele; enantema é lesão de mucosa.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "6ab0595802"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q24",
@@ -610,7 +1224,35 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Diabetes sem controle e etilismo podem causar **polineuropatia**, com parestesias em pés e mãos, perda de propriocepção e **ataxia sensitiva**. A marcha piora com os olhos fechados, e há dificuldade para andar e escrever. A fraqueza leve (2+/4+) não define ataxia cerebelar.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Ataxia cerebelar não se apresenta com parestesias em extremidades como sintoma principal, e este quadro é de evolução subaguda, em meses."
+          },
+          "b": {
+            "ok": true,
+            "t": "A perda de propriocepção por neuropatia periférica causa ataxia sensitiva, com parestesias e piora de olhos fechados. Esse é o quadro do caso."
+          },
+          "c": {
+            "ok": false,
+            "t": "Doença mitocondrial costuma ter início precoce e achados multissistêmicos. O quadro descrito é compatível com neuropatia diabética e etílica."
+          },
+          "d": {
+            "ok": false,
+            "t": "Ataxia mista exigiria comprometimento simultâneo das vias sensitivas e cerebelares. O quadro descrito é predominantemente sensitivo, embora haja fraqueza leve."
+          }
+        },
+        "p": "Diabetes e etilismo causam polineuropatia que leva à ataxia sensitiva.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "87b28d144b"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q25",
@@ -635,7 +1277,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "**Dismetria** é a incapacidade de medir a distância e a amplitude do movimento, de modo que o alvo é alcançado de forma imprecisa, ultrapassado ou não atingido. Aparece na prova dedo-nariz, por exemplo.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Incapacidade de controlar a força dos movimentos descreve fraqueza, e não dismetria."
+          },
+          "b": {
+            "ok": false,
+            "t": "Dificuldade em movimentos rápidos alternados é a disdiadococinesia, outro sinal cerebelar."
+          },
+          "c": {
+            "ok": false,
+            "t": "Falta de coordenação da escrita é sintoma inespecífico e não define dismetria."
+          },
+          "d": {
+            "ok": true,
+            "t": "Dismetria é a dificuldade de atingir um ponto específico com a ponta dos dedos, com erro de alcance do movimento."
+          }
+        },
+        "p": "Dismetria é erro de alcance; disdiadococinesia é erro de movimentos alternados.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "63f870b3cc"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q26",
@@ -660,7 +1330,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Sobre a avaliação dos pares cranianos. A alternativa correta trata da **midríase fotoplégica**, que é a pupila dilatada e sem reação à luz da lesão do III par. Ocorre em compressão, como na hérnia uncal ou no aneurisma da comunicante posterior.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A relação está invertida: na paralisia facial periférica acomete-se toda a hemiface, inclusive a testa; na central, poupa-se a testa."
+          },
+          "b": {
+            "ok": false,
+            "t": "O I par é o nervo olfatório. A amaurose é do II par (óptico), e a perda de olfato é o sintoma relevante na Covid-19."
+          },
+          "c": {
+            "ok": false,
+            "t": "Na via fotomotora, a constrição direta ocorre no mesmo olho iluminado e a consensual no outro. A alternativa inverte esses termos."
+          },
+          "d": {
+            "ok": true,
+            "t": "Na compressão do III par, a pupila fica dilatada e sem reação à luz (midríase fotoplégica). Isso ocorre na hérnia uncal ou no aneurisma da comunicante posterior."
+          }
+        },
+        "p": "Pupila dilatada sem reação com desvio do olho sugere compressão do III par, que é emergência.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "9ae57e97b0"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q27",
@@ -685,7 +1383,35 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Lesão ulcero-infiltrativa e friável é o achado que mais sugere **carcinoma basocelular**, que cresce localmente, infiltra e ulcera. As demais opções descrevem lesões inflamatórias, descamativas ou hemorrágicas, sem essa evolução típica.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A lesão ulcero-infiltrativa e friável é o padrão do carcinoma basocelular, de crescimento local e ulceração."
+          },
+          "b": {
+            "ok": false,
+            "t": "Placa eritematosa descamativa sugere dermatose inflamatória, como psoríase ou dermatite, e não carcinoma basocelular."
+          },
+          "c": {
+            "ok": false,
+            "t": "Liquenificação é espessamento por coçadura crônica, e não lesão típica de carcinoma basocelular."
+          },
+          "d": {
+            "ok": false,
+            "t": "Lesão vesicular com conteúdo hemático sugere trauma, herpes ou outra lesão aguda, e não carcinoma basocelular."
+          }
+        },
+        "p": "Lesão ulcerada e infiltrativa que não cicatriza é carcinoma basocelular até prova em contrário.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "4486abe9b8"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q28",
@@ -710,7 +1436,35 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Sobre escalas padronizadas do exame neurológico. A alternativa correta descreve a **escala MRC** de força muscular, de 0 a 5, com os graus intermediários 4- e 4+ usados na prática.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A NIHSS tem 15 itens, e não 11. A pontuação vai de 0 a 42, e maior pontuação significa maior déficit, e não menor."
+          },
+          "b": {
+            "ok": false,
+            "t": "A escala de Glasgow vai de 3 (coma mais profundo) a 15, e não de 0. A avaliação usa a melhor resposta, mas o menor escore possível é 3."
+          },
+          "c": {
+            "ok": true,
+            "t": "A escala MRC de força vai de 0 (sem contração) a 5 (movimento ativo normal), com os graus intermediários 4- e 4+ usados na prática clínica."
+          },
+          "d": {
+            "ok": false,
+            "t": "O MEEM é um dos rastreios cognitivos mais usados para demência; não é pouco utilizado nem de difícil aplicação."
+          }
+        },
+        "p": "Glasgow vai de 3 a 15; MRC vai de 0 a 5.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "063c881997"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q29",
@@ -735,7 +1489,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Manchas na testa e no pescoço de paciente de 60 anos sem alteração recente. A investigação deve incluir **mudança de tamanho, forma ou cor ao longo do tempo** e a coloração atual, que são os critérios básicos para avaliar uma lesão de pele suspeita.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Descamação e fatores de melhora e piora são pertinentes a dermatoses inflamatórias, e não ao critério de evolução de uma mancha que pode ser maligna."
+          },
+          "b": {
+            "ok": false,
+            "t": "Prurido e fatores de melhora e piora são pertinentes a dermatoses inflamatórias, e não ao critério de evolução das manchas."
+          },
+          "c": {
+            "ok": false,
+            "t": "O tempo de surgimento, a cor e a distribuição são úteis, mas a alternativa omite a evolução, que é o critério mais importante para suspeitar de malignidade."
+          },
+          "d": {
+            "ok": true,
+            "t": "A mudança de tamanho, forma ou cor ao longo do tempo é o critério-chave de suspeita de lesão maligna, junto com a coloração."
+          }
+        },
+        "p": "Mudança com o tempo é o sinal de alerta mais importante em manchas pigmentadas.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "f0d0bd830d"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q30",
@@ -785,7 +1567,35 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Para o casal, as orientações centrais são **fotoproteção completa** (roupa, chapéu e protetor solar), observar as manchas quanto a mudanças e procurar o dermatologista. O protetor sozinho não basta.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A proteção com roupas é correta, mas a alternativa diz que o protetor não evita a ceratose actínica, o que é impreciso, já que o protetor reduz a exposição UV."
+          },
+          "b": {
+            "ok": false,
+            "t": "Procurar o dermatologista é correto, mas a alternativa omite a fotoproteção, orientação central para o caso."
+          },
+          "c": {
+            "ok": true,
+            "t": "Reúne as três orientações centrais: fotoproteção com roupas e chapéu, uso de protetor solar, observação das manchas e procura do dermatologista."
+          },
+          "d": {
+            "ok": false,
+            "t": "Restringir o protetor a um horário é incorreto, pois a fotoproteção vale em toda exposição solar. Sangramento é sinal de alerta, mas não o único."
+          }
+        },
+        "p": "Protetor sozinho não basta; a fotoproteção é completa e diária.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "1e00f5754e"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q32",
@@ -810,7 +1620,35 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Pápula perolada com crosta central, telangiectasias e úlcera sangrante, de crescimento lento e sem sintomas, em região nasal de paciente de pele muito clara e exposição solar intensa, sugere **carcinoma basocelular nodular**, que é o padrão desse caso.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O CEC costuma ter placa ou nódulo queratinizado, com crescimento mais rápido, e não a pápula perolada típica deste caso."
+          },
+          "b": {
+            "ok": true,
+            "t": "O CBC nódulo-ulcerativo tem pápula perolada com bordas elevadas, telangiectasias e úlcera central com crosta, de crescimento lento e sem dor."
+          },
+          "c": {
+            "ok": false,
+            "t": "CPNM é o grupo que reúne CBC e CEC, e não um diagnóstico específico. A questão pede a suspeita mais provável, que é o CBC."
+          },
+          "d": {
+            "ok": false,
+            "t": "Ceratose actínica é lesão pré-maligna descamativa, sem ulceração, telangiectasias ou sangramento como neste caso."
+          }
+        },
+        "p": "Ferida que não cicatriza, perolada e em área exposta ao sol é carcinoma basocelular até prova em contrário.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "d258a2e003"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q33",
@@ -835,7 +1673,35 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Os fatores de risco do caso são a **exposição solar intensa e intermitente**, as **queimaduras solares** e a pele, olhos e cabelos claros (fototipo I). Esses fatores são bem estabelecidos para câncer de pele não melanoma.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Queimaduras solares, exposição intermitente desde a infância e pele, olhos e cabelos claros são fatores de risco bem estabelecidos para câncer de pele não melanoma."
+          },
+          "b": {
+            "ok": false,
+            "t": "Ceratose actínica é lesão pré-maligna, e a história do paciente não a menciona. Não é o fator de risco do caso."
+          },
+          "c": {
+            "ok": false,
+            "t": "Trauma de repetição não é fator de risco reconhecido para carcinoma basocelular. A exposição solar contínua é fator, mas a alternativa mistura um fator sem base."
+          },
+          "d": {
+            "ok": false,
+            "t": "HPV não é fator de risco estabelecido para carcinoma basocelular deste caso, e o tabagismo se associa sobretudo a carcinoma de lábio e mucosas."
+          }
+        },
+        "p": "Sol intenso e intermitente, com queimaduras, é o principal fator de risco de carcinoma basocelular e epidermoide.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "6091bc3f8b"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q34",
@@ -860,7 +1726,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Para avaliar **ataxia**, usam-se testes de coordenação. A prova índex-nariz e a prova calcanhar-joelho detectam dismetria e incoordenação, e são usadas na investigação da ataxia de Friedreich.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "O reflexo de Babinski avalia a via piramidal e não é teste de ataxia."
+          },
+          "b": {
+            "ok": false,
+            "t": "Convergência e abdução do olhar avaliam a motilidade ocular (nervos III e VI), e não a ataxia."
+          },
+          "c": {
+            "ok": false,
+            "t": "Os reflexos patelar e bicipital avaliam o arco reflexo, e não coordenação."
+          },
+          "d": {
+            "ok": true,
+            "t": "Índex-nariz e calcanhar-joelho avaliam coordenação e dismetria, sinais de disfunção cerebelar ou sensitiva."
+          }
+        },
+        "p": "Testes de coordenação, e não de reflexos ou pares cranianos, avaliam ataxia.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "5ba7cad23b"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q35",
@@ -885,7 +1779,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "As ataxias podem ter origem **cerebelar, sensitiva ou mista**, conforme a via comprometida. A ataxia de Friedreich combina comprometimento sensitivo e cerebelar, e por isso é um exemplo de quadro misto.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "As ataxias não resultam primordialmente do córtex motor; resultam de cerebelo, vias proprioceptivas ou ambas."
+          },
+          "b": {
+            "ok": false,
+            "t": "A hemiplegia é déficit motor por lesão piramidal e não é a forma habitual de ataxia."
+          },
+          "c": {
+            "ok": false,
+            "t": "As ataxias hereditárias podem começar na infância ou adolescência. O caso iniciou aos 9 anos."
+          },
+          "d": {
+            "ok": true,
+            "t": "As ataxias podem ter origem cerebelar, sensitiva ou mista, conforme a via comprometida."
+          }
+        },
+        "p": "A ataxia de Friedreich começou aos 9 anos, o que mostra que o início pode ser precoce.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "8bab7a9daf"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q36",
@@ -910,7 +1832,35 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "**Disdiadococinesia** é a dificuldade de realizar movimentos rápidos e alternados, como pronação e supinação das mãos. É um sinal de disfunção cerebelar.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Incapacidade de alcançar um ponto com a ponta dos dedos é dismetria, e não disdiadococinesia."
+          },
+          "b": {
+            "ok": true,
+            "t": "A disdiadococinesia é a incapacidade de realizar movimentos rápidos alternados de forma adequada."
+          },
+          "c": {
+            "ok": false,
+            "t": "Incapacidade de controlar a força dos movimentos é fraqueza ou paresia, e não disdiadococinesia."
+          },
+          "d": {
+            "ok": false,
+            "t": "Falta de coordenação da escrita é sintoma inespecífico e não define disdiadococinesia."
+          }
+        },
+        "p": "Dismetria é erro de alcance; disdiadococinesia é erro de movimentos alternados.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "69ff6b6a9d"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q37",
@@ -935,7 +1885,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A **pápula** é lesão sólida, circunscrita, elevada e menor que 1 cm de diâmetro, com superfície plana ou arredondada. A alternativa correta traz essa definição; as demais descrevem outras lesões de forma imprecisa.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A goma é infiltrado sólido profundo de sífilis terciária, e a alternativa define o tamanho e a palpação de forma imprecisa."
+          },
+          "b": {
+            "ok": false,
+            "t": "A descrição de alteração de cor sem relevo corresponde à mácula. A púrpura é hemorragia cutânea, e a alternativa mistura as duas definições."
+          },
+          "c": {
+            "ok": false,
+            "t": "A pústula é coleção de pus superficial, e não profunda. A alternativa descreve mal a lesão."
+          },
+          "d": {
+            "ok": true,
+            "t": "A pápula é lesão sólida, circunscrita, elevada e menor que 1 cm, com superfície plana ou encurvada."
+          }
+        },
+        "p": "Mácula não tem relevo; pápula tem relevo e menos de 1 cm.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "44a61009b8"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q38",
@@ -960,7 +1938,35 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Lesões vesículo-bolhosas agrupadas, em faixa unilateral no trajeto de um dermátomo intercostal, com dor intensa e queimação, sugerem **herpes-zóster**, reativação do vírus varicela-zóster.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A varicela é erupção generalizada, sem distribuição em dermátomo, e costuma acometer crianças."
+          },
+          "b": {
+            "ok": false,
+            "t": "O impetigo bolhoso é infecção estafilocócica com bolhas flácidas e crostas, sem dor intensa em dermátomo."
+          },
+          "c": {
+            "ok": true,
+            "t": "O herpes-zóster é reativação do varicela-zóster em gânglio sensitivo, com vesículas em faixa unilateral e dor no trajeto do dermátomo."
+          },
+          "d": {
+            "ok": false,
+            "t": "O herpes simples costuma acometer lábios ou genitália e não segue o trajeto de dermátomo como aqui."
+          }
+        },
+        "p": "Vesículas em faixa unilateral com dor no trajeto de um dermátomo indicam herpes-zóster.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "2a7ba575b5"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q39",
@@ -985,7 +1991,35 @@
         }
       ],
       "g": "a",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Base alargada, passos largos e imprecisos, desequilíbrio e olhar voltado aos pés descrevem a **marcha atáxica**, típica da forma cerebelar ou ébria. O olhar para os pés sugere também compensação de perda sensitiva, mas o padrão da questão é o de ataxia da marcha.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "A marcha cerebelar ou ébria tem base alargada, passos irregulares e desequilíbrio, típicos de ataxia de tronco e cerebelo."
+          },
+          "b": {
+            "ok": false,
+            "t": "A marcha em tesoura é a espástica, com pernas rígidas que se cruzam, e não base alargada com passos largos e imprecisos."
+          },
+          "c": {
+            "ok": false,
+            "t": "A marcha parkinsoniana tem passos curtos, festinação e pouca oscilação dos braços, e não base alargada."
+          },
+          "d": {
+            "ok": false,
+            "t": "A marcha anserina ou do pato é típica de fraqueza da cintura pélvica, com balanço do tronco, e não de base alargada com desequilíbrio."
+          }
+        },
+        "p": "Base alargada e desequilíbrio indicam marcha atáxica, e não espástica ou parkinsoniana.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "5fcfd789cb"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q40",
@@ -1010,7 +2044,35 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Na linfadenomegalia, o método de imagem depende da região e da suspeita. A **ultrassonografia** é o exame inicial mais útil para linfonodos periféricos, e a ultrassonografia de axila ajuda a detectar precocemente metástases em pacientes com câncer de mama.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "A ultrassonografia não define a etiologia por si; em muitos casos a punção aspirativa (PAAF) ou a biópsia continua necessária."
+          },
+          "b": {
+            "ok": false,
+            "t": "Em linfadenomegalia cervical, a ultrassonografia é o exame inicial habitual. A tomografia é reservada a casos com suspeita de doença mais extensa."
+          },
+          "c": {
+            "ok": true,
+            "t": "A ultrassonografia de axila detecta precocemente linfonodos com metástase de câncer de mama e contribui para o estadiamento."
+          },
+          "d": {
+            "ok": false,
+            "t": "A ultrassonografia não precisa ser solicitada rotineiramente em todos os casos; a indicação depende do quadro clínico."
+          }
+        },
+        "p": "Ultrassonografia é o exame inicial para linfonodo periférico; a PAAF é indicada quando há suspeita de malignidade.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "490efddd12"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av4.q41",
@@ -1035,7 +2097,35 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "A fraqueza da cintura pélvica faz o paciente oscilar o tronco e o quadril a cada passo para compensar, formando a **marcha de pato (anserina)**, característica das miopatias proximais.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Passos curtos com braços imóveis são típicos da marcha parkinsoniana, e não da miopatia pélvica."
+          },
+          "b": {
+            "ok": false,
+            "t": "Tocar o chão com a ponta do pé é marcha em pé equino, de lesão neurológica periférica, e não de miopatia pélvica."
+          },
+          "c": {
+            "ok": false,
+            "t": "Base alargada com pernas projetadas para frente é marcha atáxica, de cerebelo ou via sensitiva, e não do quadro miopático."
+          },
+          "d": {
+            "ok": true,
+            "t": "A rotação exagerada da pelve e o balanço do quadril a cada passo são a marcha em pato, típica da fraqueza proximal da cintura pélvica."
+          }
+        },
+        "p": "Marcha de pato é característica de fraqueza proximal da cintura pélvica, como em miopatias e distrofias.",
+        "f": [],
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "4488445123"
+        }
+      }
     }
   ]
 }

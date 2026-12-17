@@ -1,6 +1,15 @@
 {
- "version": "2026-12-16.1",
+ "version": "2026-12-16.2",
  "changes": [
+  {
+   "v": "2026-12-16.2",
+   "date": "16/12/2026",
+   "title": "Explicações por IA no 5º semestre",
+   "items": [],
+   "notes": [
+    "As questões de Clínica Integrada I (5º semestre) ganharam a explicação por alternativa gerada por IA. As poucas em que a IA discordou do gabarito oficial ou apontou problema ficaram sem explicação."
+   ]
+  },
   {
    "v": "2026-12-16.1",
    "date": "16/12/2026",
