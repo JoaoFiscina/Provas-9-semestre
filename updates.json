@@ -1,6 +1,15 @@
 {
- "version": "2026-12-16.4",
+ "version": "2026-12-16.5",
  "changes": [
+  {
+   "v": "2026-12-16.5",
+   "date": "16/12/2026",
+   "title": "Explicações por IA no 3º semestre",
+   "items": [],
+   "notes": [
+    "As 24 questões de Semiologia (3º semestre) ganharam a explicação por alternativa gerada por IA. A IA concordou com o gabarito oficial em todas."
+   ]
+  },
   {
    "v": "2026-12-16.4",
    "date": "16/12/2026",
