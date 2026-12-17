@@ -29,7 +29,38 @@
         }
       ],
       "g": "c",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Quadro de gastroenterite com cólica intensa. Para a dor, a prescrição apropriada é **dipirona IV associada a escopolamina IV** (antiespasmódico, que age na cólica). Os anti-inflamatórios são evitados quando há vômitos e diarreia com risco de desidratação e lesão renal.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Errada: o cetoprofeno IV é um AINE, que tem risco renal e gástrico em paciente com vômitos e diarreia."
+          },
+          "b": {
+            "ok": false,
+            "t": "Errada: via oral é inadequada com 8 episódios de vômito, e há o mesmo problema do AINE."
+          },
+          "c": {
+            "ok": true,
+            "t": "Correta: dipirona IV trata a dor e a escopolamina IV alivia a cólica, sem risco renal."
+          },
+          "d": {
+            "ok": false,
+            "t": "Errada: paracetamol e dipirona são dois analgésicos simples, sem ganho de eficácia na associação, e a via oral falha com vômitos."
+          }
+        },
+        "p": "Alergia à bromoprida não afeta a escolha; o que pesa é o risco de AINE na desidratação.",
+        "f": [
+          "Ministério da Saúde. Manual de manejo da doença diarreica aguda"
+        ],
+        "alerta": "Concordo com o gabarito oficial (**c**). A resposta cega da IA foi dipirona + cetoprofeno IV, que eu evitaria pelos vômitos e pela diarreia. Ressalva clínica: a dor foi a 9–10 de forma súbita, então a paciente deve ser **reavaliada** (exame abdominal seriado e exames de imagem se necessário) para descartar abdome agudo cirúrgico, como apendicite. Analgesiar não atrapalha o diagnóstico.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "6662f454e8"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q2",
@@ -713,7 +744,38 @@
         }
       ],
       "g": "b",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Pé diabético neuropático com **úlcera plantar infectada e purulenta**. A conduta indicada é **antibiótico venoso, cuidado da ferida e abordagem cirúrgica para drenagem e desbridamento**, porque pus precisa de controle da fonte e o antibiótico sozinho não chega ao tecido necrótico.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Errada: antibiótico oral não basta numa úlcera purulenta de paciente diabético em uso de insulina."
+          },
+          "b": {
+            "ok": true,
+            "t": "Correta: antibiótico venoso, cuidado da ferida e drenagem com desbridamento cirúrgico."
+          },
+          "c": {
+            "ok": false,
+            "t": "Errada: terapia compressiva é inadequada numa úlcera infectada do pé diabético."
+          },
+          "d": {
+            "ok": false,
+            "t": "Incompleta: faltam a drenagem e o desbridamento do tecido infectado ou necrótico."
+          }
+        },
+        "p": "Os pulsos presentes apontam para úlcera neuropática, não isquêmica.",
+        "f": [
+          "International Working Group on the Diabetic Foot. Diretriz sobre pé diabético"
+        ],
+        "alerta": "Concordo com o gabarito oficial (**b**). A resposta cega da IA foi antibiótico venoso e cuidados da ferida (alternativa d), mas, com secreção purulenta, o desbridamento e a drenagem são parte da conduta. Ressalvas: a **fasciotomia** só se indica se houver infecção profunda do compartimento plantar; e, na prática, também se pedem radiografia (para osteomielite), cultura do tecido profundo e controle glicêmico.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "c9acc82e03"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-semestral-2023-2.q15",

@@ -1197,7 +1197,38 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Questão do tipo **EXCETO**: o gabarito oficial aponta a alternativa **c** como a afirmação que não deve ser aceita, por misturar causa e consequência na definição de IC (a frase diz que a IC \"produz\" redução do volume sistólico, quando a redução do volume sistólico é efeito da disfunção, não algo que a IC produza). As demais são tratadas como corretas.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Considerada correta pelo gabarito: a tireotoxicose causa IC classicamente de alto débito, mas a taquicardia prolongada e a cardiomiopatia tireotóxica podem evoluir para baixo débito."
+          },
+          "b": {
+            "ok": false,
+            "t": "Considerada correta pelo gabarito: a dispneia paroxística noturna é manifestação clássica de congestão pulmonar na IC que surge algumas horas após deitar."
+          },
+          "c": {
+            "ok": true,
+            "t": "É a alternativa assinalada como EXCETO pelo gabarito, pela redação que confunde a causa (disfunção sistólica ou diastólica) com a consequência (redução do volume sistólico)."
+          },
+          "d": {
+            "ok": false,
+            "t": "Considerada correta: a quarta bulha depende da contração atrial efetiva, que não existe na fibrilação atrial."
+          }
+        },
+        "p": "Em questão EXCETO, o que se procura é a afirmação falsa, não a verdadeira.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Insuficiência Cardíaca Crônica e Aguda"
+        ],
+        "alerta": "O gabarito oficial é **c**, e a explicação acima o segue. Se eu fosse responder, marcaria **b**: a dispneia paroxística noturna ocorre porque, ao deitar, **aumenta** o retorno venoso (o edema das pernas é reabsorvido e o sangue se redistribui para o tórax), e a alternativa diz que **reduz**. É um erro de fisiopatologia clássico e não depende de atualização. Já a alternativa **c** é, na prática, a definição correta de IC, mal redigida. A alternativa **a** também é discutível: a tireotoxicose causa IC de alto débito, e só em fase avançada evolui para baixo débito.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "17c7cd619a"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q25",
@@ -1507,7 +1538,38 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "O gabarito oficial conta **4 itens corretos**: estase venosa, inflamação, lesão endotelial e hipercoagulabilidade. Só a \"queda da imunidade\" fica de fora, por não ser um mecanismo da trombogênese.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Errada: a queda da imunidade (item V) não é condicionante da trombogênese aguda."
+          },
+          "b": {
+            "ok": true,
+            "t": "Conforme o gabarito: estase (I), inflamação (II), lesão endotelial (III) e hipercoagulabilidade (IV) somam 4 itens."
+          },
+          "c": {
+            "ok": false,
+            "t": "Errada: há mais de 2 itens corretos."
+          },
+          "d": {
+            "ok": false,
+            "t": "Para o gabarito, 3 itens é insuficiente, porque a inflamação também foi contada. Seria a resposta se a pergunta se restringisse à tríade clássica de Virchow."
+          }
+        },
+        "p": "Tríade de Virchow clássica tem 3 componentes; a inflamação entra aqui como quarto elemento.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz de Embolia Pulmonar"
+        ],
+        "alerta": "O gabarito oficial é **b**, e a explicação acima o segue. Se eu fosse responder, marcaria **d (3 itens)**, porque a pergunta fala em \"condicionantes básicos da trombogênese\", e o conceito clássico (tríade de Virchow) tem só estase, lesão endotelial e hipercoagulabilidade. Há uma ressalva de atualização: hoje se reconhece que a **inflamação** contribui para a trombose venosa (a chamada tromboinflamação), então **b** é defensável se o curso adotou essa visão mais recente.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "51cdce66a4"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av1.q32",

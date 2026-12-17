@@ -1188,7 +1188,38 @@
         }
       ],
       "g": "a",
-      "a": "Internato"
+      "a": "Internato",
+      "ia": {
+        "r": "Idosa com reação aguda de ansiedade após um evento traumático, sem comorbidades e sem sinais de gravidade neurológica ou cardiovascular. A conduta indicada é um **benzodiazepínico por via oral em dose baixa** (clonazepam), junto com acolhimento. A pressão elevada é reativa à angústia e não pede anti-hipertensivo imediato.",
+        "a": {
+          "a": {
+            "ok": true,
+            "t": "Correta: o clonazepam oral trata a ansiedade aguda com menor risco que as vias parenterais."
+          },
+          "b": {
+            "ok": false,
+            "t": "Errada: diazepam intravenoso é desnecessário e arriscado em idosa (depressão respiratória e queda)."
+          },
+          "c": {
+            "ok": false,
+            "t": "Errada: a PA de 190 x 100 mmHg é reativa ao estresse, sem sinais de lesão de órgão-alvo; trata-se a ansiedade e reavalia-se a pressão depois."
+          },
+          "d": {
+            "ok": false,
+            "t": "Errada: o diazepam intramuscular tem absorção errática e não oferece vantagem sobre a via oral numa paciente colaborativa."
+          }
+        },
+        "p": "Pressão alta durante crise de ansiedade não é, por si só, urgência hipertensiva.",
+        "f": [
+          "Ministério da Saúde. Cadernos de Atenção Básica: saúde mental"
+        ],
+        "alerta": "Concordo com o gabarito oficial (**a**): marcaria clonazepam oral. A resposta cega da IA foi diazepam IV, o que considero excessivo para uma idosa estável. Ressalva de atualização: os critérios de Beers recomendam evitar benzodiazepínicos em idosos (risco de quedas e delirium), então a dose deve ser a menor possível, por curto prazo, e o acolhimento e a abordagem não medicamentosa vêm primeiro.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "d599141485"
+        }
+      }
     },
     {
       "id": "s10-internato-avaliacao-integrada-2020-2.q23",

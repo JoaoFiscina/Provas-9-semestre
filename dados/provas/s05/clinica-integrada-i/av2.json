@@ -495,7 +495,38 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "O quadro (febre reumática com recidivas, dispneia e hemoptoicos, sopro diastólico mitral) é de **estenose mitral reumática**. O gabarito oficial aponta o **frêmito** como sinal associado ao sopro.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Para o gabarito, não é a alternativa correta, embora a fibrilação atrial seja complicação comum da estenose mitral pela dilatação do átrio esquerdo."
+          },
+          "b": {
+            "ok": true,
+            "t": "Conforme o gabarito: o frêmito acompanha o sopro de estenose mitral."
+          },
+          "c": {
+            "ok": false,
+            "t": "Errada: na estenose mitral a primeira bulha é hiperfonética, não hipofonética."
+          },
+          "d": {
+            "ok": false,
+            "t": "Errada: atrito pericárdico indica pericardite, não faz parte da estenose mitral."
+          }
+        },
+        "p": "Na estenose mitral a B1 fica hiperfonética e há estalido de abertura seguido de ruflar diastólico.",
+        "f": [
+          "Sociedade Brasileira de Cardiologia. Diretriz Brasileira de Valvopatias"
+        ],
+        "alerta": "O gabarito oficial é **b**, e a explicação acima o segue. Se eu fosse responder, marcaria **a (fibrilação atrial)**. O frêmito da estenose mitral é diastólico e fica na **ponta** do coração, não no rebordo esternal, de modo que a localização citada na alternativa b não bate com o quadro. A fibrilação atrial é a associação clássica, por causa da sobrecarga e dilatação do átrio esquerdo. É conhecimento clássico, sem atualização envolvida.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "69e3f6d917"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av2.q12",
@@ -1248,7 +1279,38 @@
         }
       ],
       "g": "c",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Paciente cirrótico com encefalopatia hepática (flapping, alteração do sono e agressividade). O gabarito oficial considera verdadeiras as afirmações **I, III e IV**: diuréticos e distúrbios eletrolíticos, peritonite bacteriana mesmo afebril e pesquisa de carcinoma hepatocelular. A **II** é tratada como falsa.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Errada: deixa de fora a peritonite bacteriana (III), que pode ser afebril no cirrótico descompensado."
+          },
+          "b": {
+            "ok": false,
+            "t": "Errada: inclui a afirmação II, que o gabarito considera falsa, e exclui III e IV."
+          },
+          "c": {
+            "ok": true,
+            "t": "Conforme o gabarito: I, III e IV são verdadeiras e a II é falsa."
+          },
+          "d": {
+            "ok": false,
+            "t": "Para o gabarito, errada, porque inclui a II. A redação diz que o sangue \"fica retido no colon\", o que o gabarito não aceita como mecanismo."
+          }
+        },
+        "p": "Fatores precipitantes de encefalopatia hepática: diuréticos e distúrbio hidroeletrolítico, hemorragia digestiva, infecção (incluindo peritonite bacteriana espontânea), constipação e sedativos.",
+        "f": [
+          "Sociedade Brasileira de Hepatologia. Consenso sobre manejo da ascite e encefalopatia hepática"
+        ],
+        "alerta": "O gabarito oficial é **c**, e a explicação acima o segue. Se eu fosse responder, marcaria **d (todas verdadeiras)**, com pouca certeza. A hemorragia digestiva é um precipitante clássico de encefalopatia hepática e pode estar presente antes de aparecer melena ou hematêmese, então a afirmação II é clinicamente aceitável, embora a explicação \"sangue retido no colon\" seja imprecisa (o sangue fica no trato digestivo, estômago ou intestino, por algumas horas). Provavelmente o gabarito se apoiou nessa redação. Na prática, em todo cirrótico descompensado se pesquisa hemorragia digestiva.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "b45c23e13f"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av2.q27",
@@ -1533,7 +1595,38 @@
         }
       ],
       "g": "d",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Adolescente com 15 dias de diarreia com cólica em fossa ilíaca direita e, mais recentemente, muco e sangue, sem perda de peso e em bom estado geral. O gabarito oficial escolhe **hemograma e parasitológico de fezes**, priorizando uma causa parasitária (como a amebíase) como primeiro passo, antes de exames invasivos.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Para o gabarito, a retossigmoidoscopia é invasiva demais como primeiro passo num quadro de 15 dias em bom estado geral."
+          },
+          "b": {
+            "ok": false,
+            "t": "Para o gabarito, falta o parasitológico, que investiga a causa mais provável."
+          },
+          "c": {
+            "ok": false,
+            "t": "Errada: a colonoscopia é invasiva e não é o primeiro exame neste quadro."
+          },
+          "d": {
+            "ok": true,
+            "t": "Conforme o gabarito: hemograma e parasitológico de fezes como investigação inicial."
+          }
+        },
+        "p": "Diarreia com muco e sangue por mais de 14 dias pede investigar também doença inflamatória intestinal.",
+        "f": [
+          "Ministério da Saúde. Manual de manejo da doença diarreica aguda"
+        ],
+        "alerta": "O gabarito oficial é **d**, e a explicação acima o segue. Se eu fosse responder, marcaria **a (hemograma, coprocultura e retossigmoidoscopia)**. Diarreia com sangue há mais de 14 dias é **persistente**. Nessa idade, as bactérias invasivas (Shigella, Campylobacter, Salmonella) são causas frequentes, e a opção **d** não inclui coprocultura. Além disso, a dor na fossa ilíaca direita, a diarreia com sangue e a evolução arrastada levantam a possibilidade de **doença inflamatória intestinal** (Crohn ou retocolite), que a retossigmoidoscopia ou a colonoscopia ajudam a investigar. O ideal seria combinar coprocultura, parasitológico e, conforme a evolução, endoscopia.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "b43f879f3b"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av2.q33",

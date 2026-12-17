@@ -626,7 +626,38 @@
         }
       ],
       "g": "b",
-      "a": "Clínica Integrada I"
+      "a": "Clínica Integrada I",
+      "ia": {
+        "r": "Paciente com úlcera duodenal que sangra. O gabarito oficial considera que a perda sanguínea pela úlcera leva à **deficiência de ferro**, com **ferritina baixa**. Em anemia ferropriva o VCM e o HCM ficam diminuídos, não elevados.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Para o gabarito, não é a alternativa correta. A reticulocitose existe como resposta da medula, mas só aparece alguns dias depois do sangramento."
+          },
+          "b": {
+            "ok": true,
+            "t": "Conforme o gabarito: o sangramento da úlcera esgota os estoques de ferro e reduz a ferritina."
+          },
+          "c": {
+            "ok": false,
+            "t": "Errada: HCM elevado sugere anemia macrocítica; no sangramento com falta de ferro ele fica baixo."
+          },
+          "d": {
+            "ok": false,
+            "t": "Errada: VCM elevado sugere deficiência de B12 ou folato, não perda de sangue."
+          }
+        },
+        "p": "Na hemorragia aguda, a hemoglobina e o VCM podem estar normais no início; os índices mudam depois de dias ou semanas.",
+        "f": [
+          "Ministério da Saúde. Protocolo Clínico e Diretrizes Terapêuticas de Anemia por Deficiência de Ferro"
+        ],
+        "alerta": "O gabarito oficial é **b**, e a explicação acima o segue. Se eu fosse responder, marcaria **a (reticulócitos elevados)**, com pouca certeza. O enunciado descreve sangramento **agudo** (hematêmese e melena): nele a hemoglobina e o VCM ainda estão normais e a ferritina só cai depois de semanas, quando o estoque de ferro acaba. A medula responde ao sangramento com aumento de reticulócitos em poucos dias. **b** só faz sentido se o examinador estiver pensando em sangramento crônico da úlcera.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "f1e059c18a"
+        }
+      }
     },
     {
       "id": "s05-clinica-integrada-i-av3.q14",

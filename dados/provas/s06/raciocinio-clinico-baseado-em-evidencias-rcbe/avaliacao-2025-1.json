@@ -125,7 +125,42 @@
       ],
       "g": "c",
       "c": "A seleção aleatória previne viés de seleção. A exposição foi anotada no prontuário antes do desfecho, então o viés de informação seria não diferencial, e esse viés tende à nulidade (dilui a associação). Estudos caso-controle ou coortes com metodologia apropriada podem ser persuasivos para causalidade de doença.",
-      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)",
+      "ia": {
+        "r": "O gabarito oficial considera o estudo **persuasivo**. Os controles foram sorteados da população-fonte, o que evita viés de seleção, e o uso de cannabis foi obtido do prontuário, registrado antes do desfecho e sem depender dele. Houve ajuste para confundidores. Assim, o resultado nulo não seria explicado por viés.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Errada: selecionar controles aleatoriamente da população-fonte é justamente o que reduz o viés de seleção."
+          },
+          "b": {
+            "ok": false,
+            "t": "Para o gabarito, errada: como o dado vem do prontuário, registrado antes do desfecho, não haveria subestimativa que explique o resultado nulo."
+          },
+          "c": {
+            "ok": true,
+            "t": "Conforme o gabarito: o estudo é persuasivo, e o resultado nulo não é explicado por viés de informação."
+          },
+          "d": {
+            "ok": false,
+            "t": "Errada: estudos caso-controle com boa metodologia podem ser persuasivos quanto à causa de uma doença."
+          },
+          "e": {
+            "ok": false,
+            "t": "Errada: o gabarito reconhece a alternativa c como correta."
+          }
+        },
+        "p": "Um estudo é persuasivo para um resultado nulo quando nenhum viés plausível poderia ter escondido uma associação verdadeira.",
+        "f": [
+          "Material da disciplina de Raciocínio Clínico Baseado em Evidências (definição de estudo persuasivo)"
+        ],
+        "alerta": "O gabarito oficial é **c**, e a explicação acima o segue. Se eu fosse responder, marcaria **b**. A alternativa c descreve um viés **diferencial** (casos relatando menos cannabis), mas isso empurraria o resultado para o lado **protetor**, e não para o positivo como o texto afirma; além disso, a própria correção da questão diz que o viés seria **não diferencial**. Um viés de informação não diferencial tende a levar a associação **para o nulo**, e um resultado nulo é justamente o que ele consegue produzir sozinho. Por isso, para um resultado nulo, o estudo não é persuasivo. O intervalo de confiança muito largo (−0,4 a +0,6) também deixa o estudo pouco informativo. É raciocínio de definição, sem atualização envolvida.",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "2b834b77b8"
+        }
+      }
     },
     {
       "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q4",
@@ -570,7 +605,42 @@
       ],
       "g": "c",
       "c": "As razões de probabilidade positiva e negativa têm influência mínima na probabilidade de doença.",
-      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)"
+      "a": "Raciocínio Clínico Baseado em Evidências (RCBE)",
+      "ia": {
+        "r": "Com sensibilidade de 90% e especificidade de 40%, a razão de verossimilhança positiva é 0,9/0,6 = **1,5** e a negativa é 0,1/0,4 = **0,25**. O gabarito oficial entende que razões de verossimilhança nessa faixa mudam pouco a probabilidade de doença, então o teste **não é persuasivo nem se positivo nem se negativo**.",
+        "a": {
+          "a": {
+            "ok": false,
+            "t": "Para o gabarito, errada: o resultado negativo, com razão de verossimilhança de 0,25, também não seria persuasivo."
+          },
+          "b": {
+            "ok": false,
+            "t": "Errada: com razão de verossimilhança positiva de 1,5, o resultado positivo quase não altera a probabilidade de doença."
+          },
+          "c": {
+            "ok": true,
+            "t": "Conforme o gabarito: nenhum dos dois resultados é persuasivo."
+          },
+          "d": {
+            "ok": false,
+            "t": "Errada: para ser persuasivo, os dois resultados precisariam ter razões de verossimilhança muito afastadas de 1."
+          },
+          "e": {
+            "ok": false,
+            "t": "Errada: a alternativa c é a considerada correta."
+          }
+        },
+        "p": "Razão de verossimilhança positiva próxima de 1 quase não muda a probabilidade pré-teste.",
+        "f": [
+          "Material da disciplina de Raciocínio Clínico Baseado em Evidências (razões de verossimilhança)"
+        ],
+        "alerta": "O gabarito oficial é **c**, e a explicação acima o segue. Se eu fosse responder, marcaria **a**. A razão de verossimilhança positiva de 1,5 é desprezível, mas a negativa de **0,25** não é mínima: pela regra prática usual, valores entre 0,2 e 0,5 já geram mudança pequena a moderada na probabilidade de doença, e com sensibilidade alta um teste negativo ajuda a afastar a doença (regra SnNout). Se o curso adotar um limiar mais rígido (por exemplo, abaixo de 0,1 para ser persuasivo), **c** fica correta; é uma questão de definição de \"persuasivo\".",
+        "meta": {
+          "modelo": "haiku",
+          "data": "2026-12-17",
+          "h": "14c16b302b"
+        }
+      }
     },
     {
       "id": "s06-raciocinio-clinico-baseado-em-evidencias-rcbe-avaliacao-2025-1.q12",
